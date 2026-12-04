@@ -1,3 +1,5 @@
 stable-retro==1.0.2
 numpy
 pillow
+anthropic==2.17.0
+pygame

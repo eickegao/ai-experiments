@@ -1,0 +1,111 @@
+demo video: 1243 snapshots (124 s)
+2026-12-04 16:12:47.867 Python[83865:11553224] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+  api error (attempt 1): <HTTPError 429: 'Too Many Requests'>
+  api error (attempt 2): <HTTPError 429: 'Too Many Requests'>
+  api error (attempt 3): <HTTPError 429: 'Too Many Requests'>
+  api error (attempt 4): <HTTPError 429: 'Too Many Requests'>
+  api error (attempt 5): <HTTPError 429: 'Too Many Requests'>
+  api error (attempt 6): <HTTPError 429: 'Too Many Requests'>
+  api error (attempt 7): <HTTPError 429: 'Too Many Requests'>
+#   0 f    20 hp 16 lives2        RIGHT x20 $0.007 11.2s  Walk right along the starting platform toward the first enem
+  api error (attempt 1): <HTTPError 429: 'Too Many Requests'>
+#   1 f    35 hp 16 lives2        RIGHT x15 $0.014 19.84s  Walk right along the rooftop toward the next section
+  api error (attempt 1): <HTTPError 429: 'Too Many Requests'>
+#   2 f    53 hp 16 lives2      RIGHT+A x18 $0.021 21.62s  Jump right across the gap to the next rooftop
+#   3 f    71 hp 16 lives2        RIGHT x18 $0.031 34.33s  Drift right while falling to land on the platform and contin
+  api error (attempt 1): <HTTPError 429: 'Too Many Requests'>
+#   4 f    83 hp 16 lives2        RIGHT x12 $0.050 52.9s  Land on the platform and walk toward the gap to set up the j
+  api error (attempt 1): <HTTPError 429: 'Too Many Requests'>
+#   5 f   101 hp 16 lives2      RIGHT+A x18 $0.057 17.12s  Jump the gap to the next platform
+#   6 f   113 hp 16 lives2      RIGHT+B x12 $0.066 19.41s  Steer the jump right and slash the enemy on the platform edg
+  api error (attempt 1): <HTTPError 429: 'Too Many Requests'>
+#   7 f   125 hp 16 lives2      RIGHT+B x12 $0.077 27.38s  Continue rightward through the jump and slash the enemy on t
+#   8 f   139 hp 16 lives2    RIGHT+A+B x14 $0.087 18.71s  Jump the gap and slash the enemy on the next platform
+#   9 f   157 hp 16 lives2        RIGHT x18 $0.097 27.05s  Airborne and moving right toward the pillar; hold RIGHT to r
+#  10 f   169 hp 15 lives2        RIGHT x12 $0.108 26.77s  drift right in the air toward the red pillar to cling to its
+#  11 f   181 hp 15 lives2      RIGHT+B x12 $0.118 20.5s  Land moving right and slash the enemy below, then approach t
+#  12 f   199 hp 15 lives2      RIGHT+A x18 $0.132 31.84s  running jump across the gap onto the right platform
+#  13 f   211 hp 15 lives2      RIGHT+B x12 $0.146 25.17s  Slash the enemy directly in front and keep advancing right
+#  14 f   221 hp 15 lives2      RIGHT+B x10 $0.159 29.53s  Close in and slash the enemy at the pillar base before jumpi
+#  15 f   241 hp 15 lives2      RIGHT+A x20 $0.172 26.85s  jump right toward the tower to cling to its wall and climb p
+#  16 f   253 hp 15 lives2        RIGHT x12 $0.183 18.63s  glide right into the pillar to cling to its left wall
+#  17 f   271 hp 14 lives2      RIGHT+A x18 $0.211 72.75s  jump right to grab the building wall and climb up like the h
+#  18 f   286 hp 14 lives2        RIGHT x15 $0.224 21.53s  Drift right into the pillar to cling to its left wall
+#  19 f   302 hp 14 lives2      RIGHT+A x16 $0.236 18.11s  jump into the red pillar to cling to its left face
+#  20 f   314 hp 14 lives2      RIGHT+A x12 $0.255 39.64s  Jump right into the red pillar to cling to its left side
+#  21 f   330 hp 14 lives2      RIGHT+A x16 $0.266 17.51s  jump into the red pillar to cling and climb toward the upper
+#  22 f   348 hp 14 lives2      RIGHT+A x18 $0.287 43.88s  jump into the pillar's left side to cling and start climbing
+#  23 f   364 hp 14 lives2      RIGHT+A x16 $0.297 23.43s  Jump into the pillar to cling to its left side
+#  24 f   382 hp 14 lives2      RIGHT+A x18 $0.307 12.6s  Jump right from beside the pillar up onto the building roof,
+#  25 f   398 hp 14 lives2         LEFT x16 $0.346 90.5s  step left out from under the roof overhang into open sky to 
+#  26 f   416 hp 14 lives2      RIGHT+A x18 $0.356 13.47s  Jump right from beside the pillar to arc up onto the buildin
+#  27 f   432 hp 14 lives2      RIGHT+A x16 $0.366 10.85s  Kick off the pillar's right face toward the rooftop to reach
+#  28 f   448 hp 14 lives2      RIGHT+A x16 $0.381 22.92s  Jump right along the roof toward the red orb and the right e
+#  29 f   466 hp 14 lives2      RIGHT+A x18 $0.403 45.33s  Jump right into the red pillar to cling and start the climb 
+#  30 f   484 hp 14 lives2      RIGHT+A x18 $0.418 26.87s  Jump right off the roof to follow the human route and progre
+#  31 f   500 hp 14 lives2      RIGHT+A x16 $0.430 17.82s  jump right across the roof past the orb
+#  32 f   518 hp 14 lives2      RIGHT+A x18 $0.439 10.52s  Jump right off the roof to clear the enemy and continue alon
+#  33 f   532 hp 14 lives2    RIGHT+A+B x14 $0.467 55.48s  leap right across the roof, slashing the adjacent enemy, hea
+#  34 f   544 hp 13 lives2       LEFT+A x12 $0.485 29.47s  Clinging to the building wall on his right; RIGHT+A into it 
+#  35 f   558 hp 13 lives2      RIGHT+A x14 $0.499 24.61s  Steer right and up to land on the building roof like the dem
+#  36 f   576 hp 13 lives2       LEFT+A x18 $0.525 52.65s  jump left over the enemy toward the pillar to climb up onto 
+#  37 f   594 hp 13 lives2      RIGHT+A x18 $0.546 39.45s  steer the jump right and up toward the building roof, matchi
+#  38 f   610 hp 13 lives2      RIGHT+A x16 $0.578 74.86s  jump up-right into the building face to cling and start clim
+  api error (attempt 1): TimeoutError('The read operation timed out')
+#  39 f   628 hp 12 lives2      RIGHT+A x18 $0.595 19.92s  jump up-right onto the building roof, following the demo rou
+#  40 f   646 hp 12 lives2      RIGHT+A x18 $0.618 51.19s  jump up-right onto the building roof, following the demonstr
+#  41 f   676 hp 12 lives2         LEFT x30 $0.640 53.84s  move left toward the pillar, clear of the overhang
+  api error (attempt 1): TimeoutError('The read operation timed out')
+#  42 f   692 hp 12 lives2      RIGHT+A x16 $0.674 80.36s  Jump right along the ground to progress past the building, c
+#  43 f   710 hp 12 lives2        RIGHT x18 $0.694 42.33s  Continue right along the street past the building
+#  44 f   728 hp 12 lives2      RIGHT+A x18 $0.712 39.28s  Wall-kick off the pillar's right side toward the building an
+#  45 f   748 hp 11 lives2      RIGHT+A x20 $0.726 26.14s  jump right up toward the building roof to follow the demo ro
+#  46 f   770 hp 11 lives2      RIGHT+A x22 $0.735 6.56s  Jump up-right over the building to follow the demo route ont
+#  47 f   790 hp 11 lives2      RIGHT+A x20 $0.750 27.78s  leap up-right onto the rooftop platform above the doorway, e
+#  48 f   806 hp 11 lives2       LEFT+A x16 $0.777 28.22s  jump up-left to clear the roof overhang and set up a landing
+#  49 f   826 hp 11 lives2       LEFT+A x20 $0.787 13.45s  Jump left toward the red pillar to cling and climb up toward
+#  50 f   846 hp 10 lives2      RIGHT+A x20 $0.810 48.55s  Kick off the pillar to the right and jump up toward the buil
+#  51 f   864 hp 10 lives2      RIGHT+A x18 $0.820 16.14s  Jump right toward the building roof to reach the red orb
+#  52 f   884 hp 10 lives2      RIGHT+A x20 $0.834 15.58s  Kick off the pillar to the right and jump past the enemy tow
+#  53 f   899 hp 10 lives2       LEFT+A x15 $0.856 44.93s  jump left into the pillar to cling to its right side
+#  54 f   915 hp 10 lives2      RIGHT+A x16 $0.867 15.88s  Jump right into the red pillar to cling to it
+#  55 f   935 hp  9 lives2      RIGHT+A x20 $0.885 24.66s  jump right to dodge the enemy's slash and arc toward the bui
+#  56 f   943 hp  9 lives2      RIGHT+B x8  $0.896 18.51s  slash the enemy right beside me
+#  57 f   963 hp  9 lives2      RIGHT+A x20 $0.911 26.72s  Jump right into the building wall to cling and escape the en
+#  58 f   981 hp  9 lives2      RIGHT+A x18 $0.921 9.57s  Jump right up onto the building roof, clearing the red proje
+#  59 f   993 hp  9 lives2      RIGHT+A x12 $0.930 9.96s  Kick off the right wall to arc up toward the roof
+#  60 f  1007 hp  9 lives2      RIGHT+A x14 $0.943 15.21s  Kick off the doorway wall to the right and land on the groun
+#  61 f  1023 hp  9 lives2      RIGHT+A x16 $0.951 8.58s  Jump right toward the red tank gap, following the demo route
+#  62 f  1035 hp  9 lives2         LEFT x12 $0.966 18.95s  drift left in midair toward the building wall to cling to it
+#  63 f  1053 hp  9 lives2      RIGHT+A x18 $0.974 8.57s  Jump right across the gap toward the next platform
+#  64 f  1069 hp  9 lives2        RIGHT x16 $0.981 6.44s  Airborne approaching the barrel; hold right to clear it and 
+#  65 f  1081 hp  9 lives2       LEFT+B x12 $1.009 60.73s  Steer left toward the building wall to cling and slash the n
+#  66 f  1101 hp  9 lives2      RIGHT+A x20 $1.044 78.04s  Jump right to clear the pillar and nearby enemy, following t
+#  67 f  1117 hp  9 lives2      RIGHT+A x16 $1.057 22.08s  Airborne mid-gap; drift right toward the barrel and jump on 
+#  68 f  1131 hp  8 lives2        RIGHT x14 $1.068 18.29s  Airborne left of the red barrel; hold RIGHT to carry the jum
+#  69 f  1149 hp  8 lives2      RIGHT+A x18 $1.087 32.73s  jump right onto the red barrel, matching the demo route
+#  70 f  1167 hp  8 lives2      RIGHT+A x18 $1.124 103.56s  Jump right across the gap to the next ledge
+#  71 f  1175 hp  8 lives2            B x8  $1.136 17.81s  slash the enemy standing directly in front of Ryu
+#  72 f  1195 hp  8 lives2       LEFT+A x20 $1.168 60.49s  jump left into the building's right wall to cling and climb 
+#  73 f  1207 hp  8 lives2      RIGHT+A x12 $1.183 21.23s  kick off the wall to the right toward the lower platform
+#  74 f  1219 hp  8 lives2        RIGHT x12 $1.192 13.19s  Steer right while falling to land on the small platform belo
+#  75 f  1237 hp  8 lives2      RIGHT+A x18 $1.200 7.51s  Jump right across the gap to land on the red tank, matching 
+#  76 f  1253 hp  8 lives2        RIGHT x16 $1.209 14.38s  Airborne over the gap; hold right to drift onto the barrel p
+#  77 f  1267 hp  8 lives2        RIGHT x14 $1.219 11.46s  Land on the rooftop and run right past the barrel toward the
+#  78 f  1287 hp  8 lives2      RIGHT+A x20 $1.242 51.76s  jump right over the barrel toward the building, matching the
+#  79 f  1299 hp  8 lives2      RIGHT+A x12 $1.261 27.95s  short hop right off the barrel onto the lower platform
+#  80 f  1311 hp  7 lives2        RIGHT x12 $1.276 24.42s  Drift right into the platform wall to cling, then climb
+#  81 f  1323 hp  7 lives2        RIGHT x12 $1.291 31.14s  continue jump arc right toward the upper platform
+#  82 f  1339 hp  7 lives2      RIGHT+A x16 $1.302 12.34s  Jump right off the tank toward the lower platform, following
+#  83 f  1351 hp  7 lives2      RIGHT+B x12 $1.325 44.31s  Steer the jump right onto the upper platform and slash the e
+#  84 f  1363 hp  7 lives2      RIGHT+B x12 $1.334 7.46s  Land on the platform and slash the enemy waiting there
+#  85 f  1375 hp  7 lives2      RIGHT+B x12 $1.342 6.91s  Slash the red enemy beside Ryu and keep moving right along t
+#  86 f  1387 hp  7 lives2    RIGHT+A+B x12 $1.354 18.45s  Jump-slash right to destroy the red ball and advance along t
+#  87 f  1403 hp  7 lives2      RIGHT+A x16 $1.375 41.13s  Jump right to reach the upper platform and follow the route 
+#  88 f  1415 hp  7 lives2      RIGHT+B x12 $1.387 16.63s  air-slash the red orb beside Ryu while drifting right to lan
+#  89 f  1427 hp  6 lives2    RIGHT+A+B x12 $1.395 9.64s  Jump-slash right to clear the orbs and follow the demo route
+#  90 f  1443 hp  6 lives2      RIGHT+A x16 $1.402 4.17s  Jump right along the demo route, clearing the red orbs
+#  91 f  1455 hp  6 lives2    RIGHT+A+B x12 $1.412 14.1s  Jump-slash right to cut down the enemy beside Ryu and advanc
+#  92 f  1467 hp  6 lives2    RIGHT+A+B x12 $1.422 12.72s  jump-slash over the red enemy and continue right
+#  93 f  1479 hp  6 lives2    RIGHT+A+B x12 $1.429 8.15s  Enemy overlapping Ryu on the roof; jump-slash right to clear
+#  94 f  1495 hp  6 lives2      RIGHT+A x16 $1.439 11.36s  Jump right off the roof to clear the fireballs and follow th

@@ -23,7 +23,8 @@ STATE = os.path.join(H, "integration", GAME, "Stage1.state")
 BUTTONS_OK = ["LEFT", "RIGHT", "UP", "DOWN", "A", "B"]          # A = jump, B = sword; UP+B = ninja art
 
 # Price table (USD per 1M tokens). Fill from `--list-models` / xAI console before a paid run; cost is recorded per call.
-PRICES = {"grok-4.7": {"in": 2.0, "out": 6.0}, "grok-4.6": {"in": 2.0, "out": 6.0}, "grok-4.3": {"in": 1.25, "out": 2.5}}   # from GET /v1/language-models, 2026-12-04
+PRICES = {"grok-4.7": {"in": 2.0, "out": 6.0}, "grok-4.6": {"in": 2.0, "out": 6.0}, "grok-4.3": {"in": 1.25, "out": 2.5},
+          "claude-opus-5-5": {"in": 4.0, "out": 20.0}, "claude-sonnet-5-5": {"in": 2.0, "out": 10.0}, "claude-fable-5-2": {"in": 8.0, "out": 40.0}}   # from GET /v1/language-models, 2026-12-04
 
 SYSTEM = """You are playing Ninja Gaiden II (NES) as Ryu Hayabusa. Goal: clear Stage 1 (acts 1-1, 1-2, then the boss) without losing all lives.
 Controls: RIGHT/LEFT walk, A jump, B sword slash, UP+B use the ninja art (special weapon, costs ninpo).
@@ -64,6 +65,24 @@ class GrokAgent:
         txt = r["choices"][0]["message"]["content"] or ""
         u = r.get("usage", {})
         return txt, {"in": u.get("prompt_tokens", 0), "out": u.get("completion_tokens", 0) + (u.get("completion_tokens_details") or {}).get("reasoning_tokens", 0), "sec": round(time.time() - t0, 2), "usage": u}
+
+
+class ClaudeAgent:
+    """Same prompt, same screenshot, same demo hint as GrokAgent; sent through the Anthropic SDK."""
+    def __init__(self, model):
+        import anthropic
+        self.model, self.client = model, anthropic.Anthropic(max_retries=0)   # retries are handled by the game loop (game stays paused)
+    def act(self, obs, status, demo=None):
+        img = lambda o: {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": png_b64(o)}}
+        content = [img(obs), {"type": "text", "text": status}]
+        if demo:
+            content += [{"type": "text", "text": "HUMAN DEMO — the closest moment from a human playthrough of this stage (next image). " + demo[1]}, img(demo[0])]
+        t0 = time.time()
+        r = self.client.beta.messages.create(model=self.model, max_tokens=16000, system=SYSTEM, messages=[{"role": "user", "content": content}],
+                                             output_config={"effort": "medium"}, betas=["server-side-fallback-2026-07-01"], fallbacks="default")
+        if r.stop_reason == "refusal": raise RuntimeError(f"refusal: {r.stop_details}")
+        txt = "".join(b.text for b in r.content if b.type == "text")
+        return txt, {"in": r.usage.input_tokens, "out": r.usage.output_tokens, "sec": round(time.time() - t0, 2), "usage": {"in": r.usage.input_tokens, "out": r.usage.output_tokens}}
 
 
 class DryAgent:
@@ -112,7 +131,7 @@ def build_demo_video(path, feat, fps=10):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--agent", choices=["dry", "grok"], default="dry")
+    ap.add_argument("--agent", choices=["dry", "grok", "claude"], default="dry")
     ap.add_argument("--model", default=os.environ.get("GROK_MODEL", "grok-4.7"))
     ap.add_argument("--max-calls", type=int, default=50)
     ap.add_argument("--budget-usd", type=float, default=5.0, help="stop when estimated spend reaches this")
@@ -125,7 +144,10 @@ def main():
     if a.list_models:
         [print(m["id"], m.get("input_modalities"), m.get("prompt_text_token_price"), m.get("completion_text_token_price")) for m in xai("/language-models")["models"]]; return
     if a.agent == "grok" and not os.environ.get("XAI_API_KEY"): sys.exit("XAI_API_KEY missing in repo-root .env")
-    agent = GrokAgent(a.model) if a.agent == "grok" else DryAgent()
+    if a.agent == "claude":
+        if not os.environ.get("ANTHROPIC_API_KEY"): sys.exit("ANTHROPIC_API_KEY missing in repo-root .env")
+        if a.model.startswith("grok"): a.model = "claude-opus-5-5"
+    agent = GrokAgent(a.model) if a.agent == "grok" else ClaudeAgent(a.model) if a.agent == "claude" else DryAgent()
     name = a.run or f"{a.agent}-{time.strftime('%Y%m%d-%H%M%S')}"
     out = os.path.join(H, "results", name); os.makedirs(out, exist_ok=True)
     feat = lambda o: np.asarray(Image.fromarray(o[32:224]).convert("L").resize((32, 24)), dtype=float)
@@ -202,7 +224,7 @@ def main():
             print("API down for too long; stopping (resume later with --resume-log)", flush=True); break
         btn, n, why, ok = parse(txt)
         pr = PRICES.get(a.model, {"in": 2.0, "out": 6.0})
-        cost = (meta["in"] * pr["in"] + meta["out"] * pr["out"]) / 1e6 if a.agent == "grok" else 0.0
+        cost = (meta["in"] * pr["in"] + meta["out"] * pr["out"]) / 1e6 if a.agent in ("grok", "claude") else 0.0
         spent += cost
         act = np.zeros(len(env.buttons), dtype=np.int8)
         for b in btn: act[B[b]] = 1
@@ -228,7 +250,7 @@ def main():
         for _ in range(240): obs, *_ = env.step(np.zeros(len(env.buttons), dtype=np.int8)); rec(obs)
     vid.stdin.close(); vid.wait(); wav.close()
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", os.path.join(out, "replay.mp4"), "-i", os.path.join(out, "audio.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", os.path.join(out, "replay_audio.mp4")], check=False)
-    summary = {"run": name, "agent": a.agent, "model": a.model if a.agent == "grok" else None, "calls": len(log), "frames": frame,
+    summary = {"run": name, "agent": a.agent, "model": a.model if a.agent in ("grok", "claude") else None, "calls": len(log), "frames": frame,
                "seconds_game": round(frame / 60, 1), "final": dict(info), "cleared_stage1": cleared_at is not None, "clear_frame": cleared_at, "clear_time_sec": round(cleared_at / 60, 2) if cleared_at else None, "damage_taken": damage, "deaths": deaths, "score": info.get("score"), "hud_changes_at_frame": act_changes, "cost_usd": round(spent, 4),
                "tokens_in": sum(x["in"] for x in log), "tokens_out": sum(x["out"] for x in log), "wall_sec": round(sum(x["sec"] for x in log), 1), "prompt": SYSTEM}
     json.dump({"summary": summary, "log": log}, open(os.path.join(out, "run.json"), "w"), indent=1, ensure_ascii=False)

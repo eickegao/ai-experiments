@@ -27,3 +27,5 @@ Material for the episode "How we got an AI to play a game" (我们怎么让 AI �
   - No button data in a video, so the hint changed: find the recording frame most similar to Grok's screen, then show Grok a strip of the human at that spot, 1 s later and 2 s later — "this is the route a human took from here".
   - Alignment: the recording scaled to the NES's 256x240 and cropped 8 px top/left lines up with stable-retro's 240x224 picture.
   - This is not training: the model's weights don't change; it gets a walkthrough to look at while it plays. Works the same for any vision model.
+
+- **Claude joins** (2026-12-04, user's call): `--agent claude` sends the same system prompt, screenshot, status line and human-video hint through the Anthropic SDK (Claude Opus 5.5, effort medium, server-side refusal fallback on). 5-step test: 1-2 s per move, ~$0.008 per move — Grok 4.7 was taking 20-80 s per move under xAI's capacity limits. Both demo runs go in parallel (one emulator per process).
