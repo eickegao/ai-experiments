@@ -1,6 +1,6 @@
-# Dev log — teaching an LLM to play Ninja Gaiden II
+# Dev log — how we got an AI to play Ninja Gaiden II
 
-Material for the "how I got an AI to play Ninja Gaiden" episode. One entry per change or failure; keep screenshots under `results/<run>/frames/`.
+Material for the episode "How we got an AI to play a game" (我们怎么让 AI 打游戏). The key question of that episode: a chat model only answers questions (text/picture in, text out), so how does it end up playing a game? Answer: the harness gives it eyes (a screenshot every turn), turns its words into fingers (it must answer in a fixed JSON format that our program converts into button presses), and stops time (the game is paused while it thinks, turning a real-time game into a turn-based one); the system prompt is the game manual, and the loop runs thousands of times. One entry per change or failure; keep screenshots under `results/<run>/frames/`.
 
 ## 2026-12-04
 - **Emulator**: stable-retro 1.0.2 (FCEUmm core). Our cartridge dump is the Famicom version (暗黒の邪神剣, mapper 4, sha1 030ca026…), not the US ROM the bundled integration expects, so we ship a custom integration `integration/NinjaGaiden2CN-Nes/` (RAM vars copied from stable-retro: health 0x80, lives 0xA5, score 0xA1). ROM is gitignored.
