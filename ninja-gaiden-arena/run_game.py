@@ -24,7 +24,8 @@ BUTTONS_OK = ["LEFT", "RIGHT", "UP", "DOWN", "A", "B"]          # A = jump, B = 
 
 # Price table (USD per 1M tokens). Fill from `--list-models` / xAI console before a paid run; cost is recorded per call.
 PRICES = {"grok-4.7": {"in": 2.0, "out": 6.0}, "grok-4.6": {"in": 2.0, "out": 6.0}, "grok-4.3": {"in": 1.25, "out": 2.5},
-          "claude-opus-5-5": {"in": 4.0, "out": 20.0}, "claude-sonnet-5-5": {"in": 2.0, "out": 10.0}, "claude-fable-5-2": {"in": 8.0, "out": 40.0}}   # from GET /v1/language-models, 2026-12-04
+          "claude-opus-5-5": {"in": 4.0, "out": 20.0}, "claude-sonnet-5-5": {"in": 2.0, "out": 10.0}, "claude-fable-5-2": {"in": 8.0, "out": 40.0},
+          "gpt-6.2-astra": {"in": 8.0, "out": 40.0}, "gemini-4-argon": {"in": 2.0, "out": 10.0}}   # same tables as watersort-fog-arena/arena/prices.py   # from GET /v1/language-models, 2026-12-04
 
 SYSTEM = """You are playing Ninja Gaiden II (NES) as Ryu Hayabusa. Goal: clear Stage 1 (acts 1-1, 1-2, then the boss) without losing all lives.
 Controls: RIGHT/LEFT walk, A jump, B sword slash, UP+B use the ninja art (special weapon, costs ninpo).
@@ -85,6 +86,28 @@ class ClaudeAgent:
         return txt, {"in": r.usage.input_tokens, "out": r.usage.output_tokens, "sec": round(time.time() - t0, 2), "usage": {"in": r.usage.input_tokens, "out": r.usage.output_tokens}}
 
 
+class CompatAgent:
+    """OpenAI-style chat completions (OpenAI itself, Gemini's OpenAI-compatible endpoint). Same prompt and hints as Grok."""
+    BASE = {"openai": ("https://api.openai.com/v1", "OPENAI_API_KEY"),
+            "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai", "GEMINI_API_KEY")}
+    def __init__(self, provider, model): self.provider, self.model = provider, model
+    def act(self, obs, status, demo=None):
+        url = lambda o: {"type": "image_url", "image_url": {"url": "data:image/png;base64," + png_b64(o), "detail": "high"}}
+        content = [url(obs), {"type": "text", "text": status}]
+        if demo: content += [{"type": "text", "text": "HUMAN DEMO — the closest moment from a human playthrough of this stage (next image). " + demo[1]}, url(demo[0])]
+        base, key = self.BASE[self.provider]
+        body = {"model": self.model, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": content}], "reasoning_effort": "medium"}
+        t0 = time.time()
+        req = urllib.request.Request(base + "/chat/completions", data=json.dumps(body).encode(),
+                                     headers={"Authorization": "Bearer " + os.environ[key], "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=180) as resp: r = json.loads(resp.read())
+        txt = r["choices"][0]["message"]["content"] or ""
+        u = r.get("usage", {})
+        # bill everything that isn't the prompt as output (covers providers that report thinking outside completion_tokens)
+        out = max(u.get("completion_tokens", 0), u.get("total_tokens", 0) - u.get("prompt_tokens", 0))
+        return txt, {"in": u.get("prompt_tokens", 0), "out": out, "sec": round(time.time() - t0, 2), "usage": u}
+
+
 class DryAgent:
     """Free scripted baseline: walk right, jump now and then, slash now and then."""
     def act(self, obs, status, demo=None):
@@ -131,7 +154,7 @@ def build_demo_video(path, feat, fps=10):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--agent", choices=["dry", "grok", "claude"], default="dry")
+    ap.add_argument("--agent", choices=["dry", "grok", "claude", "openai", "gemini"], default="dry")
     ap.add_argument("--model", default=os.environ.get("GROK_MODEL", "grok-4.7"))
     ap.add_argument("--max-calls", type=int, default=50)
     ap.add_argument("--budget-usd", type=float, default=5.0, help="stop when estimated spend reaches this")
@@ -147,7 +170,9 @@ def main():
     if a.agent == "claude":
         if not os.environ.get("ANTHROPIC_API_KEY"): sys.exit("ANTHROPIC_API_KEY missing in repo-root .env")
         if a.model.startswith("grok"): a.model = "claude-opus-5-5"
-    agent = GrokAgent(a.model) if a.agent == "grok" else ClaudeAgent(a.model) if a.agent == "claude" else DryAgent()
+    if a.agent in ("openai", "gemini") and a.model.startswith("grok"): a.model = {"openai": "gpt-6.2-astra", "gemini": "gemini-4-argon"}[a.agent]
+    agent = (GrokAgent(a.model) if a.agent == "grok" else ClaudeAgent(a.model) if a.agent == "claude"
+             else CompatAgent(a.agent, a.model) if a.agent in ("openai", "gemini") else DryAgent())
     name = a.run or f"{a.agent}-{time.strftime('%Y%m%d-%H%M%S')}"
     out = os.path.join(H, "results", name); os.makedirs(out, exist_ok=True)
     feat = lambda o: np.asarray(Image.fromarray(o[32:224]).convert("L").resize((32, 24)), dtype=float)
@@ -224,7 +249,7 @@ def main():
             print("API down for too long; stopping (resume later with --resume-log)", flush=True); break
         btn, n, why, ok = parse(txt)
         pr = PRICES.get(a.model, {"in": 2.0, "out": 6.0})
-        cost = (meta["in"] * pr["in"] + meta["out"] * pr["out"]) / 1e6 if a.agent in ("grok", "claude") else 0.0
+        cost = (meta["in"] * pr["in"] + meta["out"] * pr["out"]) / 1e6 if a.agent != "dry" else 0.0
         spent += cost
         act = np.zeros(len(env.buttons), dtype=np.int8)
         for b in btn: act[B[b]] = 1
@@ -250,7 +275,7 @@ def main():
         for _ in range(240): obs, *_ = env.step(np.zeros(len(env.buttons), dtype=np.int8)); rec(obs)
     vid.stdin.close(); vid.wait(); wav.close()
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", os.path.join(out, "replay.mp4"), "-i", os.path.join(out, "audio.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", os.path.join(out, "replay_audio.mp4")], check=False)
-    summary = {"run": name, "agent": a.agent, "model": a.model if a.agent in ("grok", "claude") else None, "calls": len(log), "frames": frame,
+    summary = {"run": name, "agent": a.agent, "model": a.model if a.agent != "dry" else None, "calls": len(log), "frames": frame,
                "seconds_game": round(frame / 60, 1), "final": dict(info), "cleared_stage1": cleared_at is not None, "clear_frame": cleared_at, "clear_time_sec": round(cleared_at / 60, 2) if cleared_at else None, "damage_taken": damage, "deaths": deaths, "score": info.get("score"), "hud_changes_at_frame": act_changes, "cost_usd": round(spent, 4),
                "tokens_in": sum(x["in"] for x in log), "tokens_out": sum(x["out"] for x in log), "wall_sec": round(sum(x["sec"] for x in log), 1), "prompt": SYSTEM}
     json.dump({"summary": summary, "log": log}, open(os.path.join(out, "run.json"), "w"), indent=1, ensure_ascii=False)

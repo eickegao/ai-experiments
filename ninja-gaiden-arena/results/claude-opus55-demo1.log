@@ -1,0 +1,33 @@
+demo video: 1243 snapshots (124 s)
+2026-12-04 17:18:15.992 Python[88247:11634124] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+#   0 f    30 hp 16 lives2        RIGHT x30 $0.008 1.13s  Walk right along the rooftop like the human did
+#   1 f    60 hp 16 lives2        RIGHT x30 $0.016 1.11s  Keep walking right along the rooftop like the human did; an 
+#   2 f    90 hp 16 lives2        RIGHT x30 $0.024 1.19s  Keep walking right along the rooftop, following the human's 
+#   3 f   120 hp 16 lives2        RIGHT x30 $0.032 1.37s  Continue right across the gap like the human, then be ready 
+#   4 f   132 hp 16 lives2        RIGHT x12 $0.042 2.04s  Close the distance to the soldier ahead so I can slash him n
+#   5 f   142 hp 16 lives2      RIGHT+B x10 $0.051 1.73s  Advance toward the nearby soldier and slash him.
+#   6 f   152 hp 16 lives2      RIGHT+B x10 $0.061 1.7s  Close in on the soldier just ahead and slash him.
+#   7 f   162 hp 16 lives2      RIGHT+B x10 $0.070 1.74s  Close in on the soldier and slash him, like the human did.
+#   8 f   172 hp 16 lives2            B x10 $0.079 1.49s  Slash the soldier standing right in front of Ryu
+#   9 f   182 hp 16 lives2            B x10 $0.088 1.53s  Slash the soldier right in front of Ryu.
+#  10 f   190 hp 15 lives2            B x8  $0.098 1.83s  Slash the soldier standing right in front of Ryu.
+#  11 f   198 hp 15 lives2            B x8  $0.107 1.51s  Slash the soldier standing right next to Ryu.
+#  12 f   208 hp 15 lives2      RIGHT+B x10 $0.117 1.92s  Close on the soldier just ahead to the right and slash him.
+#  13 f   218 hp 15 lives2      RIGHT+B x10 $0.126 2.06s  Advance toward the approaching soldier and slash it.
+#  14 f   226 hp 15 lives2            B x8  $0.137 2.44s  Ryu seems to be overlapping the knife soldier, so slash in p
+#  15 f   236 hp 15 lives2      RIGHT+B x10 $0.149 2.68s  Ryu isn't visible, probably flickering after being hit; slas
+#  16 f   246 hp 15 lives2      RIGHT+B x10 $0.159 2.91s  Keep slashing the soldier in front of me, then advance towar
+#  17 f   256 hp 15 lives2      RIGHT+B x10 $0.171 3.36s  Advance right and slash the soldier near the pillar, as the 
+#  18 f   266 hp 15 lives2      RIGHT+B x10 $0.183 3.13s  Keep slashing while advancing toward the enemies by the pill
+#  19 f   276 hp 15 lives2      RIGHT+B x10 $0.194 2.79s  Advance toward the soldier by the red pillar and slash him.
+#  20 f   286 hp 15 lives2      RIGHT+B x10 $0.205 3.33s  Advance on the right-hand soldier and slash it.
+#  21 f   296 hp 15 lives2      RIGHT+B x10 $0.214 2.52s  Advance and slash at the soldier approaching from the right.
+#  22 f   304 hp 14 lives2      RIGHT+B x8  $0.225 2.24s  Slash the soldier directly to my right, who is in sword rang
+#  23 f   312 hp 14 lives2            B x8  $0.236 2.73s  Slash the soldier standing right next to me before moving on
+#  24 f   320 hp 14 lives2      RIGHT+B x8  $0.246 2.59s  Step toward the soldier just to my right and slash him befor
+#  25 f   328 hp 14 lives2      RIGHT+B x8  $0.256 2.31s  Slash the soldier just to the right while landing.
+#  26 f   336 hp 14 lives2      RIGHT+B x8  $0.265 2.09s  Slash the soldier on the right while advancing toward the bu
+#  27 f   344 hp 14 lives2      RIGHT+B x8  $0.276 3.47s  Ryu isn't visible, likely flickering after a hit; keep advan
+#  28 f   352 hp 14 lives2      RIGHT+B x8  $0.289 3.91s  Keep advancing right and slashing at the soldiers near the p
+#  29 f   360 hp 14 lives2      RIGHT+B x8  $0.300 2.18s  Ryu is flickering near the soldiers, so keep slashing forwar
+#  30 f   368 hp 14 lives2      RIGHT+B x8  $0.313 5.54s  Ryu isn't clearly visible, likely flickering near the soldie
