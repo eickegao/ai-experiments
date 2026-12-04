@@ -22,3 +22,8 @@ Material for the episode "How we got an AI to play a game" (我们怎么让 AI �
 - **Death #1** (decision ~145, frame ~3360): fell into the gap in front of the brick building with 11/16 HP. Respawned at the checkpoint and spent ~100 more decisions at the same brick wall, alternating jump-into-wall / kick-off-left / climb.
 
 - **No-demo run closed** (user's call): 255 decisions, frame 4765 (79 s of game time), 1 death, HP 10/16, score 300, $3.81. Never got past the brick building after respawn. Full move list: `results/grok47-nodemo-final.log`. Next: user records a human run (`play_human.py`), then Grok replays Stage 1 from the start with `--demo`.
+
+- **Human demo from a screen recording** (2026-12-04): Eric played Stage 1 in his own emulator (more comfortable than our keyboard player) and screen-recorded it: 124 s from the first gameplay frame to the boss dying, no deaths, final score 48,300 (incl. time bonus). Trimmed the intro/outro, cropped the window title bar, scaled to 512x420 → `results/human-eric1/demo.mp4` (gitignored, game footage).
+  - No button data in a video, so the hint changed: find the recording frame most similar to Grok's screen, then show Grok a strip of the human at that spot, 1 s later and 2 s later — "this is the route a human took from here".
+  - Alignment: the recording scaled to the NES's 256x240 and cropped 8 px top/left lines up with stable-retro's 240x224 picture.
+  - This is not training: the model's weights don't change; it gets a walkthrough to look at while it plays. Works the same for any vision model.

@@ -8,3 +8,4 @@ results/**/frames/
 results/**/audio.wav
 results/**/replay_audio.mp4
 results/**/replay_nodemo_final.mp4
+results/human-*/demo.mp4

@@ -98,6 +98,18 @@ def build_demo(path, feat):
     print(f"demo: {len(inputs)} human frames, {len(frames)} snapshots", flush=True)
     return frames, feats, inputs
 
+def build_demo_video(path, feat, fps=10):
+    """A screen recording of a human playthrough (any emulator), trimmed to gameplay. Frames are scaled to the NES's
+    256x240 and cropped by 8 px top/left to line up with stable-retro's 240x224 picture. No button data: the hint is
+    "where the human went next" (now / +1 s / +2 s), not which buttons they pressed."""
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", f"fps={fps},scale=256:240:flags=area", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                         capture_output=True, check=True).stdout
+    v = np.frombuffer(raw, np.uint8).reshape(-1, 240, 256, 3)[:, 8:232, 8:248]
+    frames = [(i, np.ascontiguousarray(f)) for i, f in enumerate(v)]
+    print(f"demo video: {len(frames)} snapshots ({len(frames) / fps:.0f} s)", flush=True)
+    return frames, [feat(f) for _, f in frames], fps
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--agent", choices=["dry", "grok"], default="dry")
@@ -107,7 +119,7 @@ def main():
     ap.add_argument("--run", default=None, help="run name (default: <agent>-<timestamp>)")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--list-models", action="store_true")
-    ap.add_argument("--demo", default=None, help="human run.json: show the model what the human did at the most similar spot")
+    ap.add_argument("--demo", default=None, help="human run.json or screen-recording .mp4/.mov: show the model what the human did at the most similar spot")
     ap.add_argument("--resume-log", default=None, help="console log of an earlier run: replay its button presses first, then continue with the agent")
     a = ap.parse_args(); load_env(); random.seed(a.seed)
     if a.list_models:
@@ -117,7 +129,9 @@ def main():
     name = a.run or f"{a.agent}-{time.strftime('%Y%m%d-%H%M%S')}"
     out = os.path.join(H, "results", name); os.makedirs(out, exist_ok=True)
     feat = lambda o: np.asarray(Image.fromarray(o[32:224]).convert("L").resize((32, 24)), dtype=float)
-    demo_frames, demo_feats, demo_inputs = build_demo(a.demo, feat) if a.demo else ([], [], [])
+    demo_video = bool(a.demo) and a.demo.lower().endswith((".mp4", ".mov", ".mkv"))
+    if demo_video: (demo_frames, demo_feats, demo_fps), demo_inputs = build_demo_video(a.demo, feat), []
+    else: demo_frames, demo_feats, demo_inputs = build_demo(a.demo, feat) if a.demo else ([], [], [])
     env = retro.make(GAME, state=STATE, inttype=retro.data.Integrations.ALL, use_restricted_actions=retro.Actions.ALL)
     obs, info = env.reset(); B = {b: i for i, b in enumerate(env.buttons)}
     vid = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{obs.shape[1]}x{obs.shape[0]}", "-r", "60", "-i", "-",
@@ -130,10 +144,17 @@ def main():
     marks = []
     def demo_hint(o):
         nonlocal_pos = demo_pos_box[0]
-        lo, hi = max(0, nonlocal_pos - 30), min(len(demo_feats), nonlocal_pos + 300)
+        lo, hi = max(0, nonlocal_pos - 150), min(len(demo_feats), nonlocal_pos + 200)
         if lo >= hi: return None
         f = feat(o); d = [np.abs(demo_feats[j] - f).mean() for j in range(lo, hi)]
         j = lo + int(np.argmin(d)); demo_pos_box[0] = j
+        if demo_video:   # strip: human now | +1 s | +2 s
+            k1, k2 = min(len(demo_frames) - 1, j + demo_fps), min(len(demo_frames) - 1, j + 2 * demo_fps)
+            gap = np.full((224, 4, 3), 255, np.uint8)
+            strip = np.concatenate([demo_frames[j][1], gap, demo_frames[k1][1], gap, demo_frames[k2][1]], axis=1)
+            return strip, ("Three frames side by side: the human at the spot most similar to yours (left), 1 second later (middle), 2 seconds later (right). "
+                           "Ryu is the purple/blue ninja. Follow the route the human took: where they jumped, which wall they climbed, where they landed. "
+                           "Your exact position may differ a little.")
         i0 = demo_frames[j][0]; nxt = demo_inputs[i0:i0 + 60]
         runs, cur, cnt = [], None, 0
         for k in nxt:
@@ -186,6 +207,7 @@ def main():
         act = np.zeros(len(env.buttons), dtype=np.int8)
         for b in btn: act[B[b]] = 1
         if call % 10 == 0: Image.fromarray(obs).save(os.path.join(out, "frames", f"call{call:04d}.png"))
+        if call % 10 == 0 and hint: Image.fromarray(np.concatenate([np.pad(obs, ((0, 0), (0, hint[0].shape[1] - obs.shape[1] if hint[0].shape[1] > obs.shape[1] else 0), (0, 0))), hint[0]], axis=0)).save(os.path.join(out, "frames", f"call{call:04d}_demo.png"))
         done = False
         for _ in range(n):
             obs, rew, term, trunc, info = env.step(act); frame += 1
