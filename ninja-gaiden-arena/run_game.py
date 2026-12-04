@@ -27,7 +27,7 @@ PRICES = {"grok-4.7": {"in": 2.0, "out": 6.0}, "grok-4.6": {"in": 2.0, "out": 6.
 
 SYSTEM = """You are playing Ninja Gaiden II (NES) as Ryu Hayabusa. Goal: clear Stage 1 (acts 1-1, 1-2, then the boss) without losing all lives.
 Controls: RIGHT/LEFT walk, A jump, B sword slash, UP+B use the ninja art (special weapon, costs ninpo).
-Ryu can cling to walls and pillars when he jumps into them; while clinging, press A plus the direction AWAY from the wall to jump off, or UP/DOWN to climb where allowed.
+Ryu sticks to any wall or pillar he jumps into and can climb it with UP/DOWN, but he can NOT climb over the top edge onto the top. Jumping toward the wall he is clinging to does nothing. To get onto a pillar top or past a wall: press A together with the direction AWAY from the wall (e.g. LEFT+A when the wall is on his right) to kick off, then in the next turn hold the direction toward the wall/goal (RIGHT) while still in the air to land on top or fly past it.
 Each turn you see one screenshot. The game is paused while you think. You choose which buttons to hold and for how many frames (1-30; 60 frames = 1 second).
 Reply with ONLY a JSON object: {"buttons": ["RIGHT", "A"], "frames": 12, "why": "short reason"}. Use an empty list to stand still."""
 
@@ -89,6 +89,7 @@ def main():
     ap.add_argument("--run", default=None, help="run name (default: <agent>-<timestamp>)")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--list-models", action="store_true")
+    ap.add_argument("--resume-log", default=None, help="console log of an earlier run: replay its button presses first, then continue with the agent")
     a = ap.parse_args(); load_env(); random.seed(a.seed)
     if a.list_models:
         [print(m["id"], m.get("input_modalities"), m.get("prompt_text_token_price"), m.get("completion_text_token_price")) for m in xai("/language-models")["models"]]; return
@@ -104,14 +105,34 @@ def main():
     def rec(o):
         vid.stdin.write(o.tobytes()); wav.writeframes(np.asarray(env.em.get_audio(), dtype=np.int16).tobytes())
     log, recent, spent, frame = [], [], 0.0, 0
+    scenery = lambda o: np.asarray(Image.fromarray(o[150:224]).convert("L").resize((48, 8)), dtype=float)   # floor/scenery strip: changes when the camera scrolls
+    marks = []
     hud = lambda o: o[8:16, 160:192].max(axis=2) > 100     # "1-1" act digits in the HUD, used to detect act changes
     stage_digit = lambda o: o[8:16, 160:168].max(axis=2) > 100   # first digit = stage number; changes when the Stage 1 boss is dead
     hud0, stage0 = hud(obs), stage_digit(obs)
     damage, deaths, last_hp, last_lives, cleared_at = 0, 0, info.get("health", 16), info.get("lives", 2), None
     act_changes, lives0 = [], info.get("lives", 2)
     os.makedirs(os.path.join(out, "frames"), exist_ok=True)
+    if a.resume_log:          # replay the earlier part of the run so the agent continues from where it was stopped
+        for line in open(a.resume_log):
+            m = re.match(r"#\s*\d+ f\s*\d+ hp\s*\d+ lives-?\d+\s+(\S+) x(\d+)\s+\$([\d.]+)", line)
+            if not m: continue
+            btn = [] if m.group(1) == "wait" else m.group(1).split("+"); spent = float(m.group(3))
+            act = np.zeros(len(env.buttons), dtype=np.int8)
+            for b in btn: act[B[b]] = 1
+            for _ in range(int(m.group(2))):
+                obs, rew, term, trunc, info = env.step(act); frame += 1; rec(obs)
+                hp, lv = info.get("health", 0), info.get("lives", 0)
+                if lv < last_lives: deaths += 1; damage += last_hp
+                elif hp < last_hp: damage += last_hp - hp
+                last_hp, last_lives = hp, lv
+            recent.append(f"{'+'.join(btn) or 'wait'} x{m.group(2)}"); marks.append(scenery(obs))
+        print(f"resumed {len(recent)} decisions, frame {frame}, spent ${spent:.3f}", flush=True)
     for call in range(a.max_calls):
-        status = f"Damage taken so far {damage}. Health {info.get('health')}/16, lives {info.get('lives')}, score {info.get('score')}, frame {frame}. Your last moves: {recent[-5:]}"
+        stuck = 0
+        while stuck < len(marks) - 1 and np.abs(marks[-1] - marks[-2 - stuck]).mean() < 6: stuck += 1
+        warn = f" WARNING: the screen has not scrolled for your last {stuck} moves; what you are doing is not working. Try a clearly different move (see the wall/pillar rule)." if stuck >= 6 else ""
+        status = f"Damage taken so far {damage}. Health {info.get('health')}/16, lives {info.get('lives')}, score {info.get('score')}, frame {frame}. Your last moves: {recent[-8:]}.{warn}"
         try: txt, meta = agent.act(obs, status)
         except Exception as e: txt, meta = "", {"in": 0, "out": 0, "sec": 0, "error": repr(e)[:300]}
         btn, n, why, ok = parse(txt)
@@ -133,8 +154,8 @@ def main():
             if term or trunc: done = True; break
         if hud(obs).any() and not np.array_equal(hud(obs), hud0):
             act_changes.append(frame); hud0 = hud(obs)
-        recent.append(f"{'+'.join(btn) or 'wait'} x{n}")
-        log.append({"call": call, "frame": frame, "buttons": btn, "frames": n, "why": why, "parsed": ok, "raw": txt, "info": dict(info), "cost_usd": round(cost, 5), **meta})
+        recent.append(f"{'+'.join(btn) or 'wait'} x{n}"); marks.append(scenery(obs))
+        log.append({"call": call, "frame": frame, "buttons": btn, "frames": n, "why": why, "parsed": ok, "raw": txt, "info": dict(info), "cost_usd": round(cost, 5), "stuck_warning": stuck >= 6, **meta})
         print(f"#{call:4d} f{frame:6d} hp{info.get('health'):>3} lives{info.get('lives')} {('+'.join(btn) or 'wait'):>12} x{n:<2} ${spent:.3f} {meta.get('sec')}s  {why[:60]}", flush=True)
         if done or info.get("lives", 0) < 0 or spent >= a.budget_usd: break
     if cleared_at:

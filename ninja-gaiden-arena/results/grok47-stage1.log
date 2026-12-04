@@ -1,0 +1,83 @@
+2026-12-04 13:45:59.276 Python[70060:11326746] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+#   0 f    20 hp 16 lives2        RIGHT x20 $0.004 3.04s  Walk right along the rooftop to progress
+#   1 f    50 hp 16 lives2        RIGHT x30 $0.008 2.34s  Walk right along the rooftop to progress
+#   2 f    70 hp 16 lives2        RIGHT x20 $0.014 6.56s  Walk right toward the gap to the next platform
+#   3 f    90 hp 16 lives2      RIGHT+A x20 $0.019 5.35s  Jump right across the rooftop gap
+#   4 f   105 hp 16 lives2        RIGHT x15 $0.025 6.44s  Carry jump momentum right across the gap onto the next platf
+#   5 f   123 hp 16 lives2        RIGHT x18 $0.037 24.99s  Steer right while falling to clear the gap and land on the n
+#   6 f   133 hp 16 lives2            B x10 $0.043 8.73s  Slash the enemy at close range
+#   7 f   149 hp 16 lives2    RIGHT+A+B x16 $0.049 5.06s  Jump the gap and slash the dog enemy
+#   8 f   167 hp 16 lives2      RIGHT+A x18 $0.056 8.13s  Jump right into the red pillar to cling and keep moving forw
+#   9 f   179 hp 15 lives2      RIGHT+B x12 $0.063 6.57s  Slash while moving right to hit the enemy and projectile as 
+#  10 f   189 hp 15 lives2      RIGHT+B x10 $0.069 8.19s  Airborne over the platform; slash while drifting right to hi
+#  11 f   201 hp 15 lives2      RIGHT+B x12 $0.074 5.0s  Air slash the soldier below while drifting right
+#  12 f   209 hp 15 lives2      RIGHT+B x8  $0.080 5.81s  Slash the ninja directly in front of me
+#  13 f   219 hp 15 lives2      RIGHT+B x10 $0.085 4.46s  Slash the enemy overlapping Ryu and keep advancing right
+#  14 f   227 hp 15 lives2      RIGHT+B x8  $0.090 5.24s  Slash the adjacent enemy while advancing right
+#  15 f   237 hp 15 lives2      RIGHT+B x10 $0.097 10.38s  Slash the adjacent enemy on the right and keep advancing
+#  16 f   247 hp 15 lives2      RIGHT+B x10 $0.103 4.54s  Slash the adjacent enemies and keep advancing right
+#  17 f   257 hp 15 lives2      RIGHT+B x10 $0.113 19.25s  slash the enemy at point-blank on the right
+#  18 f   267 hp 14 lives2      RIGHT+B x10 $0.118 4.61s  Slash the enemy on the right and keep advancing
+#  19 f   281 hp 14 lives2    RIGHT+A+B x14 $0.125 8.04s  jump-slash past the pillar toward the right platform
+#  20 f   293 hp 14 lives2      RIGHT+B x12 $0.131 5.44s  Land and slash the enemy on the right while advancing
+#  21 f   305 hp 14 lives2    RIGHT+A+B x12 $0.136 6.31s  Jump-slash the close enemy on the right and clear the fallin
+#  22 f   315 hp 14 lives2      RIGHT+B x10 $0.148 23.89s  airborne, keep moving right and slash the projectile
+#  23 f   335 hp 14 lives2           UP x20 $0.164 29.62s  climb the pillar to get above the enemies
+#  24 f   351 hp 14 lives2      RIGHT+A x16 $0.172 13.16s  Jump right toward the red pillar to cling and climb past the
+#  25 f   371 hp 14 lives2           UP x20 $0.178 5.59s  Climb the pillar to get above it
+#  26 f   401 hp 14 lives2           UP x30 $0.192 26.1s  Climb the pillar to reach the top and set up a jump right to
+#  27 f   421 hp 14 lives2           UP x20 $0.208 29.78s  climb the pillar toward the top to reach the right platform
+#  28 f   437 hp 14 lives2      RIGHT+A x16 $0.235 60.41s  At the top of the pillar; jump right toward the adjacent pla
+#  29 f   457 hp 14 lives2      RIGHT+A x20 $0.252 35.67s  jump right to cling to the pillar and climb past the enemy
+#  30 f   475 hp 14 lives2      RIGHT+A x18 $0.258 6.03s  Jump right toward the red pillar to cling and climb past it
+#  31 f   491 hp 14 lives2      RIGHT+A x16 $0.265 8.71s  Jump right toward the pillar to cling and climb past it
+#  32 f   505 hp 14 lives2        RIGHT x14 $0.274 15.04s  walk right under the high orb toward the pillar
+#  33 f   521 hp 14 lives2      RIGHT+A x16 $0.283 14.07s  jump right toward the pillar to reach and cling to it
+#  34 f   539 hp 14 lives2      RIGHT+A x18 $0.291 11.92s  Jump right toward the red pillar to cling to it and avoid th
+#  35 f   555 hp 14 lives2      RIGHT+A x16 $0.297 7.07s  Jump right toward the pillar to cling and climb past the ene
+#  36 f   573 hp 14 lives2        RIGHT x18 $0.304 8.61s  Run right toward the red pillar to jump and cling to it
+#  37 f   591 hp 14 lives2      RIGHT+A x18 $0.311 9.01s  Jump right toward the red pillar to cling and climb past it
+#  38 f   611 hp 14 lives2           UP x20 $0.319 10.01s  Climb the pillar to its top to reach the right platform
+#  39 f   627 hp 14 lives2      RIGHT+A x16 $0.348 69.33s  jump right off the pillar onto the platform toward the door
+#  40 f   641 hp 14 lives2      RIGHT+A x14 $0.354 5.58s  Jump off the pillar to the right toward the platform
+#  41 f   659 hp 14 lives2      RIGHT+A x18 $0.360 6.83s  Jump off the pillar to the right toward the platform
+#  42 f   674 hp 14 lives2           UP x15 $0.367 8.8s  Climb up the red pillar to reach its top
+#  43 f   692 hp 14 lives2      RIGHT+A x18 $0.373 6.34s  Jump right off the pillar toward the building platform
+#  44 f   706 hp 14 lives2      RIGHT+A x14 $0.381 11.94s  Jump right off the pillar top toward the platform
+#  45 f   724 hp 14 lives2      RIGHT+A x18 $0.386 5.59s  Jump off the pillar to the right toward the platform
+#  46 f   740 hp 14 lives2      RIGHT+A x16 $0.392 3.83s  Jump off the pillar to the right toward the platform
+#  47 f   750 hp 14 lives2           UP x10 $0.400 11.85s  Climb to the top of the pillar to vault over toward the righ
+#  48 f   766 hp 14 lives2      RIGHT+A x16 $0.407 9.16s  Jump right from the pillar top onto the platform
+#  49 f   780 hp 14 lives2      RIGHT+A x14 $0.413 5.05s  Jump off the pillar to the right toward the platform
+#  50 f   794 hp 14 lives2    RIGHT+A+B x14 $0.418 4.31s  Jump off the pillar to the right and slash the red ball enem
+#  51 f   808 hp 14 lives2    RIGHT+A+B x14 $0.425 9.07s  Jump off the pillar to the right and slash the red ball whil
+#  52 f   824 hp 14 lives2    RIGHT+A+B x16 $0.436 19.35s  Leap right off the pillar top toward the platform, slashing 
+#  53 f   836 hp 14 lives2      RIGHT+A x12 $0.441 6.65s  Jump off the pillar to the right toward the platform.
+#  54 f   850 hp 14 lives2    RIGHT+A+B x14 $0.450 11.36s  Jump off the pillar to the right toward the platform, slashi
+#  55 f   864 hp 14 lives2      RIGHT+A x14 $0.455 3.64s  Jump off the pillar to the right toward the platform
+#  56 f   874 hp 14 lives2           UP x10 $0.462 8.54s  Climb up the pillar to reach the top
+#  57 f   889 hp 14 lives2           UP x15 $0.476 28.35s  Climb to the top of the pillar to mount it before jumping ri
+#  58 f   899 hp 14 lives2         wait x10 $0.476 0s  
+#  59 f   915 hp 14 lives2      RIGHT+A x16 $0.482 6.32s  Jump right off the pillar toward the platform
+#  60 f   935 hp 14 lives2      RIGHT+A x20 $0.494 24.97s  jump right from pillar top toward the platform
+#  61 f   951 hp 14 lives2      RIGHT+A x16 $0.499 5.52s  Jump off the pillar to the right toward the platform
+#  62 f   966 hp 14 lives2           UP x15 $0.508 15.24s  Climb to the top of the pillar before jumping right
+#  63 f   980 hp 14 lives2      RIGHT+A x14 $0.525 42.53s  jump right off the pillar top toward the platform to progres
+#  64 f   998 hp 14 lives2      RIGHT+A x18 $0.548 59.06s  Jump right from the pillar to the ledge
+#  65 f  1014 hp 14 lives2    RIGHT+A+B x16 $0.559 20.04s  Jump right off the pillar toward the platform while slashing
+#  66 f  1030 hp 14 lives2      RIGHT+A x16 $0.564 3.97s  jump off the pillar toward the right platform
+#  67 f  1048 hp 14 lives2      RIGHT+A x18 $0.570 8.37s  Jump right from the pillar top toward the platform
+#  68 f  1063 hp 14 lives2           UP x15 $0.582 21.87s  climb up to the top of the pillar
+#  69 f  1079 hp 14 lives2      RIGHT+A x16 $0.588 7.49s  Jump right from the pillar toward the platform
+#  70 f  1095 hp 14 lives2      RIGHT+A x16 $0.594 5.74s  Jump right from the pillar top toward the platform
+#  71 f  1107 hp 14 lives2           UP x12 $0.603 16.33s  Climb to the top of the pillar to stand on it
+#  72 f  1125 hp 14 lives2      RIGHT+A x18 $0.611 12.11s  Jump right from the pillar toward the platform
+#  73 f  1143 hp 14 lives2      RIGHT+A x18 $0.616 6.56s  Jump right from the pillar toward the platform
+#  74 f  1159 hp 14 lives2           UP x16 $0.623 8.24s  Climb the pillar to reach the top
+#  75 f  1175 hp 14 lives2    RIGHT+A+B x16 $0.630 9.15s  Jump right off the pillar toward the platform and slash the 
+#  76 f  1187 hp 14 lives2           UP x12 $0.638 11.16s  Climb the pillar to reach its top
+#  77 f  1205 hp 14 lives2    RIGHT+A+B x18 $0.649 20.96s  Leap right from the pillar top toward the platform, slashing
+#  78 f  1219 hp 14 lives2           UP x14 $0.665 36.24s  Mantle up over the pillar lip onto the top so I can cross to
+#  79 f  1235 hp 14 lives2      RIGHT+A x16 $0.687 53.47s  leap right off the pillar toward the platform
+#  80 f  1253 hp 14 lives2    RIGHT+A+B x18 $0.694 8.96s  Jump right off the pillar toward the platform while slashing
+#  81 f  1269 hp 14 lives2    RIGHT+A+B x16 $0.703 10.13s  Jump right off the pillar toward the platform, slashing the 
