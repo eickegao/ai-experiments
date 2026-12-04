@@ -1,0 +1,18 @@
+demo video: 1243 snapshots (124 s)
+2026-12-04 17:19:37.714 Python[89013:11639345] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+#   0 f    30 hp 16 lives2        RIGHT x30 $0.005 5.7s  Run right across the roof
+#   1 f    60 hp 16 lives2        RIGHT x30 $0.011 7.71s  Run right toward the gap
+#   2 f    90 hp 16 lives2        RIGHT x30 $0.016 7.49s  Run right across the roof toward the first enemy.
+#   3 f   115 hp 16 lives2      RIGHT+A x25 $0.022 4.36s  jump over the small gap between buildings
+2026-12-04 17:20:12.248 Python[89013:11639345] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+#   4 f   135 hp 16 lives2        RIGHT x20 $0.028 8.17s  Land on the platform across the gap and move toward the enem
+#   5 f   150 hp 16 lives2      RIGHT+B x15 $0.034 5.9s  walk right and slash the enemy ahead
+#   6 f   158 hp 16 lives2        RIGHT x8  $0.041 7.05s  Move into sword range and release B so we can slash the enem
+#   7 f   168 hp 16 lives2            B x10 $0.046 5.17s  Slash the enemy right in front of Ryu
+#   8 f   193 hp 16 lives2        RIGHT x25 $0.052 6.07s  walk right toward the enemy at the pillar
+#   9 f   213 hp 16 lives2      RIGHT+A x20 $0.057 9.2s  Jump right towards the pillar and over/past the enemy
+#  10 f   231 hp 15 lives2      RIGHT+B x18 $0.063 7.41s  drift right and slash the enemy ahead
+#  11 f   256 hp 15 lives2           UP x25 $0.070 8.38s  climb up the red pillar away from the enemy
+#  12 f   266 hp 15 lives2      RIGHT+B x10 $0.075 12.47s  walk right and slash the approaching enemy
+#  13 f   281 hp 15 lives2      RIGHT+A x15 $0.083 15.1s  jump onto the red pillar while invulnerable
+#  14 f   296 hp 15 lives2      RIGHT+B x15 $0.088 7.22s  Move right to pass enemy and slash if needed

@@ -31,3 +31,49 @@ demo video: 1243 snapshots (124 s)
 #  28 f   352 hp 14 lives2      RIGHT+B x8  $0.289 3.91s  Keep advancing right and slashing at the soldiers near the p
 #  29 f   360 hp 14 lives2      RIGHT+B x8  $0.300 2.18s  Ryu is flickering near the soldiers, so keep slashing forwar
 #  30 f   368 hp 14 lives2      RIGHT+B x8  $0.313 5.54s  Ryu isn't clearly visible, likely flickering near the soldie
+#  31 f   378 hp 14 lives2      RIGHT+B x10 $0.325 3.09s  Advance toward the approaching soldier near the pillar while
+#  32 f   386 hp 14 lives2      RIGHT+B x8  $0.338 3.68s  Ryu is likely flickering after taking damage near the soldie
+#  33 f   394 hp 14 lives2      RIGHT+B x8  $0.351 2.92s  Ryu is flickering near the soldier; slash right to clear it 
+#  34 f   414 hp 14 lives2      RIGHT+A x20 $0.362 4.52s  Jump right onto the building rooftop like the human did.
+#  35 f   420 hp 14 lives2       LEFT+A x6  $0.372 1.74s  Kick off the building wall to get up onto its roof.
+#  36 f   428 hp 14 lives2         LEFT x8  $0.386 4.82s  Drift left to cling to the red pillar, then climb it and jum
+#  37 f   436 hp 14 lives2        RIGHT x8  $0.398 2.98s  Drift right while falling so Ryu catches the building wall, 
+#  38 f   456 hp 14 lives2           UP x20 $0.409 3.04s  Climb higher on the pillar before kicking off toward the bui
+#  39 f   471 hp 14 lives2      RIGHT+A x15 $0.419 1.67s  Kick off the pillar to the right, like the human did, to lan
+#  40 f   477 hp 14 lives2       LEFT+A x6  $0.429 3.08s  Kick off the building wall so I can swing back right onto th
+#  41 f   489 hp 14 lives2      RIGHT+B x12 $0.439 4.58s  Drift right in mid-air onto the rooftop and slash the soldie
+#  42 f   499 hp 14 lives2      RIGHT+B x10 $0.448 2.68s  Slash the soldier on the rooftop while drifting right to lan
+#  43 f   505 hp 14 lives2       LEFT+A x6  $0.458 3.26s  Kick off the building wall to get airborne before landing on
+#  44 f   517 hp 13 lives2      RIGHT+B x12 $0.468 2.24s  Drift right onto the rooftop after the wall kick and slash t
+#  45 f   527 hp 13 lives2      RIGHT+B x10 $0.478 2.19s  Slash the soldier standing right next to me on the rooftop.
+#  46 f   537 hp 13 lives2      RIGHT+B x10 $0.488 1.87s  Slash the soldier on the rooftop while drifting right to lan
+#  47 f   547 hp 13 lives2      RIGHT+A x10 $0.499 2.42s  Kick off the right side of the pillar toward the rooftop and
+#  48 f   557 hp 13 lives2      RIGHT+B x10 $0.508 1.47s  Slash the soldier on the rooftop edge while landing.
+#  49 f   567 hp 13 lives2      RIGHT+B x10 $0.518 3.24s  Hold right to land on the rooftop and slash at the soldier t
+#  50 f   575 hp 13 lives2       LEFT+B x8  $0.528 4.75s  Enemy soldier is right behind me on the left; turn and slash
+#  51 f   583 hp 13 lives2       LEFT+B x8  $0.538 1.83s  Slash the soldier standing right next to me on the rooftop
+#  52 f   591 hp 13 lives2      RIGHT+B x8  $0.547 1.54s  Land on the rooftop and slash the soldier right next to me.
+#  53 f   599 hp 12 lives2      RIGHT+B x8  $0.557 1.87s  Slash the enemy beside me on the rooftop, then continue righ
+#  54 f   607 hp 12 lives2      RIGHT+B x8  $0.569 3.25s  Attack the soldier overlapping me on the rooftop, then conti
+#  55 f   615 hp 12 lives2       LEFT+B x8  $0.580 2.27s  Slash the soldier standing right next to me on the left side
+#  56 f   623 hp 12 lives2       LEFT+B x8  $0.592 2.57s  Slash the soldier approaching from the left on the rooftop
+#  57 f   633 hp 12 lives2         LEFT x10 $0.604 3.56s  close distance to the soldier on the rooftop before slashing
+#  58 f   641 hp 12 lives2       LEFT+B x8  $0.612 1.19s  Slash the soldier standing right next to Ryu on the left.
+#  59 f   661 hp 12 lives2      RIGHT+A x20 $0.622 2.73s  Follow the human route: jump right off the rooftop toward th
+#  60 f   671 hp 12 lives2      RIGHT+B x10 $0.632 2.26s  Slash the red item orb below me while drifting right onto th
+#  61 f   683 hp 12 lives2      RIGHT+B x12 $0.641 2.66s  Follow the human route right while slashing the orb and sold
+#  62 f   703 hp 12 lives2        RIGHT x20 $0.651 1.93s  Walk right off the rooftop and drop down to continue the rou
+#  63 f   723 hp 12 lives2        RIGHT x20 $0.660 1.94s  Walk off the right edge of the rooftop and drop to the stree
+#  64 f   733 hp 12 lives2      RIGHT+B x10 $0.671 2.8s  Land and slash the soldier approaching from the right
+#  65 f   743 hp 12 lives2      RIGHT+B x10 $0.681 2.32s  Slash the soldier on the right platform as I land.
+#  66 f   753 hp 12 lives2      RIGHT+B x10 $0.690 1.68s  Slash the soldier approaching from the right
+#  67 f   763 hp 11 lives2      RIGHT+B x10 $0.699 1.23s  Slash the soldier standing directly to my right
+#  68 f   771 hp 11 lives2      RIGHT+B x8  $0.708 2.3s  Slash the soldier standing right next to Ryu on the right.
+#  69 f   781 hp 11 lives2      RIGHT+B x10 $0.718 4.88s  Slash the soldier just to the right and below, then keep mov
+#  70 f   791 hp 11 lives2      RIGHT+B x10 $0.728 1.77s  Slash the soldier directly in front before moving on
+#  71 f   799 hp 11 lives2            B x8  $0.738 2.54s  Slash the soldier directly ahead without walking into him.
+#  72 f   807 hp 11 lives2            B x8  $0.747 1.61s  Slash the enemy standing right in front of me.
+#  73 f   815 hp 11 lives2            B x8  $0.756 3.7s  Keep slashing the soldier directly in front before advancing
+#  74 f   823 hp 11 lives2            B x8  $0.766 2.61s  Slash the soldier climbing up from the gap right in front of
+#  75 f   831 hp 11 lives2            B x8  $0.776 3.05s  Keep slashing the soldier standing right in front of Ryu.
+#  76 f   837 hp 11 lives2      RIGHT+B x6  $0.787 4.1s  Face the enemy on my right and slash it at close range.

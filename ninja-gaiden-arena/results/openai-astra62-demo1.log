@@ -1,0 +1,58 @@
+demo video: 1243 snapshots (124 s)
+2026-12-04 17:19:36.012 Python[89003:11639133] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+#   0 f    30 hp 16 lives2        RIGHT x30 $0.012 3.47s  Run across the clear opening rooftop toward the first gap.
+#   1 f    60 hp 16 lives2        RIGHT x30 $0.025 3.24s  Run across the clear rooftop toward the first seam.
+#   2 f    90 hp 16 lives2        RIGHT x30 $0.037 4.28s  Follow the rooftop toward the narrow seam.
+#   3 f   120 hp 16 lives2    RIGHT+A+B x30 $0.050 3.49s  Jump forward to clear the narrow rooftop gap while slashing.
+#   4 f   130 hp 16 lives2        RIGHT x10 $0.063 3.43s  Approach the gap and release A so I can jump from the edge.
+#   5 f   154 hp 16 lives2      RIGHT+A x24 $0.076 3.6s  Jump the rooftop gap and close in on the enemy before slashi
+#   6 f   184 hp 15 lives2      RIGHT+B x30 $0.088 3.17s  Slash while landing near the enemy and advance toward the pi
+#   7 f   214 hp 15 lives2    RIGHT+A+B x30 $0.101 3.29s  Jump past the nearby enemy and slash while advancing toward 
+#   8 f   244 hp 15 lives2      RIGHT+B x30 $0.114 3.51s  Advance along the rooftop, slashing the nearby swordsman as 
+#   9 f   268 hp 15 lives2    RIGHT+A+B x24 $0.127 3.68s  Jump and slash past the guard toward the pillar’s left face.
+#  10 f   298 hp 15 lives2           UP x30 $0.140 2.57s  Climb the pillar toward its top before kicking away.
+#  11 f   302 hp 15 lives2       LEFT+A x4  $0.153 3.37s  Kick off the pillar briefly, then steer right to clear its t
+#  12 f   332 hp 15 lives2        RIGHT x30 $0.166 4.06s  Steer back toward the pillar during the wall kick to land on
+#  13 f   341 hp 15 lives2       LEFT+A x9  $0.181 5.2s  Kick away from the pillar to gain height before steering bac
+#  14 f   371 hp 15 lives2      RIGHT+B x30 $0.194 3.67s  Steer back toward the pillar after the wall kick to land on 
+#  15 f   374 hp 15 lives2       LEFT+A x3  $0.207 3.05s  Kick off from the pillar’s upper left edge, then steer right
+#  16 f   400 hp 15 lives2      RIGHT+B x26 $0.220 3.31s  Steer back toward the pillar while airborne to clear its lip
+#  17 f   402 hp 15 lives2       LEFT+A x2  $0.233 3.25s  Kick away from the pillar at its top edge, then steer right 
+#  18 f   432 hp 15 lives2      RIGHT+B x30 $0.246 3.06s  Steer back over the pillar’s top after the wall kick, slashi
+#  19 f   437 hp 15 lives2       LEFT+A x5  $0.260 3.77s  Kick off the pillar’s left face before steering right over i
+#  20 f   467 hp 15 lives2      RIGHT+B x30 $0.273 4.15s  Steer right from the wall kick to clear the pillar and appro
+#  21 f   497 hp 15 lives2    RIGHT+A+B x30 $0.286 2.83s  Leap from the pillar toward the rooftop and slash at the gua
+#  22 f   527 hp 15 lives2      RIGHT+B x30 $0.299 2.58s  Land on the rooftop and slash while advancing right.
+#  23 f   557 hp 15 lives2      RIGHT+B x30 $0.312 3.24s  Run off the right edge to the lower walkway, slashing as Ryu
+#  24 f   587 hp 15 lives2    RIGHT+A+B x30 $0.326 3.44s  Kick off the wall to the right and slash while crossing the 
+#  25 f   590 hp 15 lives2      RIGHT+B x3  $0.339 3.78s  Approach the gap’s lip and release A for a fresh jump.
+#  26 f   620 hp 14 lives2    RIGHT+A+B x30 $0.353 2.85s  Jump across the gap, slashing past the guard toward the oran
+#  27 f   650 hp 14 lives2      RIGHT+B x30 $0.366 3.03s  Finish crossing the gap and slash the enemy on the far side.
+#  28 f   680 hp 14 lives2    RIGHT+A+B x30 $0.379 3.81s  Jump across the narrow gap toward the red pillar while slash
+#  29 f   710 hp 14 lives2      RIGHT+B x30 $0.393 3.45s  Advance onto the next rooftop and slash the nearby enemy.
+#  30 f   740 hp 13 lives2      RIGHT+B x30 $0.406 2.98s  Follow the lower rooftop past the tank, slashing as I approa
+#  31 f   770 hp 13 lives2    RIGHT+A+B x30 $0.419 3.91s  Jump toward the higher roof and slash while advancing.
+#  32 f   800 hp 13 lives2      RIGHT+B x30 $0.433 3.52s  Advance past the tank toward the rooftop edge, slashing as I
+#  33 f   830 hp 13 lives2    RIGHT+A+B x30 $0.446 2.85s  Jump right toward the raised rooftop, slashing through the a
+#  34 f   860 hp 13 lives2       LEFT+B x30 $0.461 5.68s  Return toward the tank to use its top as a stepping stone to
+#  35 f   890 hp 12 lives2     LEFT+A+B x30 $0.475 4.45s  Jump left toward the orange pillar to gain height for the le
+#  36 f   918 hp 12 lives2       LEFT+B x28 $0.490 4.69s  Approach the orange tank to use it as a step up to the highe
+#  37 f   942 hp 12 lives2    RIGHT+A+B x24 $0.504 3.42s  Jump toward the upper roof’s left edge and slash past the en
+#  38 f   972 hp 12 lives2      RIGHT+B x30 $0.518 3.77s  Carry the jump right toward the upper rooftop and slash at t
+#  39 f   996 hp 12 lives2    RIGHT+A+B x24 $0.533 4.91s  Jump from the lower roof’s edge toward the right, slashing d
+#  40 f  1026 hp 12 lives2      RIGHT+B x30 $0.546 2.88s  Keep moving right through the jump and slash threats while a
+#  41 f  1056 hp 12 lives2    RIGHT+A+B x30 $0.559 3.23s  Jump and slash through the rooftop lantern while advancing r
+#  42 f  1086 hp 12 lives2      RIGHT+B x30 $0.572 2.77s  Advance along the roof and slash the next lantern.
+#  43 f  1116 hp 12 lives2    RIGHT+A+B x30 $0.585 3.24s  Jump and slash through the next lantern while advancing alon
+#  44 f  1146 hp 12 lives2      RIGHT+B x30 $0.598 3.24s  Advance along the upper roof toward the right edge, slashing
+#  45 f  1176 hp 16 lives1    RIGHT+A+B x30 $0.611 2.94s  Jump and slash toward the next lantern, continuing right alo
+#  46 f  1206 hp 16 lives1      RIGHT+B x30 $0.624 4.65s  Advance right while dropping onto the rooftop.
+#  47 f  1236 hp 16 lives1      RIGHT+B x30 $0.637 3.56s  Run toward the first rooftop gap; it is too far away to jump
+#  48 f  1266 hp 16 lives1      RIGHT+B x30 $0.650 2.95s  Advance along the rooftop toward the narrow seam, slashing a
+#  49 f  1296 hp 16 lives1    RIGHT+A+B x30 $0.663 2.45s  Jump across the rooftop gap and slash while advancing.
+#  50 f  1326 hp 15 lives1      RIGHT+B x30 $0.676 3.11s  Land on the next rooftop and slash while closing on the guar
+#  51 f  1356 hp 15 lives1    RIGHT+A+B x30 $0.689 2.75s  Jump and slash past the nearby guard while advancing toward 
+#  52 f  1386 hp 15 lives1      RIGHT+B x30 $0.702 3.05s  Run along the rooftop and slash the approaching enemy on the
+#  53 f  1416 hp 15 lives1    RIGHT+A+B x30 $0.716 3.09s  Jump past the nearby enemy and slash while approaching the p
+#  54 f  1440 hp 14 lives1      RIGHT+B x24 $0.728 4.47s  Advance toward the pillar while slashing the enemy below.
+#  55 f  1470 hp 14 lives1      RIGHT+B x30 $0.742 4.3s  Slash past the enemy and run past the orange pillar toward t

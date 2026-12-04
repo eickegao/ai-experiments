@@ -25,7 +25,7 @@ BUTTONS_OK = ["LEFT", "RIGHT", "UP", "DOWN", "A", "B"]          # A = jump, B = 
 # Price table (USD per 1M tokens). Fill from `--list-models` / xAI console before a paid run; cost is recorded per call.
 PRICES = {"grok-4.7": {"in": 2.0, "out": 6.0}, "grok-4.6": {"in": 2.0, "out": 6.0}, "grok-4.3": {"in": 1.25, "out": 2.5},
           "claude-opus-5-5": {"in": 4.0, "out": 20.0}, "claude-sonnet-5-5": {"in": 2.0, "out": 10.0}, "claude-fable-5-2": {"in": 8.0, "out": 40.0},
-          "gpt-6.2-astra": {"in": 8.0, "out": 40.0}, "gemini-4-argon": {"in": 2.0, "out": 10.0}}   # same tables as watersort-fog-arena/arena/prices.py   # from GET /v1/language-models, 2026-12-04
+          "gpt-6.2-astra": {"in": 8.0, "out": 40.0}, "gemini-4-argon": {"in": 4.0, "out": 20.0}, "gemini-4-carbon": {"in": 4.0, "out": 20.0}, "gemini-4-neon": {"in": 4.0, "out": 20.0}}   # watersort-fog-arena/arena/prices.py; Gemini doubled on 2026-12-01   # from GET /v1/language-models, 2026-12-04
 
 SYSTEM = """You are playing Ninja Gaiden II (NES) as Ryu Hayabusa. Goal: clear Stage 1 (acts 1-1, 1-2, then the boss) without losing all lives.
 Controls: RIGHT/LEFT walk, A jump, B sword slash, UP+B use the ninja art (special weapon, costs ninpo).
@@ -80,7 +80,7 @@ class ClaudeAgent:
             content += [{"type": "text", "text": "HUMAN DEMO — the closest moment from a human playthrough of this stage (next image). " + demo[1]}, img(demo[0])]
         t0 = time.time()
         r = self.client.beta.messages.create(model=self.model, max_tokens=16000, system=SYSTEM, messages=[{"role": "user", "content": content}],
-                                             output_config={"effort": "medium"}, betas=["server-side-fallback-2026-07-01"], fallbacks="default")
+                                             output_config={"effort": "high" if "fable" in self.model else "medium"}, betas=["server-side-fallback-2026-07-01"], fallbacks="default")
         if r.stop_reason == "refusal": raise RuntimeError(f"refusal: {r.stop_details}")
         txt = "".join(b.text for b in r.content if b.type == "text")
         return txt, {"in": r.usage.input_tokens, "out": r.usage.output_tokens, "sec": round(time.time() - t0, 2), "usage": {"in": r.usage.input_tokens, "out": r.usage.output_tokens}}
