@@ -1,0 +1,5 @@
+.venv/
+rom/
+*.nes
+frames/
+__pycache__/
