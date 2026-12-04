@@ -1,0 +1,820 @@
+{
+ "summary": {
+  "run": "grok47-test20",
+  "agent": "grok",
+  "model": "grok-4.7",
+  "calls": 20,
+  "frames": 247,
+  "seconds_game": 4.1,
+  "final": {
+   "health": 14,
+   "lives": 2,
+   "score": 0
+  },
+  "hud_changes_at_frame": [],
+  "cost_usd": 0.1213,
+  "tokens_in": 34223,
+  "tokens_out": 8806,
+  "wall_sec": 137.7,
+  "prompt": "You are playing Ninja Gaiden II (NES) as Ryu Hayabusa. Goal: clear Stage 1 (acts 1-1, 1-2, then the boss) without losing all lives.\nControls: RIGHT/LEFT walk, A jump, B sword slash, UP+B use the ninja art (special weapon, costs ninpo).\nRyu can cling to walls and pillars when he jumps into them; while clinging, press A plus the direction AWAY from the wall to jump off, or UP/DOWN to climb where allowed.\nEach turn you see one screenshot. The game is paused while you think. You choose which buttons to hold and for how many frames (1-30; 60 frames = 1 second).\nReply with ONLY a JSON object: {\"buttons\": [\"RIGHT\", \"A\"], \"frames\": 12, \"why\": \"short reason\"}. Use an empty list to stand still."
+ },
+ "log": [
+  {
+   "call": 0,
+   "frame": 30,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Walk right along the platform to advance",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\"], \"frames\": 30, \"why\": \"Walk right along the platform to advance\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00513,
+   "in": 1681,
+   "out": 295,
+   "sec": 4.72,
+   "usage": {
+    "prompt_tokens": 1681,
+    "completion_tokens": 24,
+    "total_tokens": 1976,
+    "prompt_tokens_details": {
+     "text_tokens": 1469,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 271,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 34040000
+   }
+  },
+  {
+   "call": 1,
+   "frame": 50,
+   "buttons": [
+    "RIGHT",
+    "A"
+   ],
+   "frames": 20,
+   "why": "Running jump across the gap to the next rooftop",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"A\"], \"frames\": 20, \"why\": \"Running jump across the gap to the next rooftop\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00608,
+   "in": 1688,
+   "out": 450,
+   "sec": 6.97,
+   "usage": {
+    "prompt_tokens": 1688,
+    "completion_tokens": 30,
+    "total_tokens": 2138,
+    "prompt_tokens_details": {
+     "text_tokens": 1476,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 420,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 43480000
+   }
+  },
+  {
+   "call": 2,
+   "frame": 65,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 15,
+   "why": "descend onto the platform and keep moving right",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\"], \"frames\": 15, \"why\": \"descend onto the platform and keep moving right\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00514,
+   "in": 1695,
+   "out": 292,
+   "sec": 5.42,
+   "usage": {
+    "prompt_tokens": 1695,
+    "completion_tokens": 25,
+    "total_tokens": 1987,
+    "prompt_tokens_details": {
+     "text_tokens": 1483,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 267,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 34140000
+   }
+  },
+  {
+   "call": 3,
+   "frame": 85,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 20,
+   "why": "advance right along the platform toward the gap",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\"], \"frames\": 20, \"why\": \"advance right along the platform toward the gap\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.01019,
+   "in": 1700,
+   "out": 1132,
+   "sec": 19.41,
+   "usage": {
+    "prompt_tokens": 1700,
+    "completion_tokens": 25,
+    "total_tokens": 2832,
+    "prompt_tokens_details": {
+     "text_tokens": 1488,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1107,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 84640000
+   }
+  },
+  {
+   "call": 4,
+   "frame": 105,
+   "buttons": [
+    "RIGHT",
+    "A"
+   ],
+   "frames": 20,
+   "why": "Jump the gap to the next rooftop",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"A\"], \"frames\": 20, \"why\": \"Jump the gap to the next rooftop\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00463,
+   "in": 1705,
+   "out": 203,
+   "sec": 3.66,
+   "usage": {
+    "prompt_tokens": 1705,
+    "completion_tokens": 28,
+    "total_tokens": 1908,
+    "prompt_tokens_details": {
+     "text_tokens": 1493,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 175,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 29000000
+   }
+  },
+  {
+   "call": 5,
+   "frame": 117,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 12,
+   "why": "Slash the dog while landing on the right platform",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 12, \"why\": \"Slash the dog while landing on the right platform\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00762,
+   "in": 1712,
+   "out": 699,
+   "sec": 9.52,
+   "usage": {
+    "prompt_tokens": 1712,
+    "completion_tokens": 29,
+    "total_tokens": 2411,
+    "prompt_tokens_details": {
+     "text_tokens": 1500,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 670,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 58900000
+   }
+  },
+  {
+   "call": 6,
+   "frame": 129,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 12,
+   "why": "Land on the right platform and slash the enemy",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 12, \"why\": \"Land on the right platform and slash the enemy\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00609,
+   "in": 1714,
+   "out": 444,
+   "sec": 7.42,
+   "usage": {
+    "prompt_tokens": 1714,
+    "completion_tokens": 29,
+    "total_tokens": 2158,
+    "prompt_tokens_details": {
+     "text_tokens": 1502,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 415,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 43640000
+   }
+  },
+  {
+   "call": 7,
+   "frame": 139,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 10,
+   "why": "Slash the nearby enemy while advancing",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 10, \"why\": \"Slash the nearby enemy while advancing\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00571,
+   "in": 1714,
+   "out": 380,
+   "sec": 6.63,
+   "usage": {
+    "prompt_tokens": 1714,
+    "completion_tokens": 26,
+    "total_tokens": 2094,
+    "prompt_tokens_details": {
+     "text_tokens": 1502,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 354,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 39800000
+   }
+  },
+  {
+   "call": 8,
+   "frame": 147,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 8,
+   "why": "Slash the adjacent enemy while advancing right",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 8, \"why\": \"Slash the adjacent enemy while advancing right\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00555,
+   "in": 1716,
+   "out": 353,
+   "sec": 5.17,
+   "usage": {
+    "prompt_tokens": 1716,
+    "completion_tokens": 27,
+    "total_tokens": 2069,
+    "prompt_tokens_details": {
+     "text_tokens": 1504,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 326,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 38220000
+   }
+  },
+  {
+   "call": 9,
+   "frame": 157,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 10,
+   "why": "Slash the adjacent enemy while advancing right",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 10, \"why\": \"Slash the adjacent enemy while advancing right\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00704,
+   "in": 1718,
+   "out": 600,
+   "sec": 8.9,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 27,
+    "total_tokens": 2318,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 573,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 53080000
+   }
+  },
+  {
+   "call": 10,
+   "frame": 165,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 8,
+   "why": "slash the dog enemy right beside Ryu",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 8, \"why\": \"slash the dog enemy right beside Ryu\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00558,
+   "in": 1718,
+   "out": 358,
+   "sec": 5.21,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 28,
+    "total_tokens": 2076,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 330,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 38560000
+   }
+  },
+  {
+   "call": 11,
+   "frame": 175,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 10,
+   "why": "Slash the enemy overlapping Ryu and keep advancing right",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 10, \"why\": \"Slash the enemy overlapping Ryu and keep advancing right\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.0059,
+   "in": 1718,
+   "out": 411,
+   "sec": 5.71,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 30,
+    "total_tokens": 2129,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 381,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 41740000
+   }
+  },
+  {
+   "call": 12,
+   "frame": 185,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 10,
+   "why": "Slash the nearby enemy while advancing right",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 10, \"why\": \"Slash the nearby enemy while advancing right\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00526,
+   "in": 1718,
+   "out": 304,
+   "sec": 4.28,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 27,
+    "total_tokens": 2022,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 277,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 35320000
+   }
+  },
+  {
+   "call": 13,
+   "frame": 195,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 10,
+   "why": "Slash the enemy beside Ryu and keep advancing right",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 10, \"why\": \"Slash the enemy beside Ryu and keep advancing right\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00608,
+   "in": 1718,
+   "out": 441,
+   "sec": 5.75,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 30,
+    "total_tokens": 2159,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 411,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 43540000
+   }
+  },
+  {
+   "call": 14,
+   "frame": 205,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 10,
+   "why": "Slash the enemy overlapping Ryu while advancing right",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 10, \"why\": \"Slash the enemy overlapping Ryu while advancing right\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00538,
+   "in": 1718,
+   "out": 324,
+   "sec": 5.96,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 29,
+    "total_tokens": 2042,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 295,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 36520000
+   }
+  },
+  {
+   "call": 15,
+   "frame": 213,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 8,
+   "why": "Slash the nearby soldier while advancing right",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 8, \"why\": \"Slash the nearby soldier while advancing right\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.0054,
+   "in": 1718,
+   "out": 328,
+   "sec": 5.37,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 27,
+    "total_tokens": 2046,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 301,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 36760000
+   }
+  },
+  {
+   "call": 16,
+   "frame": 221,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 8,
+   "why": "Slash the enemy directly ahead while advancing",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 8, \"why\": \"Slash the enemy directly ahead while advancing\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00502,
+   "in": 1718,
+   "out": 264,
+   "sec": 4.67,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 27,
+    "total_tokens": 1982,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 237,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 32920000
+   }
+  },
+  {
+   "call": 17,
+   "frame": 229,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 8,
+   "why": "Slash the enemy on the right while advancing past it",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 8, \"why\": \"Slash the enemy on the right while advancing past it\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00852,
+   "in": 1718,
+   "out": 848,
+   "sec": 11.4,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 30,
+    "total_tokens": 2566,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 818,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 67960000
+   }
+  },
+  {
+   "call": 18,
+   "frame": 239,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 10,
+   "why": "Slash the enemy on the right and keep advancing",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 10, \"why\": \"Slash the enemy on the right and keep advancing\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00529,
+   "in": 1718,
+   "out": 309,
+   "sec": 4.34,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 29,
+    "total_tokens": 2027,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 280,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 35620000
+   }
+  },
+  {
+   "call": 19,
+   "frame": 247,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 8,
+   "why": "Slash the enemy crowding Ryu's right and keep advancing",
+   "parsed": true,
+   "raw": "{\"buttons\": [\"RIGHT\", \"B\"], \"frames\": 8, \"why\": \"Slash the enemy crowding Ryu's right and keep advancing\"}",
+   "info": {
+    "health": 14,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00566,
+   "in": 1718,
+   "out": 371,
+   "sec": 7.21,
+   "usage": {
+    "prompt_tokens": 1718,
+    "completion_tokens": 31,
+    "total_tokens": 2089,
+    "prompt_tokens_details": {
+     "text_tokens": 1506,
+     "audio_tokens": 0,
+     "image_tokens": 212,
+     "cached_tokens": 1152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 340,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    },
+    "num_sources_used": 0,
+    "cost_in_usd_ticks": 39340000
+   }
+  }
+ ]
+}

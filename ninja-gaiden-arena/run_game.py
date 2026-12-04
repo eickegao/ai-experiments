@@ -23,7 +23,7 @@ STATE = os.path.join(H, "integration", GAME, "Stage1.state")
 BUTTONS_OK = ["LEFT", "RIGHT", "UP", "DOWN", "A", "B"]          # A = jump, B = sword; UP+B = ninja art
 
 # Price table (USD per 1M tokens). Fill from `--list-models` / xAI console before a paid run; cost is recorded per call.
-PRICES = {"grok": {"in": 2.0, "out": 6.0}}
+PRICES = {"grok-4.7": {"in": 2.0, "out": 6.0}, "grok-4.6": {"in": 2.0, "out": 6.0}, "grok-4.3": {"in": 1.25, "out": 2.5}}   # from GET /v1/language-models, 2026-12-04
 
 SYSTEM = """You are playing Ninja Gaiden II (NES) as Ryu Hayabusa. Goal: clear Stage 1 (acts 1-1, 1-2, then the boss) without losing all lives.
 Controls: RIGHT/LEFT walk, A jump, B sword slash, UP+B use the ninja art (special weapon, costs ninpo).
@@ -60,7 +60,7 @@ class GrokAgent:
         r = xai("/chat/completions", {"model": self.model, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": content}], "temperature": 0.3})
         txt = r["choices"][0]["message"]["content"] or ""
         u = r.get("usage", {})
-        return txt, {"in": u.get("prompt_tokens", 0), "out": u.get("completion_tokens", 0) + (u.get("completion_tokens_details") or {}).get("reasoning_tokens", 0) * 0, "sec": round(time.time() - t0, 2), "usage": u}
+        return txt, {"in": u.get("prompt_tokens", 0), "out": u.get("completion_tokens", 0) + (u.get("completion_tokens_details") or {}).get("reasoning_tokens", 0), "sec": round(time.time() - t0, 2), "usage": u}
 
 
 class DryAgent:
@@ -83,7 +83,7 @@ def parse(txt):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--agent", choices=["dry", "grok"], default="dry")
-    ap.add_argument("--model", default=os.environ.get("GROK_MODEL", "grok-4.6"))
+    ap.add_argument("--model", default=os.environ.get("GROK_MODEL", "grok-4.7"))
     ap.add_argument("--max-calls", type=int, default=50)
     ap.add_argument("--budget-usd", type=float, default=5.0, help="stop when estimated spend reaches this")
     ap.add_argument("--run", default=None, help="run name (default: <agent>-<timestamp>)")
@@ -91,26 +91,29 @@ def main():
     ap.add_argument("--list-models", action="store_true")
     a = ap.parse_args(); load_env(); random.seed(a.seed)
     if a.list_models:
-        print(json.dumps(xai("/language-models") if True else {}, indent=1)[:6000]); return
+        [print(m["id"], m.get("input_modalities"), m.get("prompt_text_token_price"), m.get("completion_text_token_price")) for m in xai("/language-models")["models"]]; return
     if a.agent == "grok" and not os.environ.get("XAI_API_KEY"): sys.exit("XAI_API_KEY missing in repo-root .env")
     agent = GrokAgent(a.model) if a.agent == "grok" else DryAgent()
     name = a.run or f"{a.agent}-{time.strftime('%Y%m%d-%H%M%S')}"
     out = os.path.join(H, "results", name); os.makedirs(out, exist_ok=True)
     env = retro.make(GAME, state=STATE, inttype=retro.data.Integrations.ALL, use_restricted_actions=retro.Actions.ALL)
     obs, info = env.reset(); B = {b: i for i, b in enumerate(env.buttons)}
-    vid = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "256x240", "-r", "60", "-i", "-",
-                            "-vf", "scale=1024:960:flags=neighbor", "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", os.path.join(out, "replay.mp4")], stdin=subprocess.PIPE)
+    vid = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{obs.shape[1]}x{obs.shape[0]}", "-r", "60", "-i", "-",
+                            "-vf", "scale=iw*4:ih*4:flags=neighbor", "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", os.path.join(out, "replay.mp4")], stdin=subprocess.PIPE)
     log, recent, spent, frame = [], [], 0.0, 0
     hud = lambda o: o[8:16, 160:192].max(axis=2) > 100     # "1-1" act digits in the HUD, used to detect act changes
-    hud0 = hud(obs)
+    stage_digit = lambda o: o[8:16, 160:168].max(axis=2) > 100   # first digit = stage number; changes when the Stage 1 boss is dead
+    hud0, stage0 = hud(obs), stage_digit(obs)
+    damage, deaths, last_hp, last_lives, cleared_at = 0, 0, info.get("health", 16), info.get("lives", 2), None
     act_changes, lives0 = [], info.get("lives", 2)
     os.makedirs(os.path.join(out, "frames"), exist_ok=True)
     for call in range(a.max_calls):
-        status = f"Health {info.get('health')}/16, lives {info.get('lives')}, score {info.get('score')}, frame {frame}. Your last moves: {recent[-5:]}"
+        status = f"Damage taken so far {damage}. Health {info.get('health')}/16, lives {info.get('lives')}, score {info.get('score')}, frame {frame}. Your last moves: {recent[-5:]}"
         try: txt, meta = agent.act(obs, status)
         except Exception as e: txt, meta = "", {"in": 0, "out": 0, "sec": 0, "error": repr(e)[:300]}
         btn, n, why, ok = parse(txt)
-        cost = (meta["in"] * PRICES["grok"]["in"] + meta["out"] * PRICES["grok"]["out"]) / 1e6 if a.agent == "grok" else 0.0
+        pr = PRICES.get(a.model, {"in": 2.0, "out": 6.0})
+        cost = (meta["in"] * pr["in"] + meta["out"] * pr["out"]) / 1e6 if a.agent == "grok" else 0.0
         spent += cost
         act = np.zeros(len(env.buttons), dtype=np.int8)
         for b in btn: act[B[b]] = 1
@@ -119,6 +122,11 @@ def main():
         for _ in range(n):
             obs, rew, term, trunc, info = env.step(act); frame += 1
             vid.stdin.write(obs.tobytes())
+            hp, lv = info.get("health", 0), info.get("lives", 0)
+            if lv < last_lives: deaths += 1; damage += last_hp
+            elif hp < last_hp: damage += last_hp - hp
+            last_hp, last_lives = hp, lv
+            if stage_digit(obs).any() and not np.array_equal(stage_digit(obs), stage0): cleared_at = frame; done = True; break
             if term or trunc: done = True; break
         if hud(obs).any() and not np.array_equal(hud(obs), hud0):
             act_changes.append(frame); hud0 = hud(obs)
@@ -126,9 +134,11 @@ def main():
         log.append({"call": call, "frame": frame, "buttons": btn, "frames": n, "why": why, "parsed": ok, "raw": txt, "info": dict(info), "cost_usd": round(cost, 5), **meta})
         print(f"#{call:4d} f{frame:6d} hp{info.get('health'):>3} lives{info.get('lives')} {('+'.join(btn) or 'wait'):>12} x{n:<2} ${spent:.3f} {meta.get('sec')}s  {why[:60]}", flush=True)
         if done or info.get("lives", 0) < 0 or spent >= a.budget_usd: break
+    if cleared_at:
+        for _ in range(240): obs, *_ = env.step(np.zeros(len(env.buttons), dtype=np.int8)); vid.stdin.write(obs.tobytes())
     vid.stdin.close(); vid.wait()
     summary = {"run": name, "agent": a.agent, "model": a.model if a.agent == "grok" else None, "calls": len(log), "frames": frame,
-               "seconds_game": round(frame / 60, 1), "final": dict(info), "hud_changes_at_frame": act_changes, "cost_usd": round(spent, 4),
+               "seconds_game": round(frame / 60, 1), "final": dict(info), "cleared_stage1": cleared_at is not None, "clear_frame": cleared_at, "clear_time_sec": round(cleared_at / 60, 2) if cleared_at else None, "damage_taken": damage, "deaths": deaths, "score": info.get("score"), "hud_changes_at_frame": act_changes, "cost_usd": round(spent, 4),
                "tokens_in": sum(x["in"] for x in log), "tokens_out": sum(x["out"] for x in log), "wall_sec": round(sum(x["sec"] for x in log), 1), "prompt": SYSTEM}
     json.dump({"summary": summary, "log": log}, open(os.path.join(out, "run.json"), "w"), indent=1, ensure_ascii=False)
     print(json.dumps(summary, indent=1)[:1500])

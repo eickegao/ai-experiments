@@ -9,3 +9,6 @@ Material for the episode "How we got an AI to play a game" (我们怎么让 AI �
 - **Harness**: pause every decision, send a 2x screenshot + a status line, model answers JSON `{"buttons", "frames" (1-30), "why"}`. All frames go to a 60 fps replay mp4, so the paused play looks real-time.
 - **Act detection**: the HUD's "1-1" digits (rows 8-15, cols 160-191) are watched; a change means the act changed. First attempt watched the TIMER row by mistake and fired every second.
 - **Dry run** (free scripted agent, 150 decisions, ~25 s of game time): health 16→14, no act change.
+- **First Grok test** (grok-4.7, 20 decisions, $0.12, ~6.8 s per answer): it walks right, jumps the first gap on its own, then spends 15 turns slashing a soldier ("slash the enemy overlapping Ryu") while barely moving — 247 game frames (4 s) in 20 turns.
+- **Bug**: the replay was garbage because the NES frame here is 240x224 (overscan cropped), not 256x240. Fixed by taking the size from the frame.
+- **Scoring (user's rules)**: Stage 1 ends when the Stage 1 boss dies (HUD stage digit changes from 1). Rank by game time to clear (shorter wins), damage taken (HP lost, a death counts as the HP left), then score.
