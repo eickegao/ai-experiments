@@ -20,3 +20,5 @@ Material for the episode "How we got an AI to play a game" (我们怎么让 AI �
 
 - **Outage at decision 256** ($3.81 spent): xAI started returning "Service temporarily unavailable" for grok-4.7 (and 4.6). The harness treated every failed call as "wait 10 frames", so the game clock kept running while nobody was playing (~40 empty moves). Fix: on an API error, retry with backoff while the game stays paused; give up after ~30 min and resume later from the log. Moves 256+ are discarded; resume point is decision 255 (frame 4765).
 - **Death #1** (decision ~145, frame ~3360): fell into the gap in front of the brick building with 11/16 HP. Respawned at the checkpoint and spent ~100 more decisions at the same brick wall, alternating jump-into-wall / kick-off-left / climb.
+
+- **No-demo run closed** (user's call): 255 decisions, frame 4765 (79 s of game time), 1 death, HP 10/16, score 300, $3.81. Never got past the brick building after respawn. Full move list: `results/grok47-nodemo-final.log`. Next: user records a human run (`play_human.py`), then Grok replays Stage 1 from the start with `--demo`.
