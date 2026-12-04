@@ -1,0 +1,93 @@
+2026-12-04 14:08:07.535 Python[72268:11352699] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+resumed 82 decisions, frame 1269, spent $0.703
+#   0 f  1281 hp 14 lives2       LEFT+A x12 $0.710 6.77s  Kick off the pillar away from the wall to set up landing on 
+#   1 f  1293 hp 14 lives2        RIGHT x12 $0.716 6.27s  Drift right in mid-air to land on the red pillar top
+#   2 f  1303 hp 14 lives2        RIGHT x10 $0.721 5.01s  Drift right in midair to land on the red pillar top
+#   3 f  1311 hp 14 lives2        RIGHT x8  $0.734 19.26s  airborne left of the pillar; drift right to cling to its sid
+#   4 f  1335 hp 14 lives2           UP x24 $0.748 20.54s  Climb higher up the pillar so a kick-off can clear the top e
+#   5 f  1347 hp 14 lives2      RIGHT+A x12 $0.758 12.82s  jump into the red pillar to cling to it
+#   6 f  1367 hp 14 lives2           UP x20 $0.767 13.56s  Climb the pillar to gain height before kicking off
+#   7 f  1397 hp 14 lives2           UP x30 $0.787 41.15s  climb the pillar toward its top to set up a wall kick onto t
+#   8 f  1405 hp 14 lives2       LEFT+A x8  $0.803 31.09s  Kick off the pillar's left face to get airborne, then swing 
+#   9 f  1417 hp 14 lives2        RIGHT x12 $0.811 11.81s  Steer right in mid-air away from the orange projectile and t
+#  10 f  1437 hp 14 lives2           UP x20 $0.826 22.33s  Climb higher up the pillar toward the top before kicking off
+#  11 f  1451 hp 14 lives2      RIGHT+A x14 $0.833 7.13s  Jump into the red pillar to cling to it
+#  12 f  1471 hp 14 lives2           UP x20 $0.843 11.62s  Climb the pillar toward the top before kicking off
+#  13 f  1487 hp 14 lives2           UP x16 $0.857 28.18s  climb higher on the pillar to clear its top and dodge the re
+#  14 f  1507 hp 14 lives2           UP x20 $0.875 35.51s  climb higher up the pillar before kicking off over the top
+#  15 f  1522 hp 14 lives2           UP x15 $0.886 14.51s  Climb higher up the pillar toward its top before kicking off
+#  16 f  1536 hp 14 lives2       LEFT+A x14 $0.900 23.7s  Kick off left away from the pillar to gain height so the nex
+#  17 f  1548 hp 14 lives2        RIGHT x12 $0.906 5.32s  Drift right while falling to land on the red pillar top
+#  18 f  1558 hp 14 lives2        RIGHT x10 $0.915 12.12s  Drift right in mid-air to land on the red pillar top, away f
+#  19 f  1568 hp 14 lives2        RIGHT x10 $0.928 19.7s  Airborne left of the pillar; hold right to reach it and clin
+#  20 f  1582 hp 14 lives2      RIGHT+A x14 $0.942 22.02s  jump right into the pillar to cling and start climbing past 
+#  21 f  1612 hp 14 lives2           UP x30 $0.978 95.09s  Climb higher up the pillar toward the top
+#  22 f  1632 hp 14 lives2           UP x20 $0.985 7.97s  Climb higher on the pillar to clear the enemy platform
+#  23 f  1642 hp 14 lives2      RIGHT+A x10 $0.996 13.74s  Jump right into the pillar to cling to it
+#  24 f  1654 hp 14 lives2      RIGHT+A x12 $1.017 39.57s  Kick off the pillar's right face toward the platform
+#  25 f  1672 hp 14 lives2           UP x18 $1.032 25.01s  Climb the pillar higher, staying left of the incoming projec
+#  26 f  1688 hp 14 lives2      RIGHT+A x16 $1.049 30.95s  jump up-right toward the roof enemy and dodge incoming proje
+#  27 f  1704 hp 14 lives2    RIGHT+A+B x16 $1.064 29.3s  jump-slash right along the ground to close on the soldier an
+#  28 f  1714 hp 14 lives2      RIGHT+B x10 $1.070 6.02s  Slash the ground enemy on the right while advancing
+#  29 f  1726 hp 14 lives2      RIGHT+B x12 $1.077 9.28s  Advance right and slash the ground enemy before the falling 
+#  30 f  1736 hp 14 lives2      RIGHT+B x10 $1.083 4.67s  slash the nearby swordsman while advancing right
+#  31 f  1744 hp 14 lives2      RIGHT+B x8  $1.088 4.71s  Slash the nearby enemy on the right before it hits me
+#  32 f  1754 hp 14 lives2      RIGHT+B x10 $1.097 14.14s  Slash the enemy immediately to Ryu's right while advancing
+#  33 f  1764 hp 13 lives2      RIGHT+B x10 $1.104 8.5s  Slash the adjacent enemy on the right while advancing
+#  34 f  1780 hp 13 lives2      RIGHT+A x16 $1.111 8.06s  Jump right off the roof edge to clear the gap and dodge the 
+#  35 f  1788 hp 13 lives2      RIGHT+B x8  $1.116 5.11s  Slash the enemy immediately to Ryu's right
+#  36 f  1798 hp 13 lives2      RIGHT+B x10 $1.125 11.14s  slash the dog enemy beside Ryu and advance right
+#  37 f  1808 hp 13 lives2            B x10 $1.131 8.07s  Slash the enemy lunging right next to Ryu
+#  38 f  1818 hp 13 lives2      RIGHT+B x10 $1.138 7.58s  slash the nearby enemy and red projectile while advancing ri
+#  39 f  1826 hp 13 lives2      RIGHT+B x8  $1.144 6.28s  Slash the red enemy/projectile beside Ryu and keep advancing
+#  40 f  1844 hp 13 lives2    RIGHT+A+B x18 $1.152 10.73s  Jump the gap to the right platform with a slash to hit the w
+#  41 f  1860 hp 13 lives2      RIGHT+B x16 $1.157 4.54s  Land on the right platform while slashing the enemy below
+#  42 f  1872 hp 13 lives2      RIGHT+B x12 $1.163 6.22s  Land on the right platform and slash the enemy waiting there
+#  43 f  1880 hp 12 lives2      RIGHT+B x8  $1.170 7.41s  slash the enemy immediately to the right
+#  44 f  1888 hp 12 lives2            B x8  $1.176 6.93s  Slash the enemy directly beside Ryu
+#  45 f  1898 hp 12 lives2      RIGHT+B x10 $1.184 10.84s  Advance right and slash the nearby enemy
+#  46 f  1910 hp 12 lives2      RIGHT+B x12 $1.191 7.95s  Advance right and slash the enemy on the platform ahead
+#  47 f  1920 hp 12 lives2            B x10 $1.199 11.8s  slash the enemy standing right beside Ryu
+#  48 f  1932 hp 12 lives2      RIGHT+B x12 $1.204 4.16s  Advance right and slash the ground enemy ahead
+#  49 f  1942 hp 12 lives2      RIGHT+B x10 $1.215 18.42s  Advance right and slash the ground enemy by the pillar
+#  50 f  1952 hp 12 lives2      RIGHT+B x10 $1.221 6.58s  Slash the enemy at Ryu's feet and keep moving right toward t
+#  51 f  1970 hp 12 lives2      RIGHT+A x18 $1.227 6.1s  Jump right across the gap toward the barrel
+#  52 f  1980 hp 12 lives2        RIGHT x10 $1.234 8.2s  Continue the jump rightward and land past the barrel
+#  53 f  1998 hp 12 lives2      RIGHT+A x18 $1.239 3.8s  Jump right off the barrel toward the building roof
+#  54 f  2010 hp 11 lives2      RIGHT+B x12 $1.247 10.42s  Airborne moving right toward the roof; slash to hit the red 
+#  55 f  2022 hp 11 lives2      RIGHT+B x12 $1.270 58.21s  Land on the ledge and slash toward the enemy
+#  56 f  2034 hp 11 lives2      RIGHT+B x12 $1.278 10.06s  Airborne heading right; slash while landing to hit the red e
+#  57 f  2046 hp 11 lives2      RIGHT+B x12 $1.284 6.49s  Land on the right platform and slash the red enemy
+#  58 f  2066 hp 11 lives2      RIGHT+A x20 $1.291 7.29s  Jump right across the gap to the next platform
+#  59 f  2082 hp 11 lives2      RIGHT+A x16 $1.298 8.12s  Jump right across the gap toward the barrel platform
+#  60 f  2094 hp 11 lives2      RIGHT+B x12 $1.304 7.57s  Slash the red enemy beside Ryu while advancing right
+#  61 f  2106 hp 11 lives2       LEFT+A x12 $1.313 11.73s  Kick off the wall to the left, then arc right next turn
+#  62 f  2122 hp 11 lives2      RIGHT+A x16 $1.332 39.9s  Wall is on his left, so jump away to the right toward the ro
+#  63 f  2134 hp 11 lives2        RIGHT x12 $1.340 11.64s  Continue jump right to land on the building ledge
+#  64 f  2150 hp 11 lives2      RIGHT+A x16 $1.346 5.64s  Jump into the wall on the right to cling to it
+#  65 f  2170 hp 11 lives2           UP x20 $1.354 10.49s  Climb higher on the wall before kicking off to the top
+#  66 f  2180 hp 11 lives2       LEFT+A x10 $1.365 17.07s  kick off the wall to the left so I can arc back right onto t
+#  67 f  2194 hp 11 lives2      RIGHT+A x14 $1.375 17.71s  Jump right into the brick wall to cling and start climbing u
+#  68 f  2214 hp 11 lives2           UP x20 $1.383 11.38s  Climb the wall he's clinging to toward the top platform
+#  69 f  2224 hp 11 lives2       LEFT+A x10 $1.395 20.74s  Kick off the wall to the left so I can arc back and land on 
+#  70 f  2244 hp 11 lives2           UP x20 $1.419 47.27s  Climb up the wall face toward the platform lip before kickin
+#  71 f  2256 hp 11 lives2       LEFT+A x12 $1.438 38.96s  kick off the wall left to set up arcing back onto the platfo
+#  72 f  2270 hp 11 lives2       LEFT+A x14 $1.481 99.77s  Kick off the wall to the left, then drift right next turn to
+#  73 f  2288 hp 11 lives2      RIGHT+A x18 $1.489 13.84s  jump up-right onto the ledge past the brick wall
+#  74 f  2303 hp 11 lives2           UP x15 $1.499 16.24s  Climb higher up the wall face toward the ledge before kickin
+#  75 f  2317 hp 11 lives2      RIGHT+A x14 $1.507 10.77s  Jump right into the brick wall to cling and start climbing t
+#  76 f  2327 hp 11 lives2       LEFT+A x10 $1.521 27.49s  Kick off the wall to the left so I can swing back and land o
+#  77 f  2339 hp 11 lives2       LEFT+A x12 $1.539 35.94s  Kick off the wall to the left to set up an arc back onto the
+#  78 f  2349 hp 11 lives2       LEFT+A x10 $1.559 50.1s  Wall is on Ryu's right; kick off left to leave it, then arc 
+#  79 f  2369 hp 11 lives2           UP x20 $1.569 17.01s  climb the brick wall toward the upper platform
+#  80 f  2381 hp 11 lives2      RIGHT+A x12 $1.586 32.58s  hop into the brick wall to cling
+#  81 f  2391 hp 11 lives2       LEFT+A x10 $1.597 20.48s  Kick off the wall to the left so I can arc back onto the pla
+#  82 f  2401 hp 11 lives2         wait x10 $1.597 0s  
+#  83 f  2413 hp 11 lives2       LEFT+A x12 $1.613 35.78s  Kick off the wall to the left to gain height, then arc back 
+#  84 f  2427 hp 11 lives2      RIGHT+A x14 $1.621 13.59s  Jump right into the brick wall to cling and start climbing u
+#  85 f  2445 hp 11 lives2      RIGHT+A x18 $1.648 68.8s  jump right into the brick wall to cling and set up a climb
+#  86 f  2455 hp 11 lives2       LEFT+A x10 $1.656 9.98s  Kick off the wall to the left so I can arc back onto the led
+#  87 f  2467 hp 11 lives2      RIGHT+A x12 $1.664 10.11s  Jump into the brick wall to cling to it
+#  88 f  2491 hp 11 lives2           UP x24 $1.676 20.88s  Climb higher up the wall toward the ledge before kicking off
+#  89 f  2511 hp 11 lives2           UP x20 $1.688 17.22s  climb higher up the wall toward the top edge
+#  90 f  2531 hp 11 lives2           UP x20 $1.704 29.94s  climb higher up the wall toward the top platform

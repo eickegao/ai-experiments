@@ -53,9 +53,12 @@ def xai(path, body=None):
 
 class GrokAgent:
     def __init__(self, model): self.model, self.history = model, []
-    def act(self, obs, status):
+    def act(self, obs, status, demo=None):
         content = [{"type": "image_url", "image_url": {"url": "data:image/png;base64," + png_b64(obs), "detail": "high"}},
                    {"type": "text", "text": status}]
+        if demo:   # (screenshot from the human run at the most similar spot, what the human pressed next)
+            content += [{"type": "text", "text": "HUMAN DEMO — the closest moment from a human playthrough of this stage (second image). " + demo[1]},
+                        {"type": "image_url", "image_url": {"url": "data:image/png;base64," + png_b64(demo[0]), "detail": "high"}}]
         t0 = time.time()
         r = xai("/chat/completions", {"model": self.model, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": content}], "temperature": 0.3})
         txt = r["choices"][0]["message"]["content"] or ""
@@ -65,7 +68,7 @@ class GrokAgent:
 
 class DryAgent:
     """Free scripted baseline: walk right, jump now and then, slash now and then."""
-    def act(self, obs, status):
+    def act(self, obs, status, demo=None):
         b = ["RIGHT"] + (["A"] if random.random() < 0.35 else []) + (["B"] if random.random() < 0.3 else [])
         return json.dumps({"buttons": b, "frames": random.choice([6, 10, 15]), "why": "dry-run script"}), {"in": 0, "out": 0, "sec": 0.0}
 
@@ -80,6 +83,21 @@ def parse(txt):
     return btn, max(1, min(30, n)), str(d.get("why", ""))[:200], bool(m)
 
 
+def build_demo(path, feat):
+    """Replay a human run once (before the main emulator exists: one emulator per process) and keep a snapshot every 6 frames."""
+    inputs = json.load(open(path))["inputs"]
+    denv = retro.make(GAME, state=STATE, inttype=retro.data.Integrations.ALL, use_restricted_actions=retro.Actions.ALL)
+    dobs, _ = denv.reset(); DB = {b: i for i, b in enumerate(denv.buttons)}
+    frames, feats = [], []
+    for i, k in enumerate(inputs):
+        da = np.zeros(len(denv.buttons), dtype=np.int8)
+        for b in filter(None, k.split("+")): da[DB[b]] = 1
+        dobs, *_ = denv.step(da)
+        if i % 6 == 0: frames.append((i, dobs.copy())); feats.append(feat(dobs))
+    denv.close()
+    print(f"demo: {len(inputs)} human frames, {len(frames)} snapshots", flush=True)
+    return frames, feats, inputs
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--agent", choices=["dry", "grok"], default="dry")
@@ -89,6 +107,7 @@ def main():
     ap.add_argument("--run", default=None, help="run name (default: <agent>-<timestamp>)")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--list-models", action="store_true")
+    ap.add_argument("--demo", default=None, help="human run.json: show the model what the human did at the most similar spot")
     ap.add_argument("--resume-log", default=None, help="console log of an earlier run: replay its button presses first, then continue with the agent")
     a = ap.parse_args(); load_env(); random.seed(a.seed)
     if a.list_models:
@@ -97,6 +116,8 @@ def main():
     agent = GrokAgent(a.model) if a.agent == "grok" else DryAgent()
     name = a.run or f"{a.agent}-{time.strftime('%Y%m%d-%H%M%S')}"
     out = os.path.join(H, "results", name); os.makedirs(out, exist_ok=True)
+    feat = lambda o: np.asarray(Image.fromarray(o[32:224]).convert("L").resize((32, 24)), dtype=float)
+    demo_frames, demo_feats, demo_inputs = build_demo(a.demo, feat) if a.demo else ([], [], [])
     env = retro.make(GAME, state=STATE, inttype=retro.data.Integrations.ALL, use_restricted_actions=retro.Actions.ALL)
     obs, info = env.reset(); B = {b: i for i, b in enumerate(env.buttons)}
     vid = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{obs.shape[1]}x{obs.shape[0]}", "-r", "60", "-i", "-",
@@ -107,6 +128,22 @@ def main():
     log, recent, spent, frame = [], [], 0.0, 0
     scenery = lambda o: np.asarray(Image.fromarray(o[150:224]).convert("L").resize((48, 8)), dtype=float)   # floor/scenery strip: changes when the camera scrolls
     marks = []
+    def demo_hint(o):
+        nonlocal_pos = demo_pos_box[0]
+        lo, hi = max(0, nonlocal_pos - 30), min(len(demo_feats), nonlocal_pos + 300)
+        if lo >= hi: return None
+        f = feat(o); d = [np.abs(demo_feats[j] - f).mean() for j in range(lo, hi)]
+        j = lo + int(np.argmin(d)); demo_pos_box[0] = j
+        i0 = demo_frames[j][0]; nxt = demo_inputs[i0:i0 + 60]
+        runs, cur, cnt = [], None, 0
+        for k in nxt:
+            if k == cur: cnt += 1
+            else:
+                if cur is not None: runs.append(f"{cur or 'nothing'} x{cnt}")
+                cur, cnt = k, 1
+        runs.append(f"{cur or 'nothing'} x{cnt}")
+        return demo_frames[j][1], "Over the next second the human held: " + ", ".join(runs) + " (frames). Use it as a hint for what works here; your own position may differ."
+    demo_pos_box = [0]
     hud = lambda o: o[8:16, 160:192].max(axis=2) > 100     # "1-1" act digits in the HUD, used to detect act changes
     stage_digit = lambda o: o[8:16, 160:168].max(axis=2) > 100   # first digit = stage number; changes when the Stage 1 boss is dead
     hud0, stage0 = hud(obs), stage_digit(obs)
@@ -133,7 +170,8 @@ def main():
         while stuck < len(marks) - 1 and np.abs(marks[-1] - marks[-2 - stuck]).mean() < 6: stuck += 1
         warn = f" WARNING: the screen has not scrolled for your last {stuck} moves; what you are doing is not working. Try a clearly different move (see the wall/pillar rule)." if stuck >= 6 else ""
         status = f"Damage taken so far {damage}. Health {info.get('health')}/16, lives {info.get('lives')}, score {info.get('score')}, frame {frame}. Your last moves: {recent[-8:]}.{warn}"
-        try: txt, meta = agent.act(obs, status)
+        hint = demo_hint(obs) if a.demo else None
+        try: txt, meta = agent.act(obs, status, hint)
         except Exception as e: txt, meta = "", {"in": 0, "out": 0, "sec": 0, "error": repr(e)[:300]}
         btn, n, why, ok = parse(txt)
         pr = PRICES.get(a.model, {"in": 2.0, "out": 6.0})
