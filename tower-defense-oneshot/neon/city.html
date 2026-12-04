@@ -1,0 +1,2226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEO-KYOTO // SECTOR 09 — Cyberpunk Rainy Night</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23070916'/%3E%3Cpath d='M6 24V10l6-4v18M14 24V6l6 3v15M22 24V12l4-2v14' stroke='%2300f0ff' stroke-width='2' fill='none'/%3E%3Cline x1='4' y1='25' x2='28' y2='25' stroke='%23ff1e8a' stroke-width='2'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --cyan: #00f0ff;
+      --magenta: #ff2a85;
+      --amber: #ffae34;
+      --glass: rgba(7, 10, 22, 0.56);
+      --border: rgba(0, 240, 255, 0.24);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #04060e;
+      color: #e2e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #canvas-wrap {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    #canvas-wrap canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+    }
+
+    #canvas-wrap canvas:active {
+      cursor: grabbing;
+    }
+
+    /* Subtle cinematic letterbox bars (optional feel, ultra-slim) */
+    .cinema-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      height: 22px;
+      background: linear-gradient(to bottom, rgba(3, 5, 12, 0.85), rgba(3, 5, 12, 0));
+      pointer-events: none;
+      z-index: 5;
+    }
+    .cinema-bar.bottom {
+      bottom: 0;
+      background: linear-gradient(to top, rgba(3, 5, 12, 0.85), rgba(3, 5, 12, 0));
+    }
+    .cinema-bar.top { top: 0; }
+
+    /* Minimal HUD Overlay */
+    #hud {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 10;
+      transition: opacity 0.35s ease;
+    }
+
+    #hud.hidden {
+      opacity: 0;
+    }
+
+    .title-badge {
+      position: fixed;
+      top: 22px;
+      left: 26px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--cyan);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .title-eyebrow {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--magenta);
+      margin-bottom: 2px;
+    }
+
+    .title-main {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #f8fafc;
+      text-shadow: 0 0 14px rgba(0, 240, 255, 0.45);
+    }
+
+    .controls-dock {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      pointer-events: auto;
+    }
+
+    .pill-btn {
+      appearance: none;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      background: rgba(15, 23, 42, 0.65);
+      color: #cbd5e1;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .pill-btn:hover {
+      background: rgba(30, 41, 59, 0.9);
+      border-color: rgba(0, 240, 255, 0.55);
+      color: #ffffff;
+    }
+
+    .pill-btn.active {
+      background: rgba(0, 240, 255, 0.16);
+      border-color: var(--cyan);
+      color: #cffafe;
+      box-shadow: 0 0 16px rgba(0, 240, 255, 0.25);
+    }
+
+    .dock-sep {
+      width: 1px;
+      height: 18px;
+      background: rgba(148, 163, 184, 0.22);
+      margin: 0 2px;
+    }
+
+    .hint-chip {
+      position: fixed;
+      bottom: 26px;
+      right: 26px;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      color: rgba(203, 213, 225, 0.72);
+      background: rgba(7, 10, 22, 0.45);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    .hint-chip kbd {
+      display: inline-block;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8fafc;
+      font-family: inherit;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    #mode-indicator {
+      position: fixed;
+      top: 26px;
+      right: 26px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 8px var(--cyan);
+      animation: dotPulse 1.8s ease-in-out infinite;
+    }
+
+    #mode-indicator.manual {
+      color: var(--amber);
+      border-color: rgba(255, 174, 52, 0.35);
+    }
+    #mode-indicator.manual .pulse-dot {
+      background: var(--amber);
+      box-shadow: 0 0 8px var(--amber);
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.75); }
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-wrap"></div>
+  <div class="cinema-bar top"></div>
+  <div class="cinema-bar bottom"></div>
+
+  <div id="hud">
+    <div class="title-badge">
+      <div class="title-eyebrow">2099 // RAIN DISTRICT</div>
+      <div class="title-main">NEO-KYOTO SECTOR 09</div>
+    </div>
+
+    <div id="mode-indicator">
+      <span class="pulse-dot"></span>
+      <span id="mode-text">AUTO FLY-THROUGH</span>
+    </div>
+
+    <div class="controls-dock">
+      <button class="pill-btn active" id="btn-auto">Auto Tour</button>
+      <div class="dock-sep"></div>
+      <button class="pill-btn" data-cam="street">Street</button>
+      <button class="pill-btn" data-cam="cross">Intersection</button>
+      <button class="pill-btn" data-cam="sky">Skyline</button>
+      <div class="dock-sep"></div>
+      <button class="pill-btn active" id="btn-rain">Heavy Rain</button>
+    </div>
+
+    <div class="hint-chip">
+      Drag: Orbit • Scroll: Zoom • <kbd>Space</kbd> Auto Tour • <kbd>H</kbd> Hide UI
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+    import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+    import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+    import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+
+    // =========================================================================
+    // 0. DETERMINISTIC PSEUDO-RANDOM GENERATOR (Rich, reproducible layout)
+    // =========================================================================
+    function mulberry32(seed) {
+      let a = seed >>> 0;
+      return function () {
+        a |= 0;
+        a = (a + 0x6D2B79F5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+    const rand = mulberry32(209909);
+    const randRange = (min, max) => min + rand() * (max - min);
+    const pick = (arr) => arr[Math.floor(rand() * arr.length)];
+
+    // =========================================================================
+    // 1. RENDERER, SCENE, CAMERA & POST-PROCESSING PIPELINE
+    // =========================================================================
+    const container = document.getElementById('canvas-wrap');
+    const renderer = new THREE.WebGLRenderer({
+      antialias: false, // Post-processing handles clean visuals; avoids MSAA overhead at 1080p
+      powerPreference: 'high-performance'
+    });
+    const getDpr = () => Math.min(window.devicePixelRatio || 1, 1.5);
+    renderer.setPixelRatio(getDpr());
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.toneMapping = THREE.NoToneMapping; // Handled cleanly in our final cinematic shader pass
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    container.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x040610);
+    scene.fog = new THREE.FogExp2(0x090b1d, 0.0088);
+
+    const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, 0.4, 420);
+    camera.position.set(0.8, 3.6, 52);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.06;
+    controls.maxPolarAngle = Math.PI * 0.492; // Stay above wet pavement
+    controls.minPolarAngle = 0.15;
+    controls.minDistance = 4;
+    controls.maxDistance = 125;
+    controls.target.set(0, 6, 12);
+
+    // Post-processing: RenderPass -> UnrealBloomPass -> Custom Cinematic Color Grading Pass
+    const renderTargetParams = {
+      type: THREE.HalfFloatType,
+      minFilter: THREE.LinearFilter,
+      magFilter: THREE.LinearFilter
+    };
+    const composerRT = new THREE.WebGLRenderTarget(
+      Math.floor(window.innerWidth * getDpr()),
+      Math.floor(window.innerHeight * getDpr()),
+      renderTargetParams
+    );
+    const composer = new EffectComposer(renderer, composerRT);
+
+    const renderPass = new RenderPass(scene, camera);
+    composer.addPass(renderPass);
+
+    const bloomPass = new UnrealBloomPass(
+      new THREE.Vector2(window.innerWidth, window.innerHeight),
+      0.88,  // strength: lush neon halation
+      0.58,  // radius: soft atmospheric spread
+      0.56   // threshold: keeps dark shadows crisp while lights & reflections bloom
+    );
+    composer.addPass(bloomPass);
+
+    // Custom Cinematic Post-Processing Shader (ACES Filmic + Split-Toning + Subtle Chromatic Aberration + Film Grain + Vignette)
+    const CinematicShader = {
+      uniforms: {
+        tDiffuse: { value: null },
+        uTime: { value: 0 },
+        uResolution: { value: new THREE.Vector2(window.innerWidth, window.innerHeight) }
+      },
+      vertexShader: /* glsl */ `
+        varying vec2 vUv;
+        void main() {
+          vUv = uv;
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+        }
+      `,
+      fragmentShader: /* glsl */ `
+        uniform sampler2D tDiffuse;
+        uniform float uTime;
+        uniform vec2 uResolution;
+        varying vec2 vUv;
+
+        vec3 acesFilm(vec3 x) {
+          float a = 2.51;
+          float b = 0.03;
+          float c = 2.43;
+          float d = 0.59;
+          float e = 0.14;
+          return clamp((x * (a * x + b)) / (x * (c * x + d) + e), 0.0, 1.0);
+        }
+
+        float hash12(vec2 p) {
+          vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+          p3 += dot(p3, p3.yzx + 33.33);
+          return fract((p3.x + p3.y) * p3.z);
+        }
+
+        void main() {
+          vec2 centered = vUv - 0.5;
+          float dist = length(centered);
+
+          // Subtle anamorphic edge chromatic aberration
+          vec2 caOffset = centered * dist * 0.0042;
+          float r = texture2D(tDiffuse, vUv + caOffset).r;
+          float g = texture2D(tDiffuse, vUv).g;
+          float b = texture2D(tDiffuse, vUv - caOffset).b;
+          vec3 col = vec3(r, g, b);
+
+          // Exposure & ACES Filmic tone mapping
+          col *= 1.12;
+          col = acesFilm(col);
+
+          // Cyberpunk cinematic color grading (deep cool indigo shadows, crisp cyan/magenta highlights)
+          float luma = dot(col, vec3(0.2126, 0.7152, 0.0722));
+          vec3 shadowTint = vec3(0.90, 0.96, 1.10);
+          vec3 highTint   = vec3(1.04, 0.99, 1.05);
+          col *= mix(shadowTint, highTint, smoothstep(0.08, 0.75, luma));
+
+          // Slight saturation lift for neon vibrance
+          col = mix(vec3(luma), col, 1.16);
+
+          // Subtle 35mm film grain
+          float grain = (hash12(gl_FragCoord.xy + fract(uTime * 17.3) * 100.0) - 0.5) * 0.026;
+          col += grain;
+
+          // Cinematic lens vignette
+          float vig = smoothstep(0.95, 0.30, dist);
+          col *= mix(0.62, 1.0, vig);
+
+          // Linear -> sRGB encoding
+          col = pow(max(col, vec3(0.0)), vec3(1.0 / 2.2));
+          gl_FragColor = vec4(col, 1.0);
+        }
+      `
+    };
+    const cinematicPass = new ShaderPass(CinematicShader);
+    composer.addPass(cinematicPass);
+
+    // =========================================================================
+    // 2. PLANAR REFLECTION SYSTEM FOR WET STREETS & PUDDLES
+    // =========================================================================
+    const REFLECT_SCALE = 0.45;
+    const reflectRT = new THREE.WebGLRenderTarget(
+      Math.max(256, Math.floor(window.innerWidth * REFLECT_SCALE)),
+      Math.max(256, Math.floor(window.innerHeight * REFLECT_SCALE)),
+      {
+        type: THREE.HalfFloatType,
+        minFilter: THREE.LinearFilter,
+        magFilter: THREE.LinearFilter,
+        depthBuffer: true
+      }
+    );
+    const reflectCamera = new THREE.PerspectiveCamera();
+    const reflectMatrix = new THREE.Matrix4();
+    const tmpForward = new THREE.Vector3();
+    const tmpTarget = new THREE.Vector3();
+
+    function updateReflectCamera() {
+      reflectCamera.fov = camera.fov;
+      reflectCamera.aspect = camera.aspect;
+      reflectCamera.near = camera.near;
+      reflectCamera.far = camera.far;
+      reflectCamera.updateProjectionMatrix();
+
+      camera.getWorldDirection(tmpForward);
+      tmpTarget.copy(camera.position).addScaledVector(tmpForward, 10);
+
+      reflectCamera.position.set(camera.position.x, -camera.position.y, camera.position.z);
+      reflectCamera.up.set(0, 1, 0);
+      reflectCamera.lookAt(tmpTarget.x, -tmpTarget.y, tmpTarget.z);
+      reflectCamera.updateMatrixWorld(true);
+
+      reflectMatrix.multiplyMatrices(reflectCamera.projectionMatrix, reflectCamera.matrixWorldInverse);
+    }
+
+    // =========================================================================
+    // 3. SKY DOME, ATMOSPHERIC GLOW & SCENE LIGHTING
+    // =========================================================================
+    const skyMat = new THREE.ShaderMaterial({
+      side: THREE.BackSide,
+      depthWrite: false,
+      fog: false,
+      uniforms: {
+        uTime: { value: 0 }
+      },
+      vertexShader: /* glsl */ `
+        varying vec3 vWorldPos;
+        void main() {
+          vec4 wp = modelMatrix * vec4(position, 1.0);
+          vWorldPos = wp.xyz;
+          gl_Position = projectionMatrix * viewMatrix * wp;
+        }
+      `,
+      fragmentShader: /* glsl */ `
+        uniform float uTime;
+        varying vec3 vWorldPos;
+
+        float hash(vec2 p) {
+          return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+        }
+        float noise(vec2 p) {
+          vec2 i = floor(p);
+          vec2 f = fract(p);
+          f = f * f * (3.0 - 2.0 * f);
+          return mix(
+            mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x),
+            mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x),
+            f.y
+          );
+        }
+        float fbm(vec2 p) {
+          float v = 0.0;
+          float a = 0.5;
+          for (int i = 0; i < 4; i++) {
+            v += a * noise(p);
+            p *= 2.02;
+            a *= 0.5;
+          }
+          return v;
+        }
+
+        void main() {
+          vec3 dir = normalize(vWorldPos);
+          float h = clamp(dir.y, 0.0, 1.0);
+
+          // Deep midnight indigo zenith -> magenta/cyan urban light pollution horizon
+          vec3 zenith  = vec3(0.015, 0.022, 0.065);
+          vec3 midSky  = vec3(0.055, 0.045, 0.135);
+          vec3 horizon = mix(vec3(0.16, 0.045, 0.16), vec3(0.035, 0.12, 0.20), 0.5 + 0.5 * sin(dir.x * 2.4 + 0.7));
+
+          vec3 col = mix(horizon, midSky, smoothstep(0.0, 0.24, h));
+          col = mix(col, zenith, smoothstep(0.20, 0.75, h));
+
+          // Moody rain cloud ceiling catching neon city underglow
+          vec2 cloudUv = dir.xz / (dir.y + 0.18) * 1.45 + vec2(uTime * 0.012, -uTime * 0.018);
+          float cl = fbm(cloudUv);
+          float cloudMask = smoothstep(0.32, 0.78, cl) * smoothstep(0.02, 0.25, h) * (1.0 - smoothstep(0.55, 0.95, h));
+          vec3 underglow = mix(vec3(0.24, 0.05, 0.22), vec3(0.04, 0.20, 0.30), smoothstep(-0.5, 0.5, dir.x));
+          col += underglow * cloudMask * 0.58;
+
+          // Distant city core glow straight down the avenue (-Z)
+          float coreGlow = pow(max(0.0, dot(dir, normalize(vec3(0.0, 0.07, -1.0)))), 7.0);
+          col += vec3(0.28, 0.08, 0.25) * coreGlow * 0.85;
+
+          gl_FragColor = vec4(col, 1.0);
+        }
+      `
+    });
+    const skyMesh = new THREE.Mesh(new THREE.SphereGeometry(320, 32, 20), skyMat);
+    scene.add(skyMesh);
+
+    // Rich Moody Night Lighting
+    const hemiLight = new THREE.HemisphereLight(0x3b4d8a, 0x160a1e, 0.75);
+    scene.add(hemiLight);
+
+    const moonLight = new THREE.DirectionalLight(0x6da8ff, 0.85);
+    moonLight.position.set(24, 58, 22);
+    scene.add(moonLight);
+
+    const rimLight = new THREE.DirectionalLight(0xff2a85, 0.6);
+    rimLight.position.set(-30, 26, -45);
+    scene.add(rimLight);
+
+    // Strategic street-level neon fill PointLights (carefully budgeted for 60fps!)
+    const streetLightSpecs = [
+      { pos: [-7.5, 6.5,  32], color: 0x00f0ff, intensity: 42, dist: 28 },
+      { pos: [ 7.5, 6.5,  14], color: 0xff2a85, intensity: 46, dist: 30 },
+      { pos: [-7.5, 6.5,  -6], color: 0xff9d2e, intensity: 40, dist: 28 },
+      { pos: [ 7.5, 6.5, -24], color: 0x00f0ff, intensity: 44, dist: 30 },
+      { pos: [-7.5, 6.5, -46], color: 0xff2a85, intensity: 48, dist: 32 },
+      { pos: [ 7.5, 6.5, -68], color: 0x00f0ff, intensity: 44, dist: 32 },
+      { pos: [ 0.0, 14.0, -18], color: 0xa855f7, intensity: 55, dist: 40 }
+    ];
+    streetLightSpecs.forEach((l) => {
+      const pl = new THREE.PointLight(l.color, l.intensity, l.dist, 1.6);
+      pl.position.set(l.pos[0], l.pos[1], l.pos[2]);
+      scene.add(pl);
+    });
+
+    // =========================================================================
+    // 4. WET ASPHALT STREET + PUDDLE RIPPLE PLANAR REFLECTION SHADER
+    // =========================================================================
+    const wetRoadMat = new THREE.ShaderMaterial({
+      uniforms: {
+        tReflect: { value: reflectRT.texture },
+        uReflectMatrix: { value: reflectMatrix },
+        uTime: { value: 0 },
+        uRainIntensity: { value: 1.0 },
+        uFogColor: { value: scene.fog.color },
+        uFogDensity: { value: scene.fog.density }
+      },
+      vertexShader: /* glsl */ `
+        uniform mat4 uReflectMatrix;
+        varying vec3 vWorldPos;
+        varying vec4 vReflectPos;
+        void main() {
+          vec4 wp = modelMatrix * vec4(position, 1.0);
+          vWorldPos = wp.xyz;
+          vReflectPos = uReflectMatrix * wp;
+          gl_Position = projectionMatrix * viewMatrix * wp;
+        }
+      `,
+      fragmentShader: /* glsl */ `
+        uniform sampler2D tReflect;
+        uniform float uTime;
+        uniform float uRainIntensity;
+        uniform vec3 uFogColor;
+        uniform float uFogDensity;
+
+        varying vec3 vWorldPos;
+        varying vec4 vReflectPos;
+
+        float hash21(vec2 p) {
+          p = fract(p * vec2(234.34, 435.345));
+          p += dot(p, p + 34.23);
+          return fract(p.x * p.y);
+        }
+
+        float vnoise(vec2 p) {
+          vec2 i = floor(p);
+          vec2 f = fract(p);
+          f = f * f * (3.0 - 2.0 * f);
+          return mix(
+            mix(hash21(i), hash21(i + vec2(1.0, 0.0)), f.x),
+            mix(hash21(i + vec2(0.0, 1.0)), hash21(i + vec2(1.0, 1.0)), f.x),
+            f.y
+          );
+        }
+
+        float fbm(vec2 p) {
+          float v = 0.0;
+          float a = 0.5;
+          for (int i = 0; i < 4; i++) {
+            v += a * vnoise(p);
+            p *= 2.07;
+            a *= 0.5;
+          }
+          return v;
+        }
+
+        // Animated raindrop concentric ripple normal perturbation on puddles
+        vec2 rainRipples(vec2 uv, float t) {
+          vec2 disp = vec2(0.0);
+          for (int layer = 0; layer < 2; layer++) {
+            float scale = (layer == 0) ? 1.85 : 3.25;
+            vec2 p = uv * scale + float(layer) * 19.7;
+            vec2 cell = floor(p);
+            vec2 local = fract(p);
+            float rnd = hash21(cell);
+            float phase = fract(t * (0.85 + rnd * 0.55) + rnd * 7.13);
+            vec2 center = vec2(hash21(cell + 1.3), hash21(cell + 7.9)) * 0.6 + 0.2;
+            vec2 diff = local - center;
+            float d = length(diff);
+            float ringRadius = phase * 0.48;
+            float ring = exp(-abs(d - ringRadius) * 28.0) * sin((d - ringRadius) * 48.0);
+            float fade = (1.0 - phase) * (1.0 - phase);
+            disp += normalize(diff + 0.0001) * ring * fade * (layer == 0 ? 1.0 : 0.65);
+          }
+          return disp;
+        }
+
+        void main() {
+          vec2 wp = vWorldPos.xz;
+          float absX = abs(wp.x);
+
+          // Puddle mask: natural pools collecting along tire tracks & curbs
+          float puddleNoise = fbm(wp * 0.11 + vec2(3.1, 7.4));
+          float trackGroove = exp(-pow(abs(absX - 3.6) * 0.55, 2.0)) * 0.22 + exp(-pow(abs(absX - 8.2) * 0.75, 2.0)) * 0.26;
+          float puddle = smoothstep(0.47, 0.66, puddleNoise + trackGroove);
+
+          // Fine asphalt grain
+          float grain = vnoise(wp * 9.5) * 0.5 + vnoise(wp * 24.0) * 0.5;
+          float coarse = vnoise(wp * 1.4);
+
+          // Road vs Sidewalk zone (road is |x| < 9.0, sidewalk 9.0..13.5)
+          float isRoad = 1.0 - smoothstep(8.7, 9.0, absX);
+          vec3 asphaltBase = mix(vec3(0.022, 0.025, 0.036), vec3(0.038, 0.042, 0.056), grain);
+
+          // Double amber centerline + dashed cyan-white lane dividers + crosswalk stripes
+          float centerDouble = (smoothstep(0.24, 0.16, abs(absX - 0.20))) * isRoad;
+          float dashMask = step(0.45, fract(wp.y * 0.12));
+          float laneDash = smoothstep(0.11, 0.05, abs(absX - 4.4)) * dashMask * isRoad;
+          float edgeLine = smoothstep(0.16, 0.08, abs(absX - 8.3)) * isRoad;
+
+          // Crosswalk bars at z = -12 and z = +24
+          float cwZone = smoothstep(2.6, 2.1, abs(wp.y + 12.0)) + smoothstep(2.6, 2.1, abs(wp.y - 24.0));
+          float cwStripe = step(0.46, fract(wp.x * 0.72)) * clamp(cwZone, 0.0, 1.0) * smoothstep(8.2, 7.8, absX);
+
+          // Sidewalk concrete slabs
+          float tileLine = max(
+            smoothstep(0.05, 0.0, abs(fract(wp.x * 0.5) - 0.5)),
+            smoothstep(0.05, 0.0, abs(fract(wp.y * 0.5) - 0.5))
+          ) * (1.0 - isRoad);
+
+          vec3 roadCol = asphaltBase;
+          roadCol = mix(roadCol, vec3(0.32, 0.19, 0.04), centerDouble * 0.68);
+          roadCol = mix(roadCol, vec3(0.20, 0.24, 0.30), laneDash * 0.52);
+          roadCol = mix(roadCol, vec3(0.06, 0.26, 0.32), edgeLine * 0.55);
+          roadCol = mix(roadCol, vec3(0.26, 0.28, 0.34), cwStripe * 0.60);
+          roadCol -= tileLine * 0.014;
+          // Wet areas darken diffuse albedo
+          roadCol *= mix(0.82, 0.45, puddle);
+
+          // Planar reflection UV
+          vec2 refUv = (vReflectPos.xy / max(0.0001, vReflectPos.w)) * 0.5 + 0.5;
+
+          // View vector & grazing Fresnel factor
+          vec3 V = normalize(cameraPosition - vWorldPos);
+          float ndotv = max(0.001, V.y);
+          float fresnel = pow(1.0 - ndotv, 3.2);
+          float reflStrength = mix(0.26 + fresnel * 0.62, 0.66 + fresnel * 0.34, puddle);
+
+          // Raindrop ripples in puddles + asphalt micro-bump outside puddles
+          vec2 ripples = rainRipples(wp, uTime) * uRainIntensity;
+          vec2 roughJitter = (vec2(grain - 0.5, coarse - 0.5)) * mix(0.018, 0.0018, puddle);
+          vec2 uvDistorted = refUv + ripples * mix(0.004, 0.015, puddle) + roughJitter;
+
+          // Anisotropic vertical streak sampling on damp asphalt, sharp mirror on puddles
+          float streak = mix(0.024, 0.0022, puddle);
+          vec3 refl = vec3(0.0);
+          refl += texture2D(tReflect, clamp(uvDistorted + vec2(0.0, -streak * 1.4), 0.002, 0.998)).rgb * 0.16;
+          refl += texture2D(tReflect, clamp(uvDistorted + vec2(0.0, -streak * 0.55), 0.002, 0.998)).rgb * 0.24;
+          refl += texture2D(tReflect, clamp(uvDistorted, 0.002, 0.998)).rgb * 0.26;
+          refl += texture2D(tReflect, clamp(uvDistorted + vec2(0.0,  streak * 0.55), 0.002, 0.998)).rgb * 0.20;
+          refl += texture2D(tReflect, clamp(uvDistorted + vec2(0.0,  streak * 1.4), 0.002, 0.998)).rgb * 0.14;
+
+          // Specular wet sheen sparkle from rain droplets on dark asphalt
+          float sparkle = pow(max(0.0, vnoise(wp * 26.0 + vec2(uTime * 0.6, -uTime * 0.4))), 10.0) * (1.0 - puddle) * uRainIntensity;
+          vec3 finalCol = roadCol + refl * reflStrength * 1.22 + vec3(0.18, 0.38, 0.55) * sparkle * 0.45;
+
+          // Subtle rain ripple rim glint in puddles
+          float rippleGlint = length(ripples) * puddle * 0.22;
+          finalCol += vec3(0.20, 0.45, 0.65) * rippleGlint;
+
+          // Match scene exponential fog
+          float fogDist = length(cameraPosition - vWorldPos);
+          float fogFactor = 1.0 - exp(-uFogDensity * uFogDensity * fogDist * fogDist);
+          finalCol = mix(finalCol, uFogColor, clamp(fogFactor, 0.0, 1.0));
+
+          gl_FragColor = vec4(finalCol, 1.0);
+        }
+      `
+    });
+
+    const roadMesh = new THREE.Mesh(new THREE.PlaneGeometry(36, 300), wetRoadMat);
+    roadMesh.rotation.x = -Math.PI / 2;
+    roadMesh.position.set(0, 0, -40);
+    scene.add(roadMesh);
+
+    // Wide dark wet city base plane beneath everything so side-alleys & high orbits NEVER see empty sky below ground
+    const cityBaseGround = new THREE.Mesh(
+      new THREE.PlaneGeometry(420, 420),
+      new THREE.MeshStandardMaterial({ color: 0x05070f, roughness: 0.25, metalness: 0.65 })
+    );
+    cityBaseGround.rotation.x = -Math.PI / 2;
+    cityBaseGround.position.set(0, -0.05, -40);
+    scene.add(cityBaseGround);
+
+    // Cross-street road extension at z = -12 (left & right wet side-avenues)
+    const crossRoad = new THREE.Mesh(new THREE.PlaneGeometry(140, 15), wetRoadMat);
+    crossRoad.rotation.x = -Math.PI / 2;
+    crossRoad.position.set(0, -0.015, -12);
+    scene.add(crossRoad);
+
+    // Sidewalk raised curbs & glowing cyber-safety strips
+    const curbMat = new THREE.MeshStandardMaterial({ color: 0x161b28, roughness: 0.42, metalness: 0.35 });
+    const curbGlowCyan = new THREE.MeshBasicMaterial({ color: 0x00e5ff });
+    const curbGlowMagenta = new THREE.MeshBasicMaterial({ color: 0xff2a85 });
+
+    [-9.2, 9.2].forEach((cx, sideIdx) => {
+      const sidewalk = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.24, 260), curbMat);
+      sidewalk.position.set(cx + (sideIdx === 0 ? -2.0 : 2.0), 0.12, -40);
+      scene.add(sidewalk);
+
+      // Segmented glowing curb LED dashes along street edge
+      for (let z = 62; z >= -145; z -= 8) {
+        const dash = new THREE.Mesh(
+          new THREE.BoxGeometry(0.08, 0.06, 3.2),
+          (Math.abs(z) % 16 === 0) ? curbGlowCyan : curbGlowMagenta
+        );
+        dash.position.set(cx, 0.22, z);
+        scene.add(dash);
+      }
+    });
+
+    // =========================================================================
+    // 5. PROCEDURAL BUILDING FACADE & NEON SIGN TEXTURE GENERATORS
+    // =========================================================================
+    function createBuildingFacadeTextures(style) {
+      const w = 512, h = 512;
+      const diffCanvas = document.createElement('canvas');
+      diffCanvas.width = w; diffCanvas.height = h;
+      const dCtx = diffCanvas.getContext('2d');
+
+      const emCanvas = document.createElement('canvas');
+      emCanvas.width = w; emCanvas.height = h;
+      const eCtx = emCanvas.getContext('2d');
+
+      // Base dark architectural cladding
+      dCtx.fillStyle = style === 0 ? '#0d1220' : style === 1 ? '#11131d' : '#090e18';
+      dCtx.fillRect(0, 0, w, h);
+      eCtx.fillStyle = '#000000';
+      eCtx.fillRect(0, 0, w, h);
+
+      const cols = style === 0 ? 12 : style === 1 ? 8 : 16;
+      const rows = style === 0 ? 22 : style === 1 ? 16 : 26;
+      const cw = w / cols;
+      const ch = h / rows;
+
+      // Subtle architectural concrete/metal panels
+      dCtx.strokeStyle = 'rgba(255,255,255,0.045)';
+      dCtx.lineWidth = 2;
+      for (let r = 0; r < rows; r++) {
+        dCtx.beginPath();
+        dCtx.moveTo(0, r * ch);
+        dCtx.lineTo(w, r * ch);
+        dCtx.stroke();
+      }
+      for (let c = 0; c < cols; c++) {
+        dCtx.beginPath();
+        dCtx.moveTo(c * cw, 0);
+        dCtx.lineTo(c * cw, h);
+        dCtx.stroke();
+      }
+
+      const palette = [
+        '#5ee7ff', '#38bdf8', '#ffb357', '#ffd699', '#e2e8f0', '#ff4d9e', '#a78bfa'
+      ];
+
+      for (let r = 0; r < rows; r++) {
+        // Horizontal architectural neon trim band every ~10 floors
+        if (r % 10 === 0 && style !== 1) {
+          const stripCol = r % 20 === 0 ? '#00e5ff' : '#ff2a85';
+          eCtx.fillStyle = stripCol;
+          eCtx.fillRect(0, r * ch, w, 2.5);
+        }
+        const floorLitChance = 0.16 + rand() * 0.24;
+        const floorHue = rand() < 0.58 ? pick(['#ffd699', '#ffb357', '#5ee7ff', '#e2e8f0']) : pick(palette);
+        for (let c = 0; c < cols; c++) {
+          const wx = c * cw + cw * 0.14;
+          const wy = r * ch + ch * 0.18;
+          const ww = cw * 0.72;
+          const wh = ch * 0.62;
+
+          // Dark reflective window glass
+          dCtx.fillStyle = '#060911';
+          dCtx.fillRect(wx, wy, ww, wh);
+
+          if (rand() < floorLitChance) {
+            const col = rand() < 0.72 ? floorHue : pick(palette);
+            const bright = 0.35 + rand() * 0.55;
+            eCtx.globalAlpha = bright;
+            eCtx.fillStyle = col;
+            eCtx.fillRect(wx, wy, ww, wh);
+            // Blinds / interior floor slab shadow for architectural depth
+            if (rand() < 0.65) {
+              eCtx.fillStyle = 'rgba(4, 6, 15, 0.52)';
+              eCtx.fillRect(wx, wy + wh * 0.52, ww, wh * 0.48);
+            }
+            eCtx.globalAlpha = 1.0;
+          }
+        }
+      }
+
+      const map = new THREE.CanvasTexture(diffCanvas);
+      map.wrapS = map.wrapT = THREE.RepeatWrapping;
+      map.colorSpace = THREE.SRGBColorSpace;
+
+      const emissiveMap = new THREE.CanvasTexture(emCanvas);
+      emissiveMap.wrapS = emissiveMap.wrapT = THREE.RepeatWrapping;
+      emissiveMap.colorSpace = THREE.SRGBColorSpace;
+
+      return { map, emissiveMap };
+    }
+
+    const facadeMats = [0, 1, 2].map((style) => {
+      const { map, emissiveMap } = createBuildingFacadeTextures(style);
+      return new THREE.MeshStandardMaterial({
+        map,
+        emissiveMap,
+        emissive: new THREE.Color(0xffffff),
+        emissiveIntensity: 1.18,
+        roughness: 0.30,
+        metalness: 0.65
+      });
+    });
+
+    // Procedural Detailed Illuminated Glass Storefront Textures (replaces flat colored planes!)
+    function createStorefrontMaterial(theme) {
+      const w = 512, h = 256;
+      const c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      const ctx = c.getContext('2d');
+
+      // Deep dark interior ambient gradient
+      const bg = ctx.createLinearGradient(0, 0, 0, h);
+      if (theme === 'warm') {
+        bg.addColorStop(0.0, '#1e100a');
+        bg.addColorStop(0.55, '#54260e');
+        bg.addColorStop(1.0, '#2a1208');
+      } else if (theme === 'cyan') {
+        bg.addColorStop(0.0, '#071824');
+        bg.addColorStop(0.55, '#0c3f58');
+        bg.addColorStop(1.0, '#061926');
+      } else {
+        bg.addColorStop(0.0, '#20081a');
+        bg.addColorStop(0.55, '#4c1138');
+        bg.addColorStop(1.0, '#1b0714');
+      }
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, w, h);
+
+      const accent = theme === 'warm' ? '#ffb347' : theme === 'cyan' ? '#22e3ff' : '#ff3b9a';
+      const subCol = theme === 'warm' ? '#ff5e3a' : theme === 'cyan' ? '#a855f7' : '#00f0ff';
+
+      // Interior glowing counter / shelves / silhouettes
+      ctx.fillStyle = 'rgba(6, 8, 16, 0.72)';
+      ctx.fillRect(0, h * 0.68, w, h * 0.32); // lower counter wall
+      ctx.fillStyle = accent;
+      ctx.globalAlpha = 0.75;
+      ctx.fillRect(16, h * 0.66, w - 32, 6); // glowing counter edge
+      ctx.globalAlpha = 1.0;
+
+      // Glowing hanging lanterns / interior light panels
+      for (let i = 0; i < 6; i++) {
+        const lx = 44 + i * 84;
+        const glow = ctx.createRadialGradient(lx, 74, 4, lx, 74, 48);
+        glow.addColorStop(0, '#ffffff');
+        glow.addColorStop(0.3, accent);
+        glow.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = glow;
+        ctx.fillRect(lx - 48, 26, 96, 96);
+
+        // Hanging noren curtain / lamp housing
+        ctx.fillStyle = '#090d18';
+        ctx.fillRect(lx - 14, 0, 28, 42);
+        ctx.fillStyle = subCol;
+        ctx.fillRect(lx - 10, 42, 20, 6);
+      }
+
+      // Glowing interior display screens / cyber vending bays
+      for (let b = 0; b < 4; b++) {
+        const bx = 26 + b * 124;
+        ctx.fillStyle = 'rgba(10, 14, 26, 0.8)';
+        ctx.fillRect(bx, 118, 92, 44);
+        ctx.strokeStyle = b % 2 === 0 ? accent : subCol;
+        ctx.lineWidth = 2;
+        ctx.strokeRect(bx + 2, 120, 88, 40);
+        for (let line = 0; line < 3; line++) {
+          ctx.fillStyle = b % 2 === 0 ? accent : subCol;
+          ctx.globalAlpha = 0.65;
+          ctx.fillRect(bx + 10, 128 + line * 11, 45 + (b * 13 + line * 17) % 30, 5);
+        }
+        ctx.globalAlpha = 1.0;
+      }
+
+      // Vertical raindrop streaks & steel window mullions
+      ctx.strokeStyle = 'rgba(200, 240, 255, 0.14)';
+      ctx.lineWidth = 1.5;
+      for (let s = 0; s < 36; s++) {
+        const sx = (s * 43) % w;
+        ctx.beginPath();
+        ctx.moveTo(sx, 0);
+        ctx.lineTo(sx - 4, h);
+        ctx.stroke();
+      }
+      ctx.fillStyle = '#070a14';
+      for (let m = 0; m <= 4; m++) {
+        ctx.fillRect(m * (w / 4) - 5, 0, 10, h);
+      }
+      ctx.fillRect(0, 0, w, 10);
+      ctx.fillRect(0, h - 10, w, 10);
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      return new THREE.MeshBasicMaterial({ map: tex });
+    }
+
+    // Procedural Neon Sign Canvas Texture Generator (crisp futuristic signage + vector cyberpunk glyphs)
+    function createNeonSignTexture(spec) {
+      const isVert = spec.vertical;
+      const w = isVert ? 192 : 512;
+      const h = isVert ? 512 : 192;
+      const c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      const ctx = c.getContext('2d');
+
+      // Dark backing panel
+      ctx.fillStyle = '#070914';
+      ctx.fillRect(0, 0, w, h);
+
+      // Subtle grid lines
+      ctx.strokeStyle = 'rgba(255,255,255,0.06)';
+      ctx.lineWidth = 1;
+      for (let x = 0; x < w; x += 24) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
+      for (let y = 0; y < h; y += 24) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+
+      // Glowing outer neon tube border
+      ctx.save();
+      ctx.strokeStyle = spec.border;
+      ctx.shadowColor = spec.border;
+      ctx.shadowBlur = 18;
+      ctx.lineWidth = 7;
+      ctx.strokeRect(10, 10, w - 20, h - 20);
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(10, 10, w - 20, h - 20);
+      ctx.restore();
+
+      // Main neon text & geometric cyber-emblem
+      ctx.save();
+      ctx.fillStyle = spec.color;
+      ctx.shadowColor = spec.color;
+      ctx.shadowBlur = 22;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+
+      if (isVert) {
+        // Draw crisp stacked cyber glyphs / letters
+        const chars = spec.text.split('');
+        const step = (h - 90) / Math.max(1, chars.length);
+        ctx.font = '900 54px system-ui, -apple-system, sans-serif';
+        chars.forEach((ch, idx) => {
+          const y = 62 + idx * step + step * 0.4;
+          ctx.fillText(ch, w / 2, y);
+          ctx.fillStyle = '#ffffff';
+          ctx.globalAlpha = 0.65;
+          ctx.fillText(ch, w / 2, y);
+          ctx.globalAlpha = 1.0;
+          ctx.fillStyle = spec.color;
+        });
+      } else {
+        // Horizontal billboard sign with accent badge
+        if (spec.badge) {
+          ctx.strokeStyle = spec.border;
+          ctx.lineWidth = 4;
+          ctx.beginPath();
+          ctx.arc(76, h / 2, 36, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(56, h / 2);
+          ctx.lineTo(76, h / 2 - 22);
+          ctx.lineTo(96, h / 2);
+          ctx.lineTo(76, h / 2 + 22);
+          ctx.closePath();
+          ctx.stroke();
+        }
+        const tx = spec.badge ? w * 0.58 : w * 0.5;
+        ctx.font = '900 56px system-ui, -apple-system, sans-serif';
+        ctx.fillText(spec.text, tx, h * 0.44);
+        ctx.fillStyle = '#ffffff';
+        ctx.globalAlpha = 0.55;
+        ctx.fillText(spec.text, tx, h * 0.44);
+        ctx.globalAlpha = 1.0;
+
+        if (spec.sub) {
+          ctx.fillStyle = spec.border;
+          ctx.shadowColor = spec.border;
+          ctx.font = '700 22px system-ui, -apple-system, sans-serif';
+          ctx.fillText(spec.sub, tx, h * 0.76);
+        }
+      }
+      ctx.restore();
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      return tex;
+    }
+
+    // =========================================================================
+    // 6. ANIMATED HOLOGRAPHIC BILLBOARD SHADER (Multiple distinct themes!)
+    // =========================================================================
+    const hologramMaterials = [];
+
+    function createHologramMaterial(themeId, colorA, colorB) {
+      const mat = new THREE.ShaderMaterial({
+        transparent: true,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+        side: THREE.DoubleSide,
+        uniforms: {
+          uTime: { value: 0 },
+          uTheme: { value: themeId },
+          uColorA: { value: new THREE.Color(colorA) },
+          uColorB: { value: new THREE.Color(colorB) },
+          uSeed: { value: rand() * 50.0 }
+        },
+        vertexShader: /* glsl */ `
+          varying vec2 vUv;
+          void main() {
+            vUv = uv;
+            gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+          }
+        `,
+        fragmentShader: /* glsl */ `
+          uniform float uTime;
+          uniform float uTheme;
+          uniform vec3 uColorA;
+          uniform vec3 uColorB;
+          uniform float uSeed;
+          varying vec2 vUv;
+
+          float hash(vec2 p) {
+            return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453);
+          }
+
+          void main() {
+            float t = uTime + uSeed;
+            vec2 uv = vUv;
+
+            // Occasional horizontal cyber glitch slice
+            float glitchTrigger = step(0.94, sin(t * 2.7) * sin(t * 6.3));
+            float slice = step(0.82, hash(vec2(floor(uv.y * 16.0), floor(t * 14.0))));
+            uv.x += glitchTrigger * slice * (hash(vec2(t, uv.y)) - 0.5) * 0.14;
+
+            vec2 c = uv - 0.5;
+            float r = length(c);
+            float ang = atan(c.y, c.x);
+
+            vec3 col = vec3(0.0);
+            float pattern = 0.0;
+
+            if (uTheme < 0.5) {
+              // Theme 0: Scanning Cyber Eye / Neural HUD Core
+              float outerRing = smoothstep(0.025, 0.0, abs(r - 0.36));
+              float midRing = smoothstep(0.018, 0.0, abs(r - 0.24)) * step(0.0, sin(ang * 6.0 + t * 2.2));
+              float innerRing = smoothstep(0.02, 0.0, abs(r - 0.12 - 0.02 * sin(t * 4.0)));
+              float ticks = smoothstep(0.015, 0.0, abs(r - 0.30)) * step(0.4, sin(ang * 24.0 - t * 1.5));
+              float sweep = smoothstep(0.28, 0.0, abs(sin(ang - t * 1.8))) * smoothstep(0.38, 0.08, r);
+              pattern = outerRing * 1.3 + midRing + innerRing * 1.5 + ticks * 0.7 + sweep * 0.45;
+              col = mix(uColorA, uColorB, smoothstep(0.12, 0.38, r));
+            } else if (uTheme < 1.5) {
+              // Theme 1: Synthwave Audio Waveform + Horizon Grid
+              float wave1 = smoothstep(0.032, 0.0, abs(c.y - sin(uv.x * 16.0 - t * 4.2) * 0.14 * sin(uv.x * 3.14159)));
+              float wave2 = smoothstep(0.024, 0.0, abs(c.y - cos(uv.x * 11.0 + t * 3.1) * 0.10));
+              float bars = step(0.15, fract(uv.x * 18.0)) * step(abs(c.y), 0.06 + 0.24 * abs(sin(floor(uv.x * 18.0) * 1.7 + t * 3.8)));
+              float horizon = smoothstep(0.015, 0.0, abs(c.y + 0.25));
+              pattern = wave1 * 1.4 + wave2 * 0.9 + bars * 0.42 + horizon * 0.8;
+              col = mix(uColorA, uColorB, uv.x);
+            } else {
+              // Theme 2: Scrolling Digital Rain & Neon Data Columns
+              vec2 grid = vec2(floor(uv.x * 14.0), floor(uv.y * 24.0 + t * (4.0 + mod(floor(uv.x * 14.0), 3.0) * 1.5)));
+              float cellOn = step(0.42, hash(grid));
+              float trail = fract(uv.y * 2.2 + t * 0.65 + hash(vec2(grid.x, 1.0)));
+              float glyphBox = smoothstep(0.45, 0.35, max(abs(fract(uv.x * 14.0) - 0.5), abs(fract(uv.y * 24.0 + t * 4.0) - 0.5)));
+              pattern = cellOn * glyphBox * (0.25 + 0.95 * pow(trail, 2.0));
+              col = mix(uColorA, uColorB, trail);
+            }
+
+            // Frame border + scanlines
+            float border = smoothstep(0.035, 0.0, min(min(uv.x, 1.0 - uv.x), min(uv.y, 1.0 - uv.y)));
+            float scanline = 0.78 + 0.22 * sin(uv.y * 140.0 - uTime * 8.0);
+            float flicker = 0.93 + 0.07 * sin(t * 23.0) * sin(t * 7.0);
+
+            vec3 outCol = (col * pattern + mix(uColorA, uColorB, 0.5) * border * 1.35 + col * 0.12) * scanline * flicker;
+            float alpha = clamp((pattern * 0.85 + border * 0.9 + 0.14) * flicker, 0.0, 0.92);
+
+            gl_FragColor = vec4(outCol * 1.35, alpha);
+          }
+        `
+      });
+      hologramMaterials.push(mat);
+      return mat;
+    }
+
+    // =========================================================================
+    // 7. PROCEDURAL CYBERPUNK CITY ARCHITECTURE (SKYSCRAPERS, SKYBRIDGES, SIGNS)
+    // =========================================================================
+    const cityGroup = new THREE.Group();
+    scene.add(cityGroup);
+
+    const darkSteelMat = new THREE.MeshStandardMaterial({ color: 0x101522, roughness: 0.48, metalness: 0.72 });
+    const concreteMat = new THREE.MeshStandardMaterial({ color: 0x171b27, roughness: 0.78, metalness: 0.2 });
+    const storefrontWarm = createStorefrontMaterial('warm');
+    const storefrontCyan = createStorefrontMaterial('cyan');
+    const storefrontMagenta = createStorefrontMaterial('magenta');
+    const beaconRedMat = new THREE.MeshBasicMaterial({ color: 0xff1e3c });
+
+    const flickeringSigns = [];
+    const blinkingBeacons = [];
+    const holographicProps = [];
+
+    const signSpecs = [
+      { text: 'CYBER RAMEN', sub: '24H NOODLE BAR', color: '#ffae34', border: '#ff2a85', vertical: false, badge: true },
+      { text: 'SYNTH', sub: 'NEURAL CLINIC', color: '#00f0ff', border: '#a855f7', vertical: false, badge: true },
+      { text: 'NEO HOTEL', sub: 'CAPSULE PODS', color: '#ff2a85', border: '#00f0ff', vertical: false, badge: false },
+      { text: 'ARCADE 99', sub: 'VR LOUNGE', color: '#a855f7', border: '#00f0ff', vertical: false, badge: true },
+      { text: 'KAIJU TECH', sub: 'OPTICS & AUGS', color: '#00f0ff', border: '#ffae34', vertical: false, badge: false },
+      { text: 'KITSUNE', sub: 'NIGHT MARKET', color: '#ff3b7f', border: '#ffae34', vertical: false, badge: true },
+      { text: '電脳街', color: '#00f0ff', border: '#ff2a85', vertical: true },
+      { text: '新京都', color: '#ff2a85', border: '#00f0ff', vertical: true },
+      { text: '光速堂', color: '#ffae34', border: '#ff2a85', vertical: true },
+      { text: '未来館', color: '#c084fc', border: '#00f0ff', vertical: true },
+      { text: '夜桜酒', color: '#ff4fa3', border: '#ffae34', vertical: true },
+      { text: '電撃屋', color: '#38bdf8', border: '#a855f7', vertical: true }
+    ];
+    const signTextures = signSpecs.map((s) => ({ spec: s, tex: createNeonSignTexture(s) }));
+
+    function addNeonSign(x, y, z, rotY, isVert, scale = 1.0) {
+      const pool = signTextures.filter((s) => s.spec.vertical === isVert);
+      const chosen = pick(pool);
+      const w = (isVert ? 1.55 : 5.2) * scale;
+      const h = (isVert ? 4.8 : 1.95) * scale;
+
+      const mat = new THREE.MeshBasicMaterial({ map: chosen.tex });
+      const signGroup = new THREE.Group();
+      signGroup.position.set(x, y, z);
+      signGroup.rotation.y = rotY;
+
+      // Steel housing + front & back glowing faces
+      const frame = new THREE.Mesh(new THREE.BoxGeometry(w + 0.16, h + 0.16, 0.24), darkSteelMat);
+      signGroup.add(frame);
+
+      const faceF = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat);
+      faceF.position.z = 0.13;
+      const faceB = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat);
+      faceB.rotation.y = Math.PI;
+      faceB.position.z = -0.13;
+      signGroup.add(faceF, faceB);
+
+      // Mounting steel struts back to building wall
+      const bracketLen = isVert ? 1.6 : 0.7;
+      const bracket = new THREE.Mesh(new THREE.BoxGeometry(bracketLen, 0.14, 0.14), darkSteelMat);
+      bracket.position.set(isVert ? (x < 0 ? -w * 0.5 - bracketLen * 0.45 : w * 0.5 + bracketLen * 0.45) : 0, 0, isVert ? 0 : -0.4);
+      signGroup.add(bracket);
+
+      cityGroup.add(signGroup);
+
+      // ~38% of signs have authentic electrical neon flicker
+      if (rand() < 0.38) {
+        flickeringSigns.push({
+          mat,
+          baseColor: new THREE.Color(0xffffff),
+          seed: rand() * 100,
+          rate: 3.5 + rand() * 6.5
+        });
+      }
+    }
+
+    function buildSkyscraper(x, z, w, d, h, sideSign) {
+      const bGroup = new THREE.Group();
+      bGroup.position.set(x, 0, z);
+
+      const baseMat = pick(facadeMats).clone();
+      baseMat.map = baseMat.map.clone();
+      baseMat.emissiveMap = baseMat.emissiveMap.clone();
+      baseMat.map.repeat.set(Math.max(1, Math.round(w / 7)), Math.max(2, Math.round(h / 14)));
+      baseMat.emissiveMap.repeat.copy(baseMat.map.repeat);
+      baseMat.map.needsUpdate = true;
+      baseMat.emissiveMap.needsUpdate = true;
+
+      // Main tower body
+      const mainBody = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), baseMat);
+      mainBody.position.y = h / 2;
+      bGroup.add(mainBody);
+
+      // Architectural setback upper tier on taller towers
+      if (h > 30) {
+        const topH = randRange(8, 18);
+        const topW = w * randRange(0.55, 0.78);
+        const topD = d * randRange(0.55, 0.78);
+        const upper = new THREE.Mesh(new THREE.BoxGeometry(topW, topH, topD), baseMat);
+        upper.position.y = h + topH / 2;
+        bGroup.add(upper);
+
+        // Rooftop spire + blinking aviation warning beacon
+        const spireH = randRange(5, 13);
+        const spire = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.22, spireH, 6), darkSteelMat);
+        spire.position.y = h + topH + spireH / 2;
+        bGroup.add(spire);
+
+        const beacon = new THREE.Mesh(new THREE.SphereGeometry(0.28, 8, 8), beaconRedMat.clone());
+        beacon.position.y = h + topH + spireH;
+        bGroup.add(beacon);
+        blinkingBeacons.push({ mesh: beacon, phase: rand() * Math.PI * 2 });
+
+        // Glowing neon crown strip around upper tier
+        const crownCol = pick([0x00f0ff, 0xff2a85, 0xffae34, 0xa855f7]);
+        const crown = new THREE.Mesh(
+          new THREE.BoxGeometry(topW + 0.2, 0.28, topD + 0.2),
+          new THREE.MeshBasicMaterial({ color: crownCol })
+        );
+        crown.position.y = h + topH - 0.5;
+        bGroup.add(crown);
+      }
+
+      // Street-facing vertical neon accent edge strip
+      if (rand() < 0.75) {
+        const edgeCol = pick([0x00f0ff, 0xff2a85, 0xffae34, 0xa855f7]);
+        const strip = new THREE.Mesh(
+          new THREE.BoxGeometry(0.22, h * 0.86, 0.22),
+          new THREE.MeshBasicMaterial({ color: edgeCol })
+        );
+        strip.position.set(-sideSign * (w / 2 + 0.08), h * 0.48, (rand() < 0.5 ? 1 : -1) * (d / 2 - 0.4));
+        bGroup.add(strip);
+      }
+
+      // Ground-floor recessed glowing storefront & rain awning facing street
+      const streetFaceX = -sideSign * (w / 2);
+      const awning = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.22, d * 0.84), darkSteelMat);
+      awning.position.set(streetFaceX - sideSign * 0.85, 4.1, 0);
+      bGroup.add(awning);
+
+      const shopGlowMat = pick([storefrontWarm, storefrontCyan, storefrontMagenta]);
+      const shopWin = new THREE.Mesh(new THREE.PlaneGeometry(d * 0.72, 2.7), shopGlowMat);
+      shopWin.position.set(streetFaceX - sideSign * 0.08, 1.85, 0);
+      shopWin.rotation.y = sideSign > 0 ? -Math.PI / 2 : Math.PI / 2;
+      bGroup.add(shopWin);
+
+      // Under-awning neon tube
+      const tube = new THREE.Mesh(
+        new THREE.BoxGeometry(0.12, 0.12, d * 0.82),
+        new THREE.MeshBasicMaterial({ color: pick([0x00f0ff, 0xff2a85, 0xffae34]) })
+      );
+      tube.position.set(streetFaceX - sideSign * 1.68, 3.96, 0);
+      bGroup.add(tube);
+
+      cityGroup.add(bGroup);
+
+      // Attach protruding vertical neon signs & animated holographic billboards
+      const edgeWorldX = x + streetFaceX;
+      // Vertical hanging sign jutting out toward street
+      if (rand() < 0.82) {
+        addNeonSign(
+          edgeWorldX - sideSign * 1.45,
+          randRange(7.5, Math.min(20, h - 5)),
+          z + randRange(-d * 0.3, d * 0.3),
+          0, // Faces down the street canyon (+Z / -Z)!
+          true,
+          randRange(0.95, 1.45)
+        );
+      }
+      // Horizontal storefront/mid-tower neon sign facing street
+      if (rand() < 0.72) {
+        addNeonSign(
+          edgeWorldX - sideSign * 0.45,
+          randRange(5.4, 9.0),
+          z,
+          sideSign > 0 ? -Math.PI / 2 : Math.PI / 2,
+          false,
+          randRange(0.9, 1.25)
+        );
+      }
+      // Giant animated holographic billboard on upper facade
+      if (h > 26 && rand() < 0.52) {
+        const bw = randRange(7.5, 11.5);
+        const bh = randRange(4.8, 7.6);
+        const theme = Math.floor(rand() * 3);
+        const pairs = [[0x00f0ff, 0xff2a85], [0xff2a85, 0xffae34], [0x38bdf8, 0xc084fc]];
+        const [cA, cB] = pick(pairs);
+        const holoMat = createHologramMaterial(theme, cA, cB);
+        const holo = new THREE.Mesh(new THREE.PlaneGeometry(bw, bh), holoMat);
+        holo.position.set(edgeWorldX - sideSign * 0.9, randRange(13, Math.min(28, h - 6)), z);
+        holo.rotation.y = sideSign > 0 ? -Math.PI / 2 : Math.PI / 2;
+        cityGroup.add(holo);
+      }
+    }
+
+    // Build Left & Right Street Canyon Front Row (dense, varied heights, cross-alley gaps)
+    for (const side of [-1, 1]) {
+      let zCursor = 66;
+      while (zCursor > -136) {
+        // Leave dramatic cross-street intersection around z = -12
+        if (zCursor < -4 && zCursor > -20) {
+          zCursor -= 14;
+          continue;
+        }
+        const d = randRange(10.5, 16.5);
+        const w = randRange(11, 16);
+        const h = randRange(24, 62);
+        const xCenter = side * (13.6 + w / 2 + randRange(0, 1.2));
+        buildSkyscraper(xCenter, zCursor - d / 2, w, d, h, side);
+        zCursor -= d + randRange(1.4, 3.6);
+      }
+
+      // Second background depth row of soaring megatowers behind front row
+      for (let bz = 50; bz >= -145; bz -= 22) {
+        const w = randRange(16, 24);
+        const d = randRange(16, 22);
+        const h = randRange(52, 108);
+        const xCenter = side * (36 + randRange(4, 16));
+        buildSkyscraper(xCenter, bz, w, d, h, side);
+      }
+
+      // Cross-street distant alley vista towers flanking z = -12 so side-views feel deep & endless
+      const alleyBack = new THREE.Mesh(new THREE.BoxGeometry(22, 74, 24), facadeMats[1]);
+      alleyBack.position.set(side * 66, 37, -12);
+      cityGroup.add(alleyBack);
+      const alleyNeon = new THREE.Mesh(
+        new THREE.PlaneGeometry(14, 7),
+        createHologramMaterial(1, side < 0 ? 0x00f0ff : 0xff2a85, 0xffae34)
+      );
+      alleyNeon.position.set(side * 54, 16, -12);
+      alleyNeon.rotation.y = side > 0 ? -Math.PI / 2 : Math.PI / 2;
+      cityGroup.add(alleyNeon);
+    }
+
+    // Colossal Distant Megastructure Skyline closing the horizon (-Z)
+    function buildHorizonMegastructures() {
+      // Center Blade-Runner Pyramid Arcology looming dead-ahead at the end of the avenue
+      const megaGroup = new THREE.Group();
+      megaGroup.position.set(0, 0, -172);
+      const pyrGeo = new THREE.CylinderGeometry(16, 46, 128, 4);
+      const pyrMat = facadeMats[2].clone();
+      pyrMat.map = pyrMat.map.clone();
+      pyrMat.emissiveMap = pyrMat.emissiveMap.clone();
+      pyrMat.map.repeat.set(5, 8);
+      pyrMat.emissiveMap.repeat.set(5, 8);
+      pyrMat.map.needsUpdate = true;
+      pyrMat.emissiveMap.needsUpdate = true;
+      const pyr = new THREE.Mesh(pyrGeo, pyrMat);
+      pyr.rotation.y = Math.PI / 4;
+      pyr.position.y = 64;
+      megaGroup.add(pyr);
+
+      // Glowing vertical neon ribs on the mega-pyramid
+      const ribMat = new THREE.MeshBasicMaterial({ color: 0xff2a85 });
+      [-12, 0, 12].forEach((rx) => {
+        const rib = new THREE.Mesh(new THREE.BoxGeometry(0.7, 118, 0.7), rx === 0 ? new THREE.MeshBasicMaterial({ color: 0x00f0ff }) : ribMat);
+        rib.position.set(rx, 60, 22);
+        megaGroup.add(rib);
+      });
+
+      // Giant pulsing rooftop halo hologram on the central megatower
+      const megaHolo = new THREE.Mesh(
+        new THREE.PlaneGeometry(34, 20),
+        createHologramMaterial(0, 0x00f0ff, 0xff2a85)
+      );
+      megaHolo.position.set(0, 56, 30);
+      megaGroup.add(megaHolo);
+
+      cityGroup.add(megaGroup);
+
+      // Flanking massive skyline monoliths
+      const flanks = [
+        [-48, -162, 26, 26, 138],
+        [ 48, -158, 28, 24, 146],
+        [-84, -150, 24, 24, 112],
+        [ 86, -152, 26, 26, 120]
+      ];
+      flanks.forEach(([x, z, w, d, h]) => {
+        const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), facadeMats[0]);
+        m.position.set(x, h / 2, z);
+        cityGroup.add(m);
+        const cap = new THREE.Mesh(
+          new THREE.BoxGeometry(w + 0.5, 0.8, d + 0.5),
+          new THREE.MeshBasicMaterial({ color: x < 0 ? 0x00f0ff : 0xff2a85 })
+        );
+        cap.position.set(x, h - 1.2, z);
+        cityGroup.add(cap);
+      });
+    }
+    buildHorizonMegastructures();
+
+    // =========================================================================
+    // 8. SKYBRIDGES, OVERHEAD CABLES, STREETLAMPS & 3D HOLOGRAPHIC SCULPTURES
+    // =========================================================================
+    const skybridgeZ = [8, -38, -86];
+    skybridgeZ.forEach((bz, idx) => {
+      const y = idx === 0 ? 15.5 : idx === 1 ? 21.0 : 17.5;
+      const g = new THREE.Group();
+      g.position.set(0, y, bz);
+
+      const deck = new THREE.Mesh(new THREE.BoxGeometry(30, 1.8, 4.4), darkSteelMat);
+      g.add(deck);
+
+      // Translucent glass walkway tunnel
+      const glass = new THREE.Mesh(
+        new THREE.BoxGeometry(28, 2.8, 3.6),
+        new THREE.MeshStandardMaterial({ color: 0x0f2438, emissive: 0x083344, emissiveIntensity: 0.9, roughness: 0.2, metalness: 0.8, transparent: true, opacity: 0.72 })
+      );
+      glass.position.y = 2.2;
+      g.add(glass);
+
+      // Glowing neon undercarriage strips
+      const glowCol = idx % 2 === 0 ? 0x00f0ff : 0xff2a85;
+      const stripMat = new THREE.MeshBasicMaterial({ color: glowCol });
+      [-2.15, 2.15].forEach((sz) => {
+        const s = new THREE.Mesh(new THREE.BoxGeometry(29.5, 0.22, 0.16), stripMat);
+        s.position.set(0, -0.7, sz);
+        g.add(s);
+      });
+
+      // Massive facing holographic banner suspended from bridge
+      const holo = new THREE.Mesh(
+        new THREE.PlaneGeometry(11.5, 3.6),
+        createHologramMaterial(idx % 3, glowCol, idx % 2 === 0 ? 0xff2a85 : 0xffae34)
+      );
+      holo.position.set(0, 1.8, 2.45);
+      g.add(holo);
+
+      cityGroup.add(g);
+    });
+
+    // Overhead sagging catenary power cables across the street
+    const cableMat = new THREE.LineBasicMaterial({ color: 0x1e293b, transparent: true, opacity: 0.75 });
+    for (let cz = 46; cz >= -100; cz -= 14) {
+      const yBase = randRange(10.5, 19.5);
+      const curve = new THREE.QuadraticBezierCurve3(
+        new THREE.Vector3(-13.5, yBase, cz),
+        new THREE.Vector3(0, yBase - randRange(1.4, 3.2), cz + randRange(-2, 2)),
+        new THREE.Vector3(13.5, yBase + randRange(-1.2, 1.2), cz)
+      );
+      const pts = curve.getPoints(16);
+      const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), cableMat);
+      cityGroup.add(line);
+    }
+
+    // Centerpiece Floating 3D Holographic Cyber-Sculpture over the Main Intersection (z = -12)
+    function buildCenterpieceHologram() {
+      const hg = new THREE.Group();
+      hg.position.set(0, 11.5, -12);
+
+      const holoCyan = new THREE.MeshBasicMaterial({ color: 0x00f0ff, wireframe: true, transparent: true, opacity: 0.65, blending: THREE.AdditiveBlending });
+      const holoMag  = new THREE.MeshBasicMaterial({ color: 0xff2a85, wireframe: true, transparent: true, opacity: 0.62, blending: THREE.AdditiveBlending });
+
+      const core = new THREE.Mesh(new THREE.IcosahedronGeometry(2.3, 1), holoCyan);
+      hg.add(core);
+
+      const inner = new THREE.Mesh(new THREE.OctahedronGeometry(1.25, 0), new THREE.MeshBasicMaterial({ color: 0xff2a85, transparent: true, opacity: 0.75, blending: THREE.AdditiveBlending }));
+      hg.add(inner);
+
+      const ring1 = new THREE.Mesh(new THREE.TorusGeometry(3.4, 0.08, 8, 40), new THREE.MeshBasicMaterial({ color: 0x00f0ff, transparent: true, opacity: 0.85, blending: THREE.AdditiveBlending }));
+      const ring2 = new THREE.Mesh(new THREE.TorusGeometry(4.2, 0.06, 8, 48), holoMag);
+      ring2.rotation.x = Math.PI / 3;
+      hg.add(ring1, ring2);
+
+      cityGroup.add(hg);
+      holographicProps.push({ group: hg, core, inner, ring1, ring2, baseY: 11.5 });
+    }
+    buildCenterpieceHologram();
+
+    // Volumetric Light Cone Material (Soft Fresnel + Height Fade Additive Shader)
+    function createVolumetricConeMat(colorHex, opacity = 0.22) {
+      return new THREE.ShaderMaterial({
+        transparent: true,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+        side: THREE.DoubleSide,
+        uniforms: {
+          uColor: { value: new THREE.Color(colorHex) },
+          uOpacity: { value: opacity }
+        },
+        vertexShader: /* glsl */ `
+          varying vec2 vUv;
+          varying vec3 vNormalV;
+          varying vec3 vViewDir;
+          void main() {
+            vUv = uv;
+            vec4 mv = modelViewMatrix * vec4(position, 1.0);
+            vNormalV = normalize(normalMatrix * normal);
+            vViewDir = normalize(-mv.xyz);
+            gl_Position = projectionMatrix * mv;
+          }
+        `,
+        fragmentShader: /* glsl */ `
+          uniform vec3 uColor;
+          uniform float uOpacity;
+          varying vec2 vUv;
+          varying vec3 vNormalV;
+          varying vec3 vViewDir;
+          void main() {
+            float edge = pow(abs(dot(vNormalV, vViewDir)), 1.6);
+            float vertFade = smoothstep(0.0, 0.75, vUv.y) * smoothstep(1.0, 0.86, vUv.y);
+            float a = edge * vertFade * uOpacity;
+            gl_FragColor = vec4(uColor, a);
+          }
+        `
+      });
+    }
+
+    // Street Lamps with Volumetric Light Cones lining both sidewalks
+    const lampConeCyan = createVolumetricConeMat(0x00e5ff, 0.20);
+    const lampConeAmber = createVolumetricConeMat(0xffa73b, 0.19);
+    const lampConeMagenta = createVolumetricConeMat(0xff2a85, 0.18);
+    const coneGeo = new THREE.ConeGeometry(3.4, 8.2, 20, 1, true);
+    const poleGeo = new THREE.CylinderGeometry(0.11, 0.16, 8.4, 8);
+    const armGeo = new THREE.BoxGeometry(2.6, 0.14, 0.16);
+    const bulbGeo = new THREE.BoxGeometry(1.1, 0.12, 0.34);
+
+    for (let lz = 54; lz >= -118; lz -= 18) {
+      for (const side of [-1, 1]) {
+        const lg = new THREE.Group();
+        lg.position.set(side * 9.5, 0, lz);
+
+        const pole = new THREE.Mesh(poleGeo, darkSteelMat);
+        pole.position.y = 4.2;
+        lg.add(pole);
+
+        const arm = new THREE.Mesh(armGeo, darkSteelMat);
+        arm.position.set(-side * 1.2, 8.3, 0);
+        lg.add(arm);
+
+        const colorPick = (Math.abs(lz) % 36 === 0) ? 0 : (side > 0 ? 1 : 2);
+        const bulbHex = colorPick === 0 ? 0xffae34 : (colorPick === 1 ? 0x00f0ff : 0xff2a85);
+        const bulb = new THREE.Mesh(bulbGeo, new THREE.MeshBasicMaterial({ color: bulbHex }));
+        bulb.position.set(-side * 2.1, 8.18, 0);
+        lg.add(bulb);
+
+        const coneMat = colorPick === 0 ? lampConeAmber : (colorPick === 1 ? lampConeCyan : lampConeMagenta);
+        const cone = new THREE.Mesh(coneGeo, coneMat);
+        cone.position.set(-side * 2.1, 4.05, 0);
+        lg.add(cone);
+
+        cityGroup.add(lg);
+      }
+    }
+
+    // Sweeping Giant Sky Searchlights rising from distant megastructures
+    const searchlights = [];
+    const skyBeamGeo = new THREE.ConeGeometry(10, 130, 18, 1, true);
+    skyBeamGeo.translate(0, 65, 0);
+    [
+      { pos: [-26, 28, -95], col: 0x00f0ff, speed: 0.38, phase: 0.0 },
+      { pos: [ 28, 32, -110], col: 0xff2a85, speed: 0.31, phase: 2.1 },
+      { pos: [  0, 42, -148], col: 0xa855f7, speed: 0.25, phase: 4.2 }
+    ].forEach((sb) => {
+      const mesh = new THREE.Mesh(skyBeamGeo, createVolumetricConeMat(sb.col, 0.13));
+      mesh.position.set(sb.pos[0], sb.pos[1], sb.pos[2]);
+      cityGroup.add(mesh);
+      searchlights.push({ mesh, speed: sb.speed, phase: sb.phase });
+    });
+
+    // =========================================================================
+    // 9. LIFE IN THE SCENE: FLYING VEHICLES + TRAILS, STREET TRAFFIC, MONORAIL, STEAM
+    // =========================================================================
+
+    // 9A. Flying Cyber-Spinners with Glowing Light Trails
+    const flyingCars = [];
+    const spinnerBodyGeo = new THREE.BoxGeometry(1.5, 0.55, 3.6);
+    const spinnerCanopyGeo = new THREE.BoxGeometry(1.15, 0.36, 1.7);
+    const trailGeo = new THREE.PlaneGeometry(0.18, 1.0);
+    trailGeo.rotateX(Math.PI / 2);
+
+    const trailMatRed = new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+      uniforms: { uColor: { value: new THREE.Color(0xff2a5f) } },
+      vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+      fragmentShader: `uniform vec3 uColor; varying vec2 vUv; void main(){ float a = pow(vUv.y, 1.8) * (1.0 - abs(vUv.x - 0.5) * 1.6); gl_FragColor = vec4(uColor * 1.8, max(0.0, a * 0.85)); }`
+    });
+    const trailMatCyan = trailMatRed.clone();
+    trailMatCyan.uniforms = { uColor: { value: new THREE.Color(0x00f0ff) } };
+
+    for (let i = 0; i < 24; i++) {
+      const dir = i % 2 === 0 ? -1 : 1; // -1 flies away down canyon, +1 approaches camera
+      const g = new THREE.Group();
+
+      const body = new THREE.Mesh(spinnerBodyGeo, darkSteelMat);
+      g.add(body);
+      const canopy = new THREE.Mesh(spinnerCanopyGeo, new THREE.MeshBasicMaterial({ color: 0x164e63 }));
+      canopy.position.set(0, 0.32, 0.1);
+      g.add(canopy);
+
+      // Underglow thrusters
+      const under = new THREE.Mesh(
+        new THREE.PlaneGeometry(1.3, 2.8),
+        new THREE.MeshBasicMaterial({ color: dir < 0 ? 0x00f0ff : 0xffae34, transparent: true, opacity: 0.75, side: THREE.DoubleSide })
+      );
+      under.rotation.x = Math.PI / 2;
+      under.position.y = -0.32;
+      g.add(under);
+
+      // Bright headlights & crimson/cyan tail engines
+      const headMat = new THREE.MeshBasicMaterial({ color: 0xe0f7ff });
+      const tailMat = new THREE.MeshBasicMaterial({ color: dir < 0 ? 0xff2a5f : 0x00f0ff });
+      const hl = new THREE.Mesh(new THREE.BoxGeometry(1.25, 0.16, 0.15), headMat);
+      hl.position.set(0, 0, dir > 0 ? 1.82 : -1.82);
+      const tl = new THREE.Mesh(new THREE.BoxGeometry(1.35, 0.20, 0.15), tailMat);
+      tl.position.set(0, 0.04, dir > 0 ? -1.82 : 1.82);
+      g.add(hl, tl);
+
+      // Twin volumetric light trails stretching behind the vehicle!
+      const tLen = randRange(11, 22);
+      const tMat = dir < 0 ? trailMatRed : trailMatCyan;
+      [-0.56, 0.56].forEach((tx) => {
+        const tr = new THREE.Mesh(trailGeo, tMat);
+        tr.scale.set(1, 1, tLen);
+        tr.rotation.y = dir > 0 ? Math.PI : 0;
+        tr.position.set(tx, 0.04, dir > 0 ? (-1.9 - tLen / 2) : (1.9 + tLen / 2));
+        g.add(tr);
+      });
+
+      const laneX = dir < 0 ? randRange(-8.5, -1.2) : randRange(1.2, 8.5);
+      const laneY = randRange(10.5, 42.0);
+      const startZ = randRange(-145, 78);
+      g.position.set(laneX, laneY, startZ);
+      scene.add(g);
+
+      flyingCars.push({
+        group: g,
+        dir,
+        speed: randRange(16, 34),
+        baseY: laneY,
+        phase: rand() * Math.PI * 2
+      });
+    }
+
+    // 9B. Street-Level Cyber-Cars & Taxis (Sleek futuristic coupes reflected vividly in wet puddles!)
+    const streetCars = [];
+    const carBeamMat = createVolumetricConeMat(0xcffafe, 0.17);
+    const carBeamGeo = new THREE.ConeGeometry(1.4, 7.8, 14, 1, true);
+    carBeamGeo.rotateX(Math.PI / 2);
+    const wheelGeo = new THREE.CylinderGeometry(0.32, 0.32, 0.24, 12);
+    wheelGeo.rotateZ(Math.PI / 2);
+    const rimGeo = new THREE.TorusGeometry(0.22, 0.035, 6, 14);
+    rimGeo.rotateY(Math.PI / 2);
+    const carPaintMat = new THREE.MeshStandardMaterial({ color: 0x0b101d, roughness: 0.20, metalness: 0.88 });
+    const glassMat = new THREE.MeshStandardMaterial({ color: 0x0e2238, emissive: 0x062030, emissiveIntensity: 0.6, roughness: 0.1, metalness: 0.9 });
+
+    for (let i = 0; i < 12; i++) {
+      const dir = i % 2 === 0 ? -1 : 1;
+      const g = new THREE.Group();
+
+      // Low wide wedge chassis + tapered front hood + rear deck
+      const lowerBody = new THREE.Mesh(new THREE.BoxGeometry(1.98, 0.44, 4.5), carPaintMat);
+      lowerBody.position.y = 0.48;
+      g.add(lowerBody);
+
+      const cabin = new THREE.Mesh(new THREE.BoxGeometry(1.56, 0.42, 2.05), glassMat);
+      cabin.position.set(0, 0.88, -0.22 * dir);
+      g.add(cabin);
+
+      const hoodSlope = new THREE.Mesh(new THREE.BoxGeometry(1.68, 0.20, 1.35), carPaintMat);
+      hoodSlope.position.set(0, 0.72, 1.15 * dir);
+      hoodSlope.rotation.x = 0.18 * dir;
+      g.add(hoodSlope);
+
+      // Sleek rear wing spoiler
+      const spoiler = new THREE.Mesh(new THREE.BoxGeometry(1.92, 0.07, 0.32), darkSteelMat);
+      spoiler.position.set(0, 0.94, -2.02 * dir);
+      g.add(spoiler);
+
+      // Glowing cyber wheel rims
+      const underCol = pick([0x00f0ff, 0xff2a85, 0xffae34, 0xa855f7]);
+      const rimGlowMat = new THREE.MeshBasicMaterial({ color: underCol });
+      [[-0.96, 1.38], [0.96, 1.38], [-0.96, -1.38], [0.96, -1.38]].forEach(([wx, wz]) => {
+        const wh = new THREE.Mesh(wheelGeo, darkSteelMat);
+        wh.position.set(wx, 0.34, wz);
+        const rm = new THREE.Mesh(rimGeo, rimGlowMat);
+        rm.position.set(wx + Math.sign(wx) * 0.13, 0.34, wz);
+        g.add(wh, rm);
+      });
+
+      // Neon underglow strip (makes stunning reflections on the wet road!)
+      const under = new THREE.Mesh(
+        new THREE.PlaneGeometry(1.82, 4.1),
+        new THREE.MeshBasicMaterial({ color: underCol, transparent: true, opacity: 0.9, side: THREE.DoubleSide })
+      );
+      under.rotation.x = Math.PI / 2;
+      under.position.y = 0.18;
+      g.add(under);
+
+      // Headlights + volumetric headlight beams cutting through rain
+      const frontZ = dir > 0 ? 2.28 : -2.28;
+      const rearZ  = -frontZ;
+      const headBar = new THREE.Mesh(new THREE.BoxGeometry(1.72, 0.14, 0.12), new THREE.MeshBasicMaterial({ color: 0xf0fdff }));
+      headBar.position.set(0, 0.56, frontZ);
+      g.add(headBar);
+
+      const beam = new THREE.Mesh(carBeamGeo, carBeamMat);
+      beam.position.set(0, 0.52, frontZ + dir * 3.9);
+      if (dir < 0) beam.rotation.y = Math.PI;
+      g.add(beam);
+
+      // Intense full-width cyber-crimson taillight visor
+      const tailBar = new THREE.Mesh(new THREE.BoxGeometry(1.86, 0.18, 0.12), new THREE.MeshBasicMaterial({ color: 0xff1a4b }));
+      tailBar.position.set(0, 0.62, rearZ);
+      g.add(tailBar);
+
+      // Cyber-taxi roof sign on every 3rd car
+      if (i % 3 === 0) {
+        const taxi = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.20, 0.32), new THREE.MeshBasicMaterial({ color: 0xffae34 }));
+        taxi.position.set(0, 1.20, -0.22 * dir);
+        g.add(taxi);
+      }
+
+      const laneIdx = i % 4;
+      const laneX = laneIdx === 0 ? -6.2 : laneIdx === 1 ? 2.4 : laneIdx === 2 ? -2.4 : 6.2;
+      const startZ = -125 + i * 17 + randRange(-3, 3);
+      g.position.set(laneX, 0.02, startZ);
+      scene.add(g);
+
+      streetCars.push({
+        group: g,
+        dir: laneX < 0 ? -1 : 1,
+        speed: randRange(9.5, 15.5)
+      });
+      if ((laneX < 0 ? -1 : 1) !== dir) {
+        g.rotation.y = Math.PI;
+      }
+    }
+
+    // 9C. Elevated Cyber-Monorail gliding periodically across the front skybridge
+    const monorail = new THREE.Group();
+    monorail.position.set(-45, 17.6, 8);
+    for (let c = 0; c < 4; c++) {
+      const car = new THREE.Mesh(new THREE.BoxGeometry(7.2, 2.2, 2.4), darkSteelMat);
+      car.position.x = c * 7.8;
+      monorail.add(car);
+      const winBand = new THREE.Mesh(new THREE.BoxGeometry(6.6, 0.72, 2.48), new THREE.MeshBasicMaterial({ color: 0x38bdf8 }));
+      winBand.position.set(c * 7.8, 0.25, 0);
+      monorail.add(winBand);
+    }
+    scene.add(monorail);
+
+    // 9D. Volumetric Rising Steam Plumes from Street Vents
+    function createSteamTexture() {
+      const c = document.createElement('canvas');
+      c.width = 128; c.height = 128;
+      const ctx = c.getContext('2d');
+      const g = ctx.createRadialGradient(64, 64, 6, 64, 64, 60);
+      g.addColorStop(0.0, 'rgba(210, 235, 255, 0.42)');
+      g.addColorStop(0.45, 'rgba(140, 175, 220, 0.18)');
+      g.addColorStop(1.0, 'rgba(60, 80, 120, 0.0)');
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, 128, 128);
+      return new THREE.CanvasTexture(c);
+    }
+    const steamTex = createSteamTexture();
+    const steamVents = [
+      { x: -8.9, z: 36, col: 0x67e8f9 },
+      { x:  8.9, z: 18, col: 0xff7eb6 },
+      { x: -8.9, z:  0, col: 0xffc46b },
+      { x:  8.9, z: -22, col: 0x67e8f9 },
+      { x: -8.9, z: -48, col: 0xff7eb6 },
+      { x:  8.9, z: -72, col: 0x67e8f9 }
+    ];
+    const steamPuffs = [];
+    steamVents.forEach((v) => {
+      // Storm grate on sidewalk edge
+      const grate = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.08, 1.5), darkSteelMat);
+      grate.position.set(v.x, 0.26, v.z);
+      scene.add(grate);
+
+      for (let p = 0; p < 7; p++) {
+        const spMat = new THREE.SpriteMaterial({
+          map: steamTex,
+          color: v.col,
+          transparent: true,
+          opacity: 0.0,
+          depthWrite: false,
+          blending: THREE.AdditiveBlending
+        });
+        const sp = new THREE.Sprite(spMat);
+        scene.add(sp);
+        steamPuffs.push({
+          sprite: sp,
+          vent: v,
+          age: (p / 7) * 4.5,
+          maxAge: 4.5,
+          driftX: (v.x < 0 ? 1 : -1) * randRange(0.25, 0.65),
+          driftZ: randRange(-0.35, 0.35),
+          riseSpeed: randRange(1.2, 1.9)
+        });
+      }
+    });
+
+    // =========================================================================
+    // 10. GPU SHADER FALLING RAIN SYSTEM (Infinite Camera-Following Volume)
+    // =========================================================================
+    const RAIN_COUNT = 4200;
+    const rainPositions = new Float32Array(RAIN_COUNT * 2 * 3);
+    const rainSeeds = new Float32Array(RAIN_COUNT * 2 * 3);
+    const rainEnds = new Float32Array(RAIN_COUNT * 2);
+
+    for (let i = 0; i < RAIN_COUNT; i++) {
+      const sx = rand() * 88 - 44;
+      const sy = rand() * 48;
+      const sz = rand() * 88 - 44;
+      const speed = 26 + rand() * 14;
+      const len = 0.75 + rand() * 0.85;
+      const tint = rand();
+
+      for (let v = 0; v < 2; v++) {
+        const idx = (i * 2 + v) * 3;
+        rainPositions[idx]     = sx;
+        rainPositions[idx + 1] = sy;
+        rainPositions[idx + 2] = sz;
+
+        rainSeeds[idx]     = speed;
+        rainSeeds[idx + 1] = len;
+        rainSeeds[idx + 2] = tint;
+
+        rainEnds[i * 2 + v] = v; // 0 = top, 1 = bottom of rain streak
+      }
+    }
+
+    const rainGeo = new THREE.BufferGeometry();
+    rainGeo.setAttribute('position', new THREE.BufferAttribute(rainPositions, 3));
+    rainGeo.setAttribute('aSeed', new THREE.BufferAttribute(rainSeeds, 3));
+    rainGeo.setAttribute('aEnd', new THREE.BufferAttribute(rainEnds, 1));
+
+    const rainMat = new THREE.ShaderMaterial({
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      uniforms: {
+        uTime: { value: 0 },
+        uCamPos: { value: new THREE.Vector3() },
+        uIntensity: { value: 1.0 }
+      },
+      vertexShader: /* glsl */ `
+        attribute vec3 aSeed;
+        attribute float aEnd;
+        uniform float uTime;
+        uniform vec3 uCamPos;
+        varying float vAlpha;
+        varying vec3 vColor;
+
+        void main() {
+          float speed = aSeed.x;
+          float len = aSeed.y;
+          float tint = aSeed.z;
+
+          // Wrap rain volume continuously around camera so rain is dense everywhere
+          vec3 boxSize = vec3(88.0, 48.0, 88.0);
+          vec3 p = position;
+          p.y -= uTime * speed;
+          p.x -= uTime * 2.2; // Gentle night breeze slant
+
+          p.x = mod(p.x - uCamPos.x + boxSize.x * 0.5, boxSize.x) - boxSize.x * 0.5 + uCamPos.x;
+          p.z = mod(p.z - uCamPos.z + boxSize.z * 0.5, boxSize.z) - boxSize.z * 0.5 + uCamPos.z;
+          p.y = mod(p.y, boxSize.y);
+
+          // Stretch bottom vertex downward & slightly slanted
+          p.y -= aEnd * len;
+          p.x -= aEnd * 0.08 * len;
+
+          vec4 mv = modelViewMatrix * vec4(p, 1.0);
+          float dist = length(mv.xyz);
+          vAlpha = smoothstep(55.0, 6.0, dist) * mix(0.15, 0.52, aEnd);
+
+          // Raindrops catch subtle cyan, magenta & cool white neon highlights
+          vColor = mix(vec3(0.55, 0.85, 1.0), vec3(1.0, 0.55, 0.85), step(0.68, tint));
+          gl_Position = projectionMatrix * mv;
+        }
+      `,
+      fragmentShader: /* glsl */ `
+        uniform float uIntensity;
+        varying float vAlpha;
+        varying vec3 vColor;
+        void main() {
+          gl_FragColor = vec4(vColor, vAlpha * 0.68 * uIntensity);
+        }
+      `
+    });
+    const rainLines = new THREE.LineSegments(rainGeo, rainMat);
+    rainLines.frustumCulled = false;
+    scene.add(rainLines);
+
+    // =========================================================================
+    // 11. AUTOMATIC CINEMATIC CAMERA FLY-THROUGH + SEAMLESS MOUSE ORBIT TAKEOVER
+    // =========================================================================
+    const camPosCurve = new THREE.CatmullRomCurve3([
+      new THREE.Vector3( 0.8,  2.8,  52.0), // Low puddle-skimming hero approach
+      new THREE.Vector3(-3.2,  4.4,  22.0), // Drifting past glowing storefronts & steam vents
+      new THREE.Vector3( 3.6,  6.2,  -4.0), // Passing under the neon skybridge toward the holo-core
+      new THREE.Vector3( 4.8, 13.5, -36.0), // Rising gently among the flying spinner lanes
+      new THREE.Vector3(-4.2, 20.0, -68.0), // Sweeping high canyon vista looking toward mega-pyramid
+      new THREE.Vector3(-5.8,  9.5, -30.0), // Descending smoothly along the opposite neon facade
+      new THREE.Vector3(-2.4,  3.6,  14.0), // Gliding back down to rain-slicked street level
+      new THREE.Vector3( 1.6,  2.9,  42.0)  // Seamless return loop
+    ], true, 'catmullrom', 0.5);
+
+    const camLookCurve = new THREE.CatmullRomCurve3([
+      new THREE.Vector3( 0.0,  6.5,   4.0),
+      new THREE.Vector3( 0.6,  8.5, -18.0),
+      new THREE.Vector3(-0.8, 12.0, -45.0),
+      new THREE.Vector3( 0.0, 18.0, -96.0),
+      new THREE.Vector3( 0.0, 26.0, -155.0),
+      new THREE.Vector3( 1.2, 10.0,   4.0),
+      new THREE.Vector3( 0.0,  7.0, -24.0),
+      new THREE.Vector3( 0.0,  6.8, -10.0)
+    ], true, 'catmullrom', 0.5);
+
+    const camState = {
+      autoMode: true,
+      t: 0.0,
+      tourSpeed: 0.0115, // Slow, hypnotic ~87-second cinematic loop
+      heavyRain: true
+    };
+
+    const elModeInd = document.getElementById('mode-indicator');
+    const elModeText = document.getElementById('mode-text');
+    const btnAuto = document.getElementById('btn-auto');
+    const btnRain = document.getElementById('btn-rain');
+    const elHud = document.getElementById('hud');
+
+    function setAutoMode(enabled) {
+      camState.autoMode = enabled;
+      btnAuto.classList.toggle('active', enabled);
+      elModeInd.classList.toggle('manual', !enabled);
+      elModeText.textContent = enabled ? 'AUTO FLY-THROUGH' : 'MANUAL ORBIT';
+      if (!enabled) {
+        document.querySelectorAll('[data-cam]').forEach((b) => b.classList.remove('active'));
+      }
+    }
+
+    // Instant seamless mouse takeover whenever the user drags or scrolls
+    controls.addEventListener('start', () => {
+      if (camState.autoMode) {
+        setAutoMode(false);
+      }
+    });
+
+    btnAuto.addEventListener('click', () => {
+      setAutoMode(!camState.autoMode);
+    });
+
+    btnRain.addEventListener('click', () => {
+      camState.heavyRain = !camState.heavyRain;
+      btnRain.classList.toggle('active', camState.heavyRain);
+      btnRain.textContent = camState.heavyRain ? 'Heavy Rain' : 'Light Drizzle';
+    });
+
+    const CAM_PRESETS = {
+      street: { pos: [ 1.2,  2.6,  44.0], target: [ 0.0,  6.5, -12.0] },
+      cross:  { pos: [-6.5,  5.2,   6.0], target: [ 0.0, 10.5, -18.0] },
+      sky:    { pos: [12.0, 26.0,  28.0], target: [ 0.0, 16.0, -75.0] }
+    };
+
+    document.querySelectorAll('[data-cam]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.cam;
+        const p = CAM_PRESETS[key];
+        if (!p) return;
+        setAutoMode(false);
+        document.querySelectorAll('[data-cam]').forEach((b) => b.classList.toggle('active', b === btn));
+        camera.position.set(p.pos[0], p.pos[1], p.pos[2]);
+        controls.target.set(p.target[0], p.target[1], p.target[2]);
+        controls.update();
+      });
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.code === 'Space') {
+        e.preventDefault();
+        setAutoMode(!camState.autoMode);
+      } else if (e.code === 'KeyH') {
+        elHud.classList.toggle('hidden');
+      }
+    });
+
+    // =========================================================================
+    // 12. RESIZE HANDLING & MAIN 60 FPS RENDER LOOP
+    // =========================================================================
+    function onResize() {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const dpr = getDpr();
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+
+      renderer.setPixelRatio(dpr);
+      renderer.setSize(w, h);
+      composer.setPixelRatio(dpr);
+      composer.setSize(w, h);
+      bloomPass.resolution.set(w, h);
+      cinematicPass.uniforms.uResolution.value.set(w, h);
+
+      reflectRT.setSize(
+        Math.max(256, Math.floor(w * REFLECT_SCALE)),
+        Math.max(256, Math.floor(h * REFLECT_SCALE))
+      );
+    }
+    window.addEventListener('resize', onResize);
+
+    const desiredPos = new THREE.Vector3();
+    const desiredLook = new THREE.Vector3();
+    let lastNow = performance.now();
+    let elapsed = 0;
+    let fpsFrames = 0;
+    let fpsAccum = 0;
+    let currentFps = 60;
+
+    function animate(now) {
+      requestAnimationFrame(animate);
+      const dt = Math.max(0, Math.min((now - lastNow) / 1000, 0.05));
+      lastNow = now;
+      elapsed += dt;
+
+      fpsFrames++;
+      fpsAccum += dt;
+      if (fpsAccum >= 0.5) {
+        currentFps = Math.round(fpsFrames / fpsAccum);
+        fpsFrames = 0;
+        fpsAccum = 0;
+      }
+
+      // 1. Update Camera (Smooth Auto Fly-Through OR OrbitControls)
+      if (camState.autoMode) {
+        camState.t = ((camState.t + dt * camState.tourSpeed) % 1.0 + 1.0) % 1.0;
+        camPosCurve.getPointAt(camState.t, desiredPos);
+        camLookCurve.getPointAt(camState.t, desiredLook);
+        // Subtle handheld breathing sway
+        desiredPos.y += Math.sin(elapsed * 0.75) * 0.14;
+        const k = 1 - Math.exp(-3.2 * dt);
+        camera.position.lerp(desiredPos, k);
+        controls.target.lerp(desiredLook, k);
+        camera.lookAt(controls.target);
+      } else {
+        controls.update();
+      }
+
+      // 2. Update Shaders & Animated Holograms
+      const rainTarget = camState.heavyRain ? 1.0 : 0.42;
+      rainMat.uniforms.uIntensity.value += (rainTarget - rainMat.uniforms.uIntensity.value) * Math.min(1, dt * 4);
+      wetRoadMat.uniforms.uRainIntensity.value = rainMat.uniforms.uIntensity.value;
+
+      skyMat.uniforms.uTime.value = elapsed;
+      wetRoadMat.uniforms.uTime.value = elapsed;
+      rainMat.uniforms.uTime.value = elapsed;
+      rainMat.uniforms.uCamPos.value.copy(camera.position);
+      cinematicPass.uniforms.uTime.value = elapsed;
+
+      for (let i = 0; i < hologramMaterials.length; i++) {
+        hologramMaterials[i].uniforms.uTime.value = elapsed;
+      }
+
+      // 3. Animate Centerpiece 3D Hologram Sculpture
+      for (let i = 0; i < holographicProps.length; i++) {
+        const hp = holographicProps[i];
+        hp.group.position.y = hp.baseY + Math.sin(elapsed * 1.4) * 0.45;
+        hp.core.rotation.y = elapsed * 0.55;
+        hp.core.rotation.x = elapsed * 0.32;
+        hp.inner.rotation.y = -elapsed * 1.1;
+        hp.ring1.rotation.z = elapsed * 0.7;
+        hp.ring1.rotation.x = Math.sin(elapsed * 0.6) * 0.45;
+        hp.ring2.rotation.y = -elapsed * 0.85;
+      }
+
+      // 4. Flickering Neon Signs & Aviation Beacons
+      for (let i = 0; i < flickeringSigns.length; i++) {
+        const f = flickeringSigns[i];
+        const wave = Math.sin(elapsed * f.rate + f.seed) * Math.sin(elapsed * f.rate * 2.7 + f.seed * 1.3);
+        const dip = wave > 0.86 ? (0.18 + 0.35 * Math.abs(Math.sin(elapsed * 42.0))) : 1.0;
+        f.mat.color.setScalar(dip);
+      }
+      for (let i = 0; i < blinkingBeacons.length; i++) {
+        const b = blinkingBeacons[i];
+        const on = Math.sin(elapsed * 2.6 + b.phase) > 0.2 ? 1.0 : 0.12;
+        b.mesh.material.color.setRGB(on, 0.08 * on, 0.16 * on);
+      }
+
+      // 5. Sweeping Sky Searchlights
+      for (let i = 0; i < searchlights.length; i++) {
+        const s = searchlights[i];
+        s.mesh.rotation.z = Math.sin(elapsed * s.speed + s.phase) * 0.42;
+        s.mesh.rotation.x = Math.cos(elapsed * s.speed * 0.8 + s.phase) * 0.25;
+      }
+
+      // 6. Flying Vehicles
+      for (let i = 0; i < flyingCars.length; i++) {
+        const fc = flyingCars[i];
+        fc.group.position.z += fc.dir * fc.speed * dt;
+        fc.group.position.y = fc.baseY + Math.sin(elapsed * 1.8 + fc.phase) * 0.35;
+        if (fc.dir < 0 && fc.group.position.z < -158) fc.group.position.z = 82;
+        else if (fc.dir > 0 && fc.group.position.z > 82) fc.group.position.z = -158;
+      }
+
+      // 7. Street-Level Traffic
+      for (let i = 0; i < streetCars.length; i++) {
+        const sc = streetCars[i];
+        sc.group.position.z += sc.dir * sc.speed * dt;
+        if (sc.dir < 0 && sc.group.position.z < -138) sc.group.position.z = 74;
+        else if (sc.dir > 0 && sc.group.position.z > 74) sc.group.position.z = -138;
+      }
+
+      // 8. Elevated Monorail
+      monorail.position.x += dt * 16.5;
+      if (monorail.position.x > 65) monorail.position.x = -75;
+
+      // 9. Rising Street-Vent Steam Plumes
+      for (let i = 0; i < steamPuffs.length; i++) {
+        const p = steamPuffs[i];
+        p.age += dt;
+        if (p.age >= p.maxAge) p.age -= p.maxAge;
+        const u = p.age / p.maxAge;
+        p.sprite.position.set(
+          p.vent.x + p.driftX * p.age + Math.sin(elapsed * 1.4 + i) * 0.28,
+          0.4 + p.riseSpeed * p.age,
+          p.vent.z + p.driftZ * p.age
+        );
+        const sc = 1.4 + u * 5.2;
+        p.sprite.scale.set(sc, sc, 1);
+        p.sprite.material.opacity = Math.sin(u * Math.PI) * 0.46;
+      }
+
+      // 10. Planar Reflection Pass (Render mirrored scene into reflectRT, hiding road & rain streaks)
+      updateReflectCamera();
+      roadMesh.visible = false;
+      crossRoad.visible = false;
+      cityBaseGround.visible = false;
+      rainLines.visible = false;
+      renderer.setRenderTarget(reflectRT);
+      renderer.clear();
+      renderer.render(scene, reflectCamera);
+      renderer.setRenderTarget(null);
+      roadMesh.visible = true;
+      crossRoad.visible = true;
+      cityBaseGround.visible = true;
+      rainLines.visible = true;
+
+      // 11. Final Main Render + Bloom + Cinematic Grading
+      composer.render();
+    }
+
+    // Initialize first frame cleanly
+    camPosCurve.getPointAt(0, camera.position);
+    camLookCurve.getPointAt(0, controls.target);
+    camera.lookAt(controls.target);
+    requestAnimationFrame(animate);
+
+    // Diagnostic hook for automated testing
+    window.__CITY__ = {
+      camera,
+      controls,
+      camState,
+      setAutoMode,
+      CAM_PRESETS,
+      getFps: () => currentFps,
+      setCamera: (pos, target) => {
+        setAutoMode(false);
+        camera.position.set(pos[0], pos[1], pos[2]);
+        controls.target.set(target[0], target[1], target[2]);
+        controls.update();
+      }
+    };
+  </script>
+</body>
+</html>

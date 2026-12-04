@@ -171,8 +171,14 @@ def main():
         warn = f" WARNING: the screen has not scrolled for your last {stuck} moves; what you are doing is not working. Try a clearly different move (see the wall/pillar rule)." if stuck >= 6 else ""
         status = f"Damage taken so far {damage}. Health {info.get('health')}/16, lives {info.get('lives')}, score {info.get('score')}, frame {frame}. Your last moves: {recent[-8:]}.{warn}"
         hint = demo_hint(obs) if a.demo else None
-        try: txt, meta = agent.act(obs, status, hint)
-        except Exception as e: txt, meta = "", {"in": 0, "out": 0, "sec": 0, "error": repr(e)[:300]}
+        # API errors: retry with backoff while the game stays paused (never let the timer run on a failed call)
+        for attempt in range(12):
+            try: txt, meta = agent.act(obs, status, hint); break
+            except Exception as e:
+                print(f"  api error (attempt {attempt + 1}): {repr(e)[:160]}", flush=True)
+                time.sleep(min(300, 10 * 2 ** attempt))
+        else:
+            print("API down for too long; stopping (resume later with --resume-log)", flush=True); break
         btn, n, why, ok = parse(txt)
         pr = PRICES.get(a.model, {"in": 2.0, "out": 6.0})
         cost = (meta["in"] * pr["in"] + meta["out"] * pr["out"]) / 1e6 if a.agent == "grok" else 0.0
