@@ -10,7 +10,7 @@ Every emulated frame is written to an mp4 at 60 fps, so the replay looks like re
   python run_game.py --agent grok --max-calls 20         # paid: xAI Grok (XAI_API_KEY in repo-root .env)
   python run_game.py --agent grok --list-models          # show xAI model ids available to the key
 """
-import argparse, base64, gzip, io, json, os, random, re, subprocess, sys, time, urllib.request, warnings
+import argparse, base64, gzip, io, json, os, random, re, subprocess, sys, time, urllib.request, warnings, wave
 warnings.filterwarnings("ignore")
 import numpy as np, stable_retro as retro
 from PIL import Image
@@ -100,6 +100,9 @@ def main():
     obs, info = env.reset(); B = {b: i for i, b in enumerate(env.buttons)}
     vid = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{obs.shape[1]}x{obs.shape[0]}", "-r", "60", "-i", "-",
                             "-vf", "scale=iw*4:ih*4:flags=neighbor", "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", os.path.join(out, "replay.mp4")], stdin=subprocess.PIPE)
+    wav = wave.open(os.path.join(out, "audio.wav"), "wb"); wav.setnchannels(2); wav.setsampwidth(2); wav.setframerate(int(env.em.get_audio_rate()))
+    def rec(o):
+        vid.stdin.write(o.tobytes()); wav.writeframes(np.asarray(env.em.get_audio(), dtype=np.int16).tobytes())
     log, recent, spent, frame = [], [], 0.0, 0
     hud = lambda o: o[8:16, 160:192].max(axis=2) > 100     # "1-1" act digits in the HUD, used to detect act changes
     stage_digit = lambda o: o[8:16, 160:168].max(axis=2) > 100   # first digit = stage number; changes when the Stage 1 boss is dead
@@ -121,7 +124,7 @@ def main():
         done = False
         for _ in range(n):
             obs, rew, term, trunc, info = env.step(act); frame += 1
-            vid.stdin.write(obs.tobytes())
+            rec(obs)
             hp, lv = info.get("health", 0), info.get("lives", 0)
             if lv < last_lives: deaths += 1; damage += last_hp
             elif hp < last_hp: damage += last_hp - hp
@@ -135,8 +138,9 @@ def main():
         print(f"#{call:4d} f{frame:6d} hp{info.get('health'):>3} lives{info.get('lives')} {('+'.join(btn) or 'wait'):>12} x{n:<2} ${spent:.3f} {meta.get('sec')}s  {why[:60]}", flush=True)
         if done or info.get("lives", 0) < 0 or spent >= a.budget_usd: break
     if cleared_at:
-        for _ in range(240): obs, *_ = env.step(np.zeros(len(env.buttons), dtype=np.int8)); vid.stdin.write(obs.tobytes())
-    vid.stdin.close(); vid.wait()
+        for _ in range(240): obs, *_ = env.step(np.zeros(len(env.buttons), dtype=np.int8)); rec(obs)
+    vid.stdin.close(); vid.wait(); wav.close()
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", os.path.join(out, "replay.mp4"), "-i", os.path.join(out, "audio.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", os.path.join(out, "replay_audio.mp4")], check=False)
     summary = {"run": name, "agent": a.agent, "model": a.model if a.agent == "grok" else None, "calls": len(log), "frames": frame,
                "seconds_game": round(frame / 60, 1), "final": dict(info), "cleared_stage1": cleared_at is not None, "clear_frame": cleared_at, "clear_time_sec": round(cleared_at / 60, 2) if cleared_at else None, "damage_taken": damage, "deaths": deaths, "score": info.get("score"), "hud_changes_at_frame": act_changes, "cost_usd": round(spent, 4),
                "tokens_in": sum(x["in"] for x in log), "tokens_out": sum(x["out"] for x in log), "wall_sec": round(sum(x["sec"] for x in log), 1), "prompt": SYSTEM}

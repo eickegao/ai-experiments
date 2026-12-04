@@ -5,3 +5,5 @@ frames/
 __pycache__/
 results/**/replay.mp4
 results/**/frames/
+results/**/audio.wav
+results/**/replay_audio.mp4
