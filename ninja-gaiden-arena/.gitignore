@@ -3,3 +3,5 @@ rom/
 *.nes
 frames/
 __pycache__/
+results/**/replay.mp4
+results/**/frames/
