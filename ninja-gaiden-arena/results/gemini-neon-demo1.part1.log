@@ -1,0 +1,426 @@
+demo video: 1243 snapshots (124 s)
+2026-12-04 17:23:03.184 Python[89502:11646753] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+#   0 f    30 hp 16 lives2        RIGHT x30 $0.013 5.0s  Run right toward the first gap
+#   1 f    60 hp 16 lives2        RIGHT x30 $0.029 5.57s  Run right toward the gap between rooftops.
+#   2 f    85 hp 16 lives2        RIGHT x25 $0.047 6.8s  Run right toward the gap and next roof
+#   3 f   103 hp 16 lives2      RIGHT+A x18 $0.065 5.83s  Jump right across the gap onto the next platform
+#   4 f   123 hp 16 lives2        RIGHT x20 $0.079 5.96s  Land safely across the gap on the next rooftop
+#   5 f   137 hp 16 lives2        RIGHT x14 $0.094 4.35s  Land on the platform and close distance to the enemy
+#   6 f   143 hp 16 lives2            B x6  $0.118 8.61s  Slash the approaching enemy ahead
+#   7 f   148 hp 16 lives2         wait x5  $0.140 9.38s  Let the current sword slash finish and see if the enemy dies
+#   8 f   152 hp 16 lives2        RIGHT x4  $0.165 10.73s  Step slightly closer so the enemy is squarely in sword range
+#   9 f   158 hp 16 lives2            B x6  $0.181 5.53s  slash the green enemy right in front of Ryu
+#  10 f   161 hp 16 lives2        RIGHT x3  $0.203 9.5s  Release B and step slightly closer to put the enemy in sword
+#  11 f   167 hp 16 lives2            B x6  $0.216 4.43s  Slash the enemy right in front of Ryu
+#  12 f   185 hp 16 lives2        RIGHT x18 $0.233 7.76s  Move right toward the next enemy before slashing it.
+#  13 f   199 hp 16 lives2        RIGHT x14 $0.249 5.52s  Approach the enemy near the red pillar to slash it
+#  14 f   215 hp 16 lives2        RIGHT x16 $0.268 8.19s  Approach the enemy in front of the red pillar to get into sw
+#  15 f   221 hp 16 lives2            B x6  $0.292 11.13s  Slash the enemy approaching from the right
+#  16 f   231 hp 16 lives2       LEFT+A x10 $0.324 16.44s  Jump up-left to avoid enemy if still alive and reach the red
+#  17 f   239 hp 16 lives2            B x8  $0.344 10.15s  Slash the red orb in mid-air while falling safely left of th
+#  18 f   249 hp 16 lives2         wait x10 $0.366 10.05s  Land on the ground safely to the left of the enemy while fac
+#  19 f   257 hp 16 lives2         wait x8  $0.388 8.89s  Land on the ground safely to the left of the approaching ene
+#  20 f   265 hp 16 lives2            B x8  $0.412 10.58s  Land and slash the enemy walking toward Ryu
+#  21 f   271 hp 16 lives2            B x6  $0.429 6.76s  slash the enemy right in front of Ryu
+#  22 f   285 hp 16 lives2      RIGHT+A x14 $0.455 13.02s  Jump up and right over the approaching enemy to avoid damage
+#  23 f   299 hp 16 lives2        RIGHT x14 $0.473 5.55s  Finish jumping over the enemy and land past him toward the w
+#  24 f   319 hp 16 lives2           UP x20 $0.488 4.69s  Climb up to the top of the red pillar
+#  25 f   331 hp 16 lives2           UP x12 $0.506 5.55s  Climb to the top of the red pillar so we can wall-jump onto 
+#  26 f   339 hp 16 lives2       LEFT+A x8  $0.523 4.02s  kick off left from the pillar to gain height to jump over th
+#  27 f   353 hp 16 lives2        RIGHT x14 $0.541 6.8s  Steer right in mid-air to land on top of the red pillar
+#  28 f   361 hp 16 lives2        RIGHT x8  $0.578 14.18s  Move right to grab the pillar safely away from the enemy bel
+#  29 f   381 hp 16 lives2           UP x20 $0.599 8.16s  Climb to the top of the red pillar so we can wall-jump onto 
+#  30 f   401 hp 16 lives2        RIGHT x20 $0.626 11.75s  Run right past the red pillar toward the grey building wall,
+#  31 f   417 hp 16 lives2      RIGHT+A x16 $0.651 9.5s  Jump right towards the white building platform
+#  32 f   427 hp 16 lives2        RIGHT x10 $0.670 5.96s  Move right in the air to grab onto the wall of the grey buil
+#  33 f   435 hp 16 lives2       LEFT+A x8  $0.693 8.38s  Kick off the building wall to get height above the roof ledg
+#  34 f   441 hp 16 lives2      RIGHT+B x6  $0.720 14.49s  Steer right onto the roof while slashing the enemy at the ed
+#  35 f   447 hp 16 lives2        RIGHT x6  $0.744 8.04s  Move right toward the building wall or roof edge
+#  36 f   455 hp 16 lives2       LEFT+A x8  $0.762 5.55s  Kick off the wall to rise above the rooftop and avoid the en
+#  37 f   463 hp 16 lives2      RIGHT+B x8  $0.780 6.66s  Steer right onto the roof while slashing the enemy
+#  38 f   467 hp 15 lives2        RIGHT x4  $0.816 17.4s  Release B and finish moving right to either grab the wall ed
+#  39 f   477 hp 15 lives2       LEFT+A x10 $0.839 8.98s  Kick off the wall up and left to get enough height to clear 
+#  40 f   487 hp 15 lives2      RIGHT+B x10 $0.858 6.39s  Move right onto the roof and slash the enemy
+#  41 f   497 hp 15 lives2        RIGHT x10 $0.882 8.83s  Land on the roof of the white building and face right
+#  42 f   509 hp 15 lives2        RIGHT x12 $0.900 5.42s  Recover from knockback and move right toward the building
+#  43 f   519 hp 15 lives2      RIGHT+B x10 $0.920 7.81s  Recover from knockback toward the roof and slash the enemy
+#  44 f   527 hp 15 lives2       LEFT+A x8  $0.940 6.63s  Kick off the building wall to get high enough to land on the
+#  45 f   541 hp 15 lives2        RIGHT x14 $0.962 8.34s  Steer right in mid-air after wall kick to land on top of the
+#  46 f   549 hp 15 lives2       LEFT+A x8  $0.980 7.57s  Kick off the wall to the left and upward to clear the roof e
+#  47 f   563 hp 15 lives2        RIGHT x14 $0.996 5.76s  steer right in mid-air to land on top of the grey roof
+#  48 f   575 hp 15 lives2        RIGHT x12 $1.012 5.62s  Continue moving right in mid-air to land on top of the grey 
+#  49 f   585 hp 15 lives2       LEFT+A x10 $1.030 6.19s  Kick off the wall up and left to clear the roof edge
+#  50 f   600 hp 15 lives2        RIGHT x15 $1.058 9.86s  steer right in mid-air to land on top of the gray building
+#  51 f   610 hp 15 lives2        RIGHT x10 $1.088 13.73s  Land on the ground and move right toward the building
+#  52 f   620 hp 15 lives2        RIGHT x10 $1.114 8.87s  Land and move right toward the enemy on the ground
+#  53 f   628 hp 15 lives2        RIGHT x8  $1.136 8.22s  Move closer to the green knife enemy to get into sword range
+#  54 f   636 hp 15 lives2            B x8  $1.156 6.83s  Slash the approaching enemy right in front of Ryu
+#  55 f   651 hp 15 lives2        RIGHT x15 $1.172 4.26s  advance right after defeating the enemy
+#  56 f   666 hp 15 lives2        RIGHT x15 $1.187 4.08s  Run right past the building and see if an enemy spawns
+#  57 f   686 hp 15 lives2        RIGHT x20 $1.206 5.75s  Run right toward the pit edge and see enemies across the gap
+#  58 f   706 hp 15 lives2        RIGHT x20 $1.223 4.9s  Run right toward the edge of the rooftop gap.
+#  59 f   722 hp 15 lives2      RIGHT+A x16 $1.244 7.12s  Jump across the rooftop gap and clear the enemy on the other
+#  60 f   732 hp 15 lives2        RIGHT x10 $1.269 9.94s  Continue moving right in mid-air to clear the gap and get ov
+#  61 f   744 hp 14 lives2        RIGHT x12 $1.286 5.44s  Arc over the gap and the enemy below to land safely on the n
+#  62 f   752 hp 14 lives2        RIGHT x8  $1.314 10.47s  steer right onto the ledge while checking knockback trajecto
+#  63 f   764 hp 14 lives2        RIGHT x12 $1.335 7.78s  Move right in air to avoid falling into the gap and land saf
+#  64 f   772 hp 14 lives2         LEFT x8  $1.364 11.94s  land safely on the left roof away from the pit and enemy
+#  65 f   787 hp 14 lives2      RIGHT+A x15 $1.390 10.49s  Jump over the incoming projectile, the gap, and the enemy on
+#  66 f   799 hp 14 lives2    RIGHT+A+B x12 $1.431 16.72s  Jump right and slash to clear the enemy and the gap toward t
+#  67 f   817 hp 14 lives2      RIGHT+A x18 $1.448 5.63s  Jump right across the pit onto the next platform
+#  68 f   819 hp 14 lives2         wait x2  $1.473 11.99s  release A button so next jump triggers cleanly
+#  69 f   834 hp 14 lives2      RIGHT+A x15 $1.490 7.29s  Jump right across the narrow gap onto the next rooftop
+#  70 f   849 hp 14 lives2        RIGHT x15 $1.510 5.85s  Ryu is blinking invisible near the gap; hold RIGHT to land s
+#  71 f   864 hp 14 lives2        RIGHT x15 $1.528 5.24s  Land on the rooftop and move right toward the building wall
+#  72 f   879 hp 14 lives2      RIGHT+A x15 $1.549 7.5s  Jump right past the barrel to stay mobile and avoid the appr
+#  73 f   885 hp 14 lives2         wait x6  $1.568 8.22s  Land on top of the red barrel and release A to prepare for j
+#  74 f   903 hp 13 lives2      RIGHT+A x18 $1.587 5.42s  Jump from the top of the red tank onto the higher rooftop le
+#  75 f   913 hp 13 lives2        RIGHT x10 $1.606 6.07s  Move right to grab onto the building wall
+#  76 f   923 hp 13 lives2        RIGHT x10 $1.624 6.33s  Continue moving right in the air to reach the wall of the hi
+#  77 f   941 hp 13 lives2      RIGHT+A x18 $1.640 5.05s  Jump right from the tank onto the upper roof ledge
+#  78 f   949 hp 13 lives2        RIGHT x8  $1.659 5.91s  move right to land on the upper ledge while watching the red
+#  79 f   957 hp 13 lives2      RIGHT+B x8  $1.679 7.47s  Land on the upper roof while slashing the enemy in front
+#  80 f   962 hp 13 lives2         wait x5  $1.715 15.35s  Drop straight onto the ledge without running into the enemy,
+#  81 f   964 hp 13 lives2         wait x2  $1.735 7.38s  wait 2 frames for Ryu to reappear from invincibility blink s
+#  82 f   978 hp 13 lives2       LEFT+A x14 $1.759 8.2s  Jump left onto the red water tank like the human demo
+#  83 f   988 hp 13 lives2        RIGHT x10 $1.782 8.83s  Steer right onto the upper roof while airborne from wall-kic
+#  84 f  1002 hp 13 lives2        RIGHT x14 $1.798 4.52s  Move right in midair to clear the red enemy and land on the 
+#  85 f  1016 hp 13 lives2        RIGHT x14 $1.813 4.36s  Land on the upper roof safely past the enemy and move right
+#  86 f  1032 hp 13 lives2        RIGHT x16 $1.833 6.43s  approach the red enemy on the right to get in sword range
+#  87 f  1042 hp 13 lives2        RIGHT x10 $1.852 7.04s  Close distance to the red enemy ahead so we can slash it nex
+#  88 f  1058 hp 13 lives2      RIGHT+A x16 $1.871 6.18s  jump right over the red enemy ahead
+#  89 f  1072 hp 13 lives2        RIGHT x14 $1.888 5.37s  Finish jump over the red enemy and land on the roof ahead
+#  90 f  1086 hp 13 lives2        RIGHT x14 $1.903 4.97s  Land safely past the enemy and continue running right along 
+#  91 f  1106 hp 13 lives2        RIGHT x20 $1.919 6.73s  Run right toward the edge of the upper rooftop, following th
+#  92 f  1124 hp 13 lives2        RIGHT x18 $1.935 5.76s  Run off the rooftop edge to drop onto the lower ledge
+#  93 f  1140 hp 13 lives2      RIGHT+A x16 $1.957 8.92s  Jump right off the roof to clear the ledge and stay above th
+#  94 f  1154 hp 13 lives2        RIGHT x14 $1.976 8.03s  Move right in mid-air toward the lower rooftop
+#  95 f  1169 hp 13 lives2         wait x15 $2.010 12.7s  Fall straight down to land safely to the left of the first e
+#  96 f  1191 hp 13 lives2      RIGHT+A x22 $2.033 9.76s  Jump across the gap toward the right building wall to avoid 
+#  97 f  1206 hp 13 lives2        RIGHT x15 $2.059 9.71s  Move right in mid-air to reach the right rooftop
+#  98 f  1218 hp 13 lives2        RIGHT x12 $2.078 6.17s  Continue moving right in mid-air to land on the upper right 
+#  99 f  1230 hp 12 lives2        RIGHT x12 $2.105 9.49s  Move right while falling to clear the enemy below and land o
+# 100 f  1238 hp 12 lives2       LEFT+A x8  $2.136 11.45s  Kick off the wall to the left and upward so we can clear the
+# 101 f  1250 hp 12 lives2        RIGHT x12 $2.161 7.94s  Steer right in mid-air to clear the enemies below and move t
+# 102 f  1256 hp 12 lives2            B x6  $2.181 6.66s  Slash the enemy immediately to Ryu's right
+# 103 f  1274 hp 12 lives2        RIGHT x18 $2.201 6.7s  Run right along the ground while invincible to get past the 
+# 104 f  1286 hp 12 lives2      RIGHT+A x12 $2.520 130.69s  Ryu is blinking invisible; jump right to avoid ground enemie
+# 105 f  1294 hp 12 lives2        RIGHT x8  $2.540 8.42s  Ryu is blinking/invisible this frame; move right briefly to 
+# 106 f  1304 hp 12 lives2        RIGHT x10 $2.563 9.38s  Ryu is flashing invisible from invulnerability frames; move 
+# 107 f  1307 hp 12 lives2         wait x3  $2.591 13.28s  Wait 3 frames so Ryu stops blinking and I can see his exact 
+# 108 f  1317 hp 12 lives2        RIGHT x10 $2.896 139.52s  Land on the walkway and move right away from the enemy behin
+# 109 f  1335 hp 12 lives2        RIGHT x18 $2.917 7.92s  Run right to approach the pit edge and scroll the screen to 
+# 110 f  1347 hp 12 lives2      RIGHT+A x12 $3.226 150.97s  Jump up and right toward the right building's wall to climb 
+# 111 f  1372 hp 12 lives2           UP x25 $3.481 102.89s  Climb up the wall on the right toward the rooftop.
+# 112 f  1397 hp 12 lives2           UP x25 $3.499 5.59s  Climb to the top of the right wall
+# 113 f  1407 hp 12 lives2       LEFT+A x10 $3.524 9.72s  Kick off the right wall to get above the roof edge, then ste
+# 114 f  1422 hp 12 lives2        RIGHT x15 $3.543 6.9s  Steer right in mid-air to land on top of the right building
+# 115 f  1432 hp 12 lives2        RIGHT x10 $3.577 14.51s  Grab the right wall while falling so we can climb up and wal
+# 116 f  1462 hp 12 lives2           UP x30 $3.596 6.39s  Climb up the right wall toward the top of the building
+# 117 f  1477 hp 12 lives2       LEFT+A x15 $3.621 9.98s  Jump up and left to cling to the left wall of the vertical s
+# 118 f  1507 hp 12 lives2           UP x30 $3.641 7.22s  Climb up to the top of the left wall
+# 119 f  1522 hp 12 lives2      RIGHT+A x15 $3.664 8.5s  Kick off the left wall to the right to grab the top of the r
+# 120 f  1528 hp 12 lives2       LEFT+A x6  $3.698 14.24s  Kick off the right wall slightly left and up into the gap so
+# 121 f  1543 hp 12 lives2        RIGHT x15 $3.723 9.45s  Steer right in mid-air after wall-kick to land on top of the
+# 122 f  1553 hp 12 lives2       LEFT+A x10 $3.754 12.88s  Kick off the right wall with a higher jump to clear the roof
+# 123 f  1565 hp 12 lives2      LEFT+UP x12 $3.787 12.72s  Grab the left wall of the shaft and start climbing up toward
+# 124 f  1590 hp 12 lives2           UP x25 $3.807 7.63s  Climb up the left wall to the top so we can jump across to t
+# 125 f  1605 hp 12 lives2      RIGHT+A x15 $3.827 7.35s  Kick off the left wall to the right to jump up onto the righ
+# 126 f  1615 hp 12 lives2       LEFT+A x10 $3.853 11.74s  Kick off the right wall up and left to clear the top ledge
+# 127 f  1627 hp 12 lives2      RIGHT+A x12 $3.878 7.98s  Arc right in mid-air to land on top of the right building ro
+# 128 f  1637 hp 12 lives2      RIGHT+A x10 $3.903 10.16s  Keep moving right at peak of wall-jump to land on top of the
+# 129 f  1657 hp 12 lives2           UP x20 $3.921 6.3s  Climb to the top of the right wall to prepare for kicking of
+# 130 f  1672 hp 12 lives2        RIGHT x15 $3.949 10.48s  Walk right toward the red orb and check the right side of th
+# 131 f  1688 hp 12 lives2       LEFT+A x16 $3.978 12.37s  Jump left across the gap to grab the left wall and climb up 
+# 132 f  1700 hp 12 lives2        RIGHT x12 $4.011 15.07s  Move right in mid-air to grab onto the right building's wall
+# 133 f  1715 hp 12 lives2         LEFT x15 $4.227 92.75s  Move left into the vertical shaft toward the left wall to cl
+# 134 f  1730 hp 12 lives2         LEFT x15 $4.576 156.83s  Move left to get back to the climbable platforms on the left
+# 135 f  1748 hp 12 lives2       LEFT+A x18 $4.611 20.09s  Jump up-left toward the upper-left building wall to climb up
+# 136 f  1770 hp 12 lives2           UP x22 $4.636 21.52s  Climb up to the top of the left wall
+# 137 f  1785 hp 12 lives2      RIGHT+A x15 $4.657 9.74s  Kick off the left wall to jump across the gap onto the right
+# 138 f  1795 hp 12 lives2       LEFT+A x10 $4.683 12.43s  Kick off the right wall to get height, then steer right onto
+# 139 f  1807 hp 12 lives2      RIGHT+A x12 $4.709 10.9s  Arc back to the right to land on top of the right building
+# 140 f  1815 hp 12 lives2        RIGHT x8  $4.740 30.06s  Move right to grab onto the wall of the right building
+# 141 f  1835 hp 12 lives2           UP x20 $4.757 5.59s  Climb up the right wall to reach the top edge before kicking
+# 142 f  1849 hp 12 lives2      RIGHT+A x14 $5.081 154.82s  Jump right to grab the right building wall and avoid the ene
+# 143 f  1879 hp 12 lives2           UP x30 $5.097 6.0s  Climb up to the top edge of the right wall just like the hum
+# 144 f  1889 hp 12 lives2       LEFT+A x10 $5.119 8.3s  Kick off the right wall to gain height, then steer right ont
+# 145 f  1899 hp 12 lives2      LEFT+UP x10 $5.144 10.77s  Grab the left wall and climb up so I can jump across onto th
+# 146 f  1913 hp 12 lives2      RIGHT+A x14 $5.169 12.42s  Kick off the left wall to jump up and right onto the roof of
+# 147 f  1919 hp 12 lives2       LEFT+A x6  $5.192 8.31s  Kick off the right wall to jump up above the roof ledge
+# 148 f  1934 hp 12 lives2      RIGHT+A x15 $5.212 7.91s  Steer right and extend jump to land on top of the right buil
+# 149 f  1944 hp 12 lives2      RIGHT+A x10 $5.244 14.56s  Continue jump arc right to land on top of the right building
+# 150 f  1952 hp 12 lives2       LEFT+A x8  $5.264 7.77s  Kick off the wall to the left and upward to clear the top le
+# 151 f  1966 hp 12 lives2        RIGHT x14 $5.286 21.21s  Drift right in mid-air to land on top of the right rooftop
+# 152 f  1980 hp 12 lives2     RIGHT+UP x14 $5.311 20.59s  Grab the right wall and climb all the way to the top edge
+# 153 f  1987 hp 12 lives2       LEFT+A x7  $5.337 8.2s  Kick off the right wall to gain height so we can steer right
+# 154 f  2001 hp 12 lives2      RIGHT+A x14 $5.361 8.72s  Arc up and right to clear the edge and land on top of the ri
+# 155 f  2011 hp 12 lives2           UP x10 $5.389 10.75s  Climb to the very top edge of the right wall before kicking 
+# 156 f  2031 hp 11 lives2           UP x20 $5.406 5.18s  Climb to the top of the right wall
+# 157 f  2056 hp 11 lives2           UP x25 $5.429 8.27s  Climb to the top of the wall on the right so we can wall-jum
+# 158 f  2057 hp 11 lives2         wait x1  $5.461 13.08s  Ryu is invisible on this frame (likely blinking); advance 1 
+# 159 f  2064 hp 11 lives2       LEFT+A x7  $5.486 8.75s  Kick off the wall to the left and upward so we can steer rig
+# 160 f  2079 hp 11 lives2        RIGHT x15 $5.515 17.55s  Curve right in mid-air after wall-kick to land on top of the
+# 161 f  2089 hp 11 lives2       LEFT+A x10 $5.549 15.45s  Kick off the right wall to grab the left wall or land on the
+# 162 f  2109 hp 11 lives2           UP x20 $5.586 15.37s  Climb up to the top of the left wall of the shaft so we can 
+# 163 f  2114 hp 11 lives2      RIGHT+B x5  $5.886 131.27s  Face right and slash the enemy immediately to Ryu's right
+# 164 f  2118 hp 11 lives2        RIGHT x4  $6.287 161.97s  Finish slash animation and turn right toward the enemy and l
+# 165 f  2124 hp 11 lives2        RIGHT x6  $6.318 12.57s  Finish slash animation, turn right, and approach the enemy
+# 166 f  2132 hp 11 lives2        RIGHT x8  $6.348 12.93s  Close distance to the enemy ahead before slashing
+# 167 f  2136 hp 11 lives2            B x4  $6.374 19.46s  Slash the enemy right in front of Ryu before jumping up into
+# 168 f  2146 hp 11 lives2        RIGHT x10 $6.401 12.32s  Finish slashing the enemy and walk toward the right edge
+# 169 f  2160 hp 11 lives2        RIGHT x14 $6.429 13.13s  Run right toward the edge of the lower rooftop to prepare to
+# 170 f  2178 hp 11 lives2       LEFT+A x18 $6.463 26.8s  Jump up and left toward the upper wall of the left building,
+# 171 f  2198 hp 11 lives2           UP x20 $6.484 8.89s  Climb up the wall on Ryu's right to reach the top edge
+  api error (attempt 1): TimeoutError('The read operation timed out')
+# 172 f  2210 hp 11 lives2        RIGHT x12 $6.564 47.68s  Run right toward the pit edge and check if Ryu is on the gro
+# 173 f  2230 hp 11 lives2       LEFT+A x20 $6.586 8.98s  Jump up and left across the gap to grab the right wall of th
+# 174 f  2248 hp 11 lives2           UP x18 $6.614 14.88s  Climb up the right wall toward the roof and away from the en
+# 175 f  2268 hp 11 lives2           UP x20 $6.640 12.0s  Climb up the wall of the right building toward the roof
+# 176 f  2286 hp 11 lives2       LEFT+A x18 $6.685 25.05s  Jump up and left to grab the upper wall of the left building
+# 177 f  2306 hp 11 lives2           UP x20 $6.952 120.72s  Climb up to the top of the right wall
+# 178 f  2331 hp 11 lives2           UP x25 $7.256 137.16s  Climb up the right wall to get away from the enemy below and
+# 179 f  2351 hp 11 lives2        RIGHT x20 $7.292 15.15s  Run right toward the edge of the walkway to get away from th
+# 180 f  2366 hp 11 lives2       LEFT+A x15 $7.320 10.93s  Jump up-left into the gap between buildings to reach the cli
+# 181 f  2386 hp 11 lives2           UP x20 $7.375 23.23s  Climb up the wall toward the top of the right building
+# 182 f  2396 hp 11 lives2         LEFT x10 $7.435 27.82s  Move left away from the pit on the right and land on the low
+# 183 f  2414 hp 11 lives2       LEFT+A x18 $7.462 9.16s  Jump up-left into the gap to grab the right wall of the left
+# 184 f  2426 hp 11 lives2         LEFT x12 $7.488 9.1s  Grab the left wall of the shaft so we can climb to the top a
+# 185 f  2451 hp 11 lives2           UP x25 $7.508 8.18s  Climb to the top of the left wall so we can jump across to t
+# 186 f  2466 hp 11 lives2      RIGHT+A x15 $7.531 8.86s  Kick off the left wall to the right to grab the right buildi
+# 187 f  2476 hp 11 lives2       LEFT+A x10 $7.558 9.32s  Kick off the right wall upward and slightly left to clear th
+# 188 f  2488 hp 11 lives2       LEFT+A x12 $7.583 9.38s  Continue jumping up and left to land on top of the left buil
+# 189 f  2503 hp 11 lives2      RIGHT+A x15 $7.622 15.0s  Kick off the left wall to jump right onto the rooftop of the
+# 190 f  2510 hp 11 lives2       LEFT+A x7  $7.648 11.33s  Kick off the wall on the right to gain height above the roof
+# 191 f  2525 hp 11 lives2        RIGHT x15 $7.663 4.71s  Steer right in midair to land on top of the right building
+# 192 f  2540 hp 11 lives2        RIGHT x15 $7.682 5.79s  Land on the rooftop of the right building and advance right
+# 193 f  2552 hp 11 lives2           UP x12 $7.703 8.47s  Climb to the very top of the wall before kicking off onto th
+# 194 f  2559 hp 11 lives2       LEFT+A x7  $7.724 8.17s  Kick off the right wall to gain height, then curve right ont
+# 195 f  2577 hp 11 lives2        RIGHT x18 $7.740 5.55s  Steer right in mid-air to land on top of the right building.
+# 196 f  2587 hp 11 lives2        RIGHT x10 $7.762 9.66s  Continue moving right to land on the upper roof and proceed.
+# 197 f  2597 hp 11 lives2       LEFT+A x10 $7.789 11.11s  Kick off the wall up and left to gain enough height to clear
+# 198 f  2612 hp 11 lives2        RIGHT x15 $7.804 6.35s  Land on top of the right building roof from mid-air
+# 199 f  2620 hp 11 lives2        RIGHT x8  $7.829 10.44s  Move right to either land on the right rooftop or grab the r
+# 200 f  2635 hp 11 lives2           UP x15 $7.849 8.59s  climb to top of right wall before kicking off onto the roof
+# 201 f  2641 hp 11 lives2            B x6  $7.865 5.75s  Slash the enemy right in front of Ryu
+# 202 f  2647 hp 11 lives2         LEFT x6  $7.924 25.81s  Finish slash recovery and step slightly left away from enemy
+# 203 f  2661 hp 11 lives2       LEFT+A x14 $7.958 14.39s  Jump up and left to grab the wall of the left building in th
+# 204 f  2673 hp 11 lives2      RIGHT+A x12 $7.979 7.26s  Kick off the left wall to jump across the gap onto the right
+# 205 f  2689 hp 11 lives2     RIGHT+UP x16 $7.998 8.64s  Grab the wall of the right building and climb up toward the 
+# 206 f  2698 hp 11 lives2       LEFT+A x9  $8.031 13.82s  Kick off the right wall upward and slightly left to clear th
+# 207 f  2710 hp 11 lives2      RIGHT+A x12 $8.053 10.33s  Air-control right while continuing ascent to land on top of 
+# 208 f  2728 hp 11 lives2     RIGHT+UP x18 $8.078 11.53s  grab the right wall and climb to its top
+# 209 f  2738 hp 11 lives2        RIGHT x10 $8.461 152.18s  Move right in the air to grab onto the right building's wall
+# 210 f  2743 hp 11 lives2            B x5  $8.843 177.59s  Slash the enemy in front of Ryu safely in case he turns left
+# 211 f  2757 hp 11 lives2         LEFT x14 $8.871 11.3s  Move left into the gap between the buildings to jump onto th
+# 212 f  2772 hp 11 lives2       LEFT+A x15 $8.899 11.5s  Jump left into the gap to grab the right wall of the left bu
+# 213 f  2787 hp 11 lives2     RIGHT+UP x15 $8.917 5.21s  Move right to cling to the right building's wall and start c
+# 214 f  2799 hp 11 lives2       LEFT+A x12 $8.939 7.42s  Kick off the right wall up and left to stick to the upper pa
+# 215 f  2811 hp 11 lives2        RIGHT x12 $8.986 19.46s  Move right away from the enemy on the left toward the right 
+# 216 f  2826 hp 11 lives2      RIGHT+A x15 $9.022 22.14s  Jump right away from the enemy on the left toward the red or
+# 217 f  2836 hp 11 lives2         LEFT x10 $9.081 24.68s  Steer left away from the orb and pit, toward the gap between
+# 218 f  2850 hp 11 lives2         LEFT x14 $9.107 9.03s  Drift left in mid-air to grab onto the right wall of the lef
+# 219 f  2870 hp 11 lives2           UP x20 $9.128 7.18s  Climb up the wall of the right building
+# 220 f  2885 hp 11 lives2       LEFT+A x15 $9.159 11.05s  Jump up and left to cling to the right edge of the left buil
+# 221 f  2905 hp 11 lives2     RIGHT+UP x20 $9.196 15.61s  Climb up the left wall of the right building toward the roof
+# 222 f  2917 hp 11 lives2           UP x12 $9.258 28.09s  Test if clinging to wall to climb up toward the roof, or lan
+# 223 f  2935 hp 11 lives2       LEFT+A x18 $9.287 9.56s  Jump up and left into the shaft to cling to the left wall, f
+# 224 f  2949 hp 11 lives2           UP x14 $9.392 44.22s  Climb up the wall and release A so we can wall-jump left on 
+# 225 f  2964 hp 11 lives2           UP x15 $9.455 28.17s  Climb up if clinging, or land safely on the platform below i
+# 226 f  2974 hp 11 lives2         LEFT x10 $9.909 162.62s  Move left toward the enemy to get in range to slash him, hea
+# 227 f  2990 hp 11 lives2      RIGHT+A x16 $9.934 7.81s  Jump up and right to cling to the left wall of the right bui
+# 228 f  3010 hp 11 lives2           UP x20 $9.955 8.33s  Climb to the top of the right building's wall
+# 229 f  3030 hp 11 lives2           UP x20 $9.975 7.11s  climb to the top of the right wall
+# 230 f  3048 hp 11 lives2       LEFT+A x18 $10.018 19.29s  Jump up and left over the knife enemy to latch onto the righ
+# 231 f  3060 hp 11 lives2         LEFT x12 $10.041 7.99s  Move left in mid-air to grab onto the left wall of the shaft
+# 232 f  3080 hp 11 lives2           UP x20 $10.061 7.32s  Climb up the left wall to the top edge so we can jump across
+# 233 f  3094 hp 11 lives2      RIGHT+A x14 $10.081 6.89s  Kick off the left wall to the right to grab the upper right 
+# 234 f  3104 hp 11 lives2     RIGHT+UP x10 $10.114 13.23s  Grab the right wall and climb to its top edge
+# 235 f  3114 hp 11 lives2       LEFT+A x10 $10.135 8.78s  Kick off the right wall upward to clear the roof edge, then 
+# 236 f  3129 hp 11 lives2        RIGHT x15 $10.161 9.0s  steer right in mid-air to land on top of the right roof
+# 237 f  3137 hp 11 lives2        RIGHT x8  $10.184 9.7s  Move right to either land on the right roof or grab the righ
+# 238 f  3152 hp 10 lives2           UP x15 $10.208 8.65s  Climb up to the top of the right wall
+# 239 f  3177 hp 10 lives2           UP x25 $10.227 6.14s  Climb up to the top of the wall on the right
+# 240 f  3192 hp 10 lives2       LEFT+A x15 $10.250 8.2s  Jump up and left to grab the left wall of the vertical shaft
+# 241 f  3202 hp 10 lives2        RIGHT x10 $10.272 7.88s  Move right in mid-air after wall kick to land on the upper r
+# 242 f  3204 hp 10 lives2         wait x2  $10.297 9.52s  wait 2 frames to see where Ryu is (currently blinking)
+# 243 f  3205 hp 10 lives2         wait x1  $10.319 8.77s  Ryu is flickering invisible; wait 1 frame to see his positio
+# 244 f  3215 hp 10 lives2        RIGHT x10 $10.337 10.62s  Move right in mid-air to grab onto the right wall of the sha
+# 245 f  3245 hp 10 lives2           UP x30 $10.357 7.33s  Climb up the right wall toward the top of the shaft
+# 246 f  3270 hp 10 lives2           UP x25 $10.376 7.76s  climb to the top of the right wall
+# 247 f  3280 hp 10 lives2       LEFT+A x10 $10.399 7.97s  Kick off the right wall to gain height so we can steer right
+# 248 f  3290 hp 10 lives2        RIGHT x10 $10.415 5.77s  steer right in mid-air to land on top of the right roof
+# 249 f  3298 hp 10 lives2      RIGHT+B x8  $10.437 8.62s  Land on the right roof while slashing in case the enemy walk
+# 250 f  3304 hp 10 lives2        RIGHT x6  $10.468 13.16s  Move right in mid-air to grab onto the right building's wall
+# 251 f  3324 hp 10 lives2           UP x20 $10.486 7.77s  Climb up the right wall toward the top of the building
+# 252 f  3340 hp 10 lives2       LEFT+A x16 $10.508 8.33s  Jump up and left to grab the left wall of the shaft, followi
+# 253 f  3360 hp 10 lives2           UP x20 $10.529 9.2s  Climb up the left wall to the top of the shaft
+# 254 f  3372 hp 10 lives2      RIGHT+A x12 $10.546 9.04s  Kick off the left wall to grab the right wall
+# 255 f  3382 hp 10 lives2     RIGHT+UP x10 $10.569 8.58s  stick to the right wall and climb up toward the rooftop
+# 256 f  3390 hp  9 lives2       LEFT+A x8  $10.591 8.4s  Kick off the right wall up and left to get above the ledge
+# 257 f  3400 hp  9 lives2         LEFT x10 $10.616 10.53s  Land safely on the left roof to avoid colliding with the ene
+# 258 f  3403 hp  9 lives2        RIGHT x3  $10.640 11.49s  Advance a few frames so Ryu becomes visible from invincibili
+# 259 f  3419 hp  9 lives2      RIGHT+A x16 $10.672 13.28s  Kick off the left wall to the right and jump over the enemy 
+# 260 f  3431 hp  9 lives2        RIGHT x12 $10.691 11.5s  Recover from knockback toward the right wall/roof
+# 261 f  3441 hp  9 lives2        RIGHT x10 $10.714 9.63s  Recover from knockback and try to land on the upper roof or 
+# 262 f  3449 hp  9 lives2       LEFT+A x8  $10.734 7.26s  Kick off the wall on Ryu's right to gain height above the ro
+# 263 f  3457 hp  9 lives2      RIGHT+B x8  $10.756 9.96s  Move right onto the rooftop while air-slashing the enemy on 
+# 264 f  3465 hp  8 lives2        RIGHT x8  $10.786 17.24s  Move right to land on the upper right roof and release B so 
+# 265 f  3473 hp  8 lives2      RIGHT+B x8  $10.804 7.5s  Slash the enemy on the roof edge while moving right to land
+# 266 f  3479 hp  8 lives2        RIGHT x6  $10.829 10.1s  Move right to land on the roof while releasing B so we can s
+# 267 f  3487 hp  8 lives2      RIGHT+B x8  $10.849 7.92s  Move right across the gap onto the roof and slash in mid-air
+# 268 f  3491 hp  8 lives2         UP+B x4  $10.873 9.58s  Throw shuriken to kill the enemy on the next roof before jum
+# 269 f  3507 hp  8 lives2      RIGHT+A x16 $10.892 7.69s  Jump across the gap onto the next rooftop
+# 270 f  3515 hp  8 lives2        RIGHT x8  $10.917 10.64s  Guide Ryu across the gap toward the right rooftop
+# 271 f  3525 hp  8 lives2        RIGHT x10 $10.941 9.84s  Move right in midair to land on the right rooftop behind the
+# 272 f  3533 hp  8 lives2            B x8  $10.974 15.46s  Drop straight down onto the roof behind the enemy and slash 
+# 273 f  3539 hp  8 lives2        RIGHT x6  $10.994 8.33s  Move right onto the rooftop while releasing B to prepare ano
+# 274 f  3545 hp  8 lives2            B x6  $11.012 5.8s  Slash the enemy right in front of Ryu on the rooftop
+# 275 f  3559 hp  7 lives2        RIGHT x14 $11.028 7.29s  Enemy is being slashed; run right along the upper rooftop
+# 276 f  3565 hp  7 lives2      RIGHT+B x6  $11.053 9.07s  land on rooftop and slash the enemy ahead
+# 277 f  3573 hp  7 lives2        RIGHT x8  $11.074 9.49s  Land on the rooftop to the right behind the enemy
+# 278 f  3581 hp  7 lives2        RIGHT x8  $11.092 7.38s  Land on the right rooftop behind the enemy
+# 279 f  3591 hp  7 lives2      RIGHT+A x10 $11.115 9.45s  Kick off the left wall to jump right across the gap toward t
+# 280 f  3599 hp  7 lives2      RIGHT+A x8  $11.133 6.85s  clear the roof edge and land on the right rooftop behind the
+# 281 f  3605 hp  7 lives2       LEFT+A x6  $11.154 7.63s  Kick off the wall to the left and upward so I can steer righ
+# 282 f  3615 hp  7 lives2        RIGHT x10 $11.172 6.61s  drift right in mid-air to land on top of the right rooftop
+# 283 f  3625 hp  7 lives2        RIGHT x10 $11.189 6.02s  Land on the right rooftop and move toward the enemy
+# 284 f  3630 hp  7 lives2       LEFT+A x5  $11.208 6.97s  Kick off the wall to get above the roof edge
+# 285 f  3635 hp  7 lives2        RIGHT x5  $11.238 12.63s  Ryu is flickering invisible; steer right briefly so we can l
+# 286 f  3643 hp  7 lives2        RIGHT x8  $11.255 5.98s  Land on the right rooftop behind the enemy
+# 287 f  3653 hp  7 lives2        RIGHT x10 $11.271 5.33s  Land on the right rooftop and move toward the enemy
+# 288 f  3661 hp  7 lives2       LEFT+A x8  $11.291 5.9s  Kick off the wall to the left and upward so we can clear the
+# 289 f  3671 hp  7 lives2        RIGHT x10 $11.306 4.09s  Steer right in mid-air to land on top of the right building 
+# 290 f  3683 hp  7 lives2        RIGHT x12 $11.321 4.09s  Land on the right rooftop
+# 291 f  3688 hp  7 lives2       LEFT+A x5  $11.347 8.39s  Kick off the right wall to get above the roof ledge
+# 292 f  3698 hp  7 lives2      RIGHT+A x10 $11.369 6.92s  Curve right and maintain jump height to land on top of the r
+# 293 f  3704 hp  7 lives2       LEFT+A x6  $11.386 5.62s  kick off the wall to get above the roof ledge
+# 294 f  3716 hp  7 lives2        RIGHT x12 $11.404 6.35s  Arc right in mid-air to land on top of the right building
+# 295 f  3726 hp  7 lives2        RIGHT x10 $11.424 6.22s  Finish moving right in mid-air to land on top of the right b
+# 296 f  3736 hp  7 lives2       LEFT+A x10 $11.455 11.0s  Kick off the wall high enough to clear the top ledge, then c
+# 297 f  3748 hp  7 lives2      RIGHT+A x12 $11.479 7.66s  Steer right onto the upper right rooftop while maintaining j
+# 298 f  3758 hp  7 lives2      RIGHT+A x10 $11.504 9.4s  Continue jump arc to land on top of the right rooftop
+# 299 f  3768 hp  7 lives2           UP x10 $11.523 6.33s  Climb to the top edge of the right wall before kicking off o
+# 300 f  3780 hp  7 lives2      RIGHT+A x12 $11.552 10.8s  Recover from knockback, move away from the ground enemy, and
+# 301 f  3795 hp  7 lives2      RIGHT+A x15 $11.577 8.81s  Jump right to grab the vertical wall of the right building
+# 302 f  3815 hp  7 lives2       LEFT+A x20 $11.609 13.21s  Jump up and left into the gap to cling to the wall of the le
+# 303 f  3830 hp  7 lives2      RIGHT+A x15 $11.641 12.9s  Jump right to cling to the left wall of the right building
+# 304 f  3848 hp  7 lives2       LEFT+A x18 $11.671 10.25s  Jump up-left into the vertical shaft to grab the wall like i
+# 305 f  3860 hp  7 lives2      RIGHT+A x12 $11.983 126.37s  Jump right to test if the tall building's left edge is climb
+# 306 f  3878 hp  7 lives2       LEFT+A x18 $12.007 9.98s  Jump up and left into the gap to cling to the wall of the le
+# 307 f  3893 hp  7 lives2      RIGHT+A x15 $12.039 12.78s  Jump right to grab onto the climbable wall of the upper righ
+# 308 f  3908 hp  7 lives2        RIGHT x15 $12.078 14.72s  walk right along lower walkway toward the pit edge
+# 309 f  3923 hp  7 lives2         LEFT x15 $12.110 15.83s  Move left toward the vertical shaft between the two building
+# 310 f  3941 hp  7 lives2       LEFT+A x18 $12.143 14.37s  Jump up and left into the vertical shaft to grab the buildin
+# 311 f  3951 hp  7 lives2         LEFT x10 $12.162 7.5s  Move left in mid-air to stick to the left wall of the gap
+# 312 f  3969 hp  7 lives2           UP x18 $12.182 6.54s  Climb up the left wall to reach the top of the gap
+# 313 f  3984 hp  7 lives2      RIGHT+A x15 $12.200 7.36s  Kick off the left wall to jump across the gap and grab the r
+# 314 f  3994 hp  7 lives2       LEFT+A x10 $12.227 10.85s  Kick off the right wall upward and left so we can arc back r
+# 315 f  4009 hp  7 lives2      RIGHT+A x15 $12.256 12.59s  Curve back right while finishing the wall-kick jump to land 
+# 316 f  4019 hp  7 lives2     RIGHT+UP x10 $12.282 13.57s  Grab the right wall and climb to the top edge
+# 317 f  4044 hp  7 lives2           UP x25 $12.302 6.86s  Climb up the right wall toward the roof
+# 318 f  4059 hp  7 lives2       LEFT+A x15 $12.326 9.79s  Jump left onto the wall of the left building to climb up and
+# 319 f  4084 hp  7 lives2           UP x25 $12.348 7.98s  Climb to the top of the left wall of the shaft so we can jum
+# 320 f  4099 hp  7 lives2      RIGHT+A x15 $12.368 7.3s  Kick off the left wall toward the right wall to climb higher
+# 321 f  4111 hp  7 lives2           UP x12 $12.388 7.0s  Climb to the top edge of the right wall before kicking off
+# 322 f  4119 hp  7 lives2       LEFT+A x8  $12.409 7.21s  Kick off the right wall upward and slightly left to clear th
+# 323 f  4133 hp  7 lives2        RIGHT x14 $12.432 10.04s  Steer right in mid-air to land on top of the right building
+# 324 f  4141 hp  7 lives2        RIGHT x8  $12.456 7.58s  Move right to grab the upper wall of the right building
+# 325 f  4156 hp  7 lives2           UP x15 $12.476 8.68s  climb to the top edge of the right wall before kicking off o
+# 326 f  4171 hp  7 lives2       LEFT+A x15 $12.504 11.66s  Jump up-left to grab the vertical wall of the left building,
+# 327 f  4196 hp  7 lives2           UP x25 $12.523 7.32s  Climb to the top of the left wall of the shaft
+# 328 f  4211 hp  7 lives2      RIGHT+A x15 $12.541 7.05s  Kick off the left wall to the right and jump up onto the rig
+# 329 f  4221 hp  7 lives2       LEFT+A x10 $12.568 10.74s  Kick off the right wall up and left to clear the top ledge
+# 330 f  4233 hp  7 lives2        RIGHT x12 $12.593 12.08s  Steer right in mid-air to land on top of the right building.
+# 331 f  4243 hp  7 lives2        RIGHT x10 $12.614 10.76s  Move right to grab the left wall of the right building near 
+# 332 f  4258 hp  7 lives2     RIGHT+UP x15 $12.643 11.68s  Grab the right wall and climb up toward the roof
+# 333 f  4276 hp  7 lives2       LEFT+A x18 $12.682 17.48s  Jump up and left into the shaft to cling to the left buildin
+# 334 f  4301 hp  7 lives2           UP x25 $12.702 8.13s  Climb up to the top edge of the right building wall
+# 335 f  4316 hp  7 lives2        RIGHT x15 $12.755 25.3s  Move right toward the ledge to scroll the camera and see the
+# 336 f  4331 hp  7 lives2       LEFT+A x15 $12.792 17.08s  Jump up and left away from the red orb to grab the left buil
+# 337 f  4351 hp  7 lives2           UP x20 $12.823 14.23s  Climb to the top of the right wall
+# 338 f  4376 hp  7 lives2           UP x25 $12.860 16.0s  Climb up the right wall toward the roof
+# 339 f  4392 hp  7 lives2       LEFT+A x16 $12.895 15.77s  Jump left across the gap to grab the right wall of the left 
+# 340 f  4407 hp  7 lives2       LEFT+A x15 $12.928 18.95s  Kick off or steer left to grab the left wall so we can climb
+# 341 f  4427 hp  7 lives2           UP x20 $12.959 13.2s  Climb up the right wall above the fireball and reach the top
+# 342 f  4445 hp  7 lives2       LEFT+A x18 $12.989 13.21s  Jump up and left to grab the wall on the left side of the ga
+# 343 f  4457 hp  7 lives2        RIGHT x12 $13.014 12.58s  steer right in mid-air to grab the right wall
+# 344 f  4482 hp  7 lives2           UP x25 $13.036 8.1s  Climb to the very top of the right wall before kicking off o
+# 345 f  4490 hp  7 lives2       LEFT+A x8  $13.057 8.4s  kick off the right wall upward to clear the roof ledge
+# 346 f  4506 hp  7 lives2      RIGHT+A x16 $13.079 8.47s  Arc right and upward to land on top of the right rooftop
+# 347 f  4521 hp  7 lives2           UP x15 $13.281 91.34s  Climb to the very top of the right wall before kicking off o
+# 348 f  4536 hp  7 lives2      RIGHT+A x15 $13.303 8.47s  Move right away from the enemy and jump onto the right wall
+# 349 f  4566 hp  7 lives2           UP x30 $13.325 7.6s  Climb straight up the right wall to reach the top edge.
+# 350 f  4586 hp  7 lives2           UP x20 $13.351 9.22s  Climb to the top of the right wall before kicking off to lan
+# 351 f  4594 hp  7 lives2       LEFT+A x8  $13.369 8.08s  Kick off the right wall up and left to clear the top ledge
+# 352 f  4606 hp  7 lives2      RIGHT+A x12 $13.394 9.05s  Curve back right while still rising from the wall kick to la
+# 353 f  4614 hp  7 lives2        RIGHT x8  $13.423 11.67s  Move right to grab the right wall near the top
+# 354 f  4632 hp  6 lives2           UP x18 $13.446 8.43s  Climb to the top of the right wall
+# 355 f  4633 hp  6 lives2         wait x1  $13.466 5.99s  Ryu is invisible on this frame (blinking); advance 1 frame t
+# 356 f  4658 hp  6 lives2           UP x25 $13.484 5.99s  Climb up to the top of the right wall
+# 357 f  4668 hp  6 lives2       LEFT+A x10 $13.521 15.06s  Kick off the right building's wall to get above the ledge an
+# 358 f  4678 hp  6 lives2        RIGHT x10 $13.550 10.99s  Curve back right after wall kick to land on top of the right
+# 359 f  4681 hp  6 lives2            B x3  $13.573 8.25s  Ryu is flickering invisible; slash in case an enemy is right
+# 360 f  4691 hp  6 lives2        RIGHT x10 $13.596 7.65s  Move right in mid-air to cling to the right wall above the e
+# 361 f  4713 hp  5 lives2           UP x22 $13.626 11.79s  Climb up the right wall toward the top of the building
+# 362 f  4725 hp  5 lives2      RIGHT+A x12 $13.653 10.85s  Jump right to grab the right building's wall and avoid the e
+# 363 f  4729 hp  5 lives2            B x4  $13.678 9.98s  Slash the enemy right in front of Ryu
+# 364 f  4735 hp  5 lives2         wait x6  $13.710 12.22s  Let the current sword slash finish killing the enemy in fron
+# 365 f  4750 hp  5 lives2      RIGHT+A x15 $13.745 14.78s  Jump up and right to grab the vertical wall of the right bui
+# 366 f  4753 hp  5 lives2         wait x3  $13.769 8.77s  Ryu is flickering invisible on this frame; wait 3 frames to 
+# 367 f  4765 hp  5 lives2       LEFT+A x12 $13.794 9.17s  Wall-jump from the right wall to the left wall to climb up l
+# 368 f  4785 hp  5 lives2      LEFT+UP x20 $13.817 8.05s  Grab the left wall and climb up toward the top of the shaft
+# 369 f  4795 hp  5 lives2      RIGHT+A x10 $13.845 11.33s  Kick off left wall toward the right wall to climb higher
+# 370 f  4805 hp  5 lives2       LEFT+A x10 $13.871 8.41s  Kick off the right wall to jump up onto the left roof, avoid
+# 371 f  4815 hp  5 lives2         LEFT x10 $13.893 7.55s  Move left to grab the left wall of the gap
+# 372 f  4830 hp  5 lives2      LEFT+UP x15 $13.921 10.46s  Grab the left wall of the gap and climb up toward the top.
+# 373 f  4850 hp  5 lives2        RIGHT x20 $13.961 18.7s  Walk right to avoid the enemy falling from the upper roof an
+# 374 f  4865 hp  5 lives2       LEFT+A x15 $13.983 6.8s  Jump up and left to grab the left wall of the gap, matching 
+# 375 f  4885 hp  5 lives2           UP x20 $14.002 7.56s  Climb up the right wall toward the roof
+# 376 f  4897 hp  5 lives2       LEFT+A x12 $14.046 17.94s  Jump/move onto the left wall of the shaft so we can climb up
+# 377 f  4909 hp  5 lives2         LEFT x12 $14.095 21.17s  Move left toward the lower-left roof to climb up to the uppe
+# 378 f  4924 hp  5 lives2         LEFT x15 $14.404 130.72s  walk left toward the lower-left roof to climb up to the uppe
+# 379 f  4942 hp  5 lives2        RIGHT x18 $14.428 10.05s  Run right toward the gap between buildings to climb up
+# 380 f  4962 hp  5 lives2        RIGHT x20 $14.451 9.57s  Advance right along the street to see what lies past the dro
+# 381 f  4982 hp  5 lives2        RIGHT x20 $14.482 13.52s  Run right toward the edge of the lower roof to prepare to ju
+# 382 f  5002 hp  5 lives2       LEFT+A x20 $14.514 14.88s  Jump left into the gap to cling to the left wall of the shaf
+# 383 f  5017 hp  5 lives2         LEFT x15 $14.545 14.9s  Move left across the gap toward the left building's wall to 
+# 384 f  5027 hp  5 lives2        RIGHT x10 $14.569 10.76s  recover from knockback and move toward the right wall
+# 385 f  5042 hp  5 lives2         LEFT x15 $14.631 27.78s  Go left to climb onto the upper roof, since the lower path e
+# 386 f  5060 hp  5 lives2        RIGHT x18 $14.668 15.71s  Move right away from the enemy on the left and approach the 
+# 387 f  5078 hp  5 lives2       LEFT+A x18 $14.711 20.49s  Jump up and left into the gap to grab the right wall of the 
+# 388 f  5090 hp  5 lives2         LEFT x12 $14.763 26.53s  Move left to land safely on the walkway away from the pit on
+# 389 f  5115 hp  5 lives2           UP x25 $14.783 7.47s  Climb up the wall to the top edge so we can wall-jump onto t
+# 390 f  5125 hp  5 lives2        RIGHT x10 $14.832 22.98s  Move right away from the enemy and approach the rooftop edge
+# 391 f  5143 hp  5 lives2       LEFT+A x18 $14.870 16.21s  Jump up and left to grab the climbable wall on the left side
+# 392 f  5158 hp  5 lives2         LEFT x15 $14.900 13.37s  Recover from knockback safely on the ledge without falling i
+# 393 f  5170 hp  5 lives2        RIGHT x12 $14.920 8.02s  Move right to grab onto the right building wall
+# 394 f  5188 hp  5 lives2       LEFT+A x18 $14.967 18.94s  Jump left over the approaching enemy to grab the climbable r
+  api error (attempt 1): TimeoutError('The read operation timed out')
+# 395 f  5208 hp  5 lives2           UP x20 $14.996 11.67s  Climb up to the top of the right wall to get onto the upper 
+# 396 f  5223 hp  5 lives2      RIGHT+A x15 $15.022 9.44s  Jump right onto the vertical wall to cling to it
+{
+ "run": "gemini-neon-demo1",
+ "agent": "gemini",
+ "model": "gemini-4-neon",
+ "calls": 397,
+ "frames": 5223,
+ "seconds_game": 87.0,
+ "final": {
+  "health": 5,
+  "lives": 2,
+  "score": 7
+ },
+ "cleared_stage1": false,
+ "clear_frame": null,
+ "clear_time_sec": null,
+ "damage_taken": 11,
+ "deaths": 0,
+ "score": 7,
+ "hud_changes_at_frame": [],
+ "cost_usd": 15.0217,
+ "tokens_in": 1052663,
+ "tokens_out": 540553,
+ "wall_sec": 6277.2,
+ "prompt": "You are playing Ninja Gaiden II (NES) as Ryu Hayabusa. Goal: clear Stage 1 (acts 1-1, 1-2, then the boss) without losing all lives.\nControls: RIGHT/LEFT walk, A jump, B sword slash, UP+B use the ninja art (special weapon, costs ninpo).\nRyu sticks to any wall or pillar he jumps into and can climb it with UP/DOWN, but he can NOT climb over the top edge onto the top. Jumping toward the wall he is clinging to does nothing. To get onto a pillar top or past a wall: press A together with the direction AWAY from the wall (e.g. LEFT+A when the wall is on his right) to kick off, then in the next turn hold the direction toward the wall/goal (RIGHT) while still in the air to land on top or fly past it.\nEach turn you see one screenshot. The game is paused while you think. You choose which buttons to hold and for how many frames (1-30; 60 frames = 1 second).\nReply with ONLY a JSON object: {\"buttons\": [\"RIGHT\", \"A\"], \"frames\": 12, \"why\": \"short reason\"}. Use an empty list to stand still."
+}

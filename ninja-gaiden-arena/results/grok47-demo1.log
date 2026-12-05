@@ -230,3 +230,153 @@ demo video: 1243 snapshots (124 s)
 # 212 f  3463 hp 16 lives1         LEFT x10 $3.461 15.6s  Counter rightward drift so Ryu lands on the left platform in
 # 213 f  3483 hp 16 lives1        RIGHT x20 $3.469 9.07s  Falling toward the rooftop; drift right to land and continue
 # 214 f  3501 hp 16 lives1      RIGHT+A x18 $3.477 5.68s  Jump right across the gap to the next rooftop platform
+# 215 f  3513 hp 16 lives1        RIGHT x12 $3.504 52.28s  carry the jump rightward to land on the far platform
+# 216 f  3525 hp 16 lives1      RIGHT+B x12 $3.515 14.46s  Land on the right platform and slash the enemy waiting there
+# 217 f  3535 hp 16 lives1      RIGHT+B x10 $3.523 8.53s  Slash the enemy directly ahead and keep moving right
+# 218 f  3545 hp 16 lives1            B x10 $3.544 46.84s  Slash the enemy directly beside Ryu
+# 219 f  3553 hp 16 lives1            B x8  $3.554 12.99s  Slash the enemy at point-blank range to kill it before advan
+# 220 f  3563 hp 16 lives1      RIGHT+B x10 $3.561 6.35s  Slash the enemy beside Ryu and keep moving right
+# 221 f  3573 hp 15 lives1      RIGHT+B x10 $3.570 8.86s  Slash the enemy beside Ryu while advancing right toward the 
+# 222 f  3581 hp 15 lives1      RIGHT+B x8  $3.581 12.18s  slash the enemy at point-blank range while advancing right t
+# 223 f  3596 hp 15 lives1      RIGHT+A x15 $3.595 27.87s  hop over the enemy crowding me and move right toward the pil
+# 224 f  3612 hp 15 lives1      RIGHT+A x16 $3.605 8.1s  Jump right across the gap toward the next platform
+# 225 f  3622 hp 15 lives1            B x10 $3.615 14.35s  Slash the enemy standing right next to Ryu before advancing
+# 226 f  3632 hp 15 lives1      RIGHT+B x10 $3.625 9.55s  Slash the enemy on the right while advancing toward the tank
+# 227 f  3640 hp 15 lives1      RIGHT+B x8  $3.639 24.33s  slash the dog enemy closing in on the right and advance towa
+# 228 f  3650 hp 15 lives1      RIGHT+B x10 $3.664 45.04s  slash the enemy directly ahead and keep advancing right
+# 229 f  3660 hp 15 lives1      RIGHT+B x10 $3.673 8.35s  Slash the enemy directly ahead and advance right
+# 230 f  3670 hp 14 lives1      RIGHT+B x10 $3.681 10.37s  Slash the enemy on the right and advance toward the red pill
+# 231 f  3680 hp 14 lives1      RIGHT+B x10 $3.705 60.82s  Slash the enemy ahead and keep moving right.
+# 232 f  3690 hp 14 lives1      RIGHT+B x10 $3.715 12.85s  Slash the right-side enemy and keep advancing toward the red
+# 233 f  3708 hp 14 lives1      RIGHT+A x18 $3.724 9.01s  Jump right toward the red pillar to reach the upper ledge
+# 234 f  3718 hp 14 lives1      RIGHT+B x10 $3.731 8.13s  Slash the enemy ahead and keep moving right toward the tank
+# 235 f  3734 hp 14 lives1      RIGHT+A x16 $3.739 7.35s  Jump right toward the barrel and higher ledge like the demo 
+# 236 f  3750 hp 14 lives1      RIGHT+A x16 $3.749 12.1s  Jump right toward the pillar to advance
+# 237 f  3770 hp 14 lives1      RIGHT+B x20 $3.784 65.93s  advance right toward the red pillar while slashing, to climb
+# 238 f  3790 hp 14 lives1           UP x20 $3.793 13.74s  Climb up the pillar toward the roof height
+  api error (attempt 1): TimeoutError('The read operation timed out')
+# 239 f  3820 hp 14 lives1        RIGHT x30 $3.810 35.75s  walk right toward the red pillar to get in range to jump and
+# 240 f  3832 hp 14 lives1       LEFT+A x12 $3.819 8.75s  Kick off the pillar leftward to arc up and over toward the r
+# 241 f  3848 hp 14 lives1      RIGHT+A x16 $3.831 18.16s  Run and jump right along the platform toward the pillar and 
+# 242 f  3868 hp 14 lives1           UP x20 $3.856 53.41s  Climb higher up the pillar before kicking off to clear the t
+# 243 f  3882 hp 14 lives1      RIGHT+A x14 $3.883 62.87s  jump right into the pillar to cling and climb toward the bui
+# 244 f  3900 hp 14 lives1           UP x18 $3.895 17.48s  Climb the pillar toward the top before kicking off onto the 
+# 245 f  3920 hp 14 lives1           UP x20 $3.909 27.29s  Climb higher up the pillar before kicking off over the top
+# 246 f  3936 hp 14 lives1      RIGHT+A x16 $3.922 22.9s  Jump right into the red pillar to cling to it and begin the 
+# 247 f  3961 hp 14 lives1           UP x25 $3.940 38.94s  Climb the pillar to gain height toward the platform
+# 248 f  3991 hp 14 lives1           UP x30 $3.959 43.43s  Climb higher up the pillar toward the platform height before
+# 249 f  4011 hp 14 lives1           UP x20 $3.971 20.73s  Climb higher up the pillar toward its top before kicking off
+# 250 f  4041 hp 14 lives1           UP x30 $3.988 38.91s  Climb the left face of the pillar up to the top edge before 
+# 251 f  4055 hp 14 lives1      RIGHT+A x14 $4.005 24.33s  Kick off the pillar to the right toward the rooftop platform
+# 252 f  4067 hp 14 lives1       LEFT+A x12 $4.019 24.98s  wall is on my right; kick off left so I can arc back over th
+# 253 f  4079 hp 14 lives1      RIGHT+A x12 $4.050 74.19s  Clinging on the pillar's right face near the top; kick off a
+# 254 f  4095 hp 14 lives1        RIGHT x16 $4.059 8.95s  Drift right in midair to land on the red tank top, away from
+# 255 f  4125 hp 14 lives1           UP x30 $4.080 43.25s  Climb to the top of the pillar before kicking off right onto
+# 256 f  4137 hp 14 lives1      RIGHT+A x12 $4.103 57.69s  Jump into the pillar and cling to it
+# 257 f  4157 hp 14 lives1           UP x20 $4.118 28.87s  Climb the left face of the pillar toward its top before kick
+# 258 f  4187 hp 14 lives1           UP x30 $4.130 18.65s  Climb the pillar toward its top before kicking off onto the 
+# 259 f  4202 hp 14 lives1           UP x15 $4.163 62.77s  Climb higher up the pillar, above the red ball, to set up a 
+# 260 f  4214 hp 14 lives1       LEFT+A x12 $4.187 49.74s  kick off the pillar's left face to arc back up onto the roof
+# 261 f  4228 hp 14 lives1        RIGHT x14 $4.201 18.86s  Airborne left of the red cylinder after kicking off; steer r
+# 262 f  4238 hp 14 lives1       LEFT+A x10 $4.229 47.07s  kick off the pillar (wall is on my right) to jump up-left ov
+# 263 f  4256 hp 14 lives1        RIGHT x18 $4.245 27.35s  drift right onto the red pillar, away from the fireball
+# 264 f  4286 hp 14 lives1           UP x30 $4.270 43.64s  clinging low on the tank's left side; climb up toward the to
+# 265 f  4296 hp 14 lives1      RIGHT+A x10 $4.279 10.17s  Jump right into the red pillar to cling to it
+# 266 f  4326 hp 14 lives1           UP x30 $4.292 22.12s  climb the pillar up to the top edge before kicking off towar
+# 267 f  4356 hp 14 lives1           UP x30 $4.304 17.27s  Climb the pillar to gain height toward the roof
+# 268 f  4368 hp 14 lives1      RIGHT+A x12 $4.319 22.4s  Jump right into the red pillar to cling to it
+# 269 f  4383 hp 14 lives1      RIGHT+A x15 $4.355 87.36s  kick off the pillar to the right and jump onto the roof
+# 270 f  4399 hp 14 lives1        RIGHT x16 $4.383 54.44s  Airborne after kicking off the pillar; hold right so the arc
+# 271 f  4414 hp 14 lives1      RIGHT+A x15 $4.392 12.33s  Jump right along the rooftop to follow the demo route
+# 272 f  4444 hp 14 lives1           UP x30 $4.403 14.45s  Climb the left wall of the building toward the rooftop edge
+# 273 f  4474 hp 14 lives1           UP x30 $4.420 28.35s  Climb higher up the building wall toward the roof
+# 274 f  4482 hp 14 lives1       LEFT+A x8  $4.432 19.17s  Kick off the pillar away from the wall to arc toward the pla
+# 275 f  4492 hp 14 lives1      RIGHT+B x10 $4.441 9.43s  Slash the red ball enemy beside Ryu and advance right along 
+# 276 f  4507 hp 14 lives1      RIGHT+A x15 $4.463 47.65s  kick off the pillar to the right and jump onto the roof plat
+# 277 f  4525 hp 14 lives1        RIGHT x18 $4.474 15.59s  Drift right through the jump arc to land on the roof beside 
+# 278 f  4540 hp 14 lives1        RIGHT x15 $4.484 15.49s  Drift right while falling to land on the building roof, matc
+# 279 f  4550 hp 14 lives1      RIGHT+B x10 $4.494 13.01s  Slash the enemy directly beside me on the roof, then keep mo
+# 280 f  4570 hp 14 lives1       LEFT+A x20 $4.517 48.26s  jump up-left onto the platform above the doorway
+# 281 f  4586 hp 14 lives1       LEFT+A x16 $4.537 41.37s  jump left into the building wall to cling and climb up to th
+# 282 f  4604 hp 14 lives1        RIGHT x18 $4.552 24.22s  airborne above the roof; steer right to land on it and follo
+# 283 f  4618 hp 14 lives1       LEFT+A x14 $4.587 78.28s  leap left into the gate wall to cling and climb toward the r
+# 284 f  4634 hp 14 lives1       LEFT+A x16 $4.609 40.36s  jump left into the building wall to cling and start climbing
+# 285 f  4654 hp 14 lives1      RIGHT+A x20 $4.660 115.85s  jump right into the building wall to cling and climb up towa
+# 286 f  4662 hp 14 lives1      RIGHT+B x8  $4.669 10.65s  Slash the incoming red orb while advancing right along the r
+# 287 f  4680 hp 14 lives1      RIGHT+A x18 $4.679 14.32s  Jump right off the roof to drop onto the lower platform, fol
+# 288 f  4696 hp 14 lives1        RIGHT x16 $4.688 14.64s  Airborne above the roof with a red enemy to the left; drift 
+# 289 f  4708 hp 14 lives1        RIGHT x12 $4.705 38.71s  Drift right away from the fireball and drop onto the roof
+# 290 f  4726 hp 14 lives1        RIGHT x18 $4.715 18.83s  Drift right while falling to land on the right platform past
+# 291 f  4746 hp 14 lives1      RIGHT+A x20 $4.723 7.8s  Jump right across the gap toward the platform with the red t
+# 292 f  4758 hp 14 lives1       LEFT+A x12 $4.736 23.83s  Kick off the wall to the left, then arc back right next turn
+# 293 f  4774 hp 13 lives1      RIGHT+A x16 $4.756 44.62s  Wall is on his left (LEFT+A did nothing), so kick off right 
+# 294 f  4790 hp 13 lives1        RIGHT x16 $4.767 14.16s  Drift right in the air to land past the enemy and continue t
+# 295 f  4808 hp 13 lives1      RIGHT+A x18 $4.778 13.87s  Jump up-right off the pillar toward the upper platform, foll
+# 296 f  4826 hp 13 lives1           UP x18 $4.792 23.09s  Climb up the pole toward the platform edge
+# 297 f  4844 hp 13 lives1      RIGHT+A x18 $4.800 7.98s  Jump right across the gap toward the barrel platform
+# 298 f  4862 hp 13 lives1      RIGHT+A x18 $4.808 7.23s  Jump right across the gap onto the barrel platform
+# 299 f  4874 hp 13 lives1        RIGHT x12 $4.818 11.29s  Land on the barrel platform, then jump up to the pole like t
+# 300 f  4892 hp 13 lives1      RIGHT+A x18 $4.830 15.57s  Jump right toward the building wall to cling and start the c
+# 301 f  4910 hp 12 lives1      RIGHT+A x18 $4.839 11.16s  Jump right from the barrel toward the rooftop
+# 302 f  4928 hp 12 lives1      RIGHT+A x18 $4.850 19.0s  Jump right from the lower platform up onto the raised roofto
+# 303 f  4946 hp 12 lives1      RIGHT+A x18 $4.875 61.69s  Jump right and up from the barrel area onto the higher roof,
+# 304 f  4964 hp 12 lives1      RIGHT+A x18 $4.895 46.33s  jump up-right onto the upper platform, clearing the barrel l
+# 305 f  4982 hp 12 lives1      RIGHT+A x18 $4.914 38.21s  Jump up-right onto the roof platform, landing left of the en
+# 306 f  4997 hp 12 lives1    RIGHT+A+B x15 $4.930 24.77s  jump-slash right along the rooftop to advance and hit the en
+# 307 f  5011 hp 12 lives1      RIGHT+A x14 $4.980 112.0s  Jump right into the brick jamb to cling so I can climb up on
+# 308 f  5019 hp 12 lives1       LEFT+A x8  $4.999 30.99s  wall-kick off the wall to arc up toward the platform top
+# 309 f  5029 hp 12 lives1      RIGHT+A x10 $5.023 43.57s  hop right into the brick wall to cling, then climb up to the
+# 310 f  5054 hp 12 lives1           UP x25 $5.035 14.58s  Climb the wall toward the roof edge
+# 311 f  5074 hp 12 lives1           UP x20 $5.061 43.56s  climb the brick wall higher toward the roof edge before kick
+# 312 f  5094 hp 12 lives1           UP x20 $5.081 37.8s  climb the brick wall toward its top edge so I can kick off o
+# 313 f  5114 hp 12 lives1           UP x20 $5.117 77.3s  climb the brick wall up to the roof edge to set up the kick-
+# 314 f  5124 hp 12 lives1       LEFT+A x10 $5.140 34.32s  Clinging to the brick wall on my right and can't climb over 
+# 315 f  5136 hp 12 lives1      RIGHT+A x12 $5.170 51.25s  Wall is on my left; kick off right to arc up and set up land
+# 316 f  5152 hp 12 lives1       LEFT+A x16 $5.188 29.63s  Kick off the wall to the left so I can arc back onto the roo
+# 317 f  5164 hp 12 lives1      RIGHT+A x12 $5.209 34.89s  Wall is on his left; kick off right and up toward the roofto
+# 318 f  5179 hp 12 lives1      RIGHT+B x15 $5.221 13.67s  Advance right along the rooftop while slashing the bouncing 
+# 319 f  5194 hp 12 lives1        RIGHT x15 $5.231 11.32s  Walk right along the roof toward the drop to the lower platf
+# 320 f  5206 hp 12 lives1      RIGHT+A x12 $5.241 11.11s  Jump right along the roof toward the drop-down the human too
+# 321 f  5236 hp 12 lives1        RIGHT x30 $5.275 68.27s  run right along the roof toward the edge to drop to the lowe
+# 322 f  5252 hp 12 lives1      RIGHT+A x16 $5.288 19.01s  jump right along the roof to clear the enemy and head toward
+# 323 f  5267 hp 12 lives1        RIGHT x15 $5.306 32.44s  run right along the roof past the floating orb
+# 324 f  5287 hp 12 lives1        RIGHT x20 $5.317 15.17s  Run right along the rooftop toward the drop to the lower pla
+# 325 f  5299 hp 16 lives0       LEFT+A x12 $5.334 31.78s  stuck against the wall on my right; kick off away from it to
+# 326 f  5314 hp 16 lives0        RIGHT x15 $5.343 10.27s  Screen is black/transitioning; walk right to advance and rev
+# 327 f  5326 hp 16 lives0      RIGHT+A x12 $5.359 28.3s  Kick off the left wall and arc right toward the rooftop
+# 328 f  5346 hp 16 lives0        RIGHT x20 $5.369 11.29s  Fall rightward onto the rooftop and start moving toward the 
+# 329 f  5376 hp 16 lives0        RIGHT x30 $5.380 16.36s  Walk right along the rooftop toward the gap at the screen ed
+# 330 f  5394 hp 16 lives0      RIGHT+A x18 $5.388 9.3s  Jump right across the gap toward the next rooftop
+# 331 f  5409 hp 16 lives0        RIGHT x15 $5.400 16.16s  Falling over the left platform; drift right and land, then c
+# 332 f  5424 hp 16 lives0        RIGHT x15 $5.407 6.22s  Drift right while falling to land on the right platform past
+# 333 f  5440 hp 16 lives0    RIGHT+A+B x16 $5.418 14.39s  jump slash across the gap at the enemy
+# 334 f  5456 hp 16 lives0    RIGHT+A+B x16 $5.432 21.46s  jump the gap and slash the enemy waiting on the right platfo
+# 335 f  5472 hp 16 lives0    RIGHT+A+B x16 $5.446 19.46s  Jump the gap and slash the enemy while moving right toward t
+# 336 f  5482 hp 15 lives0      RIGHT+B x10 $5.454 8.5s  slash the enemy right in front of Ryu and keep moving right
+# 337 f  5492 hp 15 lives0      RIGHT+B x10 $5.463 9.46s  Slash the green ninja beside the red tank, then keep moving 
+# 338 f  5500 hp 15 lives0      RIGHT+B x8  $5.472 10.68s  slash the enemy beside Ryu and keep moving right
+# 339 f  5510 hp 15 lives0      RIGHT+B x10 $5.479 6.8s  Slash the two enemies closing in on the right while advancin
+# 340 f  5520 hp 15 lives0      RIGHT+B x10 $5.488 10.36s  Advance right and slash the incoming red projectile
+# 341 f  5530 hp 15 lives0      RIGHT+B x10 $5.497 9.79s  Slash the enemy beside Ryu and keep advancing right
+# 342 f  5538 hp 15 lives0      RIGHT+B x8  $5.505 8.87s  slash the enemy standing right beside Ryu
+# 343 f  5553 hp 15 lives0    RIGHT+A+B x15 $5.519 23.23s  jump-slash past the enemy and advance toward the tank and po
+# 344 f  5565 hp 15 lives0        RIGHT x12 $5.537 31.76s  drift right into the pillar to cling and climb above the ene
+# 345 f  5579 hp 14 lives0      RIGHT+A x14 $5.553 29.32s  carry right toward the building and jump on landing to reach
+# 346 f  5589 hp 14 lives0        RIGHT x10 $5.571 34.79s  glide right into the pillar and cling to its left side
+# 347 f  5607 hp 14 lives0     RIGHT+UP x18 $5.596 57.73s  Grab the red pillar and climb above the enemies
+# 348 f  5617 hp 14 lives0      RIGHT+B x10 $5.606 13.19s  Slash the enemy on the right while advancing toward the tank
+# 349 f  5633 hp 14 lives0    RIGHT+A+B x16 $5.618 21.25s  jump-slash over the flanking enemies and advance toward the 
+# 350 f  5645 hp 14 lives0      RIGHT+B x12 $5.636 30.52s  Steer into the red pillar to stick to it while slashing the 
+# 351 f  5660 hp 14 lives0        RIGHT x15 $5.644 7.71s  Land and run right past the tank toward the building
+# 352 f  5670 hp 14 lives0      RIGHT+B x10 $5.653 10.49s  Slash the enemy closing in on the left and keep advancing ri
+# 353 f  5694 hp 14 lives0           UP x24 $5.668 21.81s  Climb the pillar toward its top before kicking off right ont
+# 354 f  5714 hp 14 lives0           UP x20 $5.680 15.05s  Climb the pillar higher so I can kick off right onto the roo
+# 355 f  5732 hp 14 lives0           UP x18 $5.702 40.87s  climb higher up the pillar, clear of the floating ball, to s
+# 356 f  5748 hp 14 lives0      RIGHT+A x16 $5.724 47.29s  leap right toward the pillar and building wall to cling and 
+# 357 f  5764 hp 14 lives0      RIGHT+A x16 $5.740 25.72s  Jump right into the pillar to cling to its side
+  api error (attempt 1): TimeoutError('The read operation timed out')
+# 358 f  5792 hp 14 lives0      RIGHT+A x28 $5.770 69.71s  Run-jump right into the pillar to grab it and cling
+# 359 f  5822 hp 14 lives0        RIGHT x30 $5.795 51.86s  On the ground left of the pillar; walk right to reach its ba
+  api error (attempt 1): TimeoutError('The read operation timed out')
+# 360 f  5834 hp 14 lives0       LEFT+A x12 $5.818 46.68s  Wall is on Ryu's right so RIGHT+A does nothing; kick off lef
+# 361 f  5850 hp 14 lives0      RIGHT+A x16 $5.845 61.49s  Jump right toward the pillar and away from the enemy's proje

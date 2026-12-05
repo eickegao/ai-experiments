@@ -1,0 +1,102 @@
+demo video: 1243 snapshots (124 s)
+2026-12-04 19:17:04.445 Python[99462:11797668] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+resumed 397 decisions, frame 5223, spent $15.022
+demo position after resume: snapshot 348
+#   0 f  5245 hp  5 lives2       LEFT+A x22 $15.055 18.33s  Jump left over the enemy toward the right wall of the left b
+#   1 f  5253 hp  5 lives2            B x8  $15.072 8.97s  Slash the enemy right in front of Ryu to avoid taking damage
+#   2 f  5273 hp  5 lives2       LEFT+A x20 $15.098 13.71s  Jump up and left to grab the right wall of the upper-left bu
+#   3 f  5293 hp  5 lives2           UP x20 $15.118 9.33s  Climb to the top of the left wall so we can jump across to t
+#   4 f  5308 hp  5 lives2      RIGHT+A x15 $15.132 5.07s  Kick off the left wall to jump across the gap and grab the r
+#   5 f  5317 hp  5 lives2       LEFT+A x9  $15.154 11.04s  Kick off right wall briefly to rise above the rooftop withou
+#   6 f  5333 hp  5 lives2        RIGHT x16 $15.175 9.29s  Steer right in mid-air to land on top of the right building 
+#   7 f  5348 hp  5 lives2     RIGHT+UP x15 $15.190 7.85s  Grab the right wall and climb up toward the rooftop
+#   8 f  5378 hp  5 lives2           UP x30 $15.205 6.54s  Climb up the right wall to the top edge so we can wall-jump 
+#   9 f  5386 hp  5 lives2       LEFT+A x8  $15.221 6.95s  Kick off the right wall upward and left so I can arc back on
+#  10 f  5402 hp  5 lives2        RIGHT x16 $15.242 9.71s  Steer right in mid-air from the wall jump to land on top of 
+#  11 f  5432 hp  5 lives2           UP x30 $15.432 110.01s  Climb to the very top of the right wall
+#  12 f  5447 hp  5 lives2       LEFT+A x15 $15.458 12.49s  Jump left to cling to the right-facing wall of the left buil
+#  13 f  5472 hp  5 lives2           UP x25 $15.476 9.07s  Climb to the top of the left wall so we can jump across to t
+#  14 f  5484 hp  5 lives2      RIGHT+A x12 $15.492 7.98s  Kick off the left wall to jump across the gap and grab the t
+#  15 f  5504 hp  5 lives2     RIGHT+UP x20 $15.507 5.56s  Grab the right wall and climb up toward the roof edge
+#  16 f  5509 hp  5 lives2       LEFT+A x5  $15.536 16.06s  Kick off the right wall briefly to gain height without hitti
+#  17 f  5514 hp  5 lives2       LEFT+A x5  $15.561 14.64s  Continue wall-kick jump to rise completely above the right b
+#  18 f  5529 hp  5 lives2        RIGHT x15 $15.573 5.84s  Steer right in midair to land on top of the right building
+#  19 f  5541 hp  5 lives2     RIGHT+UP x12 $15.598 13.16s  Grab the right wall and climb up to its top edge
+#  20 f  5566 hp  5 lives2           UP x25 $15.612 7.37s  Climb up the right wall of the shaft to the top edge
+#  21 f  5581 hp  5 lives2       LEFT+A x15 $15.632 11.94s  Jump up and left to grab the wall on the left side of the ga
+#  22 f  5606 hp  5 lives2           UP x25 $15.645 6.01s  Climb up the left wall toward the top of the shaft
+#  23 f  5618 hp  5 lives2      RIGHT+A x12 $15.661 7.87s  Kick off the left wall to jump right and grab the right buil
+#  24 f  5630 hp  5 lives2     RIGHT+UP x12 $15.679 9.17s  Grab the right building's wall and climb up toward the top
+#  25 f  5636 hp  5 lives2       LEFT+A x6  $15.700 12.03s  Kick off the wall to the left and upward so I can steer righ
+#  26 f  5650 hp  5 lives2      RIGHT+A x14 $15.714 8.23s  Curve right in mid-air to land on top of the right building
+#  27 f  5658 hp  5 lives2       LEFT+A x8  $15.737 12.15s  Kick off left and upward from the top of the right wall to g
+#  28 f  5672 hp  5 lives2      RIGHT+A x14 $15.753 7.97s  Steer right while finishing the jump to land on top of the r
+#  29 f  5678 hp  5 lives2         LEFT x6  $16.001 150.7s  Land on the ground and position near the left building wall 
+#  30 f  5692 hp  5 lives2      RIGHT+A x14 $16.022 11.96s  Jump right to grab onto the vertical wall of the right build
+#  31 f  5710 hp  5 lives2     RIGHT+UP x18 $16.038 8.54s  Grab the right wall and climb up towards the top of the shaf
+#  32 f  5728 hp  5 lives2           UP x18 $16.054 8.15s  Climb up the right wall to the top edge and avoid the projec
+#  33 f  5742 hp  5 lives2       LEFT+A x14 $16.085 17.32s  Wall-jump up and left off the right wall to gain full height
+#  34 f  5756 hp  5 lives2      LEFT+UP x14 $16.107 13.12s  Latch onto the left wall and climb to its top edge so we can
+#  35 f  5770 hp  5 lives2      RIGHT+A x14 $16.124 8.6s  Kick off the left wall to jump up and right onto the next bu
+#  36 f  5782 hp  5 lives2        RIGHT x12 $16.143 10.98s  Carry mid-air jump onto the roof to the right
+#  37 f  5790 hp  5 lives2       LEFT+A x8  $16.166 11.66s  Kick off the wall to the left and upward to clear the top ed
+#  38 f  5805 hp  5 lives2        RIGHT x15 $16.180 7.66s  Steer right in mid-air to land on top of the right rooftop.
+#  39 f  5816 hp  5 lives2       LEFT+A x11 $16.203 13.85s  Kick off the wall up and left so we can clear the roof edge
+#  40 f  5826 hp  5 lives2           UP x10 $16.225 12.52s  Climb to the top of the left wall so we can cleanly jump ont
+#  41 f  5838 hp  5 lives2      RIGHT+A x12 $16.240 6.72s  Kick off the left wall to jump across and grab the right wal
+#  42 f  5853 hp  5 lives2     RIGHT+UP x15 $16.262 13.14s  Grab the right building wall and climb up toward the roof
+#  43 f  5860 hp  5 lives2       LEFT+A x7  $16.279 9.39s  Kick off the right wall upwards and slightly left to clear t
+#  44 f  5876 hp  5 lives2        RIGHT x16 $16.293 7.07s  Steer right in mid-air to land on top of the right building
+#  45 f  5886 hp  5 lives2       LEFT+A x10 $16.316 13.52s  kick off the right wall and jump high enough to clear the ro
+#  46 f  5896 hp  5 lives2         LEFT x10 $16.331 6.67s  Move left in mid-air to grab the left wall of the gap
+#  47 f  5918 hp  5 lives2           UP x22 $16.346 6.57s  Climb to the top of the left wall so we can jump across to t
+#  48 f  5932 hp  5 lives2      RIGHT+A x14 $16.359 7.33s  Wall jump right across the gap to grab the upper part of the
+#  49 f  5942 hp  5 lives2           UP x10 $16.376 9.7s  Climb to the top edge of the right wall before kicking off o
+#  50 f  5948 hp  5 lives2       LEFT+A x6  $16.394 9.73s  Kick off the right wall upward and slightly left, then curve
+#  51 f  5963 hp  5 lives2      RIGHT+A x15 $16.409 7.69s  keep jump height and curve right onto the rooftop
+#  52 f  5975 hp  5 lives2        RIGHT x12 $16.434 14.97s  Finish curving right in mid-air to land on top of the right 
+#  53 f  5984 hp  5 lives2       LEFT+A x9  $16.457 14.91s  Kick off the right wall up and left to clear the top edge so
+#  54 f  5996 hp  5 lives2      RIGHT+A x12 $16.476 10.26s  Arc right over the ledge to land on top of the right buildin
+#  55 f  6004 hp  5 lives2      RIGHT+A x8  $16.497 12.06s  Continue moving right at maximum jump height to land on the 
+#  56 f  6014 hp  5 lives2           UP x10 $16.512 8.13s  Climb up the right wall to reach the top edge before kicking
+#  57 f  6044 hp  5 lives2           UP x30 $16.527 6.74s  Climb up the right wall of the shaft toward the top of the b
+#  58 f  6059 hp  5 lives2       LEFT+A x15 $16.545 11.08s  Jump left to cling to the right wall of the left building, m
+#  59 f  6084 hp  5 lives2           UP x25 $16.560 9.58s  Climb up to the top of the left wall so we can jump across o
+#  60 f  6100 hp  5 lives2      RIGHT+A x16 $16.573 6.05s  Kick off the left wall to the right to jump up onto the righ
+#  61 f  6110 hp  5 lives2       LEFT+A x10 $16.591 10.26s  Kick off the right wall to get above the roof edge, then ste
+#  62 f  6125 hp  5 lives2      RIGHT+A x15 $16.607 9.59s  Steer right in mid-air to land on top of the right building
+#  63 f  6135 hp  5 lives2        RIGHT x10 $16.624 7.57s  Move right in midair to cling to the right wall of the gap
+#  64 f  6165 hp  5 lives2           UP x30 $16.641 9.12s  Climb up the right wall toward the roof
+#  65 f  6181 hp  5 lives2       LEFT+A x16 $16.659 9.07s  Jump up-left to grab the right wall of the left building
+#  66 f  6193 hp  5 lives2      RIGHT+A x12 $16.672 6.0s  kick off the left wall to grab the right wall higher up
+#  67 f  6218 hp  5 lives2     UP+RIGHT x25 $16.691 9.21s  Grab the right wall and climb to the top edge
+#  68 f  6226 hp  5 lives2       LEFT+A x8  $16.711 9.91s  Kick off the right wall to gain height above the roof edge
+#  69 f  6241 hp  5 lives2      RIGHT+A x15 $16.729 51.99s  Steer right and keep rising in mid-air to land on top of the
+#  70 f  6255 hp  5 lives2       LEFT+A x14 $16.756 14.15s  Kick off the right wall toward the left building to get abov
+#  71 f  6280 hp  5 lives2           UP x25 $16.772 7.42s  Climb up the left wall to the top of the gap so we can jump 
+#  72 f  6294 hp  5 lives2      RIGHT+A x14 $16.788 6.96s  Kick off the left wall to the right across the gap toward th
+#  73 f  6309 hp  5 lives2           UP x15 $16.806 8.15s  Climb to the top of the right wall before kicking off onto t
+#  74 f  6316 hp  5 lives2       LEFT+A x7  $16.820 6.89s  Kick off the right wall up and slightly left to clear the to
+#  75 f  6334 hp  5 lives2        RIGHT x18 $16.834 8.03s  Steer right in mid-air to land on top of the right building 
+#  76 f  6344 hp  5 lives2       LEFT+A x10 $16.855 9.93s  Kick off the right wall with more height to clear the ledge
+#  77 f  6356 hp  5 lives2        RIGHT x12 $16.871 8.64s  Move right in mid-air to grab the right wall of the gap
+#  78 f  6370 hp  5 lives2       LEFT+A x14 $16.893 15.09s  Jump left to grab the right wall of the left building, avoid
+#  79 f  6380 hp  5 lives2         LEFT x10 $16.910 8.72s  Move left to grab onto the left wall of the shaft
+#  80 f  6398 hp  5 lives2           UP x18 $16.932 11.28s  Climb up the left wall to reach the top of the shaft
+#  81 f  6410 hp  5 lives2      RIGHT+A x12 $16.949 9.44s  Jump right to grab onto the right building wall
+#  82 f  6430 hp  5 lives2     RIGHT+UP x20 $16.965 8.52s  Grab the right building wall and climb up toward the roof
+#  83 f  6455 hp  5 lives2           UP x25 $16.979 6.21s  climb to the top of the right wall
+#  84 f  6461 hp  5 lives2       LEFT+A x6  $16.995 7.92s  kick off right wall to jump onto the roof
+#  85 f  6475 hp  5 lives2      RIGHT+A x14 $17.009 7.03s  Curve right in mid-air to land on top of the right building
+#  86 f  6485 hp  5 lives2        RIGHT x10 $17.031 12.49s  Move right in mid-air to land on top of the right building r
+#  87 f  6497 hp  5 lives2       LEFT+A x12 $17.064 16.59s  Kick off the right wall with enough upward height and distan
+#  88 f  6513 hp  5 lives2        RIGHT x16 $17.079 7.47s  steer right in mid-air to land on top of the right roof
+#  89 f  6528 hp  5 lives2     RIGHT+UP x15 $17.098 10.48s  Grab the right wall and climb up toward the top of the build
+#  90 f  6542 hp  5 lives2      RIGHT+A x14 $17.114 8.83s  Jump right to grab onto the vertical wall of the building on
+#  91 f  6562 hp  5 lives2           UP x20 $17.137 12.27s  Climb up to the top of the right wall
+#  92 f  6570 hp  5 lives2            B x8  $17.175 21.34s  Slash the red orb while landing on the lower ledge
+#  93 f  6580 hp  5 lives2            A x10 $17.210 20.92s  Jump straight up toward the red orb to slash it for a possib
+#  94 f  6590 hp  5 lives2       LEFT+B x10 $17.232 14.69s  Slash the red orb while moving left to land and find a way u
+#  95 f  6610 hp  5 lives2           UP x20 $17.249 8.25s  Climb to the top of the right building's wall
+#  96 f  6624 hp  5 lives2       LEFT+A x14 $17.279 17.79s  Kick off the right wall toward the left wall of the shaft to
+#  97 f  6634 hp  5 lives2        RIGHT x10 $17.307 15.89s  Land and move right away from the enemy on the left, toward 
