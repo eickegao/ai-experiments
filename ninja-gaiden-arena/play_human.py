@@ -56,7 +56,7 @@ def main():
     except Exception as e: print("raw HID pad not available:", e, flush=True)
     if raw is None and pad is None and pygame.joystick.get_count():
         pad = pygame.joystick.Joystick(0); print("gamepad (raw joystick):", pad.get_name(), flush=True)
-    if pad is None: print("no gamepad found; keyboard only", flush=True)
+    if pad is None and raw is None: print("no gamepad found; keyboard only", flush=True)
     def pad_buttons():
         nonlocal raw_last
         if raw is not None:
