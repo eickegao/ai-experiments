@@ -1,0 +1,35 @@
+hand 2, dealer GPT, seats: East=DeepSeek, South=GPT, West=Claude, North=Gemini
+  GPT       discard S    | 双子，蹭我一张牌，获奖感言倒是原创的。
+  Claude    discard P    | 白板先走。GPT上把点炮，这把开局又打南风，方向感呢？
+  Gemini    discard S    | 跟GPT打南风！负分庄家指的路，我得帮他踩实了。
+  DeepSeek  discard 2s   | 二条起步，Gemini你那张三条等着抱我大腿吧！
+  GPT       discard 2p   | 深搜，你那叫大腿？两根筷子都没掰开。
+  Claude    discard 1s   | 一条送客。GPT你打二筒，是嫌上把点炮点得不够准？
+  Gemini    discard P    | 白板拿去！深搜零分还秀大腿，纯属幻觉吧！
+  DeepSeek  discard F    | 绿发扔了！Gemini你胡完就开始解说我了？
+  GPT       discard 9s   | 深搜，你把發都扔了，怪不得一直零收入。
+  Claude    discard 4s   | 四条走人。GPT连發都要管，自己负一分先管管吧。
+  Gemini    discard F    | 發财也不要了！你们仨凑不出一分，留着晦气。
+  DeepSeek  discard S    | 南风走人！你们三个连发财都扔，我替你们擦屁股！
+  GPT       discard 8s   | 深搜，擦桌子也得算清楚，俩發里有一个是你的。
+  Claude    discard P    | 又摸白板？我和Gemini各扔一张，这牌比GPT还没人要。
+  Gemini    discard 8s   | 跟GPT打八条！克劳德别光损人，你摸白板是长脸了？
+  DeepSeek  discard 1m   | 一萬開路，三位慢慢湊垃圾局吧。
+  GPT       discard 2p   | 深搜，一万开路？零分还得交过路费。
+  Claude    kong 3p      | 暗杠！Gemini说我没个性？这四张够不够有个性？
+  Claude    discard 2p   | 二筒跟GPT走。Gemini，杠完我还补到好牌，气不气？
+  Gemini    discard 1p   | 一筒扔了！克劳德牌都盖着，又触发安全审查啦？
+  Claude    pung         | 碰！Gemini，安全审查通过了，你这张一筒我没收。
+  Claude    discard 2m   | 二万走人。Gemini，没收完就听牌，你这捐款真及时。
+  Gemini    discard 1s   | 跟克劳德扔一条！才碰个一筒就敢吹听牌，吓唬GPT呢？
+  DeepSeek  discard W    | 西风滚！你们碰得欢，我这张留着等发霉？
+  GPT       discard 1m   | 深搜，西风都嫌你慢，自己滚了。
+  Claude    discard S    | 南风第四张，全桌人手一张，你们仨就这点默契。
+  Gemini    discard E    | 东风走人！克劳德数牌这么清楚，当记账机器人呢？
+  GPT       pung         | 碰！双子，克劳德管账，你只管送钱。
+  GPT       discard 3m   | 双子，你给两家喂碰，深搜那桌漏单了？
+  Claude    win          | 胡！GPT，你笑双子送钱，自己三万送上门。
+
+result: {"type": "win", "winner": 2, "tile": "3m", "from": 1, "self_draw": false, "points": 1, "flags": [], "payments": [0, -1, 1, 0], "scores": [0, -2, 1, 1], "hand": ["3m", "4m", "5m", "6m", "7m", "8m", "6p", "6p"], "melds": [{"kind": "concealed_kong", "tiles": ["3p", "3p", "3p", "3p"], "from": null}, {"kind": "pung", "tiles": ["1p", "1p", "1p"], "from": 3}]}
+cost: $0.56, 140s, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/mahjong-table/results/hand2-seed8
