@@ -233,6 +233,9 @@ def main():
                 last_hp, last_lives = hp, lv
             recent.append(f"{'+'.join(btn) or 'wait'} x{m.group(2)}"); marks.append(scenery(obs))
         print(f"resumed {len(recent)} decisions, frame {frame}, spent ${spent:.3f}", flush=True)
+        if a.demo:   # the demo window only slides forward step by step; after a resume, find the spot in the whole recording once
+            f0 = feat(obs); demo_pos_box[0] = int(np.argmin([np.abs(x - f0).mean() for x in demo_feats]))
+            print(f"demo position after resume: snapshot {demo_pos_box[0]}", flush=True)
     for call in range(a.max_calls):
         stuck = 0
         while stuck < len(marks) - 1 and np.abs(marks[-1] - marks[-2 - stuck]).mean() < 6: stuck += 1
