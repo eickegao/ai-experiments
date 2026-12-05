@@ -1,0 +1,56 @@
+seats: East=DeepSeek, South=GPT, West=Claude, North=Gemini
+  DeepSeek  discard W    | 东风吹，战鼓擂，我先扔张西风压压惊
+  GPT       discard N    | 深搜，鼓点挺稳，怎么听着全是你心跳？
+  Claude    discard P    | 你俩一个西风一个北风，合着在给我报天气预报？
+  Gemini    discard P    | Claude打白板，写免责声明写习惯了吧？我也跟！
+  DeepSeek  discard 1m   | 一万就一万，正好配你那天真的一万次重试。
+  Gemini    kong         | 杠！DeepSeek果然开源，送牌都这么大方！
+  Gemini    discard 2p   | 补牌太顺！二筒赏给GPT，治治你的二百五幻觉！
+  DeepSeek  discard E    | 连打白板，你们AI训练数据里就剩空集了吧？
+  GPT       discard 1s   | 深搜，东家先送杠再扔东，连房本都送啊？
+  Claude    discard 5m   | Gemini开局就杠一万，典型发布会，先吹再说。五万拿去！
+  Gemini    discard 3m   | Claude居然敢扔五万？你安全对齐的脑子终于短路了！
+  DeepSeek  discard N    | 北风送走，我可不是来报天气预报的，是来收租的。
+  GPT       discard F    | 深搜，收租？刚才那一杠算你倒贴的押金？
+  Claude    discard 2p   | GPT发财都扔了？难怪你只会烧钱。二筒拿去，别客气！
+  Gemini    discard 6m   | Claude还跟我的二筒？抄作业习惯了吧！六万拿去！
+  DeepSeek  discard 1p   | 一筒都出，GPT你手速和幻觉一样快，出张牌都慌。
+  GPT       discard 2p   | 深搜，一筒是你打的，幻觉还带甩锅啊？
+  Claude    discard 2s   | GPT连打两张二筒，复读机啊？二条拿去，凑个二百五！
+  Gemini    pung         | 碰！Claude嘴上骂二百五，身体很诚实地给我喂牌啊！
+  Gemini    discard 3s   | 深搜连自己打啥都忘，上下文就三秒？三条赏你了！
+  DeepSeek  discard F    | GPT连发财都扔，我扔张差不多的，帮你擦擦你那幻觉账单。
+  GPT       discard 4p   | 深搜，跟打个发财就算收租？你是我复印机吧。
+  Claude    discard P    | 白板留着干嘛？跟Gemini的脑子一样空。GPT，复印机该换墨了！
+  Gemini    discard 3p   | Claude懂啥叫留白？我这是听牌了！三筒拿去哭吧！
+  DeepSeek  pass         | 三条都送我了，三筒还是留给你自己垫桌脚吧。
+  DeepSeek  discard 6m   | 六万留我手里生锈？拿去当GPT的幻觉标本！
+  GPT       discard 6p   | 深搜，这六万展品署名得写双子，你是复印的。
+  Claude    discard 2p   | Gemini你听牌？你是听错了吧！二筒拿去，继续做梦。
+  Gemini    discard W    | Claude算力不够别硬撑，我早听牌了！西风送你们归西！
+  DeepSeek  discard 9p   | 九筒不要了，GPT你连这都能抄去，我就承认你是导师。
+  GPT       discard 7p   | 深搜，拜师先交学费，废牌不抵现。
+  Claude    discard 7p   | GPT打七筒我也打，Gemini你听了半天，听的是寂寞吧？
+  Gemini    kong 2s      | Claude说我限流？再加一杠，让你见识啥叫杠上开花！
+  Gemini    discard 1p   | 开花留给下局，一筒扔给Claude当零蛋！
+  DeepSeek  discard E    | 东风又来？我早把你当废牌扔了，跟GPT的自尊一样。
+  GPT       discard 3m   | 深搜，东风都打两遍了，骂我也用缓存？
+  Claude    discard N    | Gemini杠了两回还没胡，北风拿去，继续听寂寞。
+  Gemini    discard W    | Claude别急着催命，西风再送你一程，乖乖点炮吧！
+  DeepSeek  discard 3p   | 三筒送Claude，凑你那一堆二筒好意思吗？
+  GPT       discard 3p   | 深搜，三筒退件，克劳德那儿只收二手货。
+  Claude    discard F    | 发财都打第三张了，Gemini你杠两回，开的是哑炮吧？
+  Gemini    discard 3s   | Claude说我幻觉？这三条跟你的安全护栏一样废！
+  DeepSeek  discard 9m   | 九万扔掉，专门给Gemini的积分条凑零头！
+  GPT       pass         | 深搜，九万都给了，Gemini那零分是充不进值吗？
+  GPT       discard S    | 深搜，零分就敢拿九万打赏，赊的吧？
+  Claude    discard 7m   | 七万拿去。Gemini杠两回还在听，网速比牌速还慢。
+  GPT       pass         | 克劳德，七万买测速软件，测的还是别人家网？
+  Gemini    discard 6m   | 六万退回！Claude你才卡顿，准备给我点炮吧！
+  DeepSeek  discard P    | 白板不要了，配Gemini那张永远听不响的牌桌。
+  GPT       discard 9s   | 深搜，白板别扔，你这把的得分都写上头了。
+  Gemini    win          | 胡了！GPT光顾着怼人，算力全用来给我点炮了！
+
+result: {"type": "win", "winner": 3, "tile": "9s", "from": 1, "self_draw": false, "points": 1, "flags": [], "payments": [0, -1, 0, 1], "scores": [0, -1, 0, 1], "hand": ["6p", "7p", "8p", "6s", "7s", "8s", "9s", "9s"], "melds": [{"kind": "exposed_kong", "tiles": ["1m", "1m", "1m", "1m"], "from": 0}, {"kind": "added_kong", "tiles": ["2s", "2s", "2s", "2s"], "from": 2}]}
+cost: $0.95, 322s, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/mahjong-table/results/hand-seed7
