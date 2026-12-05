@@ -34,7 +34,7 @@ def test_fallback_after_two_bad_replies():
 def test_retry_then_ok():
     t = Table([Scripted(["nonsense", j("discard 1m")])] + [None] * 3, NAMES, [])
     assert t.decide(0, "turn", TURN_VIEW)["tile"] == "1m"
-    assert t.talk == [{"who": "Claude", "zh": "嘴硬", "en": "Talk"}]
+    assert t.talk == [{"who": "Claude", "action": "discard 1m", "zh": "嘴硬", "en": "Talk"}]
 
 
 def test_pass_not_in_history():

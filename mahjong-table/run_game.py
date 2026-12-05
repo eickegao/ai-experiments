@@ -79,7 +79,7 @@ class Table:
             return a
         a = to_engine(answer)
         if a["type"] != "pass" and (a.get("say_zh") or a.get("say_en")):
-            self.talk.append({"who": self.names[seat], "zh": a.get("say_zh", ""), "en": a.get("say_en", "")})
+            self.talk.append({"who": self.names[seat], "action": answer["action"], "zh": a.get("say_zh", ""), "en": a.get("say_en", "")})
         print(f"  {self.names[seat]:9s} {answer['action']:12s} | {a.get('say_zh','')}", flush=True)
         return a
 

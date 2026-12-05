@@ -81,7 +81,7 @@ def user_prompt(kind: str, v: dict, names: list[str], talk: list[dict], hand_no:
         lines.append(f"- {names[s]} ({SEAT_WINDS[s]}): {v['hand_sizes'][s]} concealed tiles, melds: {ml}, discards: {_tiles(v['discards'][s])}")
     lines.append(f"- your discards: {_tiles(v['discards'][me])}")
     lines += ["", "TABLE TALK so far (oldest first):"]
-    lines += [f"- {t['who']}: {t['zh']} / {t['en']}" for t in talk[-12:]] or ["- (nobody has said anything yet)"]
+    lines += [f"- {t['who']} ({t.get('action', '')}): {t['zh']} / {t['en']}" for t in talk[-12:]] or ["- (nobody has said anything yet)"]
     lines.append("")
     if kind == "turn":
         lines.append("It is your turn.")
