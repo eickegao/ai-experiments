@@ -1,6 +1,6 @@
 # mahjong-table: four LLMs play mahjong and trash-talk each other
 
-Design, 2026-12-05. Status: draft for the user's approval (builder check done).
+Design, 2026-12-05. Status: approved by the user 2026-12-05, with one change: play **one hand only** (no 4-hand session, no separate pilot).
 
 ## Intent and why
 
@@ -60,8 +60,7 @@ Plain 推倒胡 (push-down win), the most widely known casual Chinese ruleset:
   winners on one discard → nearest in turn order takes it (no multiple win).
 - Scoring (only for a scoreboard, kept tiny): base 1; ×2 each for 自摸, 清一色 (one suit), 碰碰胡 (all pungs), 七对, 杠上开花.
   点炮: discarder pays all; 自摸: all three pay. Wall runs out → 流局, no points.
-- Session: one East round = 4 hands, dealer rotates every hand (a fixed rotation, no dealer repeat, so each model deals once).
-  Seats fixed by a seeded draw. Then ask the user whether to play more (cost gate).
+- Session: **one hand** (user 2026-12-05). Seats and dealer fixed by a seeded draw. `--hands N` stays in the CLI for later.
 
 ## The talk design
 
