@@ -55,7 +55,7 @@ class Table:
         if hasattr(p, "options"):
             p.options = legal
         sysp = system_prompt(self.names, self.names[seat])
-        msgs = [{"role": "user", "content": user_prompt(kind, v, self.names, self.talk)}]
+        msgs = [{"role": "user", "content": user_prompt(kind, v, self.names, self.talk, getattr(self, "hand_no", 1))}]
         answer = None
         for attempt in (1, 2):
             r = p.chat(sysp, msgs)
@@ -91,11 +91,19 @@ def main():
     ap.add_argument("--effort", default="off", help="off | low | medium | high (see table/players.py)")
     ap.add_argument("--dry-run", action="store_true", help="four random bots, no keys, no cost")
     ap.add_argument("--out", default=None, help="results subdirectory name (default: timestamp)")
+    ap.add_argument("--continue-from", default=None, help="results dir of the previous hand: keep its seats, scores and "
+                    "table talk, deal to the next seat (dealer rotates), write hand_NN+1.json into --out")
     a = ap.parse_args()
     load_env()
 
     specs = a.players.split(",")
     random.Random(a.seed).shuffle(specs)
+    prev = None
+    if a.continue_from:
+        pdir = HERE / "results" / a.continue_from
+        prev = json.loads(sorted(pdir.glob("hand_*.json"))[-1].read_text())
+        kinds = {v: k for k, v in DISPLAY.items()}
+        specs = [f"{kinds[s['name']]}:{s['model']}" for s in prev["meta"]["seats"]]
     if a.dry_run:
         players = [make_player(f"random:{a.seed * 10 + i}") for i in range(4)]
         names = [DISPLAY.get(s.split(":")[0], s) for s in specs]
@@ -108,8 +116,15 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     calls: list[dict] = []
     table = Table(players, names, calls)
-    hand = Hand(seed=a.seed, dealer=0)
-    print(f"seats: " + ", ".join(f"{SEAT_WINDS[i]}={names[i]}" for i in range(4)), flush=True)
+    hand_no, dealer, scores = 1, 0, (0, 0, 0, 0)
+    if prev:
+        hand_no = prev["meta"].get("hand_no", 1) + 1
+        dealer = (prev["meta"].get("dealer", 0) + 1) % 4
+        scores = tuple(prev["result"]["scores"])
+        table.talk = list(prev["talk"])
+    table.hand_no = hand_no
+    hand = Hand(seed=a.seed, dealer=dealer, start_scores=scores)
+    print(f"hand {hand_no}, dealer {names[dealer]}, seats: " + ", ".join(f"{SEAT_WINDS[i]}={names[i]}" for i in range(4)), flush=True)
     t0 = datetime.now(timezone.utc)
     result = hand.play(table.decide)
     secs = (datetime.now(timezone.utc) - t0).total_seconds()
@@ -123,20 +138,21 @@ def main():
         d["seconds"] += c["seconds"]
         d["input"] += c["usage"].get("input", 0)
         d["output"] += c["usage"].get("output", 0)
-    meta = {"seed": a.seed, "dry_run": a.dry_run, "effort": a.effort, "started": t0.isoformat(timespec="seconds"),
+    meta = {"hand_no": hand_no, "dealer": dealer, "continued_from": a.continue_from, "talk_carried": len(prev["talk"]) if prev else 0,
+            "seed": a.seed, "dry_run": a.dry_run, "effort": a.effort, "started": t0.isoformat(timespec="seconds"),
             "seconds": round(secs, 1),
             "seats": [{"seat": i, "wind": SEAT_WINDS[i], "name": names[i], "model": players[i].model,
                        "vendor": players[i].vendor, "thinking_sent": getattr(players[i], "sent", "")} for i in range(4)],
             "fallbacks": table.fallbacks, "per_player": per, "usd_total": round(sum(d["usd"] for d in per.values()), 4)}
-    (out / "hand_01.json").write_text(json.dumps({"meta": meta, "result": result, "events": hand.events,
+    (out / f"hand_{hand_no:02d}.json").write_text(json.dumps({"meta": meta, "result": result, "events": hand.events,
                                                   "talk": table.talk, "calls": calls}, ensure_ascii=False, indent=1))
-    write_summary(out, meta, result, table.talk, names)
+    write_summary(out, meta, result, table.talk[meta["talk_carried"]:], names)
     print(f"\nresult: {json.dumps(result, ensure_ascii=False)}\ncost: ${meta['usd_total']:.2f}, {secs:.0f}s, "
           f"fallbacks {table.fallbacks}\n-> {out}")
 
 
 def write_summary(out, meta, result, talk, names):
-    L = [f"# Hand 1 (seed {meta['seed']}{', dry run' if meta['dry_run'] else ''})", ""]
+    L = [f"# Hand {meta['hand_no']} (dealer {names[meta['dealer']]}, seed {meta['seed']}{', dry run' if meta['dry_run'] else ''})", ""]
     L += ["| Seat | Player | Model | Thinking sent | Calls | Retries | Tokens in/out | Seconds | USD |", "|---|---|---|---|---|---|---|---|---|"]
     for s in meta["seats"]:
         d = meta["per_player"].get(s["name"], {})
