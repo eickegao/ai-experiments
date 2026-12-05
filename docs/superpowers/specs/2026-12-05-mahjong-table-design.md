@@ -1,6 +1,6 @@
 # mahjong-table: four LLMs play mahjong and trash-talk each other
 
-Design, 2026-12-05. Status: draft for the user's approval.
+Design, 2026-12-05. Status: draft for the user's approval (builder check done).
 
 ## Intent and why
 
@@ -45,7 +45,7 @@ same format, each its own experiment directory.
 | Gemini | `gemini-4-carbon` | as in watersort-fog-arena |
 | DeepSeek | `deepseek-v4-pro` | user's choice: a Chinese model at a Chinese game (replaces Grok from ninja-gaiden-arena) |
 
-Reasoning effort `medium` for all, same switch as watersort (`arena/players.py` pattern reused). Player wrappers, price table
+Reasoning **off** for all (user 2026-12-05: "不要用思考模式，简单点"), same `--effort off` switch as watersort (thinking off, or the lowest level where a model cannot switch it off; recorded per call). Player wrappers, price table
 and cost accounting are copied from `watersort-fog-arena/arena/`.
 
 ## Rules (user: "the simplest mahjong") — Claude's call
@@ -70,11 +70,14 @@ Plain 推倒胡 (push-down win), the most widely known casual Chinese ruleset:
 - `say_*`: one line to the table, ≤ 25 Chinese characters / ≤ 18 English words, can be empty only on trivial claim passes.
   The system prompt tells it this is a roast show: be as savage and funny as possible about the others' play, bluff about its
   own hand if it wants, answer back to what was said. Hard limits listed (no slurs, no real people, no politics).
-- `think`: ≤ 60 characters, honest private reasoning in Chinese (narrator material). The model's raw reasoning tokens (where
-  the API exposes a summary) are also stored, but `think` is what the narration uses.
+- `think_zh` / `think_en`: ≤ 60 characters / ≤ 40 words, honest private reasoning written by the model in both languages
+  (narrator material for each video). Schema is therefore `{action, say_zh, say_en, think_zh, think_en}`.
 - Each prompt shows: own hand, own melds, all public discards and melds, wall count, scores, and the **last ~12 table-talk
   lines with speaker names** (so they can reply). Never other hands, never others' `think`.
-- To keep the talk turn-based and cheap, only the acting seat speaks. Claim queries are asked only when a legal claim exists.
+- The talk history shows each line in both languages, so comebacks hold together in both videos.
+- To keep the talk turn-based and cheap, only the acting seat speaks. Claim queries go only to seats with a legal claim, one by
+  one in priority order; a seat that passes says nothing and its pass is not shown to anyone (no leak that it held a pair).
+  A seat that claims speaks as part of the claim.
 - Illegal / unparseable reply → one retry with the error; second failure → engine plays a default (discard the drawn tile,
   pass on claims) and logs it. These are counted and reported.
 
@@ -103,15 +106,23 @@ Plain 推倒胡 (push-down win), the most widely known casual Chinese ruleset:
 
 - Long-form landscape video, zh first, then en (same game, re-voiced), following `style-longform.md`; script first for the
   user's review, then chapters, as the CLAUDE.md rules say.
-- Replay drawn in Remotion from `hand_NN.json` with the PlayDoz tile faces
+- The video needs real mahjong visuals: a top-down table drawn in Remotion from `hand_NN.json` — four seats with logo
+  avatars and scores, all four hands face-up for the viewer (god view), melds, discard ponds, wall count, the tile being
+  discarded animated, the table-talk line as a speech bubble over the speaker while its voice plays, and the narrator's
+  reveal of `think` as a separate "inner voice" card. The experiment repo provides only the logs and a key-moment list
+  (deliberate exception to the repo rule about producing replay mp4s: Remotion draws it better). Tile art from PlayDoz
   (`PlayDoz/PlayDozDefold/assets/images/mahjong/face_01..34.png` + `tile_body.png`, copied into `videos/<slug>/assets/`).
 - Highlight roasts can later become Shorts (separate decision).
 
 ## Cost and time — estimate, to confirm before running
 
-~90 model calls per hand (≈23 per seat), ~3k input / ~1.5k output tokens per call with medium reasoning →
-roughly USD 3–5 per hand for all four, **≈ USD 15–20 for the 4-hand session**, plus ElevenLabs for ~360 lines × 2 languages.
-Per the standing rule, the paid run starts only after the user says go, and the dry run is shown first.
+A hand: 83 tiles left in the wall after the deal, so at most ~83 draw-and-discard turns; a win usually comes around turn
+50–60. Plus ~10–20 claim questions. **≈ 60–100 model calls per hand, 15–25 per seat.**
+Thinking off: ~2.5k input / ~150 output tokens per call → Claude and GPT ≈ USD 0.6–0.7 per hand each, Gemini ≈ 0.3,
+DeepSeek ≈ 0.02 → **≈ USD 2 per hand, ≈ USD 8 for the 4-hand session**, a few seconds per call, ~10 min per hand.
+ElevenLabs: ~70 lines per hand × 2 languages, inside the existing plan.
+Per the standing rule: dry run first, then a one-hand paid pilot (~USD 2) to check the roast lines; the user decides whether
+it counts as hand 1 and whether to play the rest.
 
 ## Left to the builder
 
