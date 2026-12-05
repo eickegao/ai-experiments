@@ -1,0 +1,1183 @@
+#   0 f    30 hp 16 lives2        RIGHT x30 $0.015 1.18s  Start running right along the train roof like the human demo
+#   1 f    50 hp 16 lives2        RIGHT x20 $0.040 4.12s  Advance right toward the seam between platforms, stopping sh
+#   2 f    80 hp 16 lives2        RIGHT x30 $0.063 3.35s  Run right toward the gap between rooftops, then jump it next
+#   3 f   100 hp 16 lives2        RIGHT x20 $0.092 4.58s  Approach the gap ahead, as the human did, before jumping it
+#   4 f   120 hp 16 lives2      RIGHT+A x20 $0.112 2.39s  Jump over the small gap ahead toward the next platform
+#   5 f   130 hp 16 lives2        RIGHT x10 $0.133 2.92s  Finish the jump and land past the gap before dealing with th
+#   6 f   138 hp 16 lives2        RIGHT x8  $0.154 2.14s  Land from the jump while closing in on the enemy ahead, so I
+#   7 f   143 hp 16 lives2        RIGHT x5  $0.180 3.63s  Close the gap to the soldier so the next sword slash is in r
+#   8 f   149 hp 16 lives2            B x6  $0.195 1.07s  Slash the enemy right in front
+#   9 f   157 hp 16 lives2        RIGHT x8  $0.217 2.36s  Close the gap to the approaching enemy so I can slash it whe
+#  10 f   171 hp 16 lives2        RIGHT x14 $0.242 3.71s  Close the distance to the approaching enemy before slashing
+#  11 f   181 hp 16 lives2        RIGHT x10 $0.264 2.58s  Close the distance to the approaching enemy so I can slash i
+#  12 f   193 hp 16 lives2        RIGHT x12 $0.287 2.88s  Close the distance to the soldier so I can slash him next tu
+#  13 f   199 hp 16 lives2            B x6  $0.304 1.21s  Enemy soldier approaching within sword range; slash it
+#  14 f   205 hp 16 lives2            B x6  $0.324 3.62s  Enemy is right in front of Ryu; slash again to finish it bef
+#  15 f   211 hp 16 lives2            B x6  $0.341 1.57s  Enemy directly to the right in sword range; slash it before 
+#  16 f   217 hp 16 lives2            B x6  $0.362 2.5s  Enemy is right next to Ryu on the right; slash it before mov
+#  17 f   218 hp 16 lives2         wait x1  $0.393 5.55s  Release B for one frame so the next press registers as a fre
+#  18 f   226 hp 16 lives2        RIGHT x8  $0.424 5.08s  Close the gap to the approaching enemy so the next sword sla
+#  19 f   232 hp 16 lives2            B x6  $0.440 0.93s  Enemy right in front of Ryu; slash it
+#  20 f   246 hp 16 lives2       LEFT+A x14 $0.469 4.79s  Jump left toward the red item orb like the human did, to sla
+#  21 f   256 hp 16 lives2        RIGHT x10 $0.496 4.07s  Drift back onto the red pillar to cling, so I can climb near
+#  22 f   266 hp 16 lives2        RIGHT x10 $0.517 2.72s  Keep drifting right in the air to cling to the red pillar, t
+#  23 f   296 hp 16 lives2           UP x30 $0.545 4.04s  Climb the left side of the red pillar toward its top before 
+#  24 f   316 hp 16 lives2           UP x20 $0.571 3.96s  Climb higher on the pillar's left side so the kick-off jump 
+#  25 f   324 hp 16 lives2       LEFT+A x8  $0.593 2.37s  Kick off the pillar from near its top; next turn hold RIGHT 
+#  26 f   336 hp 16 lives2        RIGHT x12 $0.616 2.75s  Kicked off the pillar; now steer right in the air to land on
+#  27 f   346 hp 16 lives2        RIGHT x10 $0.655 7.3s  Keep drifting right toward the pillar to see whether I clear
+#  28 f   376 hp 16 lives2           UP x30 $0.699 8.81s  Climb to the top of the pillar's left side before kicking of
+#  29 f   390 hp 16 lives2      RIGHT+A x14 $0.873 47.81s  I'm standing on the ground next to the pillar, so UP does no
+#  30 f   420 hp 16 lives2           UP x30 $0.910 6.96s  Climb higher up the left side of the pillar before kicking o
+#  31 f   440 hp 16 lives2        RIGHT x20 $0.942 5.33s  Test whether I can walk past the red pillar at ground level 
+#  32 f   450 hp 16 lives2       LEFT+A x10 $0.963 2.24s  Jump into the right side of the red pillar to cling, then cl
+#  33 f   470 hp 16 lives2           UP x20 $0.986 2.82s  Climb higher on the pillar's right side before jumping right
+#  34 f   485 hp 16 lives2           UP x15 $1.011 3.73s  Climb higher on the pillar's right side so the jump right cl
+#  35 f   493 hp 16 lives2      RIGHT+B x8  $1.039 4.23s  Face right and slash at the enemy dropping off the building 
+#  36 f   513 hp 16 lives2      RIGHT+A x20 $1.065 3.49s  Jump right to cling onto the building's left wall, then clim
+#  37 f   519 hp 16 lives2        RIGHT x6  $1.098 6.32s  Drift right to cling onto the building wall below the roof, 
+#  38 f   531 hp 15 lives2           UP x12 $1.138 7.61s  Clinging to the building's left wall; climb closer to the to
+#  39 f   539 hp 15 lives2       LEFT+A x8  $1.163 3.23s  Kick off the wall on my right so I can swing back right and 
+#  40 f   547 hp 15 lives2      RIGHT+B x8  $1.183 2.04s  Slash the enemy on the roof edge while drifting right onto t
+#  41 f   555 hp 15 lives2      RIGHT+B x8  $1.199 1.07s  Slash the enemy standing on the rooftop edge while moving ri
+#  42 f   563 hp 15 lives2      RIGHT+B x8  $1.220 1.94s  Slash the rooftop soldier while moving right onto the roof
+#  43 f   571 hp 15 lives2      RIGHT+B x8  $1.237 1.14s  Slash the enemy on the rooftop right in front of me while mo
+#  44 f   581 hp 15 lives2       LEFT+A x10 $1.277 7.5s  Kick off the building wall away to the left to gain height; 
+#  45 f   591 hp 15 lives2      RIGHT+B x10 $1.298 2.14s  In the air after kicking off the building wall; steer right 
+#  46 f   599 hp 15 lives2      RIGHT+B x8  $1.315 1.22s  Continue moving right in the air toward the rooftop and slas
+#  47 f   605 hp 15 lives2       LEFT+A x6  $1.342 3.68s  Kick off the building wall to the left so I can steer right 
+#  48 f   615 hp 15 lives2      RIGHT+B x10 $1.363 2.56s  Mid-air after kicking off the building wall; steer right to 
+#  49 f   623 hp 15 lives2      RIGHT+B x8  $1.379 1.06s  Slash the enemy on the rooftop while landing on it
+#  50 f   629 hp 15 lives2            B x6  $1.399 1.87s  Enemy soldier right in front of me on the roof; slash it bef
+#  51 f   635 hp 15 lives2            B x6  $1.416 1.21s  Enemy is right next to Ryu on the rooftop; slash it before m
+#  52 f   643 hp 15 lives2      RIGHT+B x8  $1.432 1.22s  Slash the enemy right next to Ryu on the rooftop before movi
+#  53 f   649 hp 14 lives2            B x6  $1.449 1.11s  Slash the enemy standing right in front of Ryu on the roofto
+#  54 f   655 hp 14 lives2            B x6  $1.465 1.09s  Enemy is right next to me on the rooftop; slash it first
+#  55 f   663 hp 14 lives2      RIGHT+B x8  $1.484 2.11s  Slash the soldier on the rooftop right in front of Ryu
+#  56 f   671 hp 14 lives2      RIGHT+B x8  $1.502 1.36s  Land on the rooftop while slashing the enemy standing there
+#  57 f   679 hp 14 lives2      RIGHT+B x8  $1.522 1.94s  Continue airborne toward the roof while slashing the enemy s
+#  58 f   691 hp 14 lives2      RIGHT+A x12 $1.543 2.68s  Kick off the pillar toward the rooftop on the right, as in t
+#  59 f   699 hp 14 lives2      RIGHT+B x8  $1.565 2.25s  Continue the jump toward the rooftop and slash as the enemy 
+#  60 f   707 hp 14 lives2       LEFT+A x8  $1.585 1.72s  Clinging to the building's left wall; kick off away from it 
+#  61 f   717 hp 14 lives2        RIGHT x10 $1.611 3.78s  Mid-air after kicking off the building wall; steer right to 
+#  62 f   727 hp 14 lives2      RIGHT+B x10 $1.628 1.56s  Continue flying right onto the rooftop while slashing the en
+#  63 f   733 hp 14 lives2        RIGHT x6  $1.650 2.97s  Drift right to cling to the building's left wall, then kick 
+#  64 f   753 hp 14 lives2           UP x20 $1.672 2.69s  Climb up the building's left wall toward the top edge before
+#  65 f   759 hp 14 lives2       LEFT+A x6  $1.691 1.85s  Kick off the building wall to the left so I can steer back r
+#  66 f   771 hp 14 lives2        RIGHT x12 $1.711 1.76s  Kicked off the building wall; now steer right while airborne
+#  67 f   779 hp 14 lives2        RIGHT x8  $1.735 3.29s  Keep drifting right in the air toward the building, either l
+#  68 f   794 hp 14 lives2           UP x15 $1.771 6.36s  Clinging to the building's left wall; climb to the top edge 
+#  69 f   802 hp 14 lives2       LEFT+A x8  $1.796 2.92s  Kick off the building wall to the left so I can steer right 
+#  70 f   814 hp 14 lives2        RIGHT x12 $1.817 2.29s  Mid-air after kicking off the building wall; hold RIGHT to l
+#  71 f   822 hp 14 lives2        RIGHT x8  $1.842 3.33s  Keep drifting right through the air to reach the rooftop, or
+#  72 f   834 hp 14 lives2           UP x12 $1.884 9.31s  Climb to the very top of the building wall before kicking of
+#  73 f   842 hp 14 lives2        RIGHT x8  $1.910 4.03s  Close the gap to the approaching ground enemy so I can slash
+#  74 f   848 hp 14 lives2            B x6  $1.926 1.09s  Enemy right in front of Ryu; slash it
+#  75 f   860 hp 14 lives2        RIGHT x12 $1.952 4.84s  Walk right along the ground in front of the building toward 
+#  76 f   870 hp 14 lives2        RIGHT x10 $1.976 3.52s  Walk right along the ground in front of the building to clos
+#  77 f   890 hp 14 lives2        RIGHT x20 $2.000 3.38s  Walk along the ground toward the red item orb by the doorway
+#  78 f   896 hp 14 lives2        RIGHT x6  $2.025 3.93s  Step closer to the red item orb on the right before slashing
+#  79 f   904 hp 14 lives2      RIGHT+B x8  $2.047 2.75s  Slash the red item orb just ahead to the right while advanci
+#  80 f   910 hp 14 lives2            B x6  $2.068 2.38s  Slash the red item orb just to the right at head height
+#  81 f   918 hp 14 lives2      RIGHT+B x8  $2.088 2.78s  Slash the red orb just to the right to collect its item
+#  82 f   924 hp 14 lives2            B x6  $2.111 3.27s  Slash the red item orb just in front of Ryu before moving on
+#  83 f   930 hp 14 lives2            A x6  $2.134 3.33s  Jump up toward the red orb just above so I can slash it next
+#  84 f   938 hp 14 lives2      RIGHT+B x8  $2.160 4.02s  Slash the red item orb just to my right and keep moving righ
+#  85 f   948 hp 14 lives2      RIGHT+A x10 $2.185 3.23s  Kick off the building wall to the right and drop back to the
+#  86 f   958 hp 14 lives2      RIGHT+A x10 $2.214 4.51s  Drop/kick off the building's right wall toward the lower wal
+#  87 f   966 hp 14 lives2        RIGHT x8  $2.237 2.78s  Finish the jump and land on the walkway before dealing with 
+#  88 f   976 hp 14 lives2        RIGHT x10 $2.261 3.2s  Close the distance to the enemy on the right before slashing
+#  89 f   980 hp 14 lives2        RIGHT x4  $2.287 3.55s  Close the gap a little on the approaching enemy so I can sla
+#  90 f   988 hp 14 lives2      RIGHT+B x8  $2.303 1.27s  Enemy soldier is right in front of me; slash it before movin
+#  91 f  1004 hp 14 lives2        RIGHT x16 $2.333 4.5s  Walk closer to the red tank so the next jump can land on top
+#  92 f  1014 hp 14 lives2        RIGHT x10 $2.357 3.76s  Close in on the red barrel before jumping onto it, following
+#  93 f  1034 hp 14 lives2      RIGHT+A x20 $2.402 9.83s  Jump toward the red tank to cling on it, then kick off left 
+#  94 f  1046 hp 14 lives2        RIGHT x12 $2.419 1.16s  Continue moving right in the air to pass over/land near the 
+#  95 f  1054 hp 14 lives2       LEFT+A x8  $2.438 1.63s  Clinging to the barrel's left side; kick off away from it so
+#  96 f  1068 hp 14 lives2        RIGHT x14 $2.458 1.73s  Kicked off the barrel; now steer right in the air to land on
+#  97 f  1076 hp 14 lives2        RIGHT x8  $2.480 2.57s  Drift right in the air to land on top of the barrel, then ju
+#  98 f  1084 hp 14 lives2      RIGHT+B x8  $2.501 2.39s  Slash the red bird in front while continuing right toward th
+#  99 f  1092 hp 14 lives2        RIGHT x8  $2.523 3.02s  Keep drifting right toward the upper ledge wall to grab it o
+# 100 f  1108 hp 14 lives2      RIGHT+A x16 $2.554 5.52s  Jump right into the wall to cling, then climb up and kick of
+# 101 f  1132 hp 14 lives2       LEFT+A x24 $2.587 5.75s  Follow the demo: jump left onto the red tank, then use it to
+# 102 f  1148 hp 14 lives2      RIGHT+A x16 $2.609 2.36s  Jump right to cling to the wall of the taller building, like
+# 103 f  1158 hp 14 lives2      RIGHT+A x10 $2.654 9.98s  Jump right into the wall to cling to it, then climb and kick
+# 104 f  1178 hp 14 lives2           UP x20 $2.693 7.89s  Release A and climb if Ryu is clinging to the wall; otherwis
+# 105 f  1192 hp 14 lives2      RIGHT+A x14 $2.737 9.14s  Jump right into the building wall to cling to it, so I can c
+# 106 f  1206 hp 14 lives2         LEFT x14 $2.826 21.39s  I ended up under the roof overhang; drop back left toward th
+# 107 f  1216 hp 14 lives2           UP x10 $2.870 8.74s  If I'm clinging to the building wall, climb to the top edge 
+# 108 f  1224 hp 14 lives2       LEFT+B x8  $2.906 7.18s  Slash the red enemy coming from the left while stepping out 
+# 109 f  1230 hp 14 lives2       LEFT+B x6  $2.948 8.8s  Slash the red crawler approaching from the left before headi
+# 110 f  1236 hp 14 lives2       LEFT+B x6  $2.968 2.16s  Kill the crawler right next to me on the left before climbin
+# 111 f  1244 hp 14 lives2       DOWN+B x8  $2.990 3.1s  Crouch-slash the low crawler right next to Ryu on the left, 
+# 112 f  1250 hp 14 lives2       LEFT+B x6  $3.016 3.93s  Enemy is right next to Ryu on the left; turn and slash it be
+# 113 f  1265 hp 14 lives2      RIGHT+A x15 $3.040 3.99s  Jump right onto the wall of the tall building to cling, as i
+# 114 f  1280 hp 14 lives2           UP x15 $3.063 3.11s  Climb the wall toward the top edge before kicking off
+# 115 f  1286 hp 14 lives2       LEFT+A x6  $3.080 1.51s  Ryu is clinging to the wall on his right; kick off away from
+# 116 f  1301 hp 14 lives2        RIGHT x15 $3.103 3.19s  Steer back toward the wall/ledge after kicking off to gain h
+# 117 f  1307 hp 14 lives2         LEFT x6  $3.163 14.4s  Turn left toward the approaching crawler so I can slash it n
+# 118 f  1319 hp 14 lives2         LEFT x12 $3.200 6.79s  Close in on the crawling enemy to the left so I can slash it
+# 119 f  1337 hp 14 lives2      RIGHT+A x18 $3.238 7.96s  Jump right to cling onto the wall of the tall platform, away
+# 120 f  1357 hp 14 lives2           UP x20 $3.264 4.19s  Cling to the wall and climb up near the top edge before kick
+# 121 f  1375 hp 14 lives2       LEFT+A x18 $3.308 9.2s  Kick off the wall to the left to land on top of the red barr
+# 122 f  1393 hp 14 lives2      RIGHT+A x18 $3.339 5.03s  Jump right to cling to the building wall, away from the craw
+# 123 f  1407 hp 14 lives2      RIGHT+A x14 $3.379 7.41s  Jump right to cling to the wall, then kick off left onto the
+# 124 f  1437 hp 14 lives2           UP x30 $3.428 10.73s  Clinging to the wall under the ledge; climb all the way to t
+# 125 f  1453 hp 14 lives2      RIGHT+A x16 $3.480 11.96s  Jump into the building wall to cling so I can climb up its l
+# 126 f  1468 hp 14 lives2         LEFT x15 $3.559 20.63s  Ryu is mid-air under the overhang; drift left and land so I 
+# 127 f  1474 hp 14 lives2         wait x6  $3.603 10.32s  Unsure whether Ryu is clinging or falling; pause briefly to 
+# 128 f  1504 hp 14 lives2         LEFT x30 $3.642 7.84s  Get out from under the overhang so I can jump onto the left 
+# 129 f  1516 hp 13 lives2      RIGHT+A x12 $3.671 4.58s  Jump right into the building wall to cling to it, like the h
+# 130 f  1522 hp 13 lives2       LEFT+B x6  $3.692 2.26s  Slash the red enemy right behind me before heading to the ba
+# 131 f  1532 hp 13 lives2      RIGHT+A x10 $3.737 9.83s  Jump into the building wall on the right to cling above the 
+# 132 f  1547 hp 13 lives2      RIGHT+A x15 $3.769 5.61s  Ryu isn't clearly visible; jump right toward the tall wall a
+# 133 f  1567 hp 13 lives2           UP x20 $3.868 27.06s  Ryu looks stuck to the brick wall on his right; climb up to 
+# 134 f  1587 hp 13 lives2      RIGHT+A x20 $3.924 14.06s  Jump right into the brick wall to grab it, so I can climb up
+# 135 f  1607 hp 13 lives2         LEFT x20 $4.021 24.99s  Mid-air after kicking off the wall; steer left to land on to
+# 136 f  1622 hp 13 lives2           UP x15 $4.059 7.38s  Check whether Ryu is clinging to the brick wall and can clim
+# 137 f  1630 hp 13 lives2       LEFT+A x8  $4.091 4.63s  Ryu is likely clinging to the building's left wall near the 
+# 138 f  1650 hp 13 lives2        RIGHT x20 $4.113 2.74s  Just kicked off the wall to the left; now holding RIGHT in t
+# 139 f  1660 hp 13 lives2        RIGHT x10 $4.135 2.78s  Ryu isn't visible on screen (probably mid-air or flickering)
+# 140 f  1668 hp 13 lives2        RIGHT x8  $4.160 3.8s  Ryu isn't visible on screen (possibly blinking after a hit),
+# 141 f  1674 hp 13 lives2        RIGHT x6  $4.183 3.32s  Ryu isn't visible in this frame (possibly flickering or hidd
+# 142 f  1694 hp 13 lives2           UP x20 $4.217 6.69s  Ryu isn't visible on screen, so he is probably clinging to a
+# 143 f  1700 hp 13 lives2       LEFT+A x6  $4.251 5.59s  Ryu should now be at the top of the wall after climbing; kic
+# 144 f  1720 hp 13 lives2        RIGHT x20 $4.280 5.17s  Just kicked off the wall with LEFT+A; now holding RIGHT in t
+# 145 f  1730 hp 13 lives2      RIGHT+A x10 $4.319 7.76s  Ryu isn't visible on screen; jump right to either grab the b
+# 146 f  1760 hp 16 lives1           UP x30 $4.352 5.55s  Climb to the very top of the wall on the building's left sid
+# 147 f  1780 hp 16 lives1         wait x20 $4.370 1.93s  Screen is black (transition/respawn); wait for gameplay to a
+# 148 f  1800 hp 16 lives1        RIGHT x20 $4.389 1.85s  Drop to the rooftop and start running right, as the human di
+# 149 f  1830 hp 16 lives1        RIGHT x30 $4.405 1.14s  Run right along the rooftop like the human demo
+# 150 f  1860 hp 16 lives1        RIGHT x30 $4.431 3.75s  Walk right along the rooftop toward the gap, following the h
+# 151 f  1890 hp 16 lives1        RIGHT x30 $4.460 4.97s  Walk toward the gap on the right, as the human did, then jum
+# 152 f  1910 hp 16 lives1        RIGHT x20 $4.483 3.32s  Close the distance to the approaching enemy before slashing,
+# 153 f  1922 hp 16 lives1        RIGHT x12 $4.502 2.28s  Close the distance to the enemy before slashing
+# 154 f  1928 hp 16 lives1            B x6  $4.518 0.97s  Enemy is right in front of Ryu; slash it before moving on.
+# 155 f  1943 hp 16 lives1        RIGHT x15 $4.544 4.23s  Close in on the enemy by the red pillar so I can slash it on
+# 156 f  1958 hp 16 lives1        RIGHT x15 $4.569 3.25s  Close in on the approaching enemy so I can slash it when it 
+# 157 f  1966 hp 16 lives1        RIGHT x8  $4.593 3.46s  Close the gap to the approaching enemy so I can slash it nex
+# 158 f  1988 hp 16 lives1        RIGHT x22 $4.618 3.31s  Close the gap to the approaching enemy, then slash next turn
+# 159 f  1994 hp 16 lives1            B x6  $4.634 0.98s  Enemy is right next to Ryu; slash it before moving on.
+# 160 f  2014 hp 16 lives1      RIGHT+A x20 $4.663 4.3s  Jump right past the red tank toward the building wall, like 
+# 161 f  2044 hp 16 lives1           UP x30 $4.686 2.67s  Climb toward the top of the pillar before kicking off left a
+# 162 f  2074 hp 16 lives1           UP x30 $4.714 5.06s  Climb higher on the pillar so I'm near the top before kickin
+# 163 f  2080 hp 16 lives1       LEFT+A x6  $4.731 1.25s  Ryu is at the top of the pillar on its left side; kick off a
+# 164 f  2094 hp 16 lives1        RIGHT x14 $4.750 1.32s  Kicked off the pillar near its top; now steer right in the a
+# 165 f  2106 hp 16 lives1        RIGHT x12 $4.786 6.54s  Still airborne after kicking off the pillar; keep holding RI
+# 166 f  2116 hp 16 lives1       LEFT+A x10 $4.814 4.47s  Kick off the pillar's left side for longer this time so Ryu 
+# 167 f  2130 hp 16 lives1        RIGHT x14 $4.831 1.18s  Kicked off the pillar to the left; now hold RIGHT in the air
+# 168 f  2160 hp 16 lives1        RIGHT x30 $4.940 27.78s  The human demo shows Ryu dropping to the ground and running 
+# 169 f  2190 hp 16 lives1           UP x30 $4.967 4.43s  Climb the left side of the red pillar toward its top before 
+# 170 f  2220 hp 16 lives1           UP x30 $5.004 6.61s  Climb to the very top of the pillar's left side before kicki
+# 171 f  2228 hp 16 lives1       LEFT+A x8  $5.028 3.52s  Ryu is at the top of the pillar's left side; kick off away f
+# 172 f  2242 hp 16 lives1        RIGHT x14 $5.047 1.8s  Just kicked off the pillar; now hold RIGHT in the air to lan
+# 173 f  2250 hp 16 lives1       LEFT+A x8  $5.152 28.37s  Ryu is clinging near the top of the pillar's left side; kick
+# 174 f  2266 hp 16 lives1        RIGHT x16 $5.184 5.4s  Kicked off the pillar to the left; now hold RIGHT in the air
+# 175 f  2286 hp 16 lives1      RIGHT+A x20 $5.221 7.07s  Jump right to cling onto the red pillar so I can climb to it
+# 176 f  2311 hp 16 lives1           UP x25 $5.245 3.75s  Climb higher on the pillar's right side so I can jump off to
+# 177 f  2331 hp 16 lives1      RIGHT+A x20 $5.285 7.81s  Jump right to cling onto the building's left wall, then clim
+# 178 f  2341 hp 16 lives1        RIGHT x10 $5.310 4.17s  Drift right to cling to the building's left wall, so I can c
+# 179 f  2349 hp 16 lives1       LEFT+A x8  $5.341 4.7s  Clinging to the building's left wall; kick off away from it 
+# 180 f  2359 hp 16 lives1        RIGHT x10 $5.367 3.82s  Kicked off the wall; now steer right in the air to land on t
+# 181 f  2367 hp 16 lives1        RIGHT x8  $5.394 4.13s  Drift right in the air to cling to the building wall, then c
+# 182 f  2382 hp 16 lives1           UP x15 $5.415 2.55s  Climb the building wall toward the top edge before kicking o
+# 183 f  2397 hp 16 lives1      RIGHT+A x15 $5.437 2.09s  Jump right into the building's left wall to cling to it, as 
+# 184 f  2417 hp 16 lives1           UP x20 $5.458 2.46s  Climb the building's left wall toward the top before kicking
+# 185 f  2437 hp 16 lives1           UP x20 $5.491 5.99s  Climb higher on the building's left wall so I'm near the top
+# 186 f  2445 hp 16 lives1       LEFT+A x8  $5.514 2.82s  Ryu is at the top of the building's left wall and can't clim
+# 187 f  2455 hp 16 lives1        RIGHT x10 $5.539 3.53s  Kicked off the wall and now in mid-air; hold RIGHT to drift 
+# 188 f  2463 hp 16 lives1      RIGHT+B x8  $5.559 1.74s  Continue flying right onto the rooftop and slash the enemy s
+# 189 f  2471 hp 16 lives1        RIGHT x8  $5.581 2.69s  Drift right in the air to cling to the building's left wall,
+# 190 f  2491 hp 16 lives1           UP x20 $5.606 3.28s  Climb to the top of the building's left wall before kicking 
+# 191 f  2499 hp 16 lives1       LEFT+A x8  $5.632 3.62s  Kick off the building wall from near the top so I can steer 
+# 192 f  2509 hp 16 lives1        RIGHT x10 $5.658 3.87s  Just kicked off the wall; steer right in the air to land on 
+# 193 f  2519 hp 16 lives1      RIGHT+B x10 $5.687 4.7s  Keep drifting right in the air to land on the rooftop, slash
+# 194 f  2527 hp 16 lives1        RIGHT x8  $5.710 3.05s  Drift right to cling to the building's left wall, then climb
+# 195 f  2547 hp 16 lives1           UP x20 $5.734 2.93s  Clinging to the building's left wall; climb toward the top b
+# 196 f  2553 hp 16 lives1       LEFT+A x6  $5.764 4.27s  Kick off the building wall near its top so I can steer right
+# 197 f  2563 hp 16 lives1        RIGHT x10 $5.786 2.3s  Mid-air after kicking off the wall; steer right to land on t
+# 198 f  2571 hp 16 lives1        RIGHT x8  $5.808 2.56s  Keep drifting right in the air to land on the building's roo
+# 199 f  2586 hp 16 lives1           UP x15 $5.833 3.4s  Clinging to the building's left wall; climb to the top edge 
+# 200 f  2592 hp 16 lives1       LEFT+A x6  $5.853 1.91s  Kick off the building wall to the left so I can steer right 
+# 201 f  2604 hp 16 lives1        RIGHT x12 $5.871 1.48s  Just kicked off the building wall; hold RIGHT in the air to 
+# 202 f  2612 hp 16 lives1        RIGHT x8  $5.890 1.73s  Still in the air after the wall kick; keep holding RIGHT to 
+# 203 f  2621 hp 16 lives1       LEFT+A x9  $5.940 10.35s  Kick off the building wall for longer this time so I gain mo
+# 204 f  2633 hp 16 lives1        RIGHT x12 $5.963 2.88s  In the air after kicking off the wall; steer right to land o
+# 205 f  2639 hp 16 lives1        RIGHT x6  $5.987 3.38s  Keep drifting right in the air to land on the building roof,
+# 206 f  2649 hp 16 lives1           UP x10 $6.026 7.8s  Climb to the very top of the building wall before kicking of
+# 207 f  2669 hp 16 lives1           UP x20 $6.056 4.81s  Climb higher on the building's left wall so I'm near the top
+# 208 f  2675 hp 16 lives1            B x6  $6.084 4.49s  Slash the approaching ground enemy before climbing the build
+# 209 f  2681 hp 16 lives1      RIGHT+B x6  $6.107 2.6s  Turn right and slash the approaching ground enemy
+# 210 f  2689 hp 16 lives1            B x8  $6.129 2.54s  Enemy soldier is walking into sword range on the ground; sla
+# 211 f  2695 hp 16 lives1            B x6  $6.145 1.08s  Enemy is right next to Ryu on the right; slash it before cli
+# 212 f  2701 hp 16 lives1            B x6  $6.161 1.04s  Enemy is right in front of Ryu; slash it before moving on.
+# 213 f  2716 hp 16 lives1      RIGHT+A x15 $6.194 5.71s  Slashing isn't progressing; jump right into the building wal
+# 214 f  2731 hp 16 lives1           UP x15 $6.216 2.51s  Climb the building wall toward the top before kicking off to
+# 215 f  2746 hp 16 lives1           UP x15 $6.241 4.18s  Climb higher up the building's left wall so a kick-off jump 
+# 216 f  2754 hp 16 lives1       LEFT+A x8  $6.261 1.83s  Kick off the building wall to the left so I can steer right 
+# 217 f  2764 hp 16 lives1        RIGHT x10 $6.284 2.32s  Steer right in mid-air to land on the building rooftop like 
+# 218 f  2772 hp 16 lives1      RIGHT+B x8  $6.305 2.2s  Continue drifting right onto the rooftop while slashing the 
+# 219 f  2782 hp 15 lives1           UP x10 $6.330 3.45s  Climb to the top of the building's left wall before kicking 
+# 220 f  2786 hp 15 lives1       LEFT+A x4  $6.361 5.09s  Kick off the building wall to the left, then steer right nex
+# 221 f  2798 hp 15 lives1        RIGHT x12 $6.385 2.87s  Just kicked off the building's left wall; hold RIGHT in the 
+# 222 f  2804 hp 15 lives1        RIGHT x6  $6.408 2.7s  Drift right in the air to stick to the building's left wall,
+# 223 f  2810 hp 15 lives1      RIGHT+B x6  $6.429 2.32s  Slash the soldier directly below/right as I land between the
+# 224 f  2816 hp 15 lives1      RIGHT+B x6  $6.448 1.74s  Enemy is right on top of Ryu at ground level; slash it
+# 225 f  2820 hp 15 lives1            B x4  $6.474 3.89s  Ryu isn't visible this frame (likely blinking after a hit); 
+# 226 f  2824 hp 15 lives1            B x4  $6.511 6.7s  Ryu seems to be blinking next to the ground soldier; slash i
+# 227 f  2830 hp 15 lives1      RIGHT+B x6  $6.546 5.77s  Ryu isn't visible (probably flickering after a hit), so slas
+# 228 f  2834 hp 15 lives1            B x4  $6.576 4.74s  Ryu seems to be flickering just left of the ground enemy nea
+# 229 f  2839 hp 15 lives1      RIGHT+B x5  $6.604 4.77s  Ryu isn't clearly visible (probably flickering near the pill
+# 230 f  2844 hp 15 lives1       LEFT+B x5  $6.624 2.17s  Enemy is right behind Ryu on the left; turn and slash it
+# 231 f  2849 hp 15 lives1      RIGHT+B x5  $6.659 5.49s  Ryu isn't visible (probably flickering after a hit); the gro
+# 232 f  2854 hp 15 lives1       LEFT+B x5  $6.679 2.21s  Enemy soldier is right behind me on the left; turn and slash
+# 233 f  2859 hp 15 lives1      RIGHT+B x5  $6.716 6.51s  Ryu isn't visible (probably flickering after a hit); the gro
+# 234 f  2864 hp 15 lives1       LEFT+B x5  $6.736 1.92s  Enemy is right next to Ryu on the left; slash it before movi
+# 235 f  2869 hp 15 lives1      RIGHT+B x5  $6.763 3.93s  Ryu isn't clearly visible, probably just left of the ground 
+# 236 f  2874 hp 15 lives1       LEFT+B x5  $6.782 1.8s  Enemy is right next to me on the left; turn and slash it
+# 237 f  2889 hp 15 lives1      RIGHT+A x15 $6.813 4.85s  Stop trading slashes with respawning enemies; jump right ont
+# 238 f  2919 hp 15 lives1           UP x30 $6.839 3.15s  Clinging to the building's left wall; climb up near the top 
+# 239 f  2925 hp 15 lives1       LEFT+A x6  $6.860 2.5s  Kick off the building wall to the left, so I can steer right
+# 240 f  2933 hp 15 lives1        RIGHT x8  $6.886 4.25s  Kicked off the building wall; steer right in the air to come
+# 241 f  2939 hp 15 lives1      RIGHT+B x6  $6.904 1.45s  Slash the enemy on the rooftop while drifting right to land 
+# 242 f  2945 hp 15 lives1      RIGHT+B x6  $6.932 4.31s  Still airborne beside the building's roof edge; keep driftin
+# 243 f  2955 hp 15 lives1           UP x10 $6.964 5.3s  Climb to the very top of the building wall so the next kick-
+# 244 f  2961 hp 15 lives1       LEFT+A x6  $6.990 3.76s  Kick off the building wall to the left so I can steer back r
+# 245 f  2969 hp 14 lives1      RIGHT+B x8  $7.012 2.26s  Just kicked off the building wall; steer right to land on th
+# 246 f  2977 hp 14 lives1      RIGHT+B x8  $7.029 1.23s  Slash the soldier on the rooftop edge while flying right to 
+# 247 f  2985 hp 14 lives1      RIGHT+B x8  $7.046 1.07s  Slash the soldier on the rooftop while moving right through 
+# 248 f  2991 hp 14 lives1      RIGHT+A x6  $7.069 2.83s  Clinging to the right side of the pillar; kick off to the ri
+# 249 f  2999 hp 14 lives1      RIGHT+B x8  $7.089 1.98s  Airborne heading to the rooftop; slash the enemy standing on
+# 250 f  3007 hp 14 lives1      RIGHT+B x8  $7.106 1.5s  Slash the enemy on the rooftop while descending toward it, c
+# 251 f  3015 hp 14 lives1      RIGHT+B x8  $7.123 0.91s  Slash the enemy on the rooftop edge while moving right onto 
+# 252 f  3021 hp 14 lives1       LEFT+B x6  $7.145 2.73s  Enemy is right behind Ryu on the rooftop; turn and slash it 
+# 253 f  3027 hp 14 lives1       LEFT+B x6  $7.165 2.15s  Enemy is right beside Ryu on the left edge of the rooftop; s
+# 254 f  3041 hp 14 lives1      RIGHT+A x14 $7.185 2.37s  Jump right along the rooftop toward the red orb, following t
+# 255 f  3049 hp 14 lives1      RIGHT+B x8  $7.210 3.57s  Drift right past the enemy on the roof while slashing toward
+# 256 f  3057 hp 14 lives1        RIGHT x8  $7.238 4.95s  Drift right in the air so I land on the roof past the enemy 
+# 257 f  3065 hp 13 lives1      RIGHT+B x8  $7.258 2.62s  Slash the red orb while drifting right onto the rooftop, mov
+# 258 f  3073 hp 13 lives1      RIGHT+B x8  $7.278 1.59s  Slash the item orb to the right while airborne and move away
+# 259 f  3081 hp 13 lives1      RIGHT+B x8  $7.295 1.28s  Slash the red orb item in the air and keep moving right onto
+# 260 f  3089 hp 13 lives1      RIGHT+B x8  $7.316 2.32s  Slash the red item orb in the air to the right while moving 
+# 261 f  3095 hp 13 lives1       LEFT+B x6  $7.336 1.77s  Enemy right behind me on the rooftop; turn and slash it befo
+# 262 f  3101 hp 13 lives1       LEFT+B x6  $7.355 1.82s  Enemy is right on Ryu's left on the rooftop; slash it before
+# 263 f  3111 hp 13 lives1      RIGHT+A x10 $7.375 2.23s  Jump right toward the red orb above the rooftop to continue 
+# 264 f  3117 hp 13 lives1      RIGHT+B x6  $7.395 1.58s  Slash the item orb and the enemy on the roof while airborne
+# 265 f  3125 hp 13 lives1      RIGHT+B x8  $7.411 1.01s  Slash the orb/enemy while continuing right over the rooftop
+# 266 f  3133 hp 13 lives1      RIGHT+B x8  $7.432 2.04s  Slash the soldier on the roof while descending and keep movi
+# 267 f  3143 hp 13 lives1      RIGHT+B x10 $7.459 4.0s  Drift right in the air away from the soldier on the roof ben
+# 268 f  3149 hp 13 lives1       LEFT+B x6  $7.479 2.25s  Slash the soldier overlapping me on the rooftop
+# 269 f  3157 hp 12 lives1      RIGHT+A x8  $7.501 2.84s  Jump right toward the red item orb above so I can slash it n
+# 270 f  3165 hp 12 lives1      RIGHT+B x8  $7.523 2.69s  Slash the red orb and the enemy next to me on the rooftop, t
+# 271 f  3173 hp 12 lives1      RIGHT+B x8  $7.545 2.58s  Slash the item orb in mid-air and keep drifting right past t
+# 272 f  3181 hp 12 lives1            B x8  $7.579 6.33s  Slash while falling onto the soldier directly below on the r
+# 273 f  3195 hp 12 lives1      RIGHT+A x14 $7.603 2.92s  Jump off the rooftop to the right like the human demo, getti
+# 274 f  3203 hp 12 lives1       LEFT+B x8  $7.623 2.37s  Enemy soldier is right beside Ryu on the rooftop to the left
+# 275 f  3209 hp 12 lives1       LEFT+B x6  $7.640 1.47s  Enemy is right next to Ryu on his left; slash it again befor
+# 276 f  3215 hp 12 lives1       LEFT+B x6  $7.657 1.17s  Enemy is right next to Ryu on the left; slash it before movi
+# 277 f  3221 hp 12 lives1       LEFT+B x6  $7.680 3.32s  Enemy is right next to Ryu on the rooftop to the left; slash
+# 278 f  3227 hp 12 lives1       LEFT+B x6  $7.702 3.6s  Enemy is right next to Ryu on the rooftop's left side; slash
+# 279 f  3233 hp 12 lives1      RIGHT+B x6  $7.730 4.21s  Enemy is overlapping Ryu on the rooftop and slashing left ha
+# 280 f  3239 hp 12 lives1            B x6  $7.750 2.13s  Slash the enemy overlapping Ryu and the item orb right above
+# 281 f  3253 hp 11 lives1      RIGHT+A x14 $7.772 2.61s  Jump right off the rooftop down to the ground as the human d
+# 282 f  3261 hp 11 lives1       LEFT+B x8  $7.798 4.57s  Enemy is on the roof just below-left of me; slash toward him
+# 283 f  3267 hp 11 lives1       LEFT+B x6  $7.823 3.38s  Slash the enemy on the rooftop to my left as I come down, be
+# 284 f  3273 hp 11 lives1       LEFT+B x6  $7.847 3.55s  Slash the enemy on the rooftop to my left as I land
+# 285 f  3283 hp 11 lives1      RIGHT+A x10 $7.888 8.96s  Kick off the building wall to the right and land on the lowe
+# 286 f  3291 hp 11 lives1        RIGHT x8  $7.913 3.54s  Finish the jump and land on the ground before slashing the e
+# 287 f  3299 hp 11 lives1        RIGHT x8  $7.937 3.22s  Close the distance to the soldier on the right before slashi
+# 288 f  3305 hp 11 lives1        RIGHT x6  $7.965 4.04s  Close the gap to the soldier ahead so the next sword slash r
+# 289 f  3311 hp 11 lives1      RIGHT+B x6  $7.981 1.02s  Slash the enemy directly to the right before advancing
+# 290 f  3321 hp 11 lives1        RIGHT x10 $8.006 3.77s  Walk toward the red tank so I can jump onto it, following th
+# 291 f  3335 hp 11 lives1      RIGHT+A x14 $8.026 2.19s  Jump right across the gap toward the red tank, following the
+# 292 f  3343 hp 11 lives1        RIGHT x8  $8.048 2.85s  Drift right while falling to land safely past the gap, befor
+# 293 f  3351 hp 11 lives1        RIGHT x8  $8.072 3.59s  Land on the rooftop left of the red barrel, then jump over i
+# 294 f  3361 hp 11 lives1        RIGHT x10 $8.094 2.52s  Land and keep moving right past the barrel as in the demo
+# 295 f  3381 hp 11 lives1      RIGHT+A x20 $8.120 4.23s  Jump over the red tank like the human demo did
+# 296 f  3389 hp 11 lives1      RIGHT+B x8  $8.140 2.25s  Slash the crawling enemy approaching from the right while mo
+# 297 f  3397 hp 11 lives1      RIGHT+B x8  $8.168 4.7s  Slash the small enemy just to my right before heading for th
+# 298 f  3403 hp 11 lives1            B x6  $8.190 3.04s  Slash the incoming bat before jumping up onto the tank/ledge
+# 299 f  3411 hp 11 lives1        RIGHT x8  $8.216 4.24s  Step right toward the wall while watching the red crawler on
+# 300 f  3417 hp 10 lives1            B x6  $8.236 2.19s  Slash the incoming bat before moving on
+# 301 f  3425 hp 10 lives1            B x8  $8.269 5.76s  Stay right of the barrel facing the building and slash as th
+# 302 f  3433 hp 10 lives1      RIGHT+B x8  $8.298 4.4s  Slash the crawling enemy just to the right of the barrel whi
+# 303 f  3445 hp 10 lives1      RIGHT+A x12 $8.326 3.94s  Jump into the red tank to cling to its side, so I can climb 
+# 304 f  3459 hp 10 lives1      RIGHT+A x14 $8.352 3.96s  Jump toward the red tank to get on or cling to it, as the hu
+# 305 f  3469 hp 10 lives1        RIGHT x10 $8.375 2.95s  Move past the tank toward the tall wall, ready to slash the 
+# 306 f  3484 hp 10 lives1      RIGHT+A x15 $8.399 3.02s  Jump to the building wall on the right and cling to it, so I
+# 307 f  3490 hp 10 lives1        RIGHT x6  $8.437 7.56s  I can't clearly see Ryu on screen (possibly flickering after
+# 308 f  3502 hp 10 lives1        RIGHT x12 $8.457 2.21s  Landed on upper ledge; walk right toward the red orb item
+# 309 f  3510 hp 10 lives1       LEFT+A x8  $8.483 3.69s  Clinging to the wall on my right; kick off to the left so I 
+# 310 f  3520 hp 10 lives1        RIGHT x10 $8.519 6.54s  Steer back toward the wall after the kick-off; if I re-stick
+# 311 f  3535 hp 10 lives1      RIGHT+A x15 $8.605 21.44s  Jump right into the building wall to cling higher up, then c
+# 312 f  3543 hp 10 lives1         wait x8  $8.642 6.81s  Ryu was knocked back and is falling; let him land on the low
+# 313 f  3551 hp 10 lives1         LEFT x8  $8.701 13.86s  Falling back to the lower roof; drift left toward the barrel
+# 314 f  3561 hp 10 lives1         LEFT x10 $8.748 9.87s  Drift left to land on the lower platform, then deal with the
+# 315 f  3573 hp 10 lives1         LEFT x12 $8.833 22.04s  Close in on the crawling enemy on the left so I can slash it
+# 316 f  3581 hp 10 lives1         LEFT x8  $8.910 19.66s  Close in on the crawling enemy to the left so I can slash it
+# 317 f  3589 hp 10 lives1         LEFT x8  $8.946 6.57s  Close in on the crawling enemy to the left so I can slash it
+# 318 f  3595 hp 10 lives1       LEFT+B x6  $8.975 4.62s  Slash the crawling enemy on my left before jumping onto the 
+# 319 f  3603 hp 10 lives1       LEFT+B x8  $8.997 2.44s  Slash the crawler approaching from the left before climbing 
+# 320 f  3611 hp 10 lives1       LEFT+B x8  $9.022 4.52s  Slash the crawling enemy by the tank before jumping onto the
+# 321 f  3626 hp 10 lives1      RIGHT+A x15 $9.050 4.15s  Jump right into the wall to cling, following the human route
+# 322 f  3632 hp 10 lives1       LEFT+A x6  $9.072 3.0s  Clinging to the wall on my right; kick off away from it so I
+# 323 f  3646 hp 10 lives1        RIGHT x14 $9.095 2.88s  Kicked off the wall, now steer right in the air to land on t
+# 324 f  3658 hp 10 lives1           UP x12 $9.123 4.22s  Clinging to the wall below the ledge; climb up near the top 
+# 325 f  3673 hp 10 lives1      RIGHT+A x15 $9.150 3.67s  Jump right into the wall of the higher rooftop to cling to i
+# 326 f  3679 hp 10 lives1       LEFT+A x6  $9.178 4.01s  Kick off the wall to the left so I can steer right next turn
+# 327 f  3693 hp 10 lives1        RIGHT x14 $9.218 7.72s  In the air after kicking off the wall; steer right to land o
+# 328 f  3713 hp 10 lives1           UP x20 $9.246 4.37s  Climb to the top of the wall before kicking off, so the retu
+# 329 f  3743 hp 10 lives1       LEFT+A x30 $9.287 8.1s  Follow the demo: jump left onto the top of the red barrel so
+# 330 f  3763 hp 10 lives1      RIGHT+A x20 $9.310 3.31s  Jump from the barrel top toward the wall on the right to cli
+# 331 f  3771 hp 10 lives1        RIGHT x8  $9.339 4.92s  Still airborne drifting right; hold RIGHT to stick to the wa
+# 332 f  3779 hp 10 lives1            B x8  $9.363 3.6s  A red ninja is dropping from the upper ledge right onto me; 
+# 333 f  3787 hp 10 lives1       LEFT+B x8  $9.397 6.63s  Red enemy is dropping toward Ryu from the upper left; face l
+# 334 f  3802 hp  9 lives1      RIGHT+A x15 $9.422 4.13s  Jump right to cling to the wall, as in the demo, before kick
+# 335 f  3822 hp  9 lives1     RIGHT+UP x20 $9.451 4.46s  Drift into the wall on the right to cling, then climb it tow
+# 336 f  3826 hp  9 lives1            B x4  $9.488 6.62s  Ryu isn't visible in this frame (probably flickering after a
+# 337 f  3829 hp  9 lives1           UP x3  $9.522 6.38s  Ryu isn't visible in this frame (probably flickering after a
+# 338 f  3835 hp  9 lives1         LEFT x6  $9.562 8.92s  Turn to face the crawling enemy behind me so I can slash it,
+# 339 f  3849 hp  9 lives1      RIGHT+A x14 $9.645 21.62s  Jump right into the building wall to stick to it, so I can c
+# 340 f  3861 hp  9 lives1         LEFT x12 $9.712 16.82s  The brick building is background, not a climbable wall. Drif
+# 341 f  3891 hp  9 lives1         DOWN x30 $9.791 20.11s  I'm stuck under the roof overhang in the recess; climb down 
+# 342 f  3899 hp  9 lives1         LEFT x8  $9.830 7.99s  Move left out from under the overhang and face the crawling 
+# 343 f  3913 hp  9 lives1      RIGHT+A x14 $9.933 25.92s  Jump into the wall on the right to cling, then climb up and 
+# 344 f  3933 hp  9 lives1           UP x20 $9.966 5.8s  Clinging to the building wall; climb to the top of it before
+# 345 f  3948 hp  9 lives1       LEFT+A x15 $10.158 56.73s  Stuck under the overhang on the inner brick wall. Kick off l
+# 346 f  3962 hp  9 lives1      RIGHT+A x14 $10.198 8.72s  Jump back onto the building wall so I can climb up and then 
+# 347 f  3976 hp  9 lives1      RIGHT+A x14 $10.293 24.45s  Jump into the wall on the right to cling to it; next turns I
+# 348 f  4006 hp  9 lives1           UP x30 $10.438 39.36s  I appear to be clinging to the brick wall at the right of th
+# 349 f  4018 hp  9 lives1      RIGHT+A x12 $10.508 17.39s  Jump into the wall on the right to cling near the jump's pea
+# 350 f  4038 hp  9 lives1         LEFT x20 $10.600 23.71s  Steer back left in the air to land on the lower roof instead
+# 351 f  4068 hp  9 lives1         LEFT x30 $10.649 12.35s  Drop to the lower platform and walk left to get in front of 
+# 352 f  4098 hp  9 lives1         LEFT x30 $10.733 20.98s  Walk left out from under the building overhang so I can jump
+# 353 f  4112 hp  9 lives1      RIGHT+A x14 $10.753 1.98s  Jump to the wall on the right to cling, then kick off left o
+# 354 f  4120 hp  9 lives1        RIGHT x8  $10.776 3.26s  Drift right in the air to cling to the wall of the higher le
+# 355 f  4135 hp  9 lives1           UP x15 $10.802 3.96s  Climb to the upper part of the wall so I can kick off left a
+# 356 f  4145 hp  9 lives1       LEFT+A x10 $10.827 3.12s  Kick off the wall to the left toward the barrel, like the hu
+# 357 f  4159 hp  9 lives1      RIGHT+A x14 $10.849 1.99s  Jump right to cling to the building wall, as in the demo; ne
+# 358 f  4177 hp  9 lives1      RIGHT+A x18 $10.879 5.33s  Jump right into the wall to cling to it, then climb up and k
+# 359 f  4191 hp  9 lives1      RIGHT+A x14 $10.934 12.0s  Jump into the wall on the right to cling, then climb to the 
+# 360 f  4203 hp  9 lives1       LEFT+A x12 $11.028 22.49s  I'm stuck under the overhang against the brick wall. Kick of
+# 361 f  4231 hp  9 lives1         LEFT x28 $11.161 35.89s  I'm under the overhang, so jumps hit the ceiling. Back off l
+# 362 f  4251 hp  9 lives1      RIGHT+A x20 $11.184 2.97s  Jump right onto the wall of the higher ledge, as the human d
+# 363 f  4259 hp  8 lives1       LEFT+A x8  $11.209 3.24s  Clinging to the wall on my right near the top; kick off away
+# 364 f  4271 hp  8 lives1      RIGHT+B x12 $11.233 3.59s  Kicked off the wall; now steer right in the air to land on t
+# 365 f  4274 hp  8 lives1         LEFT x3  $11.271 7.43s  Release B and drift back from the red enemy at lower right s
+# 366 f  4280 hp  8 lives1         LEFT x6  $11.300 4.36s  Drift left to land on the barrel top, away from the red enem
+# 367 f  4286 hp  8 lives1            B x6  $11.335 6.42s  Ryu isn't visible (likely damage flicker) and a crawler is r
+# 368 f  4292 hp  8 lives1      RIGHT+B x6  $11.364 4.19s  I can't see Ryu clearly (likely blinking near the barrel), s
+# 369 f  4296 hp  8 lives1            B x4  $11.392 4.37s  Ryu is flickering right on top of the crawling enemy by the 
+# 370 f  4301 hp  8 lives1            B x5  $11.424 5.33s  Ryu seems to be flickering near the red crawler right of the
+# 371 f  4321 hp  8 lives1      RIGHT+A x20 $11.451 4.18s  Jump from the tank top to the right wall to cling to it, the
+# 372 f  4335 hp  8 lives1         wait x14 $11.479 5.08s  Drop straight down onto the red tank top rather than driftin
+# 373 f  4340 hp  8 lives1         LEFT x5  $11.509 4.44s  Drift slightly left while falling so I land on top of the ba
+# 374 f  4348 hp  8 lives1         wait x8  $11.539 5.22s  Drop straight down onto the barrel top, then jump right to t
+# 375 f  4378 hp  8 lives1      RIGHT+A x30 $11.556 1.16s  From the barrel top, jump right up onto the higher rooftop l
+# 376 f  4388 hp  8 lives1        RIGHT x10 $11.582 4.09s  Drift right in the air toward the upper ledge, then slash th
+# 377 f  4396 hp  8 lives1        RIGHT x8  $11.604 3.03s  Drift right in the air to grab the wall of the upper ledge, 
+# 378 f  4406 hp  8 lives1        RIGHT x10 $11.631 3.67s  Drift right in the air to stick to the tall wall, then kick 
+# 379 f  4421 hp  8 lives1      RIGHT+A x15 $11.653 3.01s  Jump into the wall on the right to cling, then kick off towa
+# 380 f  4431 hp  8 lives1           UP x10 $11.680 3.78s  Clinging to the wall on my right; climb toward the top befor
+# 381 f  4439 hp  8 lives1       LEFT+A x8  $11.704 3.15s  Kick off the wall away from it, then steer right next turn t
+# 382 f  4449 hp  8 lives1        RIGHT x10 $11.730 3.54s  Just kicked off the wall to the left; now hold RIGHT in the 
+# 383 f  4469 hp  7 lives1         LEFT x20 $11.809 19.58s  This wall is under the overhang and can't be climbed. Walk b
+# 384 f  4475 hp  7 lives1            B x6  $11.828 1.71s  Slash the crawling enemy right next to me on the left before
+# 385 f  4481 hp  7 lives1       LEFT+B x6  $11.853 3.73s  Crawling enemy is right next to Ryu on the left; turn/face l
+# 386 f  4496 hp  7 lives1      RIGHT+A x15 $11.903 11.64s  Jump into the wall on the right to cling to it and get away 
+# 387 f  4526 hp  7 lives1           UP x30 $11.939 6.6s  Clinging to the brick wall on my right; climb up toward the 
+# 388 f  4532 hp  7 lives1       LEFT+A x6  $11.973 5.37s  Ryu should be clinging near the top of the wall on the left 
+# 389 f  4546 hp  7 lives1        RIGHT x14 $12.003 4.86s  Just kicked off the wall to the left; now hold RIGHT in the 
+# 390 f  4552 hp  7 lives1            B x6  $12.030 3.9s  Ryu is likely mid-jump or flickering near the top ledge; sla
+# 391 f  4557 hp  7 lives1            B x5  $12.060 4.97s  Ryu seems to be mid-flicker on the upper ledge with a red en
+# 392 f  4587 hp  7 lives1           UP x30 $12.131 18.16s  Climb the wall as high as possible before kicking off to get
+# 393 f  4602 hp  7 lives1         LEFT x15 $12.204 17.89s  Head back toward the barrel to use it as a step up to the up
+# 394 f  4612 hp  7 lives1         LEFT x10 $12.343 38.34s  Walk back toward the red barrel so I can jump onto it, then 
+# 395 f  4627 hp  7 lives1      RIGHT+A x15 $12.366 3.15s  Jump right onto the building wall to cling, then climb and k
+# 396 f  4633 hp  7 lives1       LEFT+A x6  $12.388 3.03s  Clinging to the wall on my right near its top; kick off away
+# 397 f  4645 hp  7 lives1        RIGHT x12 $12.411 2.65s  Just kicked off the wall; holding RIGHT while airborne to sw
+# 398 f  4665 hp  7 lives1           UP x20 $12.435 3.38s  Climb to the top of the wall before kicking off left and ste
+# 399 f  4689 hp  7 lives1       LEFT+A x24 $12.472 7.36s  Jump left onto the red barrel, as the human did, to use it a
+# 400 f  4697 hp  7 lives1         LEFT x8  $12.497 4.22s  Drift left in the air to land on top of the red tank, then j
+# 401 f  4717 hp  7 lives1      RIGHT+A x20 $12.526 4.29s  Jump from the barrel top to the right wall to cling to it, t
+# 402 f  4727 hp  7 lives1      RIGHT+B x10 $12.549 2.78s  Keep drifting right toward the upper ledge while slashing in
+# 403 f  4735 hp  7 lives1        RIGHT x8  $12.572 3.3s  Continue drifting right in the air toward the upper ledge, t
+# 404 f  4743 hp  7 lives1        RIGHT x8  $12.602 4.6s  Keep drifting right to stick to the wall of the upper platfo
+# 405 f  4753 hp  7 lives1        RIGHT x10 $12.622 2.33s  Drift right in the air to cling onto the tall wall, then cli
+# 406 f  4773 hp  7 lives1      RIGHT+A x20 $12.644 2.75s  Jump right onto the tall wall to cling, as in the demo, then
+# 407 f  4781 hp  7 lives1       LEFT+A x8  $12.676 5.09s  Kick off the wall to the left so I can steer back right and 
+# 408 f  4791 hp  7 lives1      RIGHT+B x10 $12.703 4.21s  Steer right toward the ledge top after the wall kick, slashi
+# 409 f  4806 hp  7 lives1           UP x15 $12.730 4.3s  Clinging to the wall on my right; climb toward the top edge 
+# 410 f  4818 hp  7 lives1      RIGHT+A x12 $12.766 6.55s  Jump into the building wall to cling to it, then climb up an
+# 411 f  4826 hp  7 lives1         LEFT x8  $12.820 12.4s  Drift back left out of the brick alcove toward the red tank,
+# 412 f  4838 hp  7 lives1           UP x12 $12.926 27.77s  I seem to be clinging to the wall below the rooftop edge; cl
+# 413 f  4868 hp  7 lives1       LEFT+A x30 $12.977 11.45s  I'm stuck under the roof overhang on this wall, so kick off 
+# 414 f  4880 hp  7 lives1      RIGHT+A x12 $13.018 8.12s  Jump into the building wall on the right to cling, then clim
+# 415 f  4894 hp  7 lives1      RIGHT+A x14 $13.042 3.6s  Jump into the wall on the right to cling, then climb up and 
+# 416 f  4919 hp  7 lives1         LEFT x25 $13.120 20.95s  I'm under the overhang; walk back left of the white wall fac
+# 417 f  4925 hp  7 lives1       LEFT+B x6  $13.155 6.72s  Face left and slash toward the crawler coming around the bar
+# 418 f  4940 hp  7 lives1      RIGHT+A x15 $13.194 7.18s  Jump right into the building wall next to me to cling, then 
+# 419 f  4955 hp  7 lives1           UP x15 $13.214 2.19s  Climb the wall toward the top edge before kicking off left a
+# 420 f  4965 hp  7 lives1           UP x10 $13.244 5.79s  Climb closer to the top edge of the wall before kicking off 
+# 421 f  4995 hp  7 lives1           UP x30 $13.277 6.4s  Keep climbing the building wall toward the top edge, then ki
+# 422 f  5019 hp  7 lives1       LEFT+A x24 $13.325 10.66s  Follow the human route: jump left onto the red tank, then ju
+# 423 f  5029 hp  7 lives1        RIGHT x10 $13.355 4.99s  The kick-off went on too long and I'm falling below the ledg
+# 424 f  5041 hp  7 lives1        RIGHT x12 $13.382 3.44s  Keep drifting right in the air to cling to the tall wall, th
+# 425 f  5056 hp  7 lives1      RIGHT+A x15 $13.420 7.63s  Jump right into the building wall to cling to it, then climb
+# 426 f  5081 hp  7 lives1     RIGHT+UP x25 $13.452 5.12s  Finish the jump into the wall, cling to it and climb toward 
+# 427 f  5101 hp  7 lives1       LEFT+A x20 $13.511 14.49s  Kick off the brick wall under the overhang and move left so 
+# 428 f  5121 hp  7 lives1         LEFT x20 $13.572 14.23s  Back off to the left of the tall platform's wall so I can ju
+# 429 f  5136 hp  7 lives1      RIGHT+A x15 $13.606 5.91s  Jump right to cling to the wall, then kick off left onto the
+# 430 f  5144 hp  7 lives1       LEFT+A x8  $13.632 3.56s  Kick off the wall to the left briefly; next turn I hold RIGH
+# 431 f  5162 hp  7 lives1         LEFT x18 $13.673 8.14s  Drift left in the air to land on top of the red barrel, as t
+# 432 f  5182 hp  7 lives1           UP x20 $13.711 7.81s  Clinging to the right side of the barrel; climb to its top e
+# 433 f  5200 hp  7 lives1      RIGHT+A x18 $13.740 4.46s  Jump right to cling onto the building wall, then climb up an
+# 434 f  5215 hp  7 lives1        RIGHT x15 $13.769 4.58s  Carry the jump right from the barrel toward the building wal
+# 435 f  5227 hp  7 lives1           UP x12 $13.799 5.0s  Climb higher on the building wall so the kick-off jump clear
+# 436 f  5242 hp  7 lives1      RIGHT+A x15 $13.823 3.35s  Jump right onto the wall of the higher building to cling, li
+# 437 f  5257 hp  7 lives1           UP x15 $13.848 4.05s  Climb the building wall toward its top edge before kicking o
+# 438 f  5265 hp  7 lives1       LEFT+A x8  $13.868 2.02s  Kick off the wall to the left so I can steer right and land 
+# 439 f  5275 hp  7 lives1         LEFT x10 $13.930 14.36s  Drift/walk left toward the red tank so I can jump onto its t
+# 440 f  5290 hp  7 lives1      RIGHT+A x15 $13.961 5.77s  Jump right to stick onto the tall wall so I can climb up it 
+# 441 f  5300 hp  7 lives1           UP x10 $13.989 4.46s  Climb toward the top of the wall before kicking off left and
+# 442 f  5308 hp  7 lives1       LEFT+A x8  $14.011 2.5s  Kick off the wall near the top so I can steer back right and
+# 443 f  5322 hp  7 lives1      RIGHT+B x14 $14.040 5.18s  Kicked off the wall; now steer right in the air to get over 
+# 444 f  5334 hp  7 lives1      RIGHT+A x12 $14.077 6.89s  Jump into the wall on the right to cling to it again, then c
+# 445 f  5344 hp  7 lives1       LEFT+A x10 $14.210 35.06s  I seem to be stuck under the overhang on the brick wall. Kic
+# 446 f  5364 hp  7 lives1        RIGHT x20 $14.247 7.2s  Just kicked off the wall with LEFT+A; now hold RIGHT in the 
+# 447 f  5384 hp  7 lives1           UP x20 $14.322 19.77s  I seem to be clinging to the wall at the platform edge; clim
+# 448 f  5399 hp  7 lives1      RIGHT+A x15 $14.418 25.15s  Jump into the brick wall on my right to cling to it; then I'
+# 449 f  5414 hp  7 lives1         LEFT x15 $14.458 8.38s  Ryu is in mid-air below the roof, right next to the dark gap
+# 450 f  5426 hp  7 lives1         LEFT x12 $14.502 9.4s  Drift left in the air so I land on the lower roof instead of
+# 451 f  5441 hp  7 lives1       LEFT+A x15 $14.549 10.33s  Kick off the brick wall to land back on the lower platform o
+# 452 f  5471 hp  7 lives1         LEFT x30 $14.627 19.96s  Move left out from under the overhang toward the building's 
+# 453 f  5483 hp  7 lives1         LEFT x12 $14.696 16.57s  Approach the red tank so I can jump onto/cling to its side a
+# 454 f  5493 hp  7 lives1         LEFT x10 $14.758 15.48s  Walk left out from under the overhang so I can jump onto the
+# 455 f  5499 hp  7 lives1         LEFT x6  $14.807 10.29s  Step left of the pillar's face and turn toward the approachi
+# 456 f  5514 hp  7 lives1      RIGHT+A x15 $14.838 5.57s  Jump into the building wall on the right to cling to it, the
+# 457 f  5529 hp  7 lives1           UP x15 $14.862 3.29s  Clinging to the building wall; climb to its top edge before 
+# 458 f  5539 hp  7 lives1           UP x10 $14.888 3.99s  Climb closer to the top of the wall before kicking off left 
+# 459 f  5567 hp  7 lives1       LEFT+A x28 $14.925 7.76s  Jump left onto the red tank top like the human demo, to then
+# 460 f  5582 hp  7 lives1      RIGHT+A x15 $14.956 5.58s  Jump right onto the building wall so I can climb it, then ki
+# 461 f  5596 hp  7 lives1      RIGHT+A x14 $14.985 4.46s  Jump right into the wall to cling, then climb and wall-kick 
+# 462 f  5604 hp  7 lives1         LEFT x8  $15.021 7.41s  Step left to set up the jump onto the red tank, as the human
+#   0 f  5619 hp  7 lives1      RIGHT+A x15 $15.074 11.7s  Jump right into the building wall to cling, then climb and k
+#   1 f  5627 hp  6 lives1       LEFT+A x8  $15.100 3.28s  Kick off the wall away from it, then steer right in the air 
+#   2 f  5647 hp  6 lives1        RIGHT x20 $15.133 5.39s  Just kicked off the wall with LEFT+A; now hold RIGHT in the 
+#   3 f  5659 hp  6 lives1           UP x12 $15.158 3.58s  Climb to the very top of the wall before kicking off, so the
+#   4 f  5665 hp  6 lives1       LEFT+B x6  $15.184 3.78s  Crawler enemy is right next to me on the left; turn and slas
+#   5 f  5671 hp  6 lives1       LEFT+B x6  $15.206 2.36s  Finish off the crawling enemy on my left before heading for 
+#   6 f  5677 hp  6 lives1       LEFT+B x6  $15.229 3.24s  Slash the crawling enemy right next to Ryu on the left befor
+#   7 f  5683 hp  6 lives1       DOWN+B x6  $15.254 3.55s  Crouch-slash the low crawler on my left, since standing slas
+#   8 f  5691 hp  6 lives1       DOWN+B x8  $15.285 4.82s  Crouch-slash the low crawling enemy approaching from the lef
+#   9 f  5699 hp  6 lives1       LEFT+B x8  $15.324 8.15s  Slash the crawling enemy approaching from the left before ju
+#  10 f  5707 hp  6 lives1       DOWN+B x8  $15.349 4.09s  Crouch-slash the low crawling enemy on my left before climbi
+#  11 f  5721 hp  6 lives1      RIGHT+A x14 $15.393 8.85s  Jump right into the wall of the upper ledge to cling to it, 
+#  12 f  5736 hp  6 lives1           UP x15 $15.414 2.9s  Clinging to the wall on the right; climb toward the top edge
+#  13 f  5742 hp  6 lives1       LEFT+A x6  $15.436 2.06s  Kick off the wall to the left so I can steer right and land 
+#  14 f  5758 hp  6 lives1         LEFT x16 $15.481 10.14s  Drift left in the air to land on top of the red tank, like t
+#  15 f  5772 hp  6 lives1      RIGHT+A x14 $15.523 10.05s  Jump right onto the wall face of the upper ledge, away from 
+#  16 f  5782 hp  6 lives1        RIGHT x10 $15.545 2.98s  Keep drifting right in the air to cling onto the building wa
+#  17 f  5790 hp  6 lives1        RIGHT x8  $15.575 4.99s  Keep drifting right in the air to cling to the wall of the t
+#  18 f  5798 hp  6 lives1        RIGHT x8  $15.600 3.5s  Keep drifting right in the air to cling to the tall wall, th
+#  19 f  5812 hp  6 lives1      RIGHT+A x14 $15.625 3.7s  Jump right onto the tall wall to cling, then climb up and ki
+#  20 f  5830 hp  6 lives1       LEFT+A x18 $15.666 8.87s  Jump left toward the red tank to get on top of it, like the 
+#  21 f  5844 hp  6 lives1      RIGHT+A x14 $15.701 6.34s  Jump right into the tall wall to cling to it, then climb up 
+#  22 f  5856 hp  6 lives1      RIGHT+A x12 $15.739 7.71s  Jump into the wall on the right to cling to it, so I can cli
+#  23 f  5886 hp  6 lives1         LEFT x30 $15.798 14.15s  Back up to the left of the upper platform's wall face so I c
+#  24 f  5900 hp  6 lives1      RIGHT+A x14 $15.829 5.26s  Jump right to cling onto the tall wall below the ledge, then
+#  25 f  5908 hp  6 lives1        RIGHT x8  $15.853 3.51s  Drift right in the air to cling to the wall, then climb and 
+#  26 f  5914 hp  6 lives1      RIGHT+B x6  $15.879 3.74s  Drift right to cling to the wall while slashing at the crawl
+#  27 f  5922 hp  6 lives1        RIGHT x8  $15.905 4.13s  Drift right in the air to cling to the wall, then climb and 
+#  28 f  5942 hp  5 lives1       LEFT+A x20 $15.940 6.5s  Kick off the wall to the left to land on the red barrel, lik
+#  29 f  5948 hp  5 lives1            B x6  $15.960 2.25s  Slash the red enemy right next to Ryu before continuing
+#  30 f  5968 hp  5 lives1      RIGHT+A x20 $15.988 4.97s  Kick off the barrel to the right, over the crawler, to cling
+#  31 f  5988 hp  5 lives1      RIGHT+A x20 $16.009 2.77s  Jump right toward the building wall to cling to it
+#  32 f  5994 hp  5 lives1            B x6  $16.037 4.88s  A red enemy is right on top of Ryu beside the barrel; slash 
+#  33 f  6002 hp  5 lives1      RIGHT+B x8  $16.061 3.41s  Slash at the thing approaching from the right while moving t
+#  34 f  6008 hp  5 lives1            B x6  $16.095 6.18s  Ryu seems to be flickering next to a red enemy by the barrel
+#  35 f  6014 hp  5 lives1            B x6  $16.117 2.85s  Slash the enemy approaching from the right before I move on 
+#  36 f  6034 hp  5 lives1      RIGHT+A x20 $16.144 4.06s  Jump right toward the tall wall to cling to it, following th
+#  37 f  6042 hp  5 lives1       LEFT+A x8  $16.167 2.81s  Kick off the wall on the right, then steer back right to lan
+#  38 f  6056 hp  5 lives1        RIGHT x14 $16.201 6.28s  Kicked off the wall to the left; now steer right in the air 
+#  39 f  6060 hp  5 lives1         LEFT x4  $16.250 10.25s  Turn to face the crawler coming from the left so I can slash
+#  40 f  6080 hp  5 lives1       LEFT+A x20 $16.288 7.63s  Jump left onto the red tank like the human demo, so I can th
+#  41 f  6088 hp  5 lives1         LEFT x8  $16.316 4.84s  Drift left in the air to land on top of the red barrel, like
+#  42 f  6118 hp  5 lives1      RIGHT+A x30 $16.337 2.24s  Jump from the barrel top to the right onto the upper ledge l
+#  43 f  6128 hp  5 lives1        RIGHT x10 $16.360 2.9s  Mid-air above the tank; keep drifting right to land on the u
+#  44 f  6134 hp  5 lives1        RIGHT x6  $16.383 3.01s  Keep drifting right in the air to either land on the ledge t
+#  45 f  6142 hp  5 lives1        RIGHT x8  $16.408 3.87s  Drift right to cling to the wall, then climb and kick off to
+#  46 f  6172 hp  5 lives1      RIGHT+A x30 $16.444 6.9s  Jump right toward the higher ledge, as the human did from th
+#  47 f  6192 hp  5 lives1           UP x20 $16.478 6.28s  Clinging to the wall below the roof ledge; climb up as high 
+#  48 f  6222 hp  5 lives1         LEFT x30 $16.603 34.76s  Back up left of the gray wall face (x~170) so I can jump rig
+#  49 f  6242 hp  5 lives1       LEFT+A x20 $16.652 10.94s  Jump left onto the red tank as in the demo, to then jump rig
+#  50 f  6245 hp  5 lives1         wait x3  $16.685 6.5s  Release A and let Ryu settle on top of the barrel so the nex
+#  51 f  6270 hp  5 lives1      RIGHT+A x25 $16.706 2.74s  Jump from the barrel top toward the building wall to cling t
+#  52 f  6282 hp  5 lives1        RIGHT x12 $16.729 2.52s  Continue drifting right in the air to land on the upper roof
+#  53 f  6290 hp  5 lives1        RIGHT x8  $16.754 3.37s  Keep drifting right to reach/cling to the wall below the led
+#  54 f  6298 hp  5 lives1       LEFT+A x8  $16.785 6.19s  Kick off the wall to the left toward the red tank, as the hu
+#  55 f  6316 hp  5 lives1      RIGHT+A x18 $16.810 3.06s  Jump right to cling onto the gray wall, as in the demo, befo
+#  56 f  6336 hp  5 lives1      RIGHT+A x20 $16.838 4.24s  Jump right into the wall of the upper platform to cling to i
+#  57 f  6364 hp  5 lives1         LEFT x28 $16.980 39.64s  I seem to be under the overhang; walk back left of the build
+#  58 f  6378 hp  5 lives1      RIGHT+A x14 $17.008 4.36s  Jump right to cling to the wall, then kick off left onto the
+#  59 f  6388 hp  5 lives1       LEFT+A x10 $17.046 7.14s  The crawler on the ledge above is about to drop down the wal
+#  60 f  6400 hp  5 lives1      RIGHT+B x12 $17.070 3.33s  Kicked off the wall; now steer right toward the ledge top wh
+#  61 f  6412 hp  5 lives1       LEFT+A x12 $17.110 8.53s  Kick off the wall to the barrel top, away from the red enemy
+#  62 f  6420 hp  4 lives1      RIGHT+B x8  $17.141 5.79s  Turn right and slash the red enemy swooping toward me before
+#  63 f  6426 hp  4 lives1      RIGHT+B x6  $17.161 2.31s  Red enemy is right next to Ryu; slash it before attempting t
+#  64 f  6432 hp  4 lives1      RIGHT+B x6  $17.190 4.48s  Slash the red crawler right next to Ryu before it hits him
+#  65 f  6447 hp  4 lives1      RIGHT+A x15 $17.225 7.04s  Kick off the tank to the right, over the crawling enemy, and
+#  66 f  6453 hp  4 lives1            B x6  $17.282 13.74s  Enemy crawling toward me from the right side of the barrel; 
+#  67 f  6459 hp  4 lives1      RIGHT+B x6  $17.303 2.37s  Slash the crawling enemy right next to Ryu before moving on
+#  68 f  6465 hp  4 lives1            B x6  $17.324 2.12s  Red crawler is right next to Ryu on the right; slash it befo
+#  69 f  6471 hp  4 lives1      RIGHT+B x6  $17.345 2.26s  Crawling enemy is right next to Ryu on his right; slash it b
+#  70 f  6477 hp  4 lives1            B x6  $17.365 2.57s  Slash the red crawler right next to Ryu before it hits again
+#  71 f  6489 hp  4 lives1        RIGHT x12 $17.391 3.95s  Walk closer to the tall wall on the right before jumping ont
+#  72 f  6495 hp  4 lives1       LEFT+B x6  $17.422 5.63s  Something red is at Ryu's feet on the left; slash it before 
+#  73 f  6503 hp  4 lives1       LEFT+B x8  $17.449 4.54s  Spider enemy is right behind Ryu on the left; turn and slash
+#  74 f  6509 hp  4 lives1       DOWN+B x6  $17.479 5.51s  Crouch-slash left at the low crawling enemy before it reache
+#  75 f  6529 hp  4 lives1      RIGHT+A x20 $17.509 4.75s  Low on health with the spider right behind me; jump right to
+#  76 f  6537 hp  4 lives1           UP x8  $17.535 3.87s  Clinging to the wall on my right; climb closer to the top ed
+#  77 f  6547 hp  4 lives1           UP x10 $17.557 3.17s  Climb higher on the wall toward the top edge before kicking 
+#  78 f  6567 hp  4 lives1       LEFT+A x20 $17.611 12.69s  Jump left onto the barrel top like the human demo, to then l
+#  79 f  6581 hp  4 lives1      RIGHT+A x14 $17.648 7.22s  Jump right to cling to the wall, as in the demo, before kick
+#  80 f  6605 hp  4 lives1       LEFT+A x24 $17.687 8.14s  Follow the human route: jump left onto the red tank top, the
+#  81 f  6625 hp  4 lives1      RIGHT+A x20 $17.719 5.87s  Jump right to cling to the building wall, then climb to the 
+#  82 f  6640 hp  4 lives1      RIGHT+A x15 $17.763 8.76s  Jump right to stick onto the tall wall; from there I'll clim
+#  83 f  6660 hp  4 lives1      RIGHT+A x20 $17.806 9.34s  Jump right into the tall wall to cling to it, so I can then 
+#  84 f  6690 hp  4 lives1         LEFT x30 $17.864 14.01s  I'm underneath the upper roof; walk left to get out from und
+#  85 f  6720 hp  4 lives1       LEFT+A x30 $17.897 6.16s  Jump left onto the barrel top like the human demo, so I can 
+#  86 f  6750 hp  4 lives1      RIGHT+A x30 $17.918 2.51s  On top of the barrel; jump right onto the upper platform as 
+#  87 f  6780 hp  4 lives1           UP x30 $17.964 10.33s  Ryu looks like he is clinging low on the wall to his right, 
+#  88 f  6794 hp  4 lives1      RIGHT+A x14 $18.029 14.39s  Jump right into the wall beside me to cling to it, so I can 
+#  89 f  6802 hp  4 lives1       LEFT+A x8  $18.092 14.48s  Kick off the wall to the left so I can steer right onto the 
+#  90 f  6812 hp  4 lives1      RIGHT+B x10 $18.120 4.79s  Steer back right in the air after the wall kick to land on t
+#  91 f  6824 hp  4 lives1           UP x12 $18.168 10.75s  Climb to the highest point on this wall before kicking off l
+#  92 f  6844 hp  4 lives1         LEFT x20 $18.235 16.62s  Step back left out from under the overhang so I can jump rig
+#  93 f  6859 hp  4 lives1      RIGHT+A x15 $18.261 4.24s  Jump right into the wall to cling to it, like the human did,
+#  94 f  6869 hp  3 lives1       LEFT+A x10 $18.291 4.93s  Kick off the wall to the left so I can steer right next turn
+#  95 f  6881 hp  3 lives1        RIGHT x12 $18.318 3.58s  Just kicked off the wall; steer back right in the air to try
+#  96 f  6896 hp  3 lives1           UP x15 $18.344 3.94s  Climb to the top of the wall before kicking off, since the k
+#  97 f  6904 hp  3 lives1       LEFT+A x8  $18.378 5.95s  Ryu isn't clearly visible, but after climbing he should be c
+#  98 f  6914 hp  3 lives1        RIGHT x10 $18.412 5.62s  Ryu isn't visible, so I assume he is above the screen after 
+#  99 f  6922 hp  3 lives1      RIGHT+B x8  $18.438 5.78s  Ryu isn't visible (probably flickering mid-air after the wal
+# 100 f  6928 hp  3 lives1            B x6  $18.466 3.98s  Ryu seems to be flickering near the crouching enemy on the u
+# 101 f  6932 hp  3 lives1            B x4  $18.493 4.25s  Ryu isn't visible in this frame (probably flickering after a
+# 102 f  6936 hp  3 lives1            B x4  $18.522 4.89s  Ryu isn't visible in this frame (likely flickering after a h
+# 103 f  6939 hp  3 lives1            B x3  $18.548 3.95s  Ryu isn't visible in this frame (probably flickering after a
+# 104 f  6943 hp  3 lives1         LEFT x4  $18.580 5.47s  Turn to face the crawling enemy approaching from the left so
+# 105 f  6957 hp  3 lives1      RIGHT+A x14 $18.634 12.66s  Jump right into the building wall to cling, then climb up to
+# 106 f  6967 hp  3 lives1         LEFT x10 $18.675 9.55s  I'm under the overhang of the upper platform; drift left to 
+# 107 f  6975 hp  3 lives1       LEFT+A x8  $18.716 8.92s  Clinging to the building wall; kick off to the left so I can
+# 108 f  6983 hp  3 lives1       LEFT+A x8  $18.817 26.38s  Kick off the wall to the left so I can swing back right and 
+# 109 f  6988 hp  3 lives1       LEFT+B x5  $18.866 11.38s  Only 3 health left: turn left and slash to deal with the spi
+# 110 f  6996 hp  3 lives1         wait x8  $18.895 5.27s  Let the crawler on the left come closer so I can time a slas
+# 111 f  7000 hp  3 lives1         UP+B x4  $18.926 5.42s  Health is low, so use the ninja art on the spider crawling i
+# 112 f  7002 hp  3 lives1         LEFT x2  $18.963 6.9s  Face the spider crawling in from the left so I can slash it 
+# 113 f  7008 hp  3 lives1         wait x6  $18.995 5.88s  Low health: stay facing left and let the crawling spider com
+# 114 f  7014 hp  3 lives1         wait x6  $19.024 5.63s  Let the crawler on the left come into sword range while faci
+# 115 f  7020 hp  3 lives1      RIGHT+B x6  $19.069 10.27s  Turn right and slash to catch the spider dropping from the u
+# 116 f  7028 hp  3 lives1         wait x8  $19.106 7.11s  Let the crawling enemy on the left come closer so I can slas
+# 117 f  7032 hp  3 lives1       LEFT+B x4  $19.150 10.11s  Face left and slash to guard against the crawler approaching
+# 118 f  7042 hp  3 lives1         wait x10 $19.183 6.39s  Low health: stay facing left and let the crawler on the left
+# 119 f  7050 hp  3 lives1         wait x8  $19.212 4.83s  Only 3 health left, so I'm holding position and letting the 
+# 120 f  7054 hp  3 lives1    LEFT+UP+B x4  $19.252 7.58s  Turn left and throw the ninja art at the crawler approaching
+# 121 f  7062 hp  3 lives1         wait x8  $19.286 6.61s  Facing left with low health; let the crawling enemy on the l
+# 122 f  7066 hp  3 lives1      RIGHT+B x4  $19.317 5.23s  Turn right and slash to catch the crawler dropping from the 
+# 123 f  7072 hp  3 lives1         wait x6  $19.359 8.74s  Low health: hold position and watch the crawler on the left 
+# 124 f  7082 hp  2 lives1            A x10 $19.391 6.05s  Jump straight up toward the spider clinging to the wall edge
+# 125 f  7102 hp  2 lives1           UP x20 $19.416 3.72s  Climb the wall on the right up toward its top edge before ki
+# 126 f  7108 hp  2 lives1       LEFT+A x6  $19.490 18.38s  Kick off the wall to the left so I can get to the barrel and
+# 127 f  7111 hp  2 lives1         LEFT x3  $19.562 17.85s  Turn to face the crawling enemy coming from the left so I ca
+# 128 f  7121 hp  2 lives1      RIGHT+A x10 $19.608 10.5s  Get back onto the wall on the right, away from the crawler a
+# 129 f  7129 hp  2 lives1       LEFT+A x8  $19.770 46.73s  Stuck under the roof overhang; kick off left to get back out
+# 130 f  7141 hp  2 lives1     UP+RIGHT x12 $19.812 8.19s  Get back onto the wall and climb to just under the top edge,
+# 131 f  7153 hp  2 lives1           UP x12 $19.854 8.64s  Climb to the very top of the wall before kicking off left an
+# 132 f  7158 hp  2 lives1       LEFT+A x5  $19.990 37.29s  Under the roof overhang here, so I can't climb up; kick off 
+# 133 f  7172 hp  2 lives1        RIGHT x14 $20.026 6.41s  Just kicked off the wall to the left; now hold RIGHT in the 
+# 134 f  7182 hp  2 lives1        RIGHT x10 $20.094 16.91s  Still airborne after kicking off the wall; keep holding RIGH
+# 135 f  7197 hp  2 lives1           UP x15 $20.141 10.0s  Clinging to the wall below the ledge; climb as high as possi
+# 136 f  7205 hp  2 lives1         LEFT x8  $20.239 26.48s  Turn to face the red crawler coming from the left so I can s
+# 137 f  7209 hp  2 lives1         UP+B x4  $20.329 22.95s  At 2 health I can't risk contact: throw the ninja art left a
+# 138 f  7212 hp  2 lives1         LEFT x3  $20.504 50.42s  At 2 HP, turn to face the crawler coming from the left so I 
+# 139 f  7216 hp  2 lives1         UP+B x4  $20.556 12.62s  At 2 health, throw the ninja art left at the approaching cra
+# 140 f  7231 hp  2 lives1         wait x15 $20.609 13.02s  At 2 health, hold position facing left and let the crawler c
+# 141 f  7233 hp  2 lives1         LEFT x2  $20.668 13.72s  Turn to face the crawler coming from the left so I can slash
+# 142 f  7248 hp  2 lives1      RIGHT+A x15 $20.758 21.73s  Jump into the building wall on my right to cling to it, gett
+# 143 f  7258 hp  2 lives1           UP x10 $20.801 9.64s  Ryu is clinging to the building wall just below the roof; cl
+# 144 f  7264 hp  2 lives1       LEFT+A x6  $20.845 10.16s  Kick off the wall to the left so I can steer right in the ai
+# 145 f  7284 hp  2 lives1        RIGHT x20 $20.874 5.19s  Just kicked off the wall with LEFT+A; now holding RIGHT in t
+# 146 f  7314 hp  2 lives1         LEFT x30 $20.952 20.1s  I'm under the overhang; walk back left of the building's lef
+# 147 f  7329 hp  2 lives1      RIGHT+A x15 $20.980 4.69s  Jump into the wall on the right to cling to it, as the human
+# 148 f  7349 hp  2 lives1           UP x20 $21.005 3.24s  Climb to the top of the wall before kicking off left and ste
+# 149 f  7364 hp  2 lives1           UP x15 $21.029 3.36s  Climb higher on the wall to reach near the top edge before k
+# 150 f  7379 hp  2 lives1       LEFT+A x15 $21.108 19.53s  The wall here isn't reachable from the floor; like the human
+# 151 f  7389 hp  2 lives1         LEFT x10 $21.155 9.66s  Drift left to land on the barrel top, then jump right from i
+# 152 f  7397 hp  2 lives1         LEFT x8  $21.188 5.55s  Drift left to land on top of the red barrel; from there I ca
+# 153 f  7427 hp  2 lives1      RIGHT+A x30 $21.209 2.32s  Jump from the barrel top to the upper ledge on the right, as
+# 154 f  7432 hp  2 lives1        RIGHT x5  $21.259 10.83s  Keep drifting right in the air for a few frames to see how h
+# 155 f  7440 hp  2 lives1        RIGHT x8  $21.287 4.16s  Keep drifting right in the air toward the upper ledge; watch
+# 156 f  7448 hp  2 lives1        RIGHT x8  $21.328 8.62s  Drift right in the air to stick to the tall wall, so I can c
+# 157 f  7454 hp  2 lives1            B x6  $21.364 7.59s  At 2 HP, hold position facing right and slash while I see wh
+# 158 f  7457 hp  2 lives1        RIGHT x3  $21.401 7.23s  Face right toward the wall and watch whether the red enemy o
+# 159 f  7477 hp  2 lives1      RIGHT+A x20 $21.427 3.46s  Jump right onto the wall of the higher ledge to cling, then 
+# 160 f  7483 hp  2 lives1        RIGHT x6  $21.452 3.72s  Keep drifting right in mid-air to cling to the wall below th
+# 161 f  7497 hp  2 lives1       LEFT+A x14 $21.479 4.07s  Kick off the wall back toward the barrel, as in the demo, to
+# 162 f  7512 hp  2 lives1      RIGHT+A x15 $21.531 10.85s  Jump right to stick to the tall wall so I can climb up near 
+# 163 f  7527 hp  2 lives1      RIGHT+A x15 $21.563 5.7s  Jump onto the wall on the right like the human demo, so the 
+# 164 f  7535 hp  2 lives1         wait x8  $21.604 9.05s  At 2 HP with an enemy on the ledge right above me. Hold stil
+# 165 f  7538 hp  2 lives1         LEFT x3  $21.647 8.85s  Turn to face the red enemy dropping from the ledge on the le
+# 166 f  7544 hp  2 lives1            B x6  $21.685 8.32s  Red enemy is dropping from the ledge above-left; slash left 
+# 167 f  7550 hp  2 lives1         wait x6  $21.732 11.93s  Red enemy is dropping to my left; wait a moment so my next s
+# 168 f  7555 hp  2 lives1            B x5  $21.757 3.54s  Slash the red enemy closing in from the left before climbing
+# 169 f  7561 hp  2 lives1       DOWN+B x6  $21.790 6.03s  Crawler enemy is right next to me on the left and low to the
+# 170 f  7563 hp  2 lives1         wait x2  $21.850 16.36s  Release B so the next slash registers as a fresh press, and 
+# 171 f  7569 hp  2 lives1       DOWN+B x6  $21.919 17.91s  At 2 HP with the crawler right beside me on the left, crouch
+# 172 f  7589 hp  2 lives1      RIGHT+A x20 $21.955 8.05s  Enemy cleared; jump right to cling onto the building wall an
+# 173 f  7604 hp  2 lives1           UP x15 $21.975 2.45s  Climb up the wall toward the top edge before kicking off
+# 174 f  7614 hp  2 lives1       LEFT+A x10 $22.015 8.58s  Kick off the wall to the left so I can steer back right and 
+# 175 f  7622 hp  2 lives1        RIGHT x8  $22.067 11.13s  Drift back toward the wall after the kick-off so I land or r
+# 176 f  7628 hp  2 lives1        RIGHT x6  $22.133 16.6s  Drift back into the building wall to cling to it, then climb
+# 177 f  7648 hp  2 lives1      RIGHT+A x20 $22.202 17.48s  Jump right into the wall face to cling; next I'll climb UP m
+# 178 f  7656 hp  2 lives1        RIGHT x8  $22.250 9.93s  Unclear whether Ryu is mid-air or clinging in front of the b
+# 179 f  7668 hp  2 lives1         LEFT x12 $22.360 29.16s  I look to be mid-air over the dark gap right of the lower pl
+# 180 f  7682 hp  2 lives1       LEFT+A x14 $22.441 21.36s  Clinging to the brick wall in the gap; kick off left to get 
+# 181 f  7712 hp  2 lives1         LEFT x30 $22.508 17.07s  Move back left of the building's left wall (x~150) so I can 
+# 182 f  7734 hp  2 lives1       LEFT+A x22 $22.543 6.4s  Jump left onto the red barrel like the demo, to use it as a 
+# 183 f  7742 hp  2 lives1         LEFT x8  $22.579 6.33s  Keep drifting left so I land on top of the red tank if I'm s
+# 184 f  7762 hp  2 lives1      RIGHT+A x20 $22.610 5.53s  Jump from the tank top to the building wall on the right to 
+# 185 f  7776 hp  2 lives1         wait x14 $22.652 9.87s  Drop straight down onto the barrel top instead of flying int
+# 186 f  7784 hp  2 lives1         wait x8  $22.681 5.19s  Let Ryu drop onto the top of the red tank before jumping to 
+# 187 f  7794 hp  2 lives1         wait x10 $22.710 4.37s  Land on the barrel and let the red crawler come off the ledg
+# 188 f  7800 hp  2 lives1         wait x6  $22.760 12.48s  Only 2 health left: hold position on the barrel facing right
+# 189 f  7814 hp  2 lives1            A x14 $22.816 14.34s  At 2 health I won't approach the crawler on the ledge. Jump 
+# 190 f  7826 hp  2 lives1         wait x12 $22.869 13.57s  At 2 health, drop back onto the barrel and let the crawler c
+# 191 f  7836 hp  2 lives1        RIGHT x10 $22.902 5.58s  Drift right in the air toward the ledge wall/top, then reass
+# 192 f  7840 hp  2 lives1         UP+B x4  $22.933 5.24s  Throw the ninja art at the crawler on the ledge before it re
+# 193 f  7848 hp  2 lives1         wait x8  $22.960 4.86s  Let Ryu drop to the ground beside the tank facing right, the
+# 194 f  7854 hp  2 lives1            B x6  $22.986 4.55s  Low health: stay near the barrel and slash to the right as t
+# 195 f  7862 hp  2 lives1         wait x8  $23.027 8.29s  At 2 HP, hold still briefly to see where Ryu lands and wheth
+# 196 f  7874 hp  2 lives1      RIGHT+A x12 $23.079 12.17s  Jump from the tank toward the ledge so I can slash the crouc
+# 197 f  7880 hp  1 lives1      RIGHT+B x6  $23.101 2.3s  Slash the crawler on the ledge edge while airborne before la
+# 198 f  7886 hp  1 lives1         LEFT x6  $23.151 11.04s  At 1 HP, so drift away from the red crawler on the ledge edg
+# 199 f  7890 hp  1 lives1      RIGHT+B x4  $23.204 12.6s  At 1 HP, turn right and slash in mid-air at the red enemy on
+# 200 f  7898 hp  1 lives1        RIGHT x8  $23.258 12.44s  Both red enemies have dropped below ledge height on the wall
+# 201 f  7908 hp  1 lives1         LEFT x10 $23.311 12.48s  1 HP left: drift back onto the barrel top to avoid landing a
+# 202 f  7916 hp  1 lives1         LEFT x8  $23.344 6.58s  Drift left to land safely on top of the tank, away from the 
+# 203 f  7920 hp  1 lives1      RIGHT+B x4  $23.381 7.11s  Ryu is at 1 health with the red crawler right on top of him 
+# 204 f  7924 hp  1 lives1            B x4  $23.417 6.75s  Ryu isn't visible (likely blinking after a hit) and the craw
+# 205 f  7929 hp  1 lives1            B x5  $23.454 8.01s  A crawler is right on top of Ryu and I have 1 health; slash 
+# 206 f  7955 hp  1 lives1      RIGHT+A x26 $23.476 2.87s  Jump from the barrel top to the upper rooftop on the right, 
+# 207 f  7970 hp  1 lives1        RIGHT x15 $23.511 7.04s  Keep drifting right in the air to reach the upper ledge or c
+# 208 f  7990 hp  1 lives1      RIGHT+A x20 $23.551 7.66s  At 1 health with the crawler right on top of me by the barre
+# 209 f  7993 hp  1 lives1         LEFT x3  $23.589 7.53s  At 1 health with a spider crawling in from the left; turn to
+# 210 f  7999 hp  1 lives1         wait x6  $23.623 6.57s  At 1 HP: face left and let the crawler approach so I can tim
+# 211 f  8004 hp  1 lives1         wait x5  $23.661 7.99s  At 1 HP, facing left; let the crawler come into sword range 
+# 212 f  8014 hp  1 lives1      RIGHT+A x10 $23.712 11.22s  With 1 health, avoid the enemy on the left by jumping onto t
+# 213 f  8028 hp  1 lives1     UP+RIGHT x14 $23.744 5.29s  Cling to the wall on the right and climb toward its top, awa
+# 214 f  8036 hp  1 lives1       LEFT+A x8  $23.768 2.57s  Kick off the wall to the left so I can steer back right and 
+# 215 f  8050 hp  1 lives1        RIGHT x14 $23.789 2.85s  After kicking off the wall, steer back right to gain height/
+# 216 f  8052 hp  1 lives1         LEFT x2  $23.835 10.53s  At 1 HP with a crawler coming from behind on the left, turn 
+# 217 f  8056 hp  1 lives1         UP+B x4  $23.888 11.9s  At 1 HP with a crawler approaching from the left; throw the 
+# 218 f  8058 hp  1 lives1         LEFT x2  $23.920 6.34s  Turn to face the red crawler coming from the left so I can s
+# 219 f  8063 hp  1 lives1         wait x5  $23.974 13.0s  At 1 HP, hold position facing left to see how fast the red c
+# 220 f  8067 hp  1 lives1       LEFT+B x4  $23.996 2.96s  At 1 health with an enemy right next to Ryu on the left, sla
+# 221 f  8081 hp  1 lives1      RIGHT+A x14 $24.031 6.75s  Jump right onto the wall to get away from the crawler on the
+# 222 f  8101 hp  1 lives1           UP x20 $24.053 2.88s  Clinging to the wall on the right; climb up toward the top e
+# 223 f  8116 hp  1 lives1           UP x15 $24.075 3.08s  Keep climbing the wall toward its top edge before kicking of
+# 224 f  8136 hp  1 lives1       LEFT+A x20 $24.126 12.1s  Jump left onto the red barrel like the human demo, to then j
+# 225 f  8146 hp  1 lives1        RIGHT x10 $24.168 8.73s  Kicked off too far and am falling; steer back right to cling
+# 226 f  8156 hp  1 lives1        RIGHT x10 $24.193 3.96s  Drift right in the air to grab the wall again, so I can clim
+# 227 f  8170 hp  1 lives1      RIGHT+A x14 $24.225 5.09s  Jump right to cling onto the wall, then climb and kick off b
+# 228 f  8185 hp  1 lives1      RIGHT+A x15 $24.262 6.92s  Jump into the wall on the right to cling to it, then climb u
+# 229 f  8215 hp  1 lives1           UP x30 $24.303 8.09s  Clinging to the building wall at its base; climb up toward t
+# 230 f  8237 hp  1 lives1         LEFT x22 $24.402 27.18s  Step out from under the roof overhang to the left of the bui
+# 231 f  8249 hp  1 lives1      RIGHT+A x12 $24.430 4.05s  Jump into the wall on the right to cling, then kick off left
+# 232 f  8269 hp  1 lives1           UP x20 $24.458 4.72s  Clinging to the right wall; climb toward the top edge before
+# 233 f  8275 hp  1 lives1       LEFT+A x6  $24.490 5.86s  Kick off the wall away from it, then steer right next turn t
+# 234 f  8295 hp  1 lives1         LEFT x20 $24.526 6.74s  Already kicked off the wall; drift left to land on top of th
+# 235 f  8305 hp  1 lives1       LEFT+A x10 $24.586 13.09s  Jump into the barrel on my left to cling to it, then climb a
+# 236 f  8319 hp  1 lives1        RIGHT x14 $24.615 4.18s  After kicking off the barrel's left side, steer right in mid
+# 237 f  8341 hp  1 lives1      RIGHT+A x22 $24.646 5.14s  Jump from the tank top toward the rooftop ledge on the right
+# 238 f  8351 hp  1 lives1        RIGHT x10 $24.678 5.8s  Keep drifting right to land on the rooftop edge, then check 
+# 239 f  8359 hp  1 lives1      RIGHT+B x8  $24.707 4.86s  Slash the crawling enemy as I land on the ledge, with only 1
+# 240 f  8361 hp  0 lives1         wait x2  $24.755 11.12s  Release B briefly so the next sword press registers as a fre
+# 241 f  8367 hp  0 lives1            B x6  $24.773 1.9s  Enemy is right next to Ryu on the right; slash it
+# 242 f  8373 hp  0 lives1      RIGHT+B x6  $24.794 2.25s  Slash the red crawler directly in front of Ryu on the roofto
+# 243 f  8379 hp  0 lives1            B x6  $24.816 2.84s  Slash the red crawler right in front of Ryu as he comes down
+# 244 f  8387 hp  0 lives1      RIGHT+B x8  $24.837 2.49s  Land on the rooftop and slash the crawling enemy in front
+# 245 f  8395 hp  0 lives1      RIGHT+B x8  $24.858 2.41s  Ryu is airborne beside the rooftop ledge with a red enemy on
+# 246 f  8401 hp  0 lives1         LEFT x6  $24.884 4.14s  Steer back onto the top of the red tank so I can jump from t
+# 247 f  8413 hp  0 lives1      RIGHT+A x12 $24.905 2.49s  Jump from the barrel top toward the right-hand wall/ledge so
+# 248 f  8433 hp  0 lives1      RIGHT+A x20 $24.928 3.3s  Jump from the barrel top toward the building wall to cling t
+# 249 f  8453 hp  0 lives1         wait x20 $24.961 5.83s  Health is critical, so wait on top of the tank for the red e
+# 250 f  8473 hp  0 lives1      RIGHT+A x20 $24.985 3.15s  Jump from the barrel top toward the tall wall on the right t
+# 251 f  8493 hp  0 lives1      RIGHT+A x20 $25.009 3.08s  Jump from the tank top toward the tall building's wall to cl
+# 252 f  8513 hp  0 lives1      RIGHT+A x20 $25.037 4.94s  Jump from the barrel toward the rooftop on the right; land o
+# 253 f  8543 hp 16 lives0      RIGHT+A x30 $25.088 11.16s  Jump from the barrel into the wall on the right and hold lon
+# 254 f  8573 hp 16 lives0        RIGHT x30 $25.106 1.45s  Drop to the floor and head right along the rooftop like the 
+# 255 f  8603 hp 16 lives0        RIGHT x30 $25.128 2.93s  Walk right along the rooftop toward the first gap, following
+# 256 f  8623 hp 16 lives0        RIGHT x20 $25.154 3.29s  Walk toward the small gap ahead, then reassess before jumpin
+# 257 f  8643 hp 16 lives0        RIGHT x20 $25.175 2.88s  Advance right toward the first enemy like the demo, then sla
+# 258 f  8658 hp 16 lives0        RIGHT x15 $25.200 3.56s  Walk right toward the enemy the way the human did, getting i
+# 259 f  8670 hp 16 lives0        RIGHT x12 $25.226 3.83s  Close some distance to the approaching soldier, then stop to
+# 260 f  8678 hp 16 lives0        RIGHT x8  $25.251 4.34s  Close the distance to the soldier before slashing
+# 261 f  8684 hp 16 lives0            B x6  $25.267 1.28s  Slash the enemy right in front of Ryu
+# 262 f  8690 hp 16 lives0            B x6  $25.283 1.66s  Slash the enemy in front again to make sure it's dead before
+# 263 f  8696 hp 16 lives0            B x6  $25.299 1.28s  Slash the enemy directly in front before advancing
+# 264 f  8704 hp 16 lives0        RIGHT x8  $25.324 3.61s  Close the gap to the enemy so the next sword slash reaches h
+# 265 f  8710 hp 16 lives0            B x6  $25.340 1.23s  Enemy right next to Ryu; slash it.
+# 266 f  8730 hp 16 lives0      RIGHT+A x20 $25.364 3.47s  Jump over the incoming fireball and move toward the red orb/
+# 267 f  8736 hp 16 lives0            B x6  $25.386 2.27s  Slash the red orb in mid-air to grab the item before dealing
+# 268 f  8744 hp 16 lives0        RIGHT x8  $25.410 4.5s  Finish the fall and land facing the enemy near the pillar so
+# 269 f  8750 hp 16 lives0            B x6  $25.430 1.89s  Slash the red orb in mid-air and get ready for the enemy bel
+# 270 f  8758 hp 16 lives0        RIGHT x8  $25.453 2.96s  Close the gap to the knife soldier before slashing
+# 271 f  8764 hp 16 lives0            B x6  $25.469 0.93s  Enemy is right in front of Ryu; slash it before moving on.
+# 272 f  8794 hp 16 lives0        RIGHT x30 $25.492 2.73s  Walk right past the red cylinder (background) toward the bui
+# 273 f  8814 hp 16 lives0      RIGHT+A x20 $25.530 7.53s  Jump right toward the pillar/building wall to start the clim
+# 274 f  8834 hp 16 lives0           UP x20 $25.559 5.02s  Climb higher up the pillar's right face so the next jump to 
+# 275 f  8864 hp 16 lives0           UP x30 $25.589 5.09s  Climb the right side of the red pillar so I can jump off it 
+# 276 f  8876 hp 16 lives0       LEFT+A x12 $25.620 4.98s  Jump left into the pillar's right side to cling, then climb 
+# 277 f  8906 hp 16 lives0           UP x30 $25.655 6.58s  Clinging to the right side of the red pillar; climb higher s
+# 278 f  8916 hp 16 lives0       LEFT+A x10 $25.689 5.72s  Jump into the right side of the red pillar to cling, then cl
+# 279 f  8946 hp 16 lives0           UP x30 $25.742 11.48s  Climb higher on the pillar so I can then kick off to the rig
+# 280 f  8961 hp 16 lives0        RIGHT x15 $25.783 7.9s  Step out to the right of the pillar so I can jump back left 
+# 281 f  8981 hp 16 lives0      RIGHT+A x20 $25.803 2.76s  Jump onto the building wall to start climbing up toward the 
+# 282 f  8991 hp 15 lives0       LEFT+A x10 $25.836 5.45s  Clinging to the building's left wall below the soldier; kick
+# 283 f  9003 hp 15 lives0      RIGHT+B x12 $25.860 2.97s  Steer back right in the air to land on the building top whil
+# 284 f  9009 hp 15 lives0      RIGHT+A x6  $25.890 4.87s  Kick off the pillar toward the building top as in the demo; 
+# 285 f  9017 hp 15 lives0      RIGHT+B x8  $25.912 3.98s  Slash the soldier on the rooftop edge while flying toward it
+# 286 f  9024 hp 15 lives0       LEFT+A x7  $25.939 3.75s  Kick off the building wall to the left; next turn hold RIGHT
+# 287 f  9030 hp 15 lives0            B x6  $25.966 4.49s  Ryu seems to be flashing near the enemy at the right edge; s
+# 288 f  9034 hp 15 lives0        RIGHT x4  $25.992 4.64s  Ryu isn't visible in this frame (likely flicker), so take a 
+# 289 f  9042 hp 15 lives0      RIGHT+B x8  $26.020 5.78s  I can't clearly see Ryu on screen, and a soldier is approach
+# 290 f  9050 hp 15 lives0      RIGHT+B x8  $26.043 2.88s  Slash the soldier on the right and keep pushing right
+# 291 f  9058 hp 15 lives0      RIGHT+B x8  $26.072 4.43s  Ryu seems to be blinking after a hit; keep advancing right a
+# 292 f  9064 hp 15 lives0       LEFT+A x6  $26.094 2.79s  Kick off the building's left wall so I can steer right onto 
+# 293 f  9078 hp 15 lives0        RIGHT x14 $26.114 1.87s  Mid-air after kicking off; steer right to land on the buildi
+# 294 f  9088 hp 15 lives0        RIGHT x10 $26.130 1.01s  Continue airborne toward the building roof to land on top
+# 295 f  9094 hp 15 lives0       LEFT+A x6  $26.155 2.96s  Clinging to the building's left wall near the top; kick off 
+# 296 f  9108 hp 15 lives0        RIGHT x14 $26.175 2.13s  Kicked off the building wall; now steer right in the air to 
+# 297 f  9118 hp 15 lives0        RIGHT x10 $26.194 1.88s  Still in the air after kicking off; hold RIGHT to land on th
+# 298 f  9130 hp 15 lives0       LEFT+A x12 $26.230 6.04s  Kick off the wall for longer so Ryu rises above the roof edg
+# 299 f  9144 hp 15 lives0        RIGHT x14 $26.252 2.87s  Kicked off the building wall; now steer right in the air to 
+# 300 f  9152 hp 15 lives0        RIGHT x8  $26.283 5.13s  Still airborne heading right toward the building; keep holdi
+# 301 f  9160 hp 15 lives0        RIGHT x8  $26.312 4.33s  Keep drifting right to cling to the building wall, then clim
+# 302 f  9180 hp 15 lives0        RIGHT x20 $26.338 4.18s  Close the gap to the approaching soldier on the ground so I 
+# 303 f  9188 hp 15 lives0        RIGHT x8  $26.362 3.2s  Close the gap to the soldier on the right so the next sword 
+# 304 f  9194 hp 15 lives0            B x6  $26.378 0.89s  Enemy right in front of Ryu; slash it
+# 305 f  9202 hp 15 lives0        RIGHT x8  $26.402 3.29s  Enemy just got slashed; advance right toward the red item or
+# 306 f  9208 hp 15 lives0            B x6  $26.422 2.35s  Slash the red item orb right in front of Ryu
+# 307 f  9222 hp 15 lives0        RIGHT x14 $26.450 4.35s  Walk up to the red item orb on the right so I can slash it
+# 308 f  9228 hp 15 lives0            B x6  $26.468 2.16s  Slash the red item orb right in front of Ryu
+# 309 f  9240 hp 15 lives0        RIGHT x12 $26.485 1.15s  Continue right along the walkway toward the gap, following t
+# 310 f  9246 hp 15 lives0            B x6  $26.501 1.06s  Slash the red item orb right in front of Ryu to collect the 
+# 311 f  9252 hp 15 lives0            B x6  $26.524 3.57s  Slash the red item orb just ahead to collect its item
+# 312 f  9260 hp 15 lives0      RIGHT+B x8  $26.548 3.31s  Step right and slash the red orb for the item, then continue
+# 313 f  9266 hp 15 lives0            B x6  $26.567 1.99s  Slash the red item orb just to the right of Ryu
+# 314 f  9281 hp 15 lives0        RIGHT x15 $26.594 4.56s  Slashing here hasn't been productive; advance right along th
+# 315 f  9287 hp 15 lives0            B x6  $26.616 2.6s  Slash the item orb right above Ryu and be ready for the appr
+# 316 f  9299 hp 15 lives0        RIGHT x12 $26.637 2.87s  Approach the enemy on the right, will slash when it gets wit
+# 317 f  9309 hp 15 lives0        RIGHT x10 $26.661 3.56s  Close in on the approaching enemy before slashing it
+# 318 f  9315 hp 15 lives0       LEFT+B x6  $26.682 2.35s  Slash the red item orb just to my left, like the human did, 
+# 319 f  9323 hp 15 lives0        RIGHT x8  $26.704 3.14s  Close in on the enemy across the gap so I can slash it befor
+# 320 f  9329 hp 15 lives0        RIGHT x6  $26.731 4.26s  Close a little distance toward the approaching enemy while s
+# 321 f  9341 hp 15 lives0        RIGHT x12 $26.756 3.42s  Close the distance to the approaching soldier before slashin
+# 322 f  9347 hp 15 lives0        RIGHT x6  $26.784 4.37s  Close the gap on the approaching soldier so the next sword s
+# 323 f  9353 hp 15 lives0            B x6  $26.801 1.49s  Enemy directly in front on the right; slash it before advanc
+# 324 f  9373 hp 15 lives0      RIGHT+A x20 $26.818 1.45s  Jump right toward the red tank like the human demo, to get o
+# 325 f  9381 hp 15 lives0        RIGHT x8  $26.840 2.36s  Finish the jump across the gap and land on the right platfor
+# 326 f  9387 hp 15 lives0        RIGHT x6  $26.862 3.4s  Land on the platform past the gap, then jump-slash the item 
+# 327 f  9395 hp 15 lives0         wait x8  $26.886 3.51s  Land on the rooftop first, then jump and slash the red item 
+# 328 f  9407 hp 15 lives0            A x12 $26.907 2.48s  Jump straight up toward the red item orb above, then slash i
+# 329 f  9412 hp 15 lives0         wait x5  $26.959 12.01s  Still rising in the jump; wait a few frames to get level wit
+# 330 f  9418 hp 15 lives0         wait x6  $26.981 2.76s  Let Ryu land under the red orb before jumping up to slash it
+# 331 f  9426 hp 15 lives0         wait x8  $27.013 5.63s  I'm already falling below the red orb, so I'll land first an
+# 332 f  9432 hp 15 lives0         wait x6  $27.036 3.22s  Let Ryu land on the rooftop before jumping again to slash th
+# 333 f  9446 hp 15 lives0            A x14 $27.063 4.05s  Jump straight up toward the red item orb directly above, so 
+# 334 f  9476 hp 15 lives0        RIGHT x30 $27.082 1.69s  Jumping in place isn't progressing; the demo shows the human
+# 335 f  9486 hp 15 lives0      RIGHT+A x10 $27.118 7.35s  Barrel blocks the way; jump into it to cling, then kick off 
+# 336 f  9508 hp 15 lives0      RIGHT+A x22 $27.138 2.4s  Jump from the tank top up onto the high ledge to the right, 
+# 337 f  9528 hp 15 lives0           UP x20 $27.161 2.77s  Clinging to the wall; climb toward the top before kicking of
+# 338 f  9536 hp 15 lives0       LEFT+B x8  $27.196 6.78s  Turn and slash the enemy approaching from the left by the ta
+# 339 f  9556 hp 15 lives0      RIGHT+A x20 $27.222 4.12s  Jump right into the building wall to cling to it, so I can c
+# 340 f  9562 hp 15 lives0       LEFT+A x6  $27.252 5.04s  Clinging to the wall near the top; kick off away from the wa
+# 341 f  9574 hp 15 lives0        RIGHT x12 $27.289 7.09s  After kicking off the wall, steer right in the air to land o
+# 342 f  9594 hp 15 lives0           UP x20 $27.329 7.25s  Climb up the wall toward the top edge before kicking off to 
+# 343 f  9614 hp 15 lives0         LEFT x20 $27.391 15.68s  Walk back toward the red tank so I can climb it and jump fro
+# 344 f  9624 hp 15 lives0         LEFT x10 $27.438 10.39s  Step back left of the wall base so I can jump right into the
+# 345 f  9639 hp 14 lives0      RIGHT+A x15 $27.475 7.28s  Jump into the wall on the right to cling, then climb up and 
+# 346 f  9664 hp 14 lives0           UP x25 $27.502 4.71s  Clinging to the wall; climb up toward the top edge before ki
+# 347 f  9670 hp 14 lives0       LEFT+A x6  $27.533 5.13s  Ryu isn't visible (probably blinking after a hit) but should
+# 348 f  9680 hp 14 lives0        RIGHT x10 $27.559 3.84s  Just kicked off the wall with LEFT+A; now hold RIGHT in the 
+# 349 f  9688 hp 14 lives0      RIGHT+B x8  $27.585 3.63s  Ryu isn't visible (probably flickering mid-air after the wal
+# 350 f  9694 hp 14 lives0            B x6  $27.612 4.2s  Ryu isn't visible (probably flickering after a hit) and a cr
+# 351 f  9700 hp 14 lives0            B x6  $27.644 5.3s  Ryu isn't visible (probably flickering after a hit) but shou
+# 352 f  9706 hp 14 lives0      RIGHT+B x6  $27.673 4.78s  I can't see Ryu (probably flickering after a hit), so slash 
+# 353 f  9710 hp 14 lives0            B x4  $27.699 3.76s  Ryu isn't visible in this frame (probably flickering after a
+# 354 f  9715 hp 14 lives0      RIGHT+B x5  $27.728 4.53s  Ryu isn't clearly visible (probably flickering after a hit);
+# 355 f  9725 hp 14 lives0         LEFT x10 $27.780 12.66s  Turn to face the crawling enemy coming from the left and get
+# 356 f  9735 hp 14 lives0         LEFT x10 $27.823 9.15s  Get to the left of the tall wall's edge so I can jump right 
+# 357 f  9755 hp 14 lives0      RIGHT+A x20 $27.885 15.17s  Jump right toward the building wall to cling to it, away fro
+# 358 f  9763 hp 14 lives0       LEFT+A x8  $27.907 2.63s  Clinging to the wall on my right; kick off away from it so I
+# 359 f  9773 hp 14 lives0        RIGHT x10 $27.932 3.16s  After kicking off the wall, steer right in the air to land o
+# 360 f  9788 hp 14 lives0           UP x15 $27.954 2.79s  Climb the wall toward the top edge before kicking off to get
+# 361 f  9810 hp 14 lives0       LEFT+A x22 $27.995 7.86s  Jump left onto the red barrel, as the human did, to use it a
+# 362 f  9818 hp 14 lives0         LEFT x8  $28.020 3.37s  Still in the air after kicking off the building wall; drift 
+# 363 f  9824 hp 14 lives0         wait x6  $28.048 4.2s  Let Ryu settle on top of the barrel before jumping right to 
+# 364 f  9842 hp 14 lives0      RIGHT+A x18 $28.075 4.48s  Jump from the barrel toward the upper platform as in the dem
+# 365 f  9852 hp 14 lives0      RIGHT+B x10 $28.098 3.46s  Keep drifting right toward the upper ledge and slash the red
+# 366 f  9866 hp 14 lives0        RIGHT x14 $28.120 2.87s  Continue airborne drift right to land on the upper ledge or 
+# 367 f  9876 hp 13 lives0        RIGHT x10 $28.143 2.6s  Keep drifting right in the air to cling to the tall wall nea
+# 368 f  9896 hp 13 lives0      RIGHT+A x20 $28.173 5.03s  Jump right into the wall below the upper ledge to cling to i
+# 369 f  9904 hp 13 lives0        RIGHT x8  $28.199 3.59s  Drift right to cling to the building wall, then kick off lef
+# 370 f  9910 hp 13 lives0            B x6  $28.223 3.23s  A crawling enemy is right on top of Ryu by the tank; slash i
+# 371 f  9925 hp 13 lives0      RIGHT+A x15 $28.266 8.37s  Ryu isn't visible (probably flickering after a hit); jump ri
+# 372 f  9931 hp 13 lives0        RIGHT x6  $28.302 7.28s  Drift right in mid-air to cling to the building wall, then c
+# 373 f  9941 hp 13 lives0           UP x10 $28.331 5.05s  Clinging to the building wall; climb as high as possible bef
+# 374 f  9956 hp 13 lives0           UP x15 $28.361 4.65s  Climb higher on the wall toward the top edge before kicking 
+# 375 f  9959 hp 13 lives0        RIGHT x3  $28.409 10.51s  Ryu isn't visible in this frame (likely damage flicker); tak
+# 376 f  9974 hp 13 lives0      RIGHT+A x15 $28.457 11.21s  Jump into the wall on the right to cling to it, so I can cli
+# 377 f  9984 hp 13 lives0         LEFT x10 $28.503 10.47s  Mid-air in front of the brick wall; drift left to land safel
+# 378 f  9992 hp 13 lives0       LEFT+A x8  $28.563 14.1s  Clinging to the wall just under the roof edge; kick off left
+# 379 f 10022 hp 13 lives0         LEFT x30 $28.732 48.17s  The climbable face seems to be the building's left edge (x~1
+# 380 f 10037 hp 13 lives0      RIGHT+A x15 $28.806 18.96s  Jump right into the building wall to cling to it, so I can c
+# 381 f 10057 hp 13 lives0           UP x20 $28.830 3.23s  Climb to the top of the wall before kicking off left and ste
+# 382 f 10077 hp 13 lives0           UP x20 $28.893 15.59s  Climb as high as possible on this wall before kicking off le
+# 383 f 10102 hp 13 lives0      RIGHT+A x25 $28.964 17.97s  Jump right into the building wall and hold RIGHT long enough
+# 384 f 10108 hp 13 lives0       LEFT+A x6  $29.003 8.14s  Ryu looks stuck clinging near the top of the wall, so kick o
+# 385 f 10128 hp 13 lives0        RIGHT x20 $29.040 8.34s  Just kicked off the wall to the left; now hold RIGHT in the 
+# 386 f 10158 hp 13 lives0         LEFT x30 $29.129 24.03s  Walk back left of the upper building's left wall face so I c
+# 387 f 10180 hp 13 lives0       LEFT+A x22 $29.154 4.18s  Jump left onto the red barrel top, like the human demo, to t
+# 388 f 10195 hp 13 lives0        RIGHT x15 $29.190 6.85s  Drift right in the air to cling to the building wall, then c
+# 389 f 10203 hp 13 lives0        RIGHT x8  $29.220 4.6s  Drift right to cling onto the wall of the higher rooftop, th
+# 390 f 10223 hp 13 lives0           UP x20 $29.246 3.98s  Climb the wall on Ryu's right up toward its top edge before 
+# 391 f 10238 hp 13 lives0      RIGHT+A x15 $29.275 4.62s  Jump into the wall on the right to cling to it, then climb a
+# 392 f 10246 hp 13 lives0       LEFT+A x8  $29.310 6.11s  Kick off the wall to the left so I can then steer right and 
+# 393 f 10258 hp 13 lives0        RIGHT x12 $29.339 4.96s  Just kicked off the wall with LEFT+A; now steer right in the
+# 394 f 10270 hp 13 lives0       LEFT+A x12 $29.401 14.57s  I'm stuck clinging under the roof overhang; kick off left to
+# 395 f 10290 hp 13 lives0      RIGHT+A x20 $29.536 36.68s  Jump right into the brick wall to cling to it as high as pos
+# 396 f 10310 hp 13 lives0           UP x20 $29.627 23.68s  Ryu looks like he is clinging to the wall on his right; clim
+# 397 f 10340 hp 13 lives0         LEFT x30 $29.709 21.25s  Walk left out from under the roof overhang to reach the buil
+# 398 f 10352 hp 13 lives0         LEFT x12 $29.776 15.73s  Step left of the building's left wall face so I can jump rig
+# 399 f 10358 hp 13 lives0      RIGHT+B x6  $29.818 8.91s  Slash the red enemy dropping onto me before jumping to the w
+# 400 f 10373 hp 12 lives0      RIGHT+A x15 $29.838 2.08s  Jump right to cling onto the wall of the higher building, as
+# 401 f 10403 hp 12 lives0           UP x30 $29.866 4.4s  Clinging to the building wall; climb to the top before kicki
+# 402 f 10415 hp 12 lives0         LEFT x12 $29.922 13.57s  Move left toward the crawling enemy to slash it, then get le
+# 403 f 10430 hp 12 lives0      RIGHT+A x15 $29.972 11.57s  Jump right into the building's left wall to cling, then clim
+# 404 f 10438 hp 12 lives0       LEFT+A x8  $30.022 10.01s  I can't see Ryu clearly (probably flickering while clinging 
+# 405 f 10450 hp 12 lives0      RIGHT+B x12 $30.049 3.81s  After the wall kick, steer right in the air to land on top o
+# 406 f 10475 hp 12 lives0           UP x25 $30.097 10.21s  Climb up the wall toward the top edge before kicking off to 
+# 407 f 10497 hp 12 lives0         LEFT x22 $30.156 14.19s  Back off to the left of the upper building's wall face so I 
+# 408 f 10511 hp 12 lives0      RIGHT+A x14 $30.204 10.68s  Jump right into the wall of the upper ledge to cling to it, 
+# 409 f 10526 hp 11 lives0           UP x15 $30.232 3.96s  Climb to the top of the wall on my right before kicking off 
+# 410 f 10538 hp 11 lives0           UP x12 $30.266 6.28s  Climb closer to the top edge of the wall before kicking off 
+# 411 f 10546 hp 11 lives0       LEFT+A x8  $30.294 4.38s  Ryu isn't visible, but he should be clinging to the building
+# 412 f 10560 hp 11 lives0        RIGHT x14 $30.318 2.81s  After kicking off the wall to the left, hold RIGHT in the ai
+# 413 f 10566 hp 11 lives0        RIGHT x6  $30.347 4.73s  Ryu isn't visible in this frame (probably flickering after a
+# 414 f 10572 hp 11 lives0        RIGHT x6  $30.377 4.8s  I can't see Ryu in this frame (probably flicker or mid-jump 
+# 415 f 10586 hp 11 lives0      RIGHT+A x14 $30.411 5.77s  Ryu isn't clearly visible (likely blinking after a hit near 
+# 416 f 10594 hp 11 lives0       LEFT+A x8  $30.432 2.44s  Kick off the wall to the left so I can steer right and land 
+# 417 f 10608 hp 11 lives0        RIGHT x14 $30.448 1.27s  Kicked off the wall, now hold RIGHT in the air to land on to
+# 418 f 10618 hp 11 lives0        RIGHT x10 $30.465 0.99s  Continue holding right in the air to land on top of the uppe
+# 419 f 10638 hp 11 lives0           UP x20 $30.487 2.8s  Climb to the top of the wall before kicking off so the jump 
+# 420 f 10646 hp 11 lives0       LEFT+A x8  $30.504 1.29s  Clinging near the top of the wall on my right; kick off away
+# 421 f 10660 hp 11 lives0        RIGHT x14 $30.520 1.21s  Kicked off the wall; now hold RIGHT in the air to land on to
+# 422 f 10672 hp 11 lives0        RIGHT x12 $30.537 1.49s  Continue holding right in the air to land on top of the uppe
+# 423 f 10696 hp 11 lives0           UP x24 $30.574 6.81s  Climb to the top of the wall before kicking off, so the retu
+# 424 f 10716 hp 11 lives0      RIGHT+A x20 $30.616 8.25s  Jump right onto the wall to cling, then climb to the top and
+# 425 f 10722 hp 11 lives0       LEFT+A x6  $30.666 11.07s  Ryu is near the top of the wall, so kick off away from it; n
+# 426 f 10736 hp 11 lives0        RIGHT x14 $30.690 3.06s  Just kicked off the wall with LEFT+A; now hold RIGHT in the 
+# 427 f 10764 hp 11 lives0       LEFT+A x28 $30.722 5.58s  Jump left onto the red tank, as the human did, to use it as 
+# 428 f 10784 hp 11 lives0      RIGHT+A x20 $30.747 3.69s  Jump right to cling to the building wall so I can climb it a
+# 429 f 10800 hp 11 lives0      RIGHT+A x16 $30.784 6.8s  Jump right into the wall to cling to it, so I can next kick 
+# 430 f 10822 hp 11 lives0         LEFT x22 $30.822 8.06s  Step back left of the tall wall so I can jump right into it,
+# 431 f 10842 hp 11 lives0      RIGHT+A x20 $30.845 3.21s  Jump right into the building wall to cling to it, then climb
+# 432 f 10854 hp 11 lives0           UP x12 $30.874 4.53s  Climb to the top of the wall before kicking off, so the wall
+# 433 f 10862 hp 11 lives0       LEFT+A x8  $30.898 3.34s  Clinging near the top of the wall on my right; kick off to t
+# 434 f 10876 hp 11 lives0        RIGHT x14 $30.945 9.88s  Steer back to the wall in the air to cling to it, then climb
+# 435 f 10896 hp 11 lives0       LEFT+A x20 $30.989 9.57s  Follow the demo: jump left onto the red barrel so I can then
+# 436 f 10906 hp 11 lives0       LEFT+A x10 $31.029 7.83s  Kick off the wall toward the tank like the human did, to lur
+# 437 f 10916 hp 11 lives0        RIGHT x10 $31.070 8.37s  Drift back to the wall and cling so I can climb to the top, 
+# 438 f 10946 hp 10 lives0           UP x30 $31.100 5.0s  Clinging to the wall low down; climb toward the top before k
+# 439 f 10966 hp 10 lives0           UP x20 $31.148 10.93s  Clinging low on the wall; climb up toward the top edge befor
+# 440 f 10974 hp 10 lives0         LEFT x8  $31.267 31.4s  Turn to face the crawling enemy coming from the left and clo
+# 441 f 10982 hp 10 lives0       LEFT+A x8  $31.297 4.33s  Ryu isn't visible (likely flickering on the wall near the le
+# 442 f 10996 hp 10 lives0        RIGHT x14 $31.324 4.35s  Just kicked off the wall to the left; now holding RIGHT in t
+# 443 f 11002 hp 10 lives0      RIGHT+B x6  $31.354 5.13s  Ryu isn't visible (probably flickering after a hit or mid-ju
+# 444 f 11006 hp 10 lives0            B x4  $31.382 4.21s  Ryu isn't visible (probably blinking after a hit); a short s
+# 445 f 11010 hp 10 lives0        RIGHT x4  $31.416 6.66s  Ryu isn't visible (probably damage flicker), so take a tiny 
+# 446 f 11013 hp 10 lives0            B x3  $31.450 5.99s  Ryu isn't visible in this frame (probably blinking after a h
+# 447 f 11028 hp 10 lives0           UP x15 $31.565 31.43s  I seem to be clinging to the brick wall; climb as high as it
+# 448 f 11040 hp 10 lives0      RIGHT+A x12 $31.653 22.01s  Jump into the wall face just to my right to cling to it, the
+# 449 f 11050 hp 10 lives0       LEFT+A x10 $31.761 28.2s  Kick off left from this inner wall to get back to the lower 
+# 450 f 11060 hp 10 lives0           UP x10 $31.807 9.8s  Still clinging to the wall below the ledge (the kick-off lik
+# 451 f 11068 hp 10 lives0       LEFT+A x8  $31.832 3.81s  Kick off the wall to the left from the top of the climb, the
+# 452 f 11078 hp 10 lives0      RIGHT+A x10 $31.885 12.45s  Get back onto the wall face (jump/drift right into it) so I 
+# 453 f 11093 hp 10 lives0      RIGHT+A x15 $31.939 11.77s  Jump right into the building wall to cling to it, so I can c
+# 454 f 11118 hp 10 lives0         LEFT x25 $31.995 13.12s  Walk back toward the red tank so I can jump from it up onto 
+# 455 f 11130 hp 10 lives0         LEFT x12 $32.050 12.46s  Step left of the building's wall face so I can jump right in
+# 456 f 11142 hp 10 lives0      RIGHT+A x12 $32.089 7.33s  Jump onto the building's left wall to cling, so I can then k
+# 457 f 11157 hp 10 lives0           UP x15 $32.110 2.89s  Climb the wall toward the top edge before kicking off
+# 458 f 11165 hp 10 lives0       LEFT+A x8  $32.131 2.44s  Kick off the wall to the left so I can then steer right over
+# 459 f 11177 hp 10 lives0        RIGHT x12 $32.157 3.66s  Kicked off the wall, so now steer right in mid-air to get ba
+# 460 f 11191 hp 10 lives0      RIGHT+A x14 $32.192 6.04s  Jump right to cling onto the wall, then climb high before ki
+# 461 f 11206 hp 10 lives0           UP x15 $32.216 3.39s  Climb to the top of the wall before kicking off left and ste
+# 462 f 11213 hp 10 lives0       LEFT+A x7  $32.252 6.85s  Kick off the wall to the left so I can steer back right and 
+# 463 f 11233 hp 10 lives0         LEFT x20 $32.330 19.35s  The wall has an overhang I can't get past by climbing, so dr
+# 464 f 11245 hp 10 lives0      RIGHT+A x12 $32.352 2.99s  Jump onto the wall on the right so I can climb, then kick of
+# 465 f 11259 hp  9 lives0       LEFT+A x14 $32.392 7.76s  Kick off the wall leftward to land on the red barrel, then j
+# 466 f 11267 hp  9 lives0      RIGHT+B x8  $32.416 2.68s  Slash the red crawler at the ledge edge while drifting right
+# 467 f 11275 hp  9 lives0      RIGHT+B x8  $32.442 4.17s  Slash the red enemy in front while drifting right toward the
+# 468 f 11291 hp  9 lives0      RIGHT+A x16 $32.465 3.12s  Jump from the drum top over the crawling enemy toward the bu
+# 469 f 11301 hp  9 lives0        RIGHT x10 $32.495 5.59s  Keep drifting right in mid-air to reach the upper ledge (or 
+# 470 f 11309 hp  9 lives0        RIGHT x8  $32.522 4.3s  Ryu is above the rooftop edge; drift right to land on top, t
+# 471 f 11317 hp  9 lives0      RIGHT+B x8  $32.545 2.86s  Land on the rooftop while slashing at the crawling enemy app
+# 472 f 11325 hp  9 lives0      RIGHT+B x8  $32.561 1.0s  Slash the crawling enemy right in front of Ryu on the roofto
+# 473 f 11333 hp  9 lives0      RIGHT+B x8  $32.578 0.91s  Slash the crawling enemy right in front of Ryu on the upper 
+# 474 f 11339 hp  8 lives0      RIGHT+B x6  $32.595 0.98s  Slash the crawling enemy right in front of Ryu on the upper 
+# 475 f 11345 hp  8 lives0      RIGHT+B x6  $32.611 1.5s  Slash the enemy right in front of Ryu on the rooftop, then c
+# 476 f 11351 hp  8 lives0      RIGHT+B x6  $32.628 1.6s  Slash the crawling enemy right in front of Ryu on the roofto
+# 477 f 11357 hp  8 lives0      RIGHT+B x6  $32.647 1.75s  Landing on the upper platform with an enemy right next to me
+# 478 f 11363 hp  8 lives0       LEFT+A x6  $32.675 4.11s  Holding RIGHT isn't getting me up, so I'm probably clinging 
+# 479 f 11373 hp  8 lives0      RIGHT+B x10 $32.697 2.39s  Kicked off the wall; now steer right to land on the ledge to
+# 480 f 11383 hp  8 lives0        RIGHT x10 $32.728 5.53s  Drift right in the air toward the tall building's wall so I 
+# 481 f 11391 hp  8 lives0        RIGHT x8  $32.749 2.31s  Keep drifting right to cling to the wall of the taller build
+# 482 f 11405 hp  8 lives0           UP x14 $32.773 3.16s  Climb the wall toward the top edge before kicking off and st
+# 483 f 11419 hp  8 lives0      RIGHT+A x14 $32.799 4.34s  Jump right to cling onto the wall of the higher building, th
+# 484 f 11431 hp  8 lives0           UP x12 $32.827 4.58s  Clinging to the wall on my right; climb up toward the top ed
+# 485 f 11439 hp  8 lives0       LEFT+A x8  $32.851 3.48s  Kick off the wall to the left so I can steer right next turn
+# 486 f 11459 hp  8 lives0     UP+RIGHT x20 $32.889 6.69s  Get back onto the wall and climb to just below its top edge,
+# 487 f 11473 hp  8 lives0      RIGHT+A x14 $32.935 9.55s  Jump right into the building wall to cling to it, so I can c
+# 488 f 11488 hp  8 lives0         LEFT x15 $32.995 13.6s  Steer back left in mid-air to land safely on the lower platf
+# 489 f 11498 hp  8 lives0         LEFT x10 $33.079 22.52s  I'm not sure whether Ryu is falling or clinging here; steer 
+# 490 f 11528 hp  8 lives0           UP x30 $33.319 71.44s  Ryu seems to be clinging to the brick wall on his right; cli
+# 491 f 11542 hp  8 lives0      RIGHT+A x14 $33.363 8.55s  Jump right into the wall of the taller building to cling to 
+# 492 f 11562 hp  8 lives0         LEFT x20 $33.499 36.68s  I can't tell if the dark gap below is a pit, so I drift back
+# 493 f 11592 hp  8 lives0         LEFT x30 $33.579 21.7s  Get out from under the overhang to the left of the building'
+# 494 f 11617 hp  8 lives0         LEFT x25 $33.632 11.94s  Move left of the upper platform's wall so I can jump right i
+# 495 f 11632 hp  8 lives0      RIGHT+A x15 $33.659 4.74s  Jump right into the wall of the tall ledge to cling to it, t
+# 496 f 11640 hp  8 lives0        RIGHT x8  $33.682 2.98s  Finish the jump to the right so Ryu clings to the wall, then
+# 497 f 11650 hp  8 lives0           UP x10 $33.706 3.48s  Climb to the top of the wall before kicking off left and ste
+# 498 f 11670 hp  8 lives0           UP x20 $33.731 3.84s  Climb to the top of the wall before kicking off left and ste
+# 499 f 11685 hp  8 lives0      RIGHT+A x15 $33.753 2.81s  Jump onto the wall to the right to cling, then climb and kic
+# 500 f 11693 hp  8 lives0       LEFT+A x8  $33.779 4.05s  Kick off the building wall to the left so I can steer back r
+# 501 f 11705 hp  8 lives0      RIGHT+B x12 $33.806 4.45s  Just kicked off the wall; steer right in the air to get over
+# 502 f 11720 hp  8 lives0           UP x15 $33.832 3.72s  Climb the wall toward the top edge before kicking off left a
+# 503 f 11730 hp  8 lives0         LEFT x10 $33.867 6.09s  Step back left of the wall face so I can jump right into it 
+# 504 f 11745 hp  8 lives0      RIGHT+A x15 $33.893 4.89s  Jump into the wall on the right to cling to it, as the human
+# 505 f 11753 hp  7 lives0       LEFT+A x8  $33.916 3.08s  Kick off the wall away from the building so I can steer righ
+# 506 f 11765 hp  7 lives0      RIGHT+B x12 $33.997 20.43s  Mid-air after kicking off the wall: steer right to get over 
+# 507 f 11785 hp  7 lives0           UP x20 $34.031 5.94s  Climb to the very top of the wall first, so the next kick-of
+# 508 f 11793 hp  7 lives0       LEFT+A x8  $34.056 3.51s  At the top of the wall; kick off away from it so I can steer
+# 509 f 11807 hp  7 lives0        RIGHT x14 $34.077 2.15s  Kicked off the wall and now above the ledge height; hold RIG
+# 510 f 11819 hp  7 lives0        RIGHT x12 $34.093 1.59s  Continue holding right in the air to land on top of the uppe
+# 511 f 11844 hp  7 lives0           UP x25 $34.118 3.29s  Climb to the very top of the wall before kicking off, so the
+# 512 f 11859 hp  7 lives0      RIGHT+A x15 $34.144 4.41s  Jump right into the wall to cling, following the human route
+# 513 f 11869 hp  7 lives0           UP x10 $34.169 3.2s  Climb to the top edge of the wall before kicking off left an
+# 514 f 11877 hp  7 lives0       LEFT+A x8  $34.191 2.73s  Clinging near the top of the building wall; kick off left so
+# 515 f 11891 hp  7 lives0        RIGHT x14 $34.219 4.42s  Mid-air after kicking off the wall; steer right to get back 
+# 516 f 11919 hp  7 lives0       LEFT+A x28 $34.266 9.99s  Follow the human route: jump left onto (or cling to) the red
+# 517 f 11939 hp  7 lives0           UP x20 $34.301 6.33s  Climb to the top of the wall before kicking off left and ste
+# 518 f 11954 hp  7 lives0      RIGHT+A x15 $34.332 5.19s  Jump right into the building wall to cling to it, then climb
+# 519 f 11962 hp  7 lives0        RIGHT x8  $34.368 6.4s  Finish the jump into the wall on the right so Ryu clings to 
+# 520 f 11977 hp  7 lives0           UP x15 $34.392 3.16s  Climb to the top of the wall before kicking off left and ste
+# 521 f 11997 hp  7 lives0         LEFT x20 $34.500 27.37s  Step out from under the overhang toward the barrel, so I can
+# 522 f 12027 hp  7 lives0       LEFT+A x30 $34.539 8.91s  Jump left onto the top of the red tank, like the human did, 
+# 523 f 12057 hp  7 lives0      RIGHT+A x30 $34.560 2.21s  Jump from the barrel top to the right onto the building roof
+# 524 f 12077 hp  7 lives0           UP x20 $34.584 3.47s  Climb up the wall toward its top edge before kicking off lef
+# 525 f 12092 hp  7 lives0      RIGHT+A x15 $34.610 3.78s  Jump right into the wall of the tall ledge to cling to it, t
+# 526 f 12107 hp  7 lives0     RIGHT+UP x15 $34.661 11.36s  Drift into the building wall to cling and climb toward its t
+# 527 f 12127 hp  7 lives0       LEFT+A x20 $34.721 14.11s  Stuck under the overhang on the brick wall; kick off to the 
+# 528 f 12147 hp  7 lives0      RIGHT+A x20 $34.784 14.86s  Jump back into the building wall to cling; then I'll climb t
+# 529 f 12177 hp  7 lives0           UP x30 $34.895 30.54s  Ryu looks like he is clinging to the wall at the end of the 
+# 530 f 12205 hp  7 lives0         LEFT x28 $35.110 62.87s  I'm under the upper platform. Walk back left past its edge (
+# 531 f 12220 hp  7 lives0      RIGHT+A x15 $35.146 7.15s  Jump onto the building wall on the right to get away from th
+# 532 f 12235 hp  7 lives0           UP x15 $35.174 4.13s  Climb to the top of the wall before kicking off left and ste
+# 533 f 12242 hp  7 lives0       LEFT+A x7  $35.200 3.79s  At the top of the wall with the wall on my right: kick off t
+# 534 f 12254 hp  7 lives0        RIGHT x12 $35.235 6.6s  Mid-air after kicking off the wall; steer right to either la
+# 535 f 12264 hp  7 lives0         LEFT x10 $35.344 29.2s  Head back toward the red tank; face the crawler so I can sla
+# 536 f 12274 hp  7 lives0       LEFT+B x10 $35.391 10.41s  Step left of the wall edge and slash toward the approaching 
+# 537 f 12282 hp  7 lives0         LEFT x8  $35.420 5.54s  Approach the crawling enemy by the barrel so I can slash it,
+# 538 f 12288 hp  7 lives0         LEFT x6  $35.463 8.12s  Edge toward the crawler by the tank so I can slash it before
+# 539 f 12303 hp  7 lives0      RIGHT+A x15 $35.497 6.03s  Jump into the wall on the right to cling to it, so I can cli
+# 540 f 12315 hp  7 lives0           UP x12 $35.519 2.92s  Climb toward the top of the wall before kicking off left and
+# 541 f 12321 hp  7 lives0       LEFT+A x6  $35.540 2.58s  Clinging to the wall on my right near its top; kick off left
+# 542 f 12331 hp  7 lives0        RIGHT x10 $35.571 5.46s  Just kicked off the wall; hold RIGHT while airborne to clear
+# 543 f 12351 hp  7 lives0       LEFT+A x20 $35.603 5.62s  Jump left onto the barrel top, as the human did, to then rea
+# 544 f 12361 hp  7 lives0           UP x10 $35.629 3.57s  Climb to the top of the wall before kicking off left and ste
+# 545 f 12369 hp  7 lives0       LEFT+A x8  $35.657 4.6s  Kick off the wall to the left from near its top, so I can st
+# 546 f 12383 hp  7 lives0        RIGHT x14 $35.705 10.88s  Drift back right in the air toward the wall, either landing 
+# 547 f 12403 hp  6 lives0       LEFT+A x20 $35.748 9.09s  Jump left toward the barrel as the human did, to get on top 
+# 548 f 12408 hp  6 lives0       LEFT+A x5  $35.799 10.75s  Ryu is clinging near the top of the wall on his right; short
+# 549 f 12416 hp  6 lives0        RIGHT x8  $35.838 7.57s  Ryu isn't visible (likely flickering mid-air after the kick-
+# 550 f 12434 hp  6 lives0      RIGHT+A x18 $35.877 7.58s  Ryu is flickering and hard to see; jump right toward the tal
+# 551 f 12449 hp  6 lives0      RIGHT+A x15 $35.915 8.0s  Jump right onto the building wall to get clear of the crawle
+# 552 f 12455 hp  6 lives0       LEFT+A x6  $35.939 2.56s  Clinging near the top of the wall on my right; kick off away
+# 553 f 12469 hp  6 lives0        RIGHT x14 $35.960 2.08s  Kicked off the wall, now steer right in the air to land on t
+# 554 f 12481 hp  6 lives0     RIGHT+UP x12 $35.998 7.66s  Drift into the wall to cling and climb to its top edge, so t
+# 555 f 12489 hp  6 lives0       LEFT+A x8  $36.021 3.53s  Clinging near top of wall; kick off left, then steer right n
+# 556 f 12503 hp  6 lives0        RIGHT x14 $36.042 2.62s  Kicked off the wall and now airborne near the ledge height; 
+# 557 f 12515 hp  6 lives0        RIGHT x12 $36.058 2.46s  Continue drifting right in the air to land on top of the upp
+# 558 f 12545 hp  6 lives0           UP x30 $36.088 4.57s  Climb to the very top of the wall before kicking off, so the
+# 559 f 12560 hp  6 lives0      RIGHT+A x15 $36.123 6.54s  Jump right into the wall to cling to it, away from the crawl
+# 560 f 12572 hp  6 lives0           UP x12 $36.157 6.54s  Clinging to the building wall; climb closer to the top edge 
+# 561 f 12580 hp  6 lives0       LEFT+A x8  $36.177 1.77s  Kick off the wall away from it, then steer right to land on 
+# 562 f 12594 hp  6 lives0        RIGHT x14 $36.207 5.8s  Just kicked off the wall; hold RIGHT in the air to fly back 
+# 563 f 12618 hp  6 lives0       LEFT+A x24 $36.251 8.81s  Follow the human route: jump left onto the top of the red ba
+# 564 f 12633 hp  6 lives0           UP x15 $36.289 7.56s  Climb to the top of the wall before kicking off left and ste
+# 565 f 12653 hp  6 lives0       LEFT+A x20 $36.327 7.18s  Kick off the wall to the left to land on top of the red barr
+# 566 f 12673 hp  6 lives0      RIGHT+A x20 $36.374 10.19s  Jump right into the tall wall to cling to it, then climb up 
+# 567 f 12688 hp  6 lives0      RIGHT+A x15 $36.412 6.88s  Jump right into the wall to cling, then climb to its top and
+# 568 f 12710 hp  6 lives0         LEFT x22 $36.493 20.16s  Walk back out to the left of the building's wall face so I c
+# 569 f 12725 hp  6 lives0      RIGHT+A x15 $36.527 6.94s  Jump right into the wall of the tall ledge to cling to it, t
+# 570 f 12739 hp  6 lives0           UP x14 $36.555 4.23s  Climb to near the top of the wall before kicking off left an
+# 571 f 12751 hp  6 lives0           UP x12 $36.581 4.04s  Climb to the top of the wall before kicking off left and ste
+# 572 f 12763 hp  6 lives0      RIGHT+A x12 $36.638 13.6s  Jump right into the wall to cling to it, so I can climb up a
+# 573 f 12788 hp  6 lives0       LEFT+A x25 $36.672 7.38s  Follow the demo: jump left onto the red barrel so I can then
+# 574 f 12803 hp  6 lives0      RIGHT+A x15 $36.702 5.41s  Jump right to cling onto the wall, so I can climb up and the
+# 575 f 12817 hp  6 lives0      RIGHT+A x14 $36.732 4.99s  Jump into the wall on the right to cling, then kick off left
+# 576 f 12831 hp  6 lives0      RIGHT+A x14 $36.757 3.8s  Jump right into the wall face to cling to it, so I can climb
+# 577 f 12843 hp  6 lives0      RIGHT+A x12 $36.824 16.0s  Jump into the wall on the right to cling to it, so I can cli
+# 578 f 12853 hp  6 lives0         LEFT x10 $36.876 14.33s  Stop jumping into the brick wall; head left toward the enemy
+# 579 f 12861 hp  6 lives0         LEFT x8  $36.967 24.78s  Approach the crawler on the left to slash it, then head to t
+# 580 f 12871 hp  6 lives0         LEFT x10 $37.016 10.66s  Close in on the crawling enemy coming from the left so I can
+# 581 f 12877 hp  6 lives0       LEFT+B x6  $37.041 4.02s  Slash the red crawler approaching from the left before going
+# 582 f 12885 hp  6 lives0         wait x8  $37.075 6.36s  Let the previous slash finish and the crawler come into swor
+# 583 f 12893 hp  6 lives0         LEFT x8  $37.136 14.62s  Step out from under the overhang toward the crawler so I can
+# 584 f 12903 hp  6 lives0         LEFT x10 $37.171 7.13s  Close the gap on the crawling enemy by the barrel so I can s
+# 585 f 12909 hp  6 lives0       LEFT+B x6  $37.196 3.29s  Slash the red crawler approaching from the left before climb
+# 586 f 12915 hp  6 lives0       LEFT+B x6  $37.218 2.86s  Slash the crawler by the tank before jumping onto the tank t
+# 587 f 12923 hp  6 lives0            B x8  $37.247 4.35s  Facing left with the crawler approaching from the barrel; sl
+# 588 f 12929 hp  6 lives0       LEFT+B x6  $37.269 2.35s  Slash the crawler approaching from the left before heading t
+# 589 f 12949 hp  6 lives0      RIGHT+A x20 $37.305 7.25s  Jump away from the crawler onto the wall on the right, then 
+# 590 f 12961 hp  6 lives0     RIGHT+UP x12 $37.332 4.47s  Stick to the wall on the right and climb toward its top edge
+# 591 f 12973 hp  6 lives0           UP x12 $37.362 5.81s  Climb higher on the wall toward the top edge before kicking 
+# 592 f 12988 hp  6 lives0       LEFT+A x15 $37.419 12.0s  Jump left into the red tank to cling to its side, so I can c
+# 593 f 12996 hp  6 lives0         LEFT x8  $37.458 7.9s  Drift left to the red tank (land on it or cling to its side)
+# 594 f 13000 hp  6 lives0         wait x4  $37.496 7.82s  Let Ryu settle on the barrel top before jumping right to the
+# 595 f 13030 hp  6 lives0      RIGHT+A x30 $37.517 2.54s  Jump right from the barrel top onto the upper rooftop, as th
+# 596 f 13040 hp  6 lives0        RIGHT x10 $37.542 3.19s  Keep drifting right in the air to land on the upper ledge, t
+# 597 f 13046 hp  6 lives0        RIGHT x6  $37.573 5.67s  Keep drifting right in the air to either land on the rooftop
+# 598 f 13058 hp  6 lives0     RIGHT+UP x12 $37.597 3.04s  Drift right onto the wall face and climb toward its top edge
+# 599 f 13078 hp  6 lives0      RIGHT+A x20 $37.637 7.99s  Jump into the wall on the right to cling to it, then climb u
+# 600 f 13084 hp  6 lives0      RIGHT+B x6  $37.675 7.78s  Mid-jump next to the enemy on the ledge; slash while continu
+# 601 f 13114 hp  6 lives0         LEFT x30 $37.726 10.76s  I can't reach the rooftop from in front of the brick wall. D
+# 602 f 13122 hp  6 lives0         LEFT x8  $37.767 8.9s  Walk left toward the barrel so I can jump onto its top like 
+# 603 f 13134 hp  5 lives0      RIGHT+A x12 $37.801 6.09s  Jump into the wall on the right to cling to it, then kick of
+# 604 f 13146 hp  5 lives0           UP x12 $37.822 2.4s  Climb up the wall toward the top edge before kicking off
+# 605 f 13154 hp  5 lives0       LEFT+A x8  $37.844 2.36s  Clinging near the top of the wall on my right; kick off away
+# 606 f 13164 hp  5 lives0        RIGHT x10 $37.894 11.66s  Mid-air after the kick-off; steer back right to either clear
+# 607 f 13170 hp  5 lives0       LEFT+B x6  $37.925 5.72s  Crawling enemy approaching from the left; turn and slash it 
+# 608 f 13176 hp  5 lives0       LEFT+B x6  $37.959 6.69s  Ryu isn't clearly visible, probably flickering on top of the
+# 609 f 13182 hp  5 lives0       LEFT+B x6  $37.989 4.66s  Ryu seems to be flickering from a hit and the red crawler is
+# 610 f 13202 hp  5 lives0      RIGHT+A x20 $38.021 6.03s  Jump away from the crawler toward the tall building wall on 
+# 611 f 13206 hp  5 lives0            B x4  $38.051 4.55s  Ryu isn't visible (probably flickering after a hit) and a cr
+# 612 f 13226 hp  5 lives0      RIGHT+A x20 $38.084 5.71s  Ryu seems to be flickering near the barrel with a crawler on
+# 613 f 13234 hp  5 lives0         LEFT x8  $38.138 12.28s  Face left and close in on the crawler so I can slash it befo
+# 614 f 13249 hp  5 lives0      RIGHT+A x15 $38.172 6.1s  Jump into the wall on the right to cling to it, getting abov
+# 615 f 13259 hp  5 lives0           UP x10 $38.197 3.3s  Climb to the top of the wall I'm clinging to before kicking 
+# 616 f 13267 hp  5 lives0       LEFT+A x8  $38.218 2.77s  Kick off the wall to the left so I can steer back right and 
+# 617 f 13282 hp  5 lives0        RIGHT x15 $38.242 3.36s  Just kicked off the wall; steer back right in the air to gai
+# 618 f 13288 hp  5 lives0         LEFT x6  $38.304 14.06s  Step left to set up the jump onto the red barrel, like the h
+# 619 f 13308 hp  5 lives0       LEFT+A x20 $38.346 8.67s  Jump left onto the red barrel, as the human did, so I can th
+# 620 f 13316 hp  5 lives0         LEFT x8  $38.374 4.51s  Mid-air after kicking off the right wall; drift left to land
+# 621 f 13346 hp  5 lives0      RIGHT+A x30 $38.398 3.62s  Jump from the barrel top to the right onto the upper ledge, 
+# 622 f 13361 hp  5 lives0        RIGHT x15 $38.433 6.68s  Keep drifting right in the air to land on the upper ledge, o
+# 623 f 13371 hp  5 lives0        RIGHT x10 $38.458 3.36s  Keep drifting right to cling to the building wall, then clim
+# 624 f 13391 hp  5 lives0      RIGHT+A x20 $38.490 6.29s  Jump right into the tall wall to cling to it, as the human d
+# 625 f 13397 hp  5 lives0      RIGHT+B x6  $38.518 4.27s  Slash the red enemy crouched on the ledge right above me whi
+# 626 f 13405 hp  5 lives0       LEFT+A x8  $38.544 3.67s  Kick off the wall away to the left, then steer right next tu
+# 627 f 13425 hp  5 lives0           UP x20 $38.598 12.26s  Climb to the top of the wall first, so the next kick-off (LE
+# 628 f 13445 hp  5 lives0         LEFT x20 $38.643 10.0s  Step back left of the tall wall's left face so I can jump ri
+# 629 f 13465 hp  4 lives0      RIGHT+A x20 $38.678 6.81s  Jump right into the wall to cling to it, so I can climb up a
+# 630 f 13473 hp  4 lives0       LEFT+A x8  $38.707 4.81s  Clinging near the top of the wall on the right; kick off to 
+# 631 f 13489 hp  4 lives0        RIGHT x16 $38.730 3.11s  Mid-air after kicking off the wall; hold RIGHT to drift back
+# 632 f 13504 hp  4 lives0           UP x15 $38.756 3.83s  Climb to the top of the wall before kicking off left and ste
+# 633 f 13512 hp  4 lives0       LEFT+A x8  $38.788 4.68s  Ryu isn't visible (probably flickering while clinging to the
+# 634 f 13518 hp  4 lives0            B x6  $38.822 7.14s  Ryu isn't clearly visible and a red crawler is right at the 
+# 635 f 13534 hp  4 lives0        RIGHT x16 $38.848 3.72s  After kicking off the wall, steer right in the air to land o
+# 636 f 13554 hp  4 lives0           UP x20 $38.871 3.1s  Climb to the top edge of the wall before kicking off left an
+# 637 f 13578 hp  4 lives0       LEFT+A x24 $38.932 14.86s  Follow the human route: jump left over the crawling enemy to
+# 638 f 13592 hp  4 lives0        RIGHT x14 $38.978 9.42s  Drift back to the wall and cling; then climb to the very top
+# 639 f 13617 hp  4 lives0     RIGHT+UP x25 $39.012 6.09s  Drift right to cling to the wall and climb toward its top ed
+# 640 f 13629 hp  4 lives0      RIGHT+A x12 $39.092 19.29s  Jump into the wall on the right to cling to it, then climb u
+# 641 f 13641 hp  4 lives0         LEFT x12 $39.127 6.43s  Steer left in the air to land safely on the lower platform, 
+# 642 f 13645 hp  4 lives0         wait x4  $39.184 14.18s  Ryu's state is unclear (mid-air or just hit, flickering) wit
+# 643 f 13660 hp  4 lives0           UP x15 $39.238 11.83s  If I'm clinging to the wall, climb to its top edge before ki
+# 644 f 13690 hp  4 lives0           UP x30 $39.482 68.46s  Ryu looks to be clinging low on the wall to his right; climb
+# 645 f 13720 hp  4 lives0         LEFT x30 $39.546 15.28s  Move left out from under the building so I can jump right in
+# 646 f 13735 hp  4 lives0      RIGHT+A x15 $39.581 6.58s  Jump into the wall on the right to cling to it, then climb u
+# 647 f 13741 hp  4 lives0       LEFT+A x6  $39.602 2.3s  Kick off the wall away from it, then steer right next turn t
+# 648 f 13755 hp  4 lives0        RIGHT x14 $39.625 2.67s  Just kicked off the wall to the left; now steer right in mid
+# 649 f 13775 hp  4 lives0           UP x20 $39.651 3.63s  Climb the wall toward the top edge before kicking off left a
+# 650 f 13790 hp  4 lives0      RIGHT+A x15 $39.679 4.67s  Jump right into the building wall to cling to it, then climb
+# 651 f 13799 hp  4 lives0       LEFT+A x9  $39.706 4.72s  Kick off the wall away to the left so I can steer back right
+# 652 f 13811 hp  4 lives0        RIGHT x12 $39.769 15.58s  Just kicked off the wall near its top; hold RIGHT in the air
+# 653 f 13831 hp  4 lives0           UP x20 $39.793 3.23s  Climb toward the top of the wall before kicking off to get o
+# 654 f 13846 hp  4 lives0      RIGHT+A x15 $39.834 7.83s  Jump into the wall on the right to cling; next I'll climb UP
+# 655 f 13861 hp  4 lives0           UP x15 $39.860 4.07s  Climb to the top of the wall before kicking off left and ste
+# 656 f 13867 hp  4 lives0       LEFT+A x6  $39.887 4.45s  At the top of the wall; kick off away from it so I can steer
+# 657 f 13879 hp  4 lives0        RIGHT x12 $39.954 16.56s  Just kicked off the wall with LEFT+A; now holding RIGHT in t
+# 658 f 13903 hp  4 lives0       LEFT+A x24 $40.008 12.27s  Follow the demo: jump left onto the red tank to dodge the en
+#   0 f 13911 hp  4 lives0       LEFT+A x8  $40.037 4.58s  Kick off the wall to the left near its top; next turn hold R
+#   1 f 13917 hp  4 lives0       LEFT+A x6  $40.079 7.99s  Kick off the wall to the left, then steer right next turn to
+#   2 f 13933 hp  4 lives0       LEFT+A x16 $40.124 9.0s  Kick off the wall to the left to land on top of the red tank
+#   3 f 13939 hp  3 lives0      RIGHT+B x6  $40.150 3.76s  Low health, so slash the red enemy swooping in from the righ
+#   4 f 13945 hp  3 lives0            B x6  $40.170 2.29s  Red enemy is right next to Ryu; slash it before moving on
+#   5 f 13951 hp  3 lives0       DOWN+B x6  $40.193 3.26s  Crawling enemy is right beside me on the ground; crouch-slas
+#   6 f 13961 hp  3 lives0           UP x10 $40.241 11.17s  Climb higher on the barrel so the crawling enemy passes unde
+#   7 f 13969 hp  3 lives0       LEFT+A x8  $40.266 3.68s  Kick off the tank to the left so I can steer right next turn
+#   8 f 13973 hp  3 lives0        RIGHT x4  $40.295 5.23s  Turn to face the red enemy on the right so I can slash it as
+#   9 f 13979 hp  3 lives0        RIGHT x6  $40.324 4.77s  Close the gap a little toward the crouching enemy on the rig
+#  10 f 13993 hp  3 lives0      RIGHT+A x14 $40.365 8.94s  Jump into the tank to cling on its side, staying clear of th
+#  11 f 14013 hp  3 lives0      RIGHT+A x20 $40.393 4.94s  Jump from the barrel top over the crawler to cling onto the 
+#  12 f 14021 hp  3 lives0        RIGHT x8  $40.420 4.43s  Drift right in the air to stick to the tall wall, so I can c
+#  13 f 14031 hp  3 lives0           UP x10 $40.443 3.21s  Clinging to the wall; climb toward the top before kicking of
+#  14 f 14033 hp  3 lives0         LEFT x2  $40.484 8.07s  Turn to face the spider crawling in from the left so I can s
+#  15 f 14045 hp  3 lives0      RIGHT+A x12 $40.519 7.07s  Jump onto the wall on the right to cling to it, avoiding the
+#  16 f 14055 hp  3 lives0           UP x10 $40.548 4.76s  Clinging to the wall on my right; climb closer to the top ed
+#  17 f 14063 hp  3 lives0       LEFT+A x8  $40.573 2.99s  Kick off the wall to the left so I can steer back right and 
+#  18 f 14071 hp  3 lives0        RIGHT x8  $40.609 7.41s  Kicked off the wall; now steer right in the air to get over 
+#  19 f 14086 hp  3 lives0           UP x15 $40.641 5.77s  Climb the building wall toward its top edge before kicking o
+#  20 f 14098 hp  3 lives0      RIGHT+A x12 $40.671 5.76s  Jump into the wall on the right to cling to it, as in the de
+#  21 f 14110 hp  3 lives0           UP x12 $40.704 5.95s  Climb near the top of the wall before kicking off left and s
+#  22 f 14118 hp  3 lives0       LEFT+A x8  $40.731 3.94s  Kick off the wall away from it; next turn hold RIGHT and sla
+#  23 f 14136 hp  3 lives0         LEFT x18 $40.801 16.67s  Drift left off the wall to land on the red barrel like the h
+#  24 f 14142 hp  3 lives0      RIGHT+B x6  $40.833 5.73s  Turn right and slash toward the enemy leaping in from the up
+#  25 f 14147 hp  3 lives0      RIGHT+B x5  $40.866 5.95s  Slash the red enemy dropping in from the right before it hit
+#  26 f 14153 hp  3 lives0      RIGHT+B x6  $40.888 3.38s  Slash the crouching enemy approaching from the right before 
+#  27 f 14159 hp  2 lives0       DOWN+B x6  $40.913 4.13s  A low crawler is right next to Ryu on the right and standing
+#  28 f 14165 hp  2 lives0      RIGHT+B x6  $40.952 6.99s  Slash the crawling enemy approaching from the right before i
+#  29 f 14173 hp  2 lives0           UP x8  $41.039 22.87s  With 2 health, check whether Ryu is clinging to the tank and
+#  30 f 14179 hp  2 lives0       LEFT+A x6  $41.063 3.18s  Kick off the left side of the tank so I can steer right in t
+#  31 f 14191 hp  2 lives0        RIGHT x12 $41.091 4.76s  After kicking off the tank's left side, steer right in the a
+#  32 f 14207 hp  2 lives0      RIGHT+A x16 $41.131 8.58s  Jump right into the tank wall to cling to it high up, away f
+#  33 f 14227 hp  2 lives0      RIGHT+A x20 $41.172 8.4s  Jump right off the tank top over the crawler toward the buil
+#  34 f 14235 hp  2 lives0        RIGHT x8  $41.195 3.14s  Drift right in the air to stick to the wall of the higher ro
+#  35 f 14255 hp  2 lives0      RIGHT+A x20 $41.226 5.61s  Jump right into the wall of the higher rooftop to cling, get
+#  36 f 14263 hp  2 lives0         LEFT x8  $41.292 15.38s  Turn to face the crawling enemy coming from the left and get
+#  37 f 14271 hp  2 lives0         wait x8  $41.335 9.37s  Face left and watch the crawler approach so I can time a swo
+#  38 f 14273 hp  2 lives0         LEFT x2  $41.430 24.54s  With only 2 health left, turn to face the crawler coming fro
+#  39 f 14281 hp  2 lives0         wait x8  $41.476 10.11s  Facing left with only 2 health; watch how fast the crawler o
+#  40 f 14287 hp  2 lives0         wait x6  $41.506 5.42s  At 2 health, hold position facing left and let the crawler o
+#  41 f 14297 hp  2 lives0         wait x10 $41.563 13.89s  Only 2 health left, so I'm holding position facing left to w
+#  42 f 14303 hp  2 lives0         wait x6  $41.594 6.02s  Facing left with 2 HP; let the left crawler come closer so I
+#  43 f 14311 hp  2 lives0         wait x8  $41.640 10.53s  Health is at 2, so I'm holding position and watching the cra
+#  44 f 14317 hp  2 lives0         LEFT x6  $41.686 10.43s  Face and approach the left crawler cautiously so I can slash
+#  45 f 14325 hp  2 lives0         wait x8  $41.716 5.83s  Facing left with only 2 health; hold position and let the cr
+#  46 f 14333 hp  2 lives0         wait x8  $41.753 7.05s  At 2 health, hold position facing left and let the crawler o
+#  47 f 14336 hp  2 lives0         LEFT x3  $41.786 6.42s  Face left toward the crawling enemy approaching from the lef
+#  48 f 14344 hp  2 lives0         wait x8  $41.818 6.95s  Health is very low; hold position and let the left crawler a
+#  49 f 14346 hp  2 lives0         LEFT x2  $41.859 8.2s  Face left toward the approaching crawler; with only 2 health
+#  50 f 14358 hp  2 lives0         wait x12 $41.911 11.32s  At 2 HP, hold position facing left and let the crawler from 
+#  51 f 14364 hp  2 lives0         wait x6  $41.941 5.93s  Only 2 health left: hold position and watch the runner comin
+#  52 f 14388 hp  2 lives0       LEFT+A x24 $42.006 16.3s  Jump up onto the red barrel like the human demo, getting abo
+#  53 f 14394 hp  2 lives0         LEFT x6  $42.054 10.43s  Drift slightly left so I land on top of the barrel; from the
+#  54 f 14414 hp  2 lives0      RIGHT+A x20 $42.084 5.86s  Jump from the barrel toward the upper ledge on the right, as
+#  55 f 14424 hp  2 lives0        RIGHT x10 $42.138 13.34s  Keep drifting right mid-jump toward the upper rooftop like t
+#  56 f 14434 hp  2 lives0        RIGHT x10 $42.184 9.55s  Keep drifting right through the fall toward the wall/ledge o
+#  57 f 14442 hp  2 lives0        RIGHT x8  $42.213 4.78s  Keep drifting right to cling to the wall near its top, then 
+#  58 f 14448 hp  2 lives0         wait x6  $42.244 5.66s  Land and see what the crawler on the upper ledge does before
+#  59 f 14466 hp  2 lives0      RIGHT+A x18 $42.272 4.32s  Jump right to cling to the wall like the human did, then kic
+#  60 f 14478 hp  2 lives0       LEFT+A x12 $42.307 6.33s  Kick off the wall leftward toward the barrel like the human 

@@ -1,2 +1,65 @@
 demo video: 1243 snapshots (124 s)
 2026-12-04 19:38:56.222 Python[906:11819456] ApplePersistenceIgnoreState: Existing state will not be touched. New state will be written to /var/folders/00/dqhgjdhd4dd8mncggw71h0bw0000gn/T/org.python.python.savedState
+resumed 1122 decisions, frame 13903, spent $40.008
+demo position after resume: snapshot 197
+#   0 f 13911 hp  4 lives0       LEFT+A x8  $40.037 4.58s  Kick off the wall to the left near its top; next turn hold R
+#   1 f 13917 hp  4 lives0       LEFT+A x6  $40.079 7.99s  Kick off the wall to the left, then steer right next turn to
+#   2 f 13933 hp  4 lives0       LEFT+A x16 $40.124 9.0s  Kick off the wall to the left to land on top of the red tank
+#   3 f 13939 hp  3 lives0      RIGHT+B x6  $40.150 3.76s  Low health, so slash the red enemy swooping in from the righ
+#   4 f 13945 hp  3 lives0            B x6  $40.170 2.29s  Red enemy is right next to Ryu; slash it before moving on
+#   5 f 13951 hp  3 lives0       DOWN+B x6  $40.193 3.26s  Crawling enemy is right beside me on the ground; crouch-slas
+#   6 f 13961 hp  3 lives0           UP x10 $40.241 11.17s  Climb higher on the barrel so the crawling enemy passes unde
+#   7 f 13969 hp  3 lives0       LEFT+A x8  $40.266 3.68s  Kick off the tank to the left so I can steer right next turn
+#   8 f 13973 hp  3 lives0        RIGHT x4  $40.295 5.23s  Turn to face the red enemy on the right so I can slash it as
+#   9 f 13979 hp  3 lives0        RIGHT x6  $40.324 4.77s  Close the gap a little toward the crouching enemy on the rig
+#  10 f 13993 hp  3 lives0      RIGHT+A x14 $40.365 8.94s  Jump into the tank to cling on its side, staying clear of th
+#  11 f 14013 hp  3 lives0      RIGHT+A x20 $40.393 4.94s  Jump from the barrel top over the crawler to cling onto the 
+#  12 f 14021 hp  3 lives0        RIGHT x8  $40.420 4.43s  Drift right in the air to stick to the tall wall, so I can c
+#  13 f 14031 hp  3 lives0           UP x10 $40.443 3.21s  Clinging to the wall; climb toward the top before kicking of
+#  14 f 14033 hp  3 lives0         LEFT x2  $40.484 8.07s  Turn to face the spider crawling in from the left so I can s
+#  15 f 14045 hp  3 lives0      RIGHT+A x12 $40.519 7.07s  Jump onto the wall on the right to cling to it, avoiding the
+#  16 f 14055 hp  3 lives0           UP x10 $40.548 4.76s  Clinging to the wall on my right; climb closer to the top ed
+#  17 f 14063 hp  3 lives0       LEFT+A x8  $40.573 2.99s  Kick off the wall to the left so I can steer back right and 
+#  18 f 14071 hp  3 lives0        RIGHT x8  $40.609 7.41s  Kicked off the wall; now steer right in the air to get over 
+#  19 f 14086 hp  3 lives0           UP x15 $40.641 5.77s  Climb the building wall toward its top edge before kicking o
+#  20 f 14098 hp  3 lives0      RIGHT+A x12 $40.671 5.76s  Jump into the wall on the right to cling to it, as in the de
+#  21 f 14110 hp  3 lives0           UP x12 $40.704 5.95s  Climb near the top of the wall before kicking off left and s
+#  22 f 14118 hp  3 lives0       LEFT+A x8  $40.731 3.94s  Kick off the wall away from it; next turn hold RIGHT and sla
+#  23 f 14136 hp  3 lives0         LEFT x18 $40.801 16.67s  Drift left off the wall to land on the red barrel like the h
+#  24 f 14142 hp  3 lives0      RIGHT+B x6  $40.833 5.73s  Turn right and slash toward the enemy leaping in from the up
+#  25 f 14147 hp  3 lives0      RIGHT+B x5  $40.866 5.95s  Slash the red enemy dropping in from the right before it hit
+#  26 f 14153 hp  3 lives0      RIGHT+B x6  $40.888 3.38s  Slash the crouching enemy approaching from the right before 
+#  27 f 14159 hp  2 lives0       DOWN+B x6  $40.913 4.13s  A low crawler is right next to Ryu on the right and standing
+#  28 f 14165 hp  2 lives0      RIGHT+B x6  $40.952 6.99s  Slash the crawling enemy approaching from the right before i
+#  29 f 14173 hp  2 lives0           UP x8  $41.039 22.87s  With 2 health, check whether Ryu is clinging to the tank and
+#  30 f 14179 hp  2 lives0       LEFT+A x6  $41.063 3.18s  Kick off the left side of the tank so I can steer right in t
+#  31 f 14191 hp  2 lives0        RIGHT x12 $41.091 4.76s  After kicking off the tank's left side, steer right in the a
+#  32 f 14207 hp  2 lives0      RIGHT+A x16 $41.131 8.58s  Jump right into the tank wall to cling to it high up, away f
+#  33 f 14227 hp  2 lives0      RIGHT+A x20 $41.172 8.4s  Jump right off the tank top over the crawler toward the buil
+#  34 f 14235 hp  2 lives0        RIGHT x8  $41.195 3.14s  Drift right in the air to stick to the wall of the higher ro
+#  35 f 14255 hp  2 lives0      RIGHT+A x20 $41.226 5.61s  Jump right into the wall of the higher rooftop to cling, get
+#  36 f 14263 hp  2 lives0         LEFT x8  $41.292 15.38s  Turn to face the crawling enemy coming from the left and get
+#  37 f 14271 hp  2 lives0         wait x8  $41.335 9.37s  Face left and watch the crawler approach so I can time a swo
+#  38 f 14273 hp  2 lives0         LEFT x2  $41.430 24.54s  With only 2 health left, turn to face the crawler coming fro
+#  39 f 14281 hp  2 lives0         wait x8  $41.476 10.11s  Facing left with only 2 health; watch how fast the crawler o
+#  40 f 14287 hp  2 lives0         wait x6  $41.506 5.42s  At 2 health, hold position facing left and let the crawler o
+#  41 f 14297 hp  2 lives0         wait x10 $41.563 13.89s  Only 2 health left, so I'm holding position facing left to w
+#  42 f 14303 hp  2 lives0         wait x6  $41.594 6.02s  Facing left with 2 HP; let the left crawler come closer so I
+#  43 f 14311 hp  2 lives0         wait x8  $41.640 10.53s  Health is at 2, so I'm holding position and watching the cra
+#  44 f 14317 hp  2 lives0         LEFT x6  $41.686 10.43s  Face and approach the left crawler cautiously so I can slash
+#  45 f 14325 hp  2 lives0         wait x8  $41.716 5.83s  Facing left with only 2 health; hold position and let the cr
+#  46 f 14333 hp  2 lives0         wait x8  $41.753 7.05s  At 2 health, hold position facing left and let the crawler o
+#  47 f 14336 hp  2 lives0         LEFT x3  $41.786 6.42s  Face left toward the crawling enemy approaching from the lef
+#  48 f 14344 hp  2 lives0         wait x8  $41.818 6.95s  Health is very low; hold position and let the left crawler a
+#  49 f 14346 hp  2 lives0         LEFT x2  $41.859 8.2s  Face left toward the approaching crawler; with only 2 health
+#  50 f 14358 hp  2 lives0         wait x12 $41.911 11.32s  At 2 HP, hold position facing left and let the crawler from 
+#  51 f 14364 hp  2 lives0         wait x6  $41.941 5.93s  Only 2 health left: hold position and watch the runner comin
+#  52 f 14388 hp  2 lives0       LEFT+A x24 $42.006 16.3s  Jump up onto the red barrel like the human demo, getting abo
+#  53 f 14394 hp  2 lives0         LEFT x6  $42.054 10.43s  Drift slightly left so I land on top of the barrel; from the
+#  54 f 14414 hp  2 lives0      RIGHT+A x20 $42.084 5.86s  Jump from the barrel toward the upper ledge on the right, as
+#  55 f 14424 hp  2 lives0        RIGHT x10 $42.138 13.34s  Keep drifting right mid-jump toward the upper rooftop like t
+#  56 f 14434 hp  2 lives0        RIGHT x10 $42.184 9.55s  Keep drifting right through the fall toward the wall/ledge o
+#  57 f 14442 hp  2 lives0        RIGHT x8  $42.213 4.78s  Keep drifting right to cling to the wall near its top, then 
+#  58 f 14448 hp  2 lives0         wait x6  $42.244 5.66s  Land and see what the crawler on the upper ledge does before
+#  59 f 14466 hp  2 lives0      RIGHT+A x18 $42.272 4.32s  Jump right to cling to the wall like the human did, then kic
+#  60 f 14478 hp  2 lives0       LEFT+A x12 $42.307 6.33s  Kick off the wall leftward toward the barrel like the human 

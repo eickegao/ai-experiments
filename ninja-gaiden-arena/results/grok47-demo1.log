@@ -380,3 +380,12 @@ demo video: 1243 snapshots (124 s)
   api error (attempt 1): TimeoutError('The read operation timed out')
 # 360 f  5834 hp 14 lives0       LEFT+A x12 $5.818 46.68s  Wall is on Ryu's right so RIGHT+A does nothing; kick off lef
 # 361 f  5850 hp 14 lives0      RIGHT+A x16 $5.845 61.49s  Jump right toward the pillar and away from the enemy's proje
+# 362 f  5862 hp 14 lives0        RIGHT x12 $5.867 47.97s  Continue the jump right toward the pillar, away from the fir
+# 363 f  5892 hp 14 lives0           UP x30 $5.897 80.33s  Climb the pillar toward its top to set up the kick-off jump 
+# 364 f  5904 hp 14 lives0      RIGHT+A x12 $5.910 22.88s  jump right into the red pillar to cling to it and begin clim
+# 365 f  5934 hp 14 lives0           UP x30 $5.933 44.17s  Climb the pillar toward its top to set up a kick-off onto th
+# 366 f  5958 hp 14 lives0           UP x24 $5.964 69.53s  Climb higher up the pillar to set up a kick-off toward the r
+# 367 f  5982 hp 14 lives0           UP x24 $5.984 47.58s  Climb the pillar toward its top to set up a wall-kick onto t
+# 368 f  5994 hp 14 lives0       LEFT+A x12 $6.007 36.02s  Clinging to the pillar's left face near the top; kick off aw
+# 369 f  6012 hp 14 lives0      RIGHT+A x18 $6.045 105.08s  jump up-right toward the antenna pole atop the building, fol
+# 370 f  6036 hp 14 lives0           UP x24 $6.069 37.53s  climb the tank's left side to get above the red projectile a

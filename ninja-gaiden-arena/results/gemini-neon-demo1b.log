@@ -100,3 +100,41 @@ demo position after resume: snapshot 348
 #  95 f  6610 hp  5 lives2           UP x20 $17.249 8.25s  Climb to the top of the right building's wall
 #  96 f  6624 hp  5 lives2       LEFT+A x14 $17.279 17.79s  Kick off the right wall toward the left wall of the shaft to
 #  97 f  6634 hp  5 lives2        RIGHT x10 $17.307 15.89s  Land and move right away from the enemy on the left, toward 
+#  98 f  6652 hp  5 lives2       LEFT+A x18 $17.334 15.47s  Jump up and left into the gap to grab the upper wall of the 
+#  99 f  6662 hp  5 lives2        RIGHT x10 $17.357 13.39s  Move right in mid-air to cling to the right wall
+# 100 f  6687 hp  5 lives2           UP x25 $17.374 9.09s  Climb up the right wall to reach the top edge
+# 101 f  6695 hp  5 lives2       LEFT+A x8  $17.393 10.29s  Kick off the right wall briefly so I can curve back right on
+# 102 f  6709 hp  5 lives2      RIGHT+A x14 $17.418 14.92s  Arc up and right at full jump height to land on top of the r
+# 103 f  6724 hp  5 lives2     RIGHT+UP x15 $17.440 11.23s  Grab the right wall and climb to the top edge so we can wall
+# 104 f  6749 hp  5 lives2           UP x25 $17.456 21.95s  Climb to the top of the right wall before kicking off onto t
+# 105 f  6759 hp  5 lives2       LEFT+A x10 $17.481 12.85s  Kick off the right wall up and left so I can steer right ont
+# 106 f  6774 hp  5 lives2      RIGHT+A x15 $17.510 17.54s  Steer right in mid-air to arc onto the top of the right buil
+# 107 f  6789 hp  5 lives2         LEFT x15 $17.528 10.03s  Drift left in mid-air to grab the left wall of the gap
+# 108 f  6814 hp  5 lives2           UP x25 $17.542 7.78s  Climb up the left wall of the shaft to reach the top edge
+# 109 f  6828 hp  5 lives2      RIGHT+A x14 $17.558 8.11s  Kick off the left wall to jump up and right across the gap t
+# 110 f  6848 hp  5 lives2           UP x20 $17.578 11.17s  Climb up the right wall to the top edge
+# 111 f  6856 hp  5 lives2       LEFT+A x8  $17.598 10.26s  Kick off the right wall up and left to clear the top edge, t
+# 112 f  6874 hp  5 lives2        RIGHT x18 $17.614 8.5s  steer right in mid-air to land on top of the right building
+# 113 f  6884 hp  5 lives2       LEFT+A x10 $17.640 14.01s  Kick off the right wall high to clear the roof ledge
+# 114 f  6892 hp  4 lives2         LEFT x8  $17.658 9.66s  Grab the left wall in the shaft so we don't fall onto the en
+# 115 f  6895 hp  4 lives2        RIGHT x3  $17.680 12.83s  Ryu is not visible (likely flickering); hold RIGHT briefly t
+# 116 f  6907 hp  4 lives2      RIGHT+A x12 $17.694 53.68s  Kick off the left wall to jump up and grab the right wall ab
+# 117 f  6929 hp  4 lives2     RIGHT+UP x22 $17.711 8.4s  Stick to the right wall and climb up toward the roof
+# 118 f  6949 hp  4 lives2           UP x20 $17.727 7.55s  Climb to the top of the right wall before kicking off onto t
+# 119 f  6955 hp  4 lives2       LEFT+A x6  $17.746 16.4s  Kick off the right wall to gain height above the roof edge
+# 120 f  6969 hp  4 lives2      RIGHT+A x14 $17.767 10.08s  Extend the wall-jump upward and curve right to land on top o
+# 121 f  6979 hp  4 lives2       LEFT+A x10 $17.793 15.18s  Kick off right wall up and left to clear the rooftop height,
+# 122 f  6994 hp  4 lives2      LEFT+UP x15 $17.810 9.1s  Grab the left wall and climb to the top so we can wall-jump 
+# 123 f  7006 hp  4 lives2      RIGHT+A x12 $17.824 8.12s  Kick off the left wall to the right to grab the right wall o
+# 124 f  7021 hp  4 lives2     RIGHT+UP x15 $17.837 6.01s  Grab the right wall of the gap and climb up to its top edge
+# 125 f  7029 hp  4 lives2       LEFT+A x8  $17.857 22.7s  Kick off the right wall up and left to clear the roof edge
+# 126 f  7043 hp  4 lives2        RIGHT x14 $17.875 9.84s  Steer right in mid-air to land on top of the right building
+# 127 f  7049 hp  4 lives2        RIGHT x6  $17.891 8.05s  Move right to either land on top or cling to the right build
+# 128 f  7059 hp  4 lives2       LEFT+A x10 $17.915 13.41s  Wall-jump up and left from the right wall to grab the top of
+# 129 f  7079 hp  4 lives2      LEFT+UP x20 $17.934 10.1s  Grab the left wall and climb up toward the top of the gap
+# 130 f  7094 hp  4 lives2         LEFT x15 $17.972 21.65s  Move left away from the pit to find the way up to the roofto
+# 131 f  7109 hp  4 lives2        RIGHT x15 $17.989 9.15s  Run right to advance toward the right side of the stage
+# 132 f  7123 hp  4 lives2       LEFT+A x14 $18.015 18.24s  Jump up-left toward the lower rooftop to climb up to the upp
+# 133 f  7138 hp  4 lives2        RIGHT x15 $18.031 10.0s  Land on the ground and move right to progress through stage 
+# 134 f  7150 hp  4 lives2      RIGHT+A x12 $18.056 15.21s  Kick off the wall to the right (or drift right if in mid-air
+# 135 f  7162 hp  4 lives2     RIGHT+UP x12 $18.073 9.18s  grab the right wall of the gap and climb up
