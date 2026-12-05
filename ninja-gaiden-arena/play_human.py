@@ -9,11 +9,15 @@ Every frame's buttons are recorded, so the run can be replayed exactly (video + 
 
 Keys: arrows = move/climb, X = jump (A), Z = sword (B), UP+Z = ninja art, Enter = pause (START),
       Esc = stop and save, F5 = save a state here (for picking a later starting point).
+Gamepad (any SDL-recognised pad, e.g. Xbox / PlayStation / Switch Pro / 8BitDo; plug in or pair before starting):
+      D-pad or left stick = move, bottom/top face button = jump (A), left/right face button = sword (B), Start = pause,
+      Back/Select = stop and save. Keyboard keeps working alongside.
 The run also stops by itself when the Stage 1 boss dies (stage digit in the HUD changes) or on game over.
 """
 import argparse, gzip, json, os, subprocess, sys, time, wave, warnings
 warnings.filterwarnings("ignore")
 os.environ.setdefault("PYGAME_HIDE_SUPPORT_PROMPT", "1")
+os.environ.setdefault("SDL_JOYSTICK_HIDAPI", "0")   # macOS: generic USB pads (e.g. "USB Gamepad" 0079:0011) only show up through the IOKit driver
 import numpy as np, pygame, stable_retro as retro
 
 H = os.path.dirname(os.path.abspath(__file__))
@@ -38,6 +42,62 @@ def main():
     h, w = obs.shape[:2]
     screen = pygame.display.set_mode((w * a.scale, h * a.scale)); pygame.display.set_caption("Ninja Gaiden II — human run (Esc to stop)")
     clock, chan = pygame.time.Clock(), pygame.mixer.Channel(0)
+    from pygame._sdl2 import controller as sdlc
+    sdlc.init(); pad = None
+    for _ in range(20): pygame.event.pump(); time.sleep(0.05)   # let SDL enumerate USB pads
+    for i in range(pygame.joystick.get_count()):
+        if sdlc.is_controller(i) and pygame.joystick.Joystick(i).get_name() != "USB Gamepad": pad = sdlc.Controller(i); print("gamepad:", pad.name, flush=True); break
+    raw = None   # generic SNES-style USB pad (0079:0011): SDL decodes it wrongly on macOS, so read its HID reports directly
+    try:
+        import hid
+        if hid.enumerate(0x0079, 0x0011):
+            raw = hid.device(); raw.open(0x0079, 0x0011); raw.set_nonblocking(True); raw_last = [1, 127, 127, 127, 127, 15, 0, 0]
+            pad = None; print("gamepad: USB Gamepad (raw HID)", flush=True)
+    except Exception as e: print("raw HID pad not available:", e, flush=True)
+    if raw is None and pad is None and pygame.joystick.get_count():
+        pad = pygame.joystick.Joystick(0); print("gamepad (raw joystick):", pad.get_name(), flush=True)
+    if pad is None: print("no gamepad found; keyboard only", flush=True)
+    def pad_buttons():
+        nonlocal raw_last
+        if raw is not None:
+            while True:   # drain to the newest report
+                r = raw.read(64)
+                if not r: break
+                raw_last = r
+            r, out = raw_last, set()
+            # mapped with the user's pad on 2026-12-04: byte3 = X axis, byte4 = Y axis (0 / 127 / 255), byte5 high bits = face
+            # buttons (0x40 = the button the user chose for jump, 0x20 = sword), byte6: 0x20 = Start, 0x10 = Select
+            if r[3] < 64: out.add("LEFT")
+            if r[3] > 192: out.add("RIGHT")
+            if r[4] < 64: out.add("UP")
+            if r[4] > 192: out.add("DOWN")
+            if r[5] & 0x40: out.add("A")
+            if r[5] & 0x20: out.add("B")
+            if r[6] & 0x20: out.add("START")
+            return out, bool(r[6] & 0x10)
+        if pad is None: return set(), False
+        out = set()
+        if isinstance(pad, sdlc.Controller):
+            g = pad.get_button; ax = pad.get_axis
+            if g(pygame.CONTROLLER_BUTTON_DPAD_LEFT) or ax(pygame.CONTROLLER_AXIS_LEFTX) < -16000: out.add("LEFT")
+            if g(pygame.CONTROLLER_BUTTON_DPAD_RIGHT) or ax(pygame.CONTROLLER_AXIS_LEFTX) > 16000: out.add("RIGHT")
+            if g(pygame.CONTROLLER_BUTTON_DPAD_UP) or ax(pygame.CONTROLLER_AXIS_LEFTY) < -16000: out.add("UP")
+            if g(pygame.CONTROLLER_BUTTON_DPAD_DOWN) or ax(pygame.CONTROLLER_AXIS_LEFTY) > 16000: out.add("DOWN")
+            if g(pygame.CONTROLLER_BUTTON_A) or g(pygame.CONTROLLER_BUTTON_Y): out.add("A")
+            if g(pygame.CONTROLLER_BUTTON_X) or g(pygame.CONTROLLER_BUTTON_B): out.add("B")
+            if g(pygame.CONTROLLER_BUTTON_START): out.add("START")
+            return out, bool(g(pygame.CONTROLLER_BUTTON_BACK))
+        j = pad   # raw joystick fallback: hat 0 + stick for directions, buttons 0/3 jump, 1/2 sword
+        hx, hy = j.get_hat(0) if j.get_numhats() else (0, 0)
+        x = j.get_axis(0) if j.get_numaxes() else 0; y = j.get_axis(1) if j.get_numaxes() > 1 else 0
+        if hx < 0 or x < -0.5: out.add("LEFT")
+        if hx > 0 or x > 0.5: out.add("RIGHT")
+        if hy > 0 or y < -0.5: out.add("UP")
+        if hy < 0 or y > 0.5: out.add("DOWN")
+        b = lambda k: j.get_numbuttons() > k and j.get_button(k)
+        if b(0) or b(3): out.add("A")
+        if b(1) or b(2): out.add("B")
+        return out, False
     stage_digit = lambda o: o[8:16, 160:168].max(axis=2) > 100
     stage0 = stage_digit(obs)
     inputs, damage, deaths, last_hp, last_lives, cleared_at, frame, saves = [], 0, 0, info.get("health", 16), info.get("lives", 2), None, 0, []
@@ -49,7 +109,9 @@ def main():
             if e.type == pygame.KEYDOWN and e.key == pygame.K_F5:
                 p = os.path.join(out, f"save_f{frame}.state"); open(p, "wb").write(gzip.compress(env.em.get_state())); saves.append(p)
         held = pygame.key.get_pressed()
-        btn = [n for k, n in KEYS.items() if held[k]]
+        pb, quit_pad = pad_buttons()
+        if quit_pad: running = False
+        btn = sorted(set(n for k, n in KEYS.items() if held[k]) | pb, key=["UP", "DOWN", "LEFT", "RIGHT", "A", "B", "START"].index)
         act = np.zeros(len(env.buttons), dtype=np.int8)
         for b in btn: act[B[b]] = 1
         obs, rew, term, trunc, info = env.step(act); frame += 1

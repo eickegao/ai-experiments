@@ -3,3 +3,4 @@ numpy
 pillow
 anthropic==2.17.0
 pygame
+hidapi
