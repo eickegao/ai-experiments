@@ -1,0 +1,5829 @@
+{
+ "summary": {
+  "run": "openai-astra62-inputdemo1",
+  "agent": "openai",
+  "model": "gpt-6.2-astra",
+  "calls": 153,
+  "frames": 3443,
+  "seconds_game": 57.4,
+  "final": {
+   "health": 12,
+   "lives": -1,
+   "score": 24
+  },
+  "cleared_stage1": false,
+  "clear_frame": null,
+  "clear_time_sec": null,
+  "damage_taken": 48,
+  "deaths": 3,
+  "score": 24,
+  "hud_changes_at_frame": [],
+  "cost_usd": 1.3394,
+  "tokens_in": 141661,
+  "tokens_out": 5152,
+  "wall_sec": 459.2,
+  "prompt": "You are playing Ninja Gaiden II (NES) as Ryu Hayabusa. Goal: clear Stage 1 (acts 1-1, 1-2, then the boss) without losing all lives.\nControls: RIGHT/LEFT walk, A jump, B sword slash, UP+B use the ninja art (special weapon, costs ninpo).\nRyu sticks to any wall or pillar he jumps into and can climb it with UP/DOWN, but he can NOT climb over the top edge onto the top. Jumping toward the wall he is clinging to does nothing. To get onto a pillar top or past a wall: press A together with the direction AWAY from the wall (e.g. LEFT+A when the wall is on his right) to kick off, then in the next turn hold the direction toward the wall/goal (RIGHT) while still in the air to land on top or fly past it.\nEach turn you see one screenshot. The game is paused while you think. You choose which buttons to hold and for how many frames (1-30; 60 frames = 1 second).\nReply with ONLY a JSON object: {\"buttons\": [\"RIGHT\", \"A\"], \"frames\": 12, \"why\": \"short reason\"}. Use an empty list to stand still."
+ },
+ "log": [
+  {
+   "call": 0,
+   "frame": 30,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Advance across the clear starting rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Advance across the clear starting rooftop.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00791,
+   "stuck_warning": false,
+   "in": 874,
+   "out": 23,
+   "sec": 3.44,
+   "usage": {
+    "prompt_tokens": 874,
+    "completion_tokens": 23,
+    "total_tokens": 897,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 1,
+   "frame": 60,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Run toward the first gap; there is still plenty of roof before the jump.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Run toward the first gap; there is still plenty of roof before the jump.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.0083,
+   "stuck_warning": false,
+   "in": 877,
+   "out": 32,
+   "sec": 2.93,
+   "usage": {
+    "prompt_tokens": 877,
+    "completion_tokens": 32,
+    "total_tokens": 909,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 2,
+   "frame": 90,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Run forward across the clear rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Run forward across the clear rooftop.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00787,
+   "stuck_warning": false,
+   "in": 869,
+   "out": 23,
+   "sec": 2.13,
+   "usage": {
+    "prompt_tokens": 869,
+    "completion_tokens": 23,
+    "total_tokens": 892,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 3,
+   "frame": 120,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Keep moving right along the rooftop; no enemy is in range yet.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Keep moving right along the rooftop; no enemy is in range yet.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00826,
+   "stuck_warning": false,
+   "in": 883,
+   "out": 30,
+   "sec": 2.75,
+   "usage": {
+    "prompt_tokens": 883,
+    "completion_tokens": 30,
+    "total_tokens": 913,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 4,
+   "frame": 141,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 21,
+   "why": "Close the gap so the next sword slash reaches the approaching enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":21,\"why\":\"Close the gap so the next sword slash reaches the approaching enemy.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00826,
+   "stuck_warning": false,
+   "in": 888,
+   "out": 29,
+   "sec": 2.62,
+   "usage": {
+    "prompt_tokens": 888,
+    "completion_tokens": 29,
+    "total_tokens": 917,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 5,
+   "frame": 142,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 1,
+   "why": "Close in one frame before slashing the approaching enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":1,\"why\":\"Close in one frame before slashing the approaching enemy.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00822,
+   "stuck_warning": false,
+   "in": 893,
+   "out": 27,
+   "sec": 2.7,
+   "usage": {
+    "prompt_tokens": 893,
+    "completion_tokens": 27,
+    "total_tokens": 920,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 6,
+   "frame": 148,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 6,
+   "why": "Close to sword range before slashing the approaching enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":6,\"why\":\"Close to sword range before slashing the approaching enemy.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 0
+   },
+   "cost_usd": 0.00941,
+   "stuck_warning": false,
+   "in": 906,
+   "out": 54,
+   "sec": 3.47,
+   "usage": {
+    "prompt_tokens": 906,
+    "completion_tokens": 54,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 21,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 7,
+   "frame": 163,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 15,
+   "why": "Slash the nearby soldier while advancing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":15,\"why\":\"Slash the nearby soldier while advancing.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 1
+   },
+   "cost_usd": 0.00838,
+   "stuck_warning": false,
+   "in": 923,
+   "out": 25,
+   "sec": 2.84,
+   "usage": {
+    "prompt_tokens": 923,
+    "completion_tokens": 25,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 8,
+   "frame": 193,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Close on the enemy before slashing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Close on the enemy before slashing.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 1
+   },
+   "cost_usd": 0.00839,
+   "stuck_warning": false,
+   "in": 929,
+   "out": 24,
+   "sec": 2.38,
+   "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 24,
+    "total_tokens": 953,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 9,
+   "frame": 202,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 9,
+   "why": "Close the gap so the enemy is in sword range.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":9,\"why\":\"Close the gap so the enemy is in sword range.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 1
+   },
+   "cost_usd": 0.00859,
+   "stuck_warning": false,
+   "in": 939,
+   "out": 27,
+   "sec": 2.28,
+   "usage": {
+    "prompt_tokens": 939,
+    "completion_tokens": 27,
+    "total_tokens": 966,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 10,
+   "frame": 217,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 15,
+   "why": "Slash the approaching enemy while advancing toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":15,\"why\":\"Slash the approaching enemy while advancing toward the pillar.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00842,
+   "stuck_warning": false,
+   "in": 913,
+   "out": 28,
+   "sec": 2.76,
+   "usage": {
+    "prompt_tokens": 913,
+    "completion_tokens": 28,
+    "total_tokens": 941,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 11,
+   "frame": 235,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "UP"
+   ],
+   "frames": 18,
+   "why": "Jump toward the pillar and start climbing once attached.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"UP\"],\"frames\":18,\"why\":\"Jump toward the pillar and start climbing once attached.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 941,
+   "out": 30,
+   "sec": 2.43,
+   "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 30,
+    "total_tokens": 971,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 12,
+   "frame": 265,
+   "buttons": [
+    "UP"
+   ],
+   "frames": 30,
+   "why": "Climb the pillar before kicking off near the top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"UP\"],\"frames\":30,\"why\":\"Climb the pillar before kicking off near the top.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00855,
+   "stuck_warning": false,
+   "in": 934,
+   "out": 27,
+   "sec": 2.28,
+   "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 27,
+    "total_tokens": 961,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 13,
+   "frame": 272,
+   "buttons": [
+    "LEFT",
+    "A"
+   ],
+   "frames": 7,
+   "why": "Kick off the pillar, then steer right while airborne to land on top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"LEFT\",\"A\"],\"frames\":7,\"why\":\"Kick off the pillar, then steer right while airborne to land on top.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00881,
+   "stuck_warning": false,
+   "in": 936,
+   "out": 33,
+   "sec": 2.27,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 33,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 14,
+   "frame": 297,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 25,
+   "why": "Steer back toward the pillar after the wall kick to land on top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":25,\"why\":\"Steer back toward the pillar after the wall kick to land on top.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00871,
+   "stuck_warning": false,
+   "in": 934,
+   "out": 31,
+   "sec": 3.0,
+   "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 31,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 15,
+   "frame": 327,
+   "buttons": [
+    "UP"
+   ],
+   "frames": 30,
+   "why": "Climb to the pillar’s upper lip before kicking off, so the return jump clears the top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"UP\"],\"frames\":30,\"why\":\"Climb to the pillar’s upper lip before kicking off, so the return jump clears the top.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00894,
+   "stuck_warning": false,
+   "in": 937,
+   "out": 36,
+   "sec": 3.23,
+   "usage": {
+    "prompt_tokens": 937,
+    "completion_tokens": 36,
+    "total_tokens": 973,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 16,
+   "frame": 332,
+   "buttons": [
+    "LEFT",
+    "A"
+   ],
+   "frames": 5,
+   "why": "Kick away from the pillar, then steer right while airborne to land on top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"LEFT\",\"A\"],\"frames\":5,\"why\":\"Kick away from the pillar, then steer right while airborne to land on top.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00885,
+   "stuck_warning": false,
+   "in": 936,
+   "out": 34,
+   "sec": 2.56,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 34,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 17,
+   "frame": 356,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 24,
+   "why": "Steer back toward the pillar while rising from the wall kick to land on top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":24,\"why\":\"Steer back toward the pillar while rising from the wall kick to land on top.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.0087,
+   "stuck_warning": false,
+   "in": 923,
+   "out": 33,
+   "sec": 2.63,
+   "usage": {
+    "prompt_tokens": 923,
+    "completion_tokens": 33,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 18,
+   "frame": 359,
+   "buttons": [
+    "LEFT",
+    "A"
+   ],
+   "frames": 3,
+   "why": "Kick off the pillar near its top, then steer right while rising.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"LEFT\",\"A\"],\"frames\":3,\"why\":\"Kick off the pillar near its top, then steer right while rising.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00934,
+   "stuck_warning": false,
+   "in": 937,
+   "out": 46,
+   "sec": 3.16,
+   "usage": {
+    "prompt_tokens": 937,
+    "completion_tokens": 46,
+    "total_tokens": 983,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 19,
+   "frame": 379,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 20,
+   "why": "Steer back over the pillar top after the wall kick.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":20,\"why\":\"Steer back over the pillar top after the wall kick.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.0086,
+   "stuck_warning": false,
+   "in": 935,
+   "out": 28,
+   "sec": 2.37,
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 28,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 20,
+   "frame": 389,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 10,
+   "why": "Move toward the pillar’s right edge to set up a jump to the rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":10,\"why\":\"Move toward the pillar’s right edge to set up a jump to the rooftop.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00878,
+   "stuck_warning": false,
+   "in": 938,
+   "out": 32,
+   "sec": 2.96,
+   "usage": {
+    "prompt_tokens": 938,
+    "completion_tokens": 32,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 21,
+   "frame": 419,
+   "buttons": [
+    "RIGHT",
+    "A"
+   ],
+   "frames": 30,
+   "why": "Leap from the pillar toward the rooftop, passing above the guard.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\"],\"frames\":30,\"why\":\"Leap from the pillar toward the rooftop, passing above the guard.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00878,
+   "stuck_warning": false,
+   "in": 943,
+   "out": 31,
+   "sec": 2.85,
+   "usage": {
+    "prompt_tokens": 943,
+    "completion_tokens": 31,
+    "total_tokens": 974,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 22,
+   "frame": 443,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Carry the jump past the rooftop guard and slash while descending.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Carry the jump past the rooftop guard and slash while descending.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00868,
+   "stuck_warning": false,
+   "in": 935,
+   "out": 30,
+   "sec": 2.45,
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 30,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 23,
+   "frame": 473,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Cross the roof and leave the pursuing ninja behind.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Cross the roof and leave the pursuing ninja behind.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.0083,
+   "stuck_warning": false,
+   "in": 907,
+   "out": 26,
+   "sec": 2.77,
+   "usage": {
+    "prompt_tokens": 907,
+    "completion_tokens": 26,
+    "total_tokens": 933,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 24,
+   "frame": 498,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 25,
+   "why": "Run off the rooftop toward the next stretch of street.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":25,\"why\":\"Run off the rooftop toward the next stretch of street.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00846,
+   "stuck_warning": false,
+   "in": 923,
+   "out": 27,
+   "sec": 2.83,
+   "usage": {
+    "prompt_tokens": 923,
+    "completion_tokens": 27,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 25,
+   "frame": 512,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 14,
+   "why": "Advance while descending and slash, stopping short of the gap to set up a jump.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":14,\"why\":\"Advance while descending and slash, stopping short of the gap to set up a jump.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00966,
+   "stuck_warning": false,
+   "in": 922,
+   "out": 57,
+   "sec": 4.52,
+   "usage": {
+    "prompt_tokens": 922,
+    "completion_tokens": 57,
+    "total_tokens": 979,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 16,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 26,
+   "frame": 536,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump the roof gap and slash at the foe on the far side.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump the roof gap and slash at the foe on the far side.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00866,
+   "stuck_warning": false,
+   "in": 912,
+   "out": 34,
+   "sec": 2.5,
+   "usage": {
+    "prompt_tokens": 912,
+    "completion_tokens": 34,
+    "total_tokens": 946,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 27,
+   "frame": 556,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 20,
+   "why": "Finish the jump past the enemy and land on the rooftop before the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":20,\"why\":\"Finish the jump past the enemy and land on the rooftop before the pillar.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00861,
+   "stuck_warning": false,
+   "in": 921,
+   "out": 31,
+   "sec": 2.23,
+   "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 31,
+    "total_tokens": 952,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 28,
+   "frame": 580,
+   "buttons": [
+    "RIGHT",
+    "A"
+   ],
+   "frames": 24,
+   "why": "Jump toward the orange tank and leave the enemy behind.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\"],\"frames\":24,\"why\":\"Jump toward the orange tank and leave the enemy behind.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00853,
+   "stuck_warning": false,
+   "in": 921,
+   "out": 29,
+   "sec": 2.4,
+   "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 29,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 29,
+   "frame": 600,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 20,
+   "why": "Advance off the tank and slash at the enemy ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":20,\"why\":\"Advance off the tank and slash at the enemy ahead.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.0086,
+   "stuck_warning": false,
+   "in": 930,
+   "out": 29,
+   "sec": 2.66,
+   "usage": {
+    "prompt_tokens": 930,
+    "completion_tokens": 29,
+    "total_tokens": 959,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 30,
+   "frame": 624,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump from the pillar toward the higher rooftop and slash on approach.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump from the pillar toward the higher rooftop and slash on approach.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00877,
+   "stuck_warning": false,
+   "in": 931,
+   "out": 33,
+   "sec": 2.64,
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 33,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 31,
+   "frame": 626,
+   "buttons": [],
+   "frames": 2,
+   "why": "Release jump while clinging at the roof edge so I can kick off.",
+   "parsed": true,
+   "raw": "{\"buttons\":[],\"frames\":2,\"why\":\"Release jump while clinging at the roof edge so I can kick off.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00918,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 44,
+   "sec": 3.31,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 44,
+    "total_tokens": 971,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 32,
+   "frame": 643,
+   "buttons": [
+    "DOWN"
+   ],
+   "frames": 17,
+   "why": "Crouch and let the approaching enemy come within sword range.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"DOWN\"],\"frames\":17,\"why\":\"Crouch and let the approaching enemy come within sword range.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 2
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 29,
+   "sec": 2.9,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 29,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 33,
+   "frame": 657,
+   "buttons": [
+    "DOWN",
+    "B"
+   ],
+   "frames": 14,
+   "why": "Crouch and slash as the enemy closes in, matching the demo.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"DOWN\",\"B\"],\"frames\":14,\"why\":\"Crouch and slash as the enemy closes in, matching the demo.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00878,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 33,
+   "sec": 2.21,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 33,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 34,
+   "frame": 661,
+   "buttons": [
+    "LEFT",
+    "A"
+   ],
+   "frames": 4,
+   "why": "Kick off the wall, then steer right in midair to clear the roof edge.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"LEFT\",\"A\"],\"frames\":4,\"why\":\"Kick off the wall, then steer right in midair to clear the roof edge.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00886,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 35,
+   "sec": 2.45,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 35,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 35,
+   "frame": 685,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Steer back toward the rooftop while airborne to clear the lip and land.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Steer back toward the rooftop while airborne to clear the lip and land.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00877,
+   "stuck_warning": false,
+   "in": 931,
+   "out": 33,
+   "sec": 3.56,
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 33,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 36,
+   "frame": 713,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 28,
+   "why": "Carry the wall jump forward and land on the upper rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":28,\"why\":\"Carry the wall jump forward and land on the upper rooftop.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 28,
+   "sec": 2.09,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 28,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 37,
+   "frame": 735,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 22,
+   "why": "Jump toward the first lantern and slash while advancing above the rooftop enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":22,\"why\":\"Jump toward the first lantern and slash while advancing above the rooftop enemy.\"}",
+   "info": {
+    "health": 16,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00884,
+   "stuck_warning": false,
+   "in": 935,
+   "out": 34,
+   "sec": 2.69,
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 34,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 38,
+   "frame": 759,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Keep moving across the roof and slash toward the approaching enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Keep moving across the roof and slash toward the approaching enemy.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00973,
+   "stuck_warning": false,
+   "in": 936,
+   "out": 56,
+   "sec": 4.42,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 56,
+    "total_tokens": 992,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 20,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 39,
+   "frame": 779,
+   "buttons": [
+    "RIGHT",
+    "A"
+   ],
+   "frames": 20,
+   "why": "Jump over the crouching enemy and advance along the rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\"],\"frames\":20,\"why\":\"Jump over the crouching enemy and advance along the rooftop.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00871,
+   "stuck_warning": false,
+   "in": 939,
+   "out": 30,
+   "sec": 2.45,
+   "usage": {
+    "prompt_tokens": 939,
+    "completion_tokens": 30,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 40,
+   "frame": 795,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 16,
+   "why": "Slash the nearby lantern while moving right and landing near the low enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":16,\"why\":\"Slash the nearby lantern while moving right and landing near the low enemy.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00876,
+   "stuck_warning": false,
+   "in": 935,
+   "out": 32,
+   "sec": 2.7,
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 32,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 41,
+   "frame": 809,
+   "buttons": [
+    "DOWN",
+    "B"
+   ],
+   "frames": 14,
+   "why": "Crouch and slash as the low enemy closes in.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"DOWN\",\"B\"],\"frames\":14,\"why\":\"Crouch and slash as the low enemy closes in.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 941,
+   "out": 30,
+   "sec": 2.55,
+   "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 30,
+    "total_tokens": 971,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 42,
+   "frame": 810,
+   "buttons": [
+    "DOWN"
+   ],
+   "frames": 1,
+   "why": "Stay low and release B to ready another slash at the charging dog.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"DOWN\"],\"frames\":1,\"why\":\"Stay low and release B to ready another slash at the charging dog.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 941,
+   "out": 30,
+   "sec": 3.81,
+   "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 30,
+    "total_tokens": 971,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 43,
+   "frame": 822,
+   "buttons": [
+    "DOWN",
+    "B"
+   ],
+   "frames": 12,
+   "why": "Slash low at the charging dog while it is in reach.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"DOWN\",\"B\"],\"frames\":12,\"why\":\"Slash low at the charging dog while it is in reach.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00872,
+   "stuck_warning": false,
+   "in": 940,
+   "out": 30,
+   "sec": 3.65,
+   "usage": {
+    "prompt_tokens": 940,
+    "completion_tokens": 30,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 44,
+   "frame": 844,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 22,
+   "why": "Jump past the dog and slash while advancing across the roof.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":22,\"why\":\"Jump past the dog and slash while advancing across the roof.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.0088,
+   "stuck_warning": false,
+   "in": 940,
+   "out": 32,
+   "sec": 2.69,
+   "usage": {
+    "prompt_tokens": 940,
+    "completion_tokens": 32,
+    "total_tokens": 972,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 45,
+   "frame": 868,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Clear the lower roof edge and keep moving right while slashing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Clear the lower roof edge and keep moving right while slashing.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00877,
+   "stuck_warning": false,
+   "in": 941,
+   "out": 31,
+   "sec": 3.36,
+   "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 31,
+    "total_tokens": 972,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 46,
+   "frame": 892,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump forward and slash the lantern while leaving the enemy behind.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump forward and slash the lantern while leaving the enemy behind.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00868,
+   "stuck_warning": false,
+   "in": 925,
+   "out": 32,
+   "sec": 2.93,
+   "usage": {
+    "prompt_tokens": 925,
+    "completion_tokens": 32,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 47,
+   "frame": 903,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 11,
+   "why": "Advance through the jump and release B for a fresh slash near the lantern.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":11,\"why\":\"Advance through the jump and release B for a fresh slash near the lantern.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00865,
+   "stuck_warning": false,
+   "in": 926,
+   "out": 31,
+   "sec": 2.59,
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 31,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 48,
+   "frame": 910,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 7,
+   "why": "Slash the lantern ahead while moving toward the roof edge.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":7,\"why\":\"Slash the lantern ahead while moving toward the roof edge.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 4
+   },
+   "cost_usd": 0.00853,
+   "stuck_warning": false,
+   "in": 921,
+   "out": 29,
+   "sec": 2.47,
+   "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 29,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 49,
+   "frame": 938,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 28,
+   "why": "Run to the roof edge before jumping toward the lower rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":28,\"why\":\"Run to the roof edge before jumping toward the lower rooftop.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00849,
+   "stuck_warning": false,
+   "in": 921,
+   "out": 28,
+   "sec": 3.31,
+   "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 28,
+    "total_tokens": 949,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 50,
+   "frame": 948,
+   "buttons": [
+    "RIGHT",
+    "A"
+   ],
+   "frames": 10,
+   "why": "Jump from the roof edge and carry forward over the enemies below.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\"],\"frames\":10,\"why\":\"Jump from the roof edge and carry forward over the enemies below.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00869,
+   "stuck_warning": false,
+   "in": 931,
+   "out": 31,
+   "sec": 2.26,
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 31,
+    "total_tokens": 962,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 51,
+   "frame": 978,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Carry the jump right across the lower roof, slashing as I descend toward the enemies.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Carry the jump right across the lower roof, slashing as I descend toward the enemies.\"}",
+   "info": {
+    "health": 15,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00893,
+   "stuck_warning": false,
+   "in": 936,
+   "out": 36,
+   "sec": 2.81,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 36,
+    "total_tokens": 972,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 52,
+   "frame": 1008,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance across the gap and slash as Ryu descends toward the guards.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance across the gap and slash as Ryu descends toward the guards.\"}",
+   "info": {
+    "health": 14,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00874,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 33,
+   "sec": 2.65,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 33,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 53,
+   "frame": 1028,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 20,
+   "why": "Advance and slash the enemy ahead as Ryu lands.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":20,\"why\":\"Advance and slash the enemy ahead as Ryu lands.\"}",
+   "info": {
+    "health": 14,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 29,
+   "sec": 2.11,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 29,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 54,
+   "frame": 1052,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump past the rooftop enemies, slashing while advancing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump past the rooftop enemies, slashing while advancing.\"}",
+   "info": {
+    "health": 14,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 936,
+   "out": 31,
+   "sec": 2.72,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 31,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 55,
+   "frame": 1082,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Advance along the street toward the stage exit.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Advance along the street toward the stage exit.\"}",
+   "info": {
+    "health": 14,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00843,
+   "stuck_warning": false,
+   "in": 929,
+   "out": 25,
+   "sec": 2.68,
+   "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 25,
+    "total_tokens": 954,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 56,
+   "frame": 1094,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 12,
+   "why": "Slash the enemy just ahead while advancing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":12,\"why\":\"Slash the enemy just ahead while advancing.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00857,
+   "stuck_warning": false,
+   "in": 941,
+   "out": 26,
+   "sec": 2.56,
+   "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 26,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 57,
+   "frame": 1118,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump over the runner ahead and slash while advancing along the lower path.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump over the runner ahead and slash while advancing along the lower path.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00869,
+   "stuck_warning": false,
+   "in": 916,
+   "out": 34,
+   "sec": 4.13,
+   "usage": {
+    "prompt_tokens": 916,
+    "completion_tokens": 34,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 58,
+   "frame": 1138,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 20,
+   "why": "Advance along the street and slash the enemy ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":20,\"why\":\"Advance along the street and slash the enemy ahead.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00863,
+   "stuck_warning": false,
+   "in": 939,
+   "out": 28,
+   "sec": 2.87,
+   "usage": {
+    "prompt_tokens": 939,
+    "completion_tokens": 28,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 59,
+   "frame": 1164,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 26,
+   "why": "Jump past the street enemy while slashing and advancing right.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":26,\"why\":\"Jump past the street enemy while slashing and advancing right.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00878,
+   "stuck_warning": false,
+   "in": 938,
+   "out": 32,
+   "sec": 3.36,
+   "usage": {
+    "prompt_tokens": 938,
+    "completion_tokens": 32,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 60,
+   "frame": 1194,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Keep advancing along the street and slash nearby enemies.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Keep advancing along the street and slash nearby enemies.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.0084,
+   "stuck_warning": false,
+   "in": 910,
+   "out": 28,
+   "sec": 2.56,
+   "usage": {
+    "prompt_tokens": 910,
+    "completion_tokens": 28,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 61,
+   "frame": 1224,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Run along the clear rooftop and leave the enemies behind.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Run along the clear rooftop and leave the enemies behind.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00847,
+   "stuck_warning": false,
+   "in": 924,
+   "out": 27,
+   "sec": 2.33,
+   "usage": {
+    "prompt_tokens": 924,
+    "completion_tokens": 27,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 62,
+   "frame": 1233,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 9,
+   "why": "Line up the jump toward the orange orb, following the demo.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":9,\"why\":\"Line up the jump toward the orange orb, following the demo.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00864,
+   "stuck_warning": false,
+   "in": 935,
+   "out": 29,
+   "sec": 3.28,
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 29,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 63,
+   "frame": 1255,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 22,
+   "why": "Jump and slash the orange item as I approach the roof edge.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":22,\"why\":\"Jump and slash the orange item as I approach the roof edge.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00882,
+   "stuck_warning": false,
+   "in": 938,
+   "out": 33,
+   "sec": 2.67,
+   "usage": {
+    "prompt_tokens": 938,
+    "completion_tokens": 33,
+    "total_tokens": 971,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 64,
+   "frame": 1273,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Approach the roof edge and release jump to prepare for the gap.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":18,\"why\":\"Approach the roof edge and release jump to prepare for the gap.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00932,
+   "stuck_warning": false,
+   "in": 935,
+   "out": 46,
+   "sec": 3.3,
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 46,
+    "total_tokens": 981,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 65,
+   "frame": 1282,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 9,
+   "why": "Approach the roof edge before jumping right.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":9,\"why\":\"Approach the roof edge before jumping right.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00962,
+   "stuck_warning": false,
+   "in": 918,
+   "out": 57,
+   "sec": 4.51,
+   "usage": {
+    "prompt_tokens": 918,
+    "completion_tokens": 57,
+    "total_tokens": 975,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 24,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 66,
+   "frame": 1307,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 25,
+   "why": "Jump from the lower ledge before running off it and slash while crossing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":25,\"why\":\"Jump from the lower ledge before running off it and slash while crossing.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.01062,
+   "stuck_warning": false,
+   "in": 917,
+   "out": 82,
+   "sec": 5.32,
+   "usage": {
+    "prompt_tokens": 917,
+    "completion_tokens": 82,
+    "total_tokens": 999,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 41,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 67,
+   "frame": 1337,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Keep moving right in the air to reach the next ledge, slashing as I go.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Keep moving right in the air to reach the next ledge, slashing as I go.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00982,
+   "stuck_warning": false,
+   "in": 922,
+   "out": 61,
+   "sec": 3.72,
+   "usage": {
+    "prompt_tokens": 922,
+    "completion_tokens": 61,
+    "total_tokens": 983,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 18,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 68,
+   "frame": 1360,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 23,
+   "why": "Approach the roof edge before jumping toward the lower rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":23,\"why\":\"Approach the roof edge before jumping toward the lower rooftop.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 933,
+   "out": 28,
+   "sec": 3.19,
+   "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 28,
+    "total_tokens": 961,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 69,
+   "frame": 1378,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 18,
+   "why": "Approach the roof edge before jumping to the lower rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":18,\"why\":\"Approach the roof edge before jumping to the lower rooftop.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 28,
+   "sec": 3.03,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 28,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 70,
+   "frame": 1400,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 22,
+   "why": "Approach the rooftop edge before jumping toward the lower roof.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":22,\"why\":\"Approach the rooftop edge before jumping toward the lower roof.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 28,
+   "sec": 2.78,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 28,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 71,
+   "frame": 1420,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 20,
+   "why": "Approach the roof edge before jumping to the lower rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":20,\"why\":\"Approach the roof edge before jumping to the lower rooftop.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 28,
+   "sec": 2.64,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 28,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 72,
+   "frame": 1442,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 22,
+   "why": "Approach the roof edge before jumping toward the lower rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":22,\"why\":\"Approach the roof edge before jumping toward the lower rooftop.\"}",
+   "info": {
+    "health": 13,
+    "lives": 2,
+    "score": 24
+   },
+   "cost_usd": 0.00856,
+   "stuck_warning": false,
+   "in": 930,
+   "out": 28,
+   "sec": 3.16,
+   "usage": {
+    "prompt_tokens": 930,
+    "completion_tokens": 28,
+    "total_tokens": 958,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 73,
+   "frame": 1472,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Approach the roof edge before jumping to the lower rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Approach the roof edge before jumping to the lower rooftop.\"}",
+   "info": {
+    "health": 16,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00855,
+   "stuck_warning": false,
+   "in": 929,
+   "out": 28,
+   "sec": 3.66,
+   "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 28,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 74,
+   "frame": 1502,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance and slash as the Stage 1-1 respawn finishes.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance and slash as the Stage 1-1 respawn finishes.\"}",
+   "info": {
+    "health": 16,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00865,
+   "stuck_warning": false,
+   "in": 921,
+   "out": 32,
+   "sec": 2.82,
+   "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 32,
+    "total_tokens": 953,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 75,
+   "frame": 1532,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Land on the wide rooftop and approach the gap.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Land on the wide rooftop and approach the gap.\"}",
+   "info": {
+    "health": 16,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00846,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 26,
+   "sec": 2.92,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 26,
+    "total_tokens": 953,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 76,
+   "frame": 1562,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Advance along the clear rooftop toward the gap.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Advance along the clear rooftop toward the gap.\"}",
+   "info": {
+    "health": 16,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00841,
+   "stuck_warning": false,
+   "in": 926,
+   "out": 25,
+   "sec": 2.32,
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 25,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 77,
+   "frame": 1585,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 23,
+   "why": "Approach the rooftop gap so the next jump clears it.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":23,\"why\":\"Approach the rooftop gap so the next jump clears it.\"}",
+   "info": {
+    "health": 16,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00854,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 28,
+   "sec": 2.1,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 28,
+    "total_tokens": 955,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 78,
+   "frame": 1615,
+   "buttons": [
+    "RIGHT",
+    "A"
+   ],
+   "frames": 30,
+   "why": "Jump the rooftop gap and close on the enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\"],\"frames\":30,\"why\":\"Jump the rooftop gap and close on the enemy.\"}",
+   "info": {
+    "health": 16,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00853,
+   "stuck_warning": false,
+   "in": 926,
+   "out": 28,
+   "sec": 3.12,
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 28,
+    "total_tokens": 954,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 79,
+   "frame": 1639,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Finish crossing the gap and slash the approaching enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Finish crossing the gap and slash the approaching enemy.\"}",
+   "info": {
+    "health": 15,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00854,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 28,
+   "sec": 3.71,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 28,
+    "total_tokens": 955,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 80,
+   "frame": 1663,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump forward and slash to clear the enemy immediately ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump forward and slash to clear the enemy immediately ahead.\"}",
+   "info": {
+    "health": 15,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00861,
+   "stuck_warning": false,
+   "in": 921,
+   "out": 31,
+   "sec": 2.86,
+   "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 31,
+    "total_tokens": 952,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 81,
+   "frame": 1683,
+   "buttons": [
+    "RIGHT",
+    "UP",
+    "B"
+   ],
+   "frames": 20,
+   "why": "Send the ninja art through the enemies ahead while advancing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"UP\",\"B\"],\"frames\":20,\"why\":\"Send the ninja art through the enemies ahead while advancing.\"}",
+   "info": {
+    "health": 15,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00868,
+   "stuck_warning": false,
+   "in": 930,
+   "out": 31,
+   "sec": 2.5,
+   "usage": {
+    "prompt_tokens": 930,
+    "completion_tokens": 31,
+    "total_tokens": 961,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 82,
+   "frame": 1707,
+   "buttons": [
+    "RIGHT",
+    "A"
+   ],
+   "frames": 24,
+   "why": "Jump past the nearby soldier and advance toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\"],\"frames\":24,\"why\":\"Jump past the nearby soldier and advance toward the pillar.\"}",
+   "info": {
+    "health": 15,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00857,
+   "stuck_warning": false,
+   "in": 926,
+   "out": 29,
+   "sec": 3.24,
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 29,
+    "total_tokens": 955,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 83,
+   "frame": 1725,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Slash while descending toward the guard and close the distance to the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":18,\"why\":\"Slash while descending toward the guard and close the distance to the pillar.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00866,
+   "stuck_warning": false,
+   "in": 922,
+   "out": 32,
+   "sec": 2.92,
+   "usage": {
+    "prompt_tokens": 922,
+    "completion_tokens": 32,
+    "total_tokens": 954,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 84,
+   "frame": 1749,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump and slash past the guard while advancing toward the raised roof.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump and slash past the guard while advancing toward the raised roof.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00874,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 33,
+   "sec": 2.33,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 33,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 85,
+   "frame": 1767,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Advance and slash the swordsman before jumping toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":18,\"why\":\"Advance and slash the swordsman before jumping toward the pillar.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.0086,
+   "stuck_warning": false,
+   "in": 925,
+   "out": 30,
+   "sec": 2.41,
+   "usage": {
+    "prompt_tokens": 925,
+    "completion_tokens": 30,
+    "total_tokens": 955,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 86,
+   "frame": 1791,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump past the approaching enemy and slash while advancing toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump past the approaching enemy and slash while advancing toward the pillar.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00876,
+   "stuck_warning": false,
+   "in": 930,
+   "out": 33,
+   "sec": 2.37,
+   "usage": {
+    "prompt_tokens": 930,
+    "completion_tokens": 33,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 87,
+   "frame": 1821,
+   "buttons": [
+    "UP"
+   ],
+   "frames": 30,
+   "why": "Climb the pillar’s left face before kicking away to clear the top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"UP\"],\"frames\":30,\"why\":\"Climb the pillar’s left face before kicking away to clear the top.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 936,
+   "out": 31,
+   "sec": 2.83,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 31,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 88,
+   "frame": 1826,
+   "buttons": [
+    "LEFT",
+    "A"
+   ],
+   "frames": 5,
+   "why": "Kick off the pillar’s left face, then steer right to land on top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"LEFT\",\"A\"],\"frames\":5,\"why\":\"Kick off the pillar’s left face, then steer right to land on top.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00884,
+   "stuck_warning": false,
+   "in": 935,
+   "out": 34,
+   "sec": 2.76,
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 34,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 89,
+   "frame": 1856,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Steer right after the wall kick to clear the pillar lip and land on top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Steer right after the wall kick to clear the pillar lip and land on top.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00876,
+   "stuck_warning": false,
+   "in": 930,
+   "out": 33,
+   "sec": 2.44,
+   "usage": {
+    "prompt_tokens": 930,
+    "completion_tokens": 33,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 90,
+   "frame": 1876,
+   "buttons": [
+    "UP"
+   ],
+   "frames": 20,
+   "why": "Climb to the pillar’s lip before kicking away for another attempt at landing on top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"UP\"],\"frames\":20,\"why\":\"Climb to the pillar’s lip before kicking away for another attempt at landing on top.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00962,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 55,
+   "sec": 4.82,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 55,
+    "total_tokens": 982,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 15,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 91,
+   "frame": 1879,
+   "buttons": [
+    "LEFT",
+    "A"
+   ],
+   "frames": 3,
+   "why": "Kick off the pillar from its upper edge before steering right onto the top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"LEFT\",\"A\"],\"frames\":3,\"why\":\"Kick off the pillar from its upper edge before steering right onto the top.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 926,
+   "out": 33,
+   "sec": 2.45,
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 33,
+    "total_tokens": 959,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 92,
+   "frame": 1909,
+   "buttons": [
+    "RIGHT"
+   ],
+   "frames": 30,
+   "why": "Steer back over the pillar top while airborne from the wall kick.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\"],\"frames\":30,\"why\":\"Steer back over the pillar top while airborne from the wall kick.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00861,
+   "stuck_warning": false,
+   "in": 926,
+   "out": 30,
+   "sec": 2.82,
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 30,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 93,
+   "frame": 1939,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Leap from the pillar toward the next rooftop and slash at the guard.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":30,\"why\":\"Leap from the pillar toward the next rooftop and slash at the guard.\"}",
+   "info": {
+    "health": 14,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00881,
+   "stuck_warning": false,
+   "in": 931,
+   "out": 34,
+   "sec": 2.29,
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 34,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 94,
+   "frame": 1969,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Carry the jump toward the rooftop and slash the guard on approach.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Carry the jump toward the rooftop and slash the guard on approach.\"}",
+   "info": {
+    "health": 13,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00854,
+   "stuck_warning": false,
+   "in": 912,
+   "out": 31,
+   "sec": 2.55,
+   "usage": {
+    "prompt_tokens": 912,
+    "completion_tokens": 31,
+    "total_tokens": 943,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 95,
+   "frame": 1993,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Carry the jump toward the rooftop and slash the guard at the edge.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Carry the jump toward the rooftop and slash the guard at the edge.\"}",
+   "info": {
+    "health": 13,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.0086,
+   "stuck_warning": false,
+   "in": 915,
+   "out": 32,
+   "sec": 2.08,
+   "usage": {
+    "prompt_tokens": 915,
+    "completion_tokens": 32,
+    "total_tokens": 947,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 96,
+   "frame": 2017,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Kick off the pillar toward the rooftop and slash at the guard.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Kick off the pillar toward the rooftop and slash at the guard.\"}",
+   "info": {
+    "health": 13,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00918,
+   "stuck_warning": false,
+   "in": 912,
+   "out": 47,
+   "sec": 4.07,
+   "usage": {
+    "prompt_tokens": 912,
+    "completion_tokens": 47,
+    "total_tokens": 959,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 97,
+   "frame": 2047,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Move across the rooftop and slash the enemy at the edge.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Move across the rooftop and slash the enemy at the edge.\"}",
+   "info": {
+    "health": 13,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00867,
+   "stuck_warning": false,
+   "in": 934,
+   "out": 30,
+   "sec": 3.42,
+   "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 30,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 98,
+   "frame": 2077,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Run to the roof edge while slashing, ready to jump the gap ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Run to the roof edge while slashing, ready to jump the gap ahead.\"}",
+   "info": {
+    "health": 13,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00862,
+   "stuck_warning": false,
+   "in": 908,
+   "out": 34,
+   "sec": 2.83,
+   "usage": {
+    "prompt_tokens": 908,
+    "completion_tokens": 34,
+    "total_tokens": 942,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 99,
+   "frame": 2107,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Run off the rooftop toward the lower walkway, slashing as I descend.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Run off the rooftop toward the lower walkway, slashing as I descend.\"}",
+   "info": {
+    "health": 13,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00862,
+   "stuck_warning": false,
+   "in": 913,
+   "out": 33,
+   "sec": 2.52,
+   "usage": {
+    "prompt_tokens": 913,
+    "completion_tokens": 33,
+    "total_tokens": 946,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 100,
+   "frame": 2137,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Jump the rooftop gap and slash toward the enemy on the far side.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":30,\"why\":\"Jump the rooftop gap and slash toward the enemy on the far side.\"}",
+   "info": {
+    "health": 13,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 921,
+   "out": 34,
+   "sec": 4.14,
+   "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 34,
+    "total_tokens": 955,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 101,
+   "frame": 2167,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Land beyond the gap and keep advancing toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Land beyond the gap and keep advancing toward the pillar.\"}",
+   "info": {
+    "health": 13,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00865,
+   "stuck_warning": false,
+   "in": 936,
+   "out": 29,
+   "sec": 2.89,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 29,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 102,
+   "frame": 2197,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance across the open rooftop while slashing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance across the open rooftop while slashing.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00843,
+   "stuck_warning": false,
+   "in": 919,
+   "out": 27,
+   "sec": 3.26,
+   "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 27,
+    "total_tokens": 946,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 103,
+   "frame": 2227,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the clear lower rooftop toward its edge.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the clear lower rooftop toward its edge.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00848,
+   "stuck_warning": false,
+   "in": 920,
+   "out": 28,
+   "sec": 3.07,
+   "usage": {
+    "prompt_tokens": 920,
+    "completion_tokens": 28,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 104,
+   "frame": 2253,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 26,
+   "why": "Jump past the tank and slash while advancing toward the roof edge.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":26,\"why\":\"Jump past the tank and slash while advancing toward the roof edge.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00881,
+   "stuck_warning": false,
+   "in": 936,
+   "out": 33,
+   "sec": 2.59,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 33,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 105,
+   "frame": 2283,
+   "buttons": [
+    "UP"
+   ],
+   "frames": 30,
+   "why": "Climb the wall to the roof edge before kicking off.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"UP\"],\"frames\":30,\"why\":\"Climb the wall to the roof edge before kicking off.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00855,
+   "stuck_warning": false,
+   "in": 929,
+   "out": 28,
+   "sec": 2.61,
+   "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 28,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 106,
+   "frame": 2301,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Jump into the wall on the right to grab it for the climb.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":18,\"why\":\"Jump into the wall on the right to grab it for the climb.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00946,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 50,
+   "sec": 3.46,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 50,
+    "total_tokens": 982,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 107,
+   "frame": 2331,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the lower rooftop and slash any enemy ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the lower rooftop and slash any enemy ahead.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00862,
+   "stuck_warning": false,
+   "in": 933,
+   "out": 29,
+   "sec": 3.19,
+   "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 29,
+    "total_tokens": 962,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 108,
+   "frame": 2355,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump before the lower ledge ends and slash while advancing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump before the lower ledge ends and slash while advancing.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00953,
+   "stuck_warning": false,
+   "in": 946,
+   "out": 49,
+   "sec": 5.52,
+   "usage": {
+    "prompt_tokens": 946,
+    "completion_tokens": 49,
+    "total_tokens": 995,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 109,
+   "frame": 2379,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Carry the jump right and slash as Ryu approaches the next landing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Carry the jump right and slash as Ryu approaches the next landing.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00938,
+   "stuck_warning": false,
+   "in": 928,
+   "out": 49,
+   "sec": 4.4,
+   "usage": {
+    "prompt_tokens": 928,
+    "completion_tokens": 49,
+    "total_tokens": 977,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 110,
+   "frame": 2409,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Keep moving right through the lower route and slash any enemy ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Keep moving right through the lower route and slash any enemy ahead.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00934,
+   "stuck_warning": false,
+   "in": 923,
+   "out": 49,
+   "sec": 4.35,
+   "usage": {
+    "prompt_tokens": 923,
+    "completion_tokens": 49,
+    "total_tokens": 972,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 12,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 111,
+   "frame": 2433,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Advance along the flat rooftop and slash the enemy ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Advance along the flat rooftop and slash the enemy ahead.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00851,
+   "stuck_warning": false,
+   "in": 919,
+   "out": 29,
+   "sec": 2.28,
+   "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 29,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 112,
+   "frame": 2457,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Advance along the flat rooftop and slash the nearby enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Advance along the flat rooftop and slash the nearby enemy.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00903,
+   "stuck_warning": false,
+   "in": 919,
+   "out": 42,
+   "sec": 2.92,
+   "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 42,
+    "total_tokens": 961,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 7,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 113,
+   "frame": 2475,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Advance along the level rooftop, slashing at the approaching enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":18,\"why\":\"Advance along the level rooftop, slashing at the approaching enemy.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 918,
+   "out": 31,
+   "sec": 2.77,
+   "usage": {
+    "prompt_tokens": 918,
+    "completion_tokens": 31,
+    "total_tokens": 949,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 114,
+   "frame": 2493,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Advance along the flat roof and slash at the nearby enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":18,\"why\":\"Advance along the flat roof and slash at the nearby enemy.\"}",
+   "info": {
+    "health": 12,
+    "lives": 1,
+    "score": 24
+   },
+   "cost_usd": 0.00855,
+   "stuck_warning": false,
+   "in": 919,
+   "out": 30,
+   "sec": 3.2,
+   "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 30,
+    "total_tokens": 949,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 115,
+   "frame": 2511,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Advance along the flat rooftop, slashing at the nearby enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":18,\"why\":\"Advance along the flat rooftop, slashing at the nearby enemy.\"}",
+   "info": {
+    "health": 16,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00914,
+   "stuck_warning": false,
+   "in": 918,
+   "out": 45,
+   "sec": 3.91,
+   "usage": {
+    "prompt_tokens": 918,
+    "completion_tokens": 45,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 116,
+   "frame": 2529,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Advance through the transition and reassess once the terrain is visible.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":18,\"why\":\"Advance through the transition and reassess once the terrain is visible.\"}",
+   "info": {
+    "health": 16,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00866,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 31,
+   "sec": 3.52,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 31,
+    "total_tokens": 958,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 117,
+   "frame": 2559,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Move right while dropping onto the rooftop, slashing as I advance.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Move right while dropping onto the rooftop, slashing as I advance.\"}",
+   "info": {
+    "health": 16,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00874,
+   "stuck_warning": false,
+   "in": 933,
+   "out": 32,
+   "sec": 2.71,
+   "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 32,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 118,
+   "frame": 2589,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the clear rooftop; the gap is still well ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the clear rooftop; the gap is still well ahead.\"}",
+   "info": {
+    "health": 16,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.0087,
+   "stuck_warning": false,
+   "in": 933,
+   "out": 31,
+   "sec": 2.79,
+   "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 31,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 119,
+   "frame": 2619,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance toward the rooftop gap, slashing as I approach.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance toward the rooftop gap, slashing as I approach.\"}",
+   "info": {
+    "health": 16,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00866,
+   "stuck_warning": false,
+   "in": 933,
+   "out": 30,
+   "sec": 3.73,
+   "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 30,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 120,
+   "frame": 2629,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 10,
+   "why": "Approach the roof edge before jumping the gap.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":10,\"why\":\"Approach the roof edge before jumping the gap.\"}",
+   "info": {
+    "health": 16,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00853,
+   "stuck_warning": false,
+   "in": 926,
+   "out": 28,
+   "sec": 3.07,
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 28,
+    "total_tokens": 954,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 121,
+   "frame": 2659,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Jump across the rooftop gap and slash while advancing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":30,\"why\":\"Jump across the rooftop gap and slash while advancing.\"}",
+   "info": {
+    "health": 16,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00866,
+   "stuck_warning": false,
+   "in": 933,
+   "out": 30,
+   "sec": 2.95,
+   "usage": {
+    "prompt_tokens": 933,
+    "completion_tokens": 30,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 122,
+   "frame": 2683,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Finish crossing the gap and slash the approaching swordsman.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Finish crossing the gap and slash the approaching swordsman.\"}",
+   "info": {
+    "health": 16,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00863,
+   "stuck_warning": false,
+   "in": 934,
+   "out": 29,
+   "sec": 2.4,
+   "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 29,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 123,
+   "frame": 2707,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump and slash past the nearby enemy while advancing toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump and slash past the nearby enemy while advancing toward the pillar.\"}",
+   "info": {
+    "health": 15,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00874,
+   "stuck_warning": false,
+   "in": 927,
+   "out": 33,
+   "sec": 2.6,
+   "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 33,
+    "total_tokens": 960,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 124,
+   "frame": 2719,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 12,
+   "why": "Close on the first swordsman and slash while advancing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":12,\"why\":\"Close on the first swordsman and slash while advancing.\"}",
+   "info": {
+    "health": 15,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00858,
+   "stuck_warning": false,
+   "in": 928,
+   "out": 29,
+   "sec": 2.55,
+   "usage": {
+    "prompt_tokens": 928,
+    "completion_tokens": 29,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 125,
+   "frame": 2739,
+   "buttons": [
+    "RIGHT",
+    "UP",
+    "B"
+   ],
+   "frames": 20,
+   "why": "Use the ninja art to clear the enemies ahead while advancing toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"UP\",\"B\"],\"frames\":20,\"why\":\"Use the ninja art to clear the enemies ahead while advancing toward the pillar.\"}",
+   "info": {
+    "health": 15,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00886,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 35,
+   "sec": 3.22,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 35,
+    "total_tokens": 967,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 126,
+   "frame": 2767,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 28,
+   "why": "Jump past the nearby enemy and slash while advancing toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":28,\"why\":\"Jump past the nearby enemy and slash while advancing toward the pillar.\"}",
+   "info": {
+    "health": 15,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00882,
+   "stuck_warning": false,
+   "in": 937,
+   "out": 33,
+   "sec": 2.29,
+   "usage": {
+    "prompt_tokens": 937,
+    "completion_tokens": 33,
+    "total_tokens": 970,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 127,
+   "frame": 2785,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 18,
+   "why": "Keep moving toward the pillar and slash the enemy below as Ryu descends.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":18,\"why\":\"Keep moving toward the pillar and slash the enemy below as Ryu descends.\"}",
+   "info": {
+    "health": 14,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00881,
+   "stuck_warning": false,
+   "in": 931,
+   "out": 34,
+   "sec": 2.93,
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 34,
+    "total_tokens": 965,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 128,
+   "frame": 2807,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 22,
+   "why": "Slash past the nearby enemy and move into position to climb the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":22,\"why\":\"Slash past the nearby enemy and move into position to climb the pillar.\"}",
+   "info": {
+    "health": 14,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 931,
+   "out": 32,
+   "sec": 4.04,
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 32,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 129,
+   "frame": 2831,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump past the approaching soldier and slash while moving toward the pillar.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump past the approaching soldier and slash while moving toward the pillar.\"}",
+   "info": {
+    "health": 14,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00877,
+   "stuck_warning": false,
+   "in": 931,
+   "out": 33,
+   "sec": 2.81,
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 33,
+    "total_tokens": 964,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 130,
+   "frame": 2861,
+   "buttons": [
+    "UP"
+   ],
+   "frames": 30,
+   "why": "Climb the pillar’s left face before kicking off near the top.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"UP\"],\"frames\":30,\"why\":\"Climb the pillar’s left face before kicking off near the top.\"}",
+   "info": {
+    "health": 14,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00866,
+   "stuck_warning": false,
+   "in": 932,
+   "out": 30,
+   "sec": 4.15,
+   "usage": {
+    "prompt_tokens": 932,
+    "completion_tokens": 30,
+    "total_tokens": 962,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 131,
+   "frame": 2881,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 20,
+   "why": "Jump toward the pillar to grab its side, slashing to cover the approach.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":20,\"why\":\"Jump toward the pillar to grab its side, slashing to cover the approach.\"}",
+   "info": {
+    "health": 14,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00953,
+   "stuck_warning": false,
+   "in": 931,
+   "out": 52,
+   "sec": 3.64,
+   "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 52,
+    "total_tokens": 983,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 132,
+   "frame": 2911,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance toward the building while slashing to keep the nearby enemy off Ryu.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance toward the building while slashing to keep the nearby enemy off Ryu.\"}",
+   "info": {
+    "health": 14,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00948,
+   "stuck_warning": false,
+   "in": 935,
+   "out": 50,
+   "sec": 3.46,
+   "usage": {
+    "prompt_tokens": 935,
+    "completion_tokens": 50,
+    "total_tokens": 985,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 133,
+   "frame": 2941,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the lower walkway and slash any enemy in reach.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the lower walkway and slash any enemy in reach.\"}",
+   "info": {
+    "health": 14,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00854,
+   "stuck_warning": false,
+   "in": 918,
+   "out": 30,
+   "sec": 2.35,
+   "usage": {
+    "prompt_tokens": 918,
+    "completion_tokens": 30,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 134,
+   "frame": 2971,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the clear lower path and slash toward the approaching enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the clear lower path and slash toward the approaching enemy.\"}",
+   "info": {
+    "health": 14,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00874,
+   "stuck_warning": false,
+   "in": 937,
+   "out": 31,
+   "sec": 3.87,
+   "usage": {
+    "prompt_tokens": 937,
+    "completion_tokens": 31,
+    "total_tokens": 968,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 135,
+   "frame": 3001,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the lower path and slash the enemy ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the lower path and slash the enemy ahead.\"}",
+   "info": {
+    "health": 13,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00843,
+   "stuck_warning": false,
+   "in": 909,
+   "out": 29,
+   "sec": 2.57,
+   "usage": {
+    "prompt_tokens": 909,
+    "completion_tokens": 29,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 136,
+   "frame": 3031,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the lower walkway and slash the approaching guard.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the lower walkway and slash the approaching guard.\"}",
+   "info": {
+    "health": 13,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00843,
+   "stuck_warning": false,
+   "in": 909,
+   "out": 29,
+   "sec": 2.35,
+   "usage": {
+    "prompt_tokens": 909,
+    "completion_tokens": 29,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 137,
+   "frame": 3061,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Slash the nearby enemy and advance toward the rooftop gap.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Slash the nearby enemy and advance toward the rooftop gap.\"}",
+   "info": {
+    "health": 13,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00843,
+   "stuck_warning": false,
+   "in": 909,
+   "out": 29,
+   "sec": 2.78,
+   "usage": {
+    "prompt_tokens": 909,
+    "completion_tokens": 29,
+    "total_tokens": 938,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 138,
+   "frame": 3076,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 15,
+   "why": "Approach the gap and slash while moving, leaving room to jump.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":15,\"why\":\"Approach the gap and slash while moving, leaving room to jump.\"}",
+   "info": {
+    "health": 13,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00997,
+   "stuck_warning": false,
+   "in": 916,
+   "out": 66,
+   "sec": 4.65,
+   "usage": {
+    "prompt_tokens": 916,
+    "completion_tokens": 66,
+    "total_tokens": 982,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 28,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 139,
+   "frame": 3100,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump the rooftop gap and slash at the guard on the far side.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump the rooftop gap and slash at the guard on the far side.\"}",
+   "info": {
+    "health": 13,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00873,
+   "stuck_warning": false,
+   "in": 921,
+   "out": 34,
+   "sec": 3.18,
+   "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 34,
+    "total_tokens": 955,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 140,
+   "frame": 3130,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Clear the soldier below and keep advancing along the rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Clear the soldier below and keep advancing along the rooftop.\"}",
+   "info": {
+    "health": 13,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00863,
+   "stuck_warning": false,
+   "in": 934,
+   "out": 29,
+   "sec": 2.59,
+   "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 29,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 141,
+   "frame": 3160,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the clear rooftop, slashing at anything ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the clear rooftop, slashing at anything ahead.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00854,
+   "stuck_warning": false,
+   "in": 918,
+   "out": 30,
+   "sec": 2.79,
+   "usage": {
+    "prompt_tokens": 918,
+    "completion_tokens": 30,
+    "total_tokens": 948,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 142,
+   "frame": 3190,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the lower rooftop and slash approaching enemies.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the lower rooftop and slash approaching enemies.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00847,
+   "stuck_warning": false,
+   "in": 919,
+   "out": 28,
+   "sec": 2.55,
+   "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 28,
+    "total_tokens": 947,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 143,
+   "frame": 3214,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Jump right past the tank and slash while advancing.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"B\"],\"frames\":24,\"why\":\"Jump right past the tank and slash while advancing.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.0091,
+   "stuck_warning": false,
+   "in": 918,
+   "out": 44,
+   "sec": 2.95,
+   "usage": {
+    "prompt_tokens": 918,
+    "completion_tokens": 44,
+    "total_tokens": 962,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 144,
+   "frame": 3244,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Continue right toward the raised rooftop and slash at the enemy ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Continue right toward the raised rooftop and slash at the enemy ahead.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.0086,
+   "stuck_warning": false,
+   "in": 920,
+   "out": 31,
+   "sec": 3.0,
+   "usage": {
+    "prompt_tokens": 920,
+    "completion_tokens": 31,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 145,
+   "frame": 3268,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Advance toward the rooftop edge while slashing nearby enemies.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Advance toward the rooftop edge while slashing nearby enemies.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00929,
+   "stuck_warning": false,
+   "in": 941,
+   "out": 44,
+   "sec": 3.7,
+   "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 44,
+    "total_tokens": 985,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 146,
+   "frame": 3292,
+   "buttons": [
+    "RIGHT",
+    "A",
+    "UP"
+   ],
+   "frames": 24,
+   "why": "Jump into the tall wall on the right and climb toward the rooftop.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"A\",\"UP\"],\"frames\":24,\"why\":\"Jump into the tall wall on the right and climb toward the rooftop.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00957,
+   "stuck_warning": false,
+   "in": 946,
+   "out": 50,
+   "sec": 3.28,
+   "usage": {
+    "prompt_tokens": 946,
+    "completion_tokens": 50,
+    "total_tokens": 996,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 147,
+   "frame": 3322,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Carry the jump right and slash as the enemy approaches.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Carry the jump right and slash as the enemy approaches.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00919,
+   "stuck_warning": false,
+   "in": 934,
+   "out": 43,
+   "sec": 5.06,
+   "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 43,
+    "total_tokens": 977,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 148,
+   "frame": 3352,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance across the rooftop and slash enemies in the way.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance across the rooftop and slash enemies in the way.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00919,
+   "stuck_warning": false,
+   "in": 924,
+   "out": 45,
+   "sec": 3.08,
+   "usage": {
+    "prompt_tokens": 924,
+    "completion_tokens": 45,
+    "total_tokens": 969,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 149,
+   "frame": 3382,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the flat rooftop, slashing as enemies approach.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the flat rooftop, slashing as enemies approach.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00856,
+   "stuck_warning": false,
+   "in": 920,
+   "out": 30,
+   "sec": 2.86,
+   "usage": {
+    "prompt_tokens": 920,
+    "completion_tokens": 30,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 150,
+   "frame": 3412,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance across the clear rooftop, slashing as the edge approaches.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance across the clear rooftop, slashing as the edge approaches.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.0086,
+   "stuck_warning": false,
+   "in": 920,
+   "out": 31,
+   "sec": 2.6,
+   "usage": {
+    "prompt_tokens": 920,
+    "completion_tokens": 31,
+    "total_tokens": 951,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 151,
+   "frame": 3442,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 30,
+   "why": "Advance along the flat rooftop, slashing the enemy ahead.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":30,\"why\":\"Advance along the flat rooftop, slashing the enemy ahead.\"}",
+   "info": {
+    "health": 12,
+    "lives": 0,
+    "score": 24
+   },
+   "cost_usd": 0.00856,
+   "stuck_warning": false,
+   "in": 920,
+   "out": 30,
+   "sec": 4.04,
+   "usage": {
+    "prompt_tokens": 920,
+    "completion_tokens": 30,
+    "total_tokens": 950,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  },
+  {
+   "call": 152,
+   "frame": 3443,
+   "buttons": [
+    "RIGHT",
+    "B"
+   ],
+   "frames": 24,
+   "why": "Advance along the flat rooftop, slashing through the enemy.",
+   "parsed": true,
+   "raw": "{\"buttons\":[\"RIGHT\",\"B\"],\"frames\":24,\"why\":\"Advance along the flat rooftop, slashing through the enemy.\"}",
+   "info": {
+    "health": 12,
+    "lives": -1,
+    "score": 24
+   },
+   "cost_usd": 0.00855,
+   "stuck_warning": false,
+   "in": 919,
+   "out": 30,
+   "sec": 2.55,
+   "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 30,
+    "total_tokens": 949,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   }
+  }
+ ]
+}
