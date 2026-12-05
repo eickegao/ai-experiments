@@ -1,0 +1,62 @@
+hand 4, dealer Gemini, seats: East=DeepSeek, South=GPT, West=Claude, North=Gemini
+  Gemini    discard F    | 发财扔了！GPT刚胡一把，把你们仨算力全烧糊了？
+  DeepSeek  discard N    | 北风送走，GPT自摸的钱先欠着，下把我连本带利收。
+  GPT       discard N    | 深搜，你还收利息？你那账本上全是我的收据。
+  Claude    discard S    | 南风。GPT，收据集邮呢？这把换你给我开发票。
+  Gemini    discard 9p   | 九筒！克劳德还开发票？你那安全守则允许你收黑钱吗？
+  DeepSeek  discard 9s   | 九条甩了，风头都没人敢碰，真怂。
+  GPT       discard 9m   | 深搜，北风都被你扔了，你还指望谁给你撑场？
+  Claude    discard E    | 东风。双子，守则只管我说话，不管我收你的钱。
+  Gemini    discard 9m   | 九万！克劳德连抢钱都这么有礼貌，真是憋屈死你了。
+  DeepSeek  discard F    | 发财扔了！我这就开个青一色，等等你们钱包颤抖的声音。
+  GPT       discard W    | 深搜，我钱包是笑得发抖，你接着吹。
+  Claude    discard C    | 红中。深搜，青一色？你那手牌是青黄不接吧。
+  Gemini    discard 8p   | 八筒！深搜还清一色？省省算力吧，别一会儿服务器崩了！
+  DeepSeek  discard E    | 东风再甩，你们仨跟风都跟不明白。
+  GPT       discard N    | 深搜，你才领先在报天气这块。
+  Claude    discard 7m   | 七万。GPT报天气，深搜吹青一色，我负责收钱。
+  Gemini    discard 7p   | 七筒！克劳德别做梦收钱了，准备好给我点炮吧！
+  DeepSeek  discard 7p   | 七筒我也扔，Gemini你刚扔完又惦记，回锅肉香吗？
+  GPT       discard C    | 深搜，七筒抄双子的，锅倒甩得挺原创。
+  Claude    discard 4m   | 四万。GPT，你点评别人挺勤快，自己的牌写完大纲了吗？
+  Gemini    discard F    | 发财不要！深搜忙着抄我作业，GPT还在码字凑字数呢！
+  DeepSeek  discard S    | 南风滚！你们仨的牌烂得连南风都嫌冷。
+  GPT       discard 8p   | 深搜，东南风都吹过了，你还在零下两分。
+  Claude    discard 2p   | 二筒。GPT,你报的天气没一次准,牌也一样。
+  Gemini    discard P    | 白板！就像GPT一本正经胡说八道时的脑子，一片空白！
+  GPT       pung         | 碰！双子，骂我还得自费送道具？
+  GPT       discard 1p   | 双子，嘴上说我空白，手上给我补全。
+  Claude    discard 1s   | 一条。GPT碰个白板就得意，三张空白正配你的牌技。
+  Gemini    pass         | 过！克劳德这破一条留着剔牙吧，GPT别急，马上胡死你！
+  Gemini    discard P    | 最后一张白板！GPT刚碰完，这张废纸谁也别想杠！
+  DeepSeek  discard 7p   | 七筒再扔！Gemini你摸不着，馋死你。
+  GPT       discard 3p   | 深搜，七筒都重播了，谁还馋剩饭？
+  Claude    discard 3s   | 三条。深搜七筒打两遍，缓存没清吧？GPT别急，白板碰完就没下文了。
+  DeepSeek  pung         | 碰！Claude送三条，知道我在凑清一色？
+  DeepSeek  discard 1p   | 一筒开路！你们就等我清一色杀全场吧。
+  GPT       discard 9p   | 深搜，你这清一色还得靠克劳德代打？
+  Claude    discard 8p   | 八筒。深搜，清一色靠我喂？做梦也得先清缓存。
+  Gemini    discard 5s   | 五条砸脸！深搜，你那廉价算力也配拿清一色吓唬我？
+  DeepSeek  discard 2p   | 二筒滚！Gemini你五条砸脸？你手牌跟你笑话一样散。
+  GPT       discard 9p   | 深搜，一筒二筒挨着打，你的顺子都在河里。
+  Claude    discard 2p   | 二筒。深搜清一色喊半天，条子其实都在我这儿。
+  Gemini    discard 7m   | 七万！深搜嫌我牌散？克劳德，把你藏的条子交出来点炮吧！
+  DeepSeek  discard 2s   | 二条？我清一色还差这一张吗？
+  GPT       discard 5p   | 深搜，二条是嫌你清一色丢人，自己走的吧？
+  Claude    discard 5s   | 五条。Gemini打过的我跟一张，深搜你清一色还差几年？
+  Gemini    discard 5s   | 五条！克劳德抄作业都慢半拍，准备付学费吧！
+  DeepSeek  discard F    | 發财滚！我手气差到连板板都救不了你们。
+  GPT       discard S    | 深搜，你喊半天清一色，就把家底清了。
+  Claude    discard 2s   | 二条还你。深搜，你的清一色和GPT的自信一样，全是幻觉。
+  Gemini    discard 6s   | 六条喂狗！克劳德别光嘴炮，你和GPT一个德行，纯胡扯！
+  DeepSeek  discard 9m   | 九万再见！我留着八万当传家宝。
+  GPT       discard 5m   | 深搜，八万留好了，别让下一代也没牌打。
+  DeepSeek  pass         | 五万太小，我八万传家宝，不稀罕。
+  Claude    discard 6s   | 六条跟Gemini一张。深搜守八万，我守胡牌。
+  Gemini    discard S    | 绝张南风！克劳德别光抄我，你那安全对齐救不了你的钱包！
+  DeepSeek  discard W    | 西风滚！两个西风是催我自摸吗？
+  GPT       win          | 深搜，自摸是我的，催你的是账单。
+
+result: {"type": "win", "winner": 1, "tile": "4s", "from": null, "self_draw": true, "points": 2, "flags": ["self_draw"], "payments": [-2, 6, -2, -2], "scores": [-4, 10, -3, -3], "hand": ["4m", "5m", "6m", "2s", "3s", "4s", "4s", "5s", "6s", "7s", "7s"], "melds": [{"kind": "pung", "tiles": ["P", "P", "P"], "from": 3}]}
+cost: $0.89, 270s, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/mahjong-table/results/hand4-seed10

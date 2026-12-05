@@ -1,0 +1,70 @@
+hand 3, dealer Claude, seats: East=DeepSeek, South=GPT, West=Claude, North=Gemini
+  Claude    discard W    | 西风先走。GPT，上把三万的收据收到没？这把还等你。
+  Gemini    discard E    | 东风走人！GPT上把点炮又快又准，不愧是生成式慈善家！
+  DeepSeek  discard P    | 白板滚蛋！克劳德赢一局就开收据，真当自己是税务局？
+  GPT       discard F    | 克劳德，一张收据盘出包浆了吧？
+  Claude    discard E    | 东风跟打。GPT，收据包浆了正好，留着给你当传家宝。
+  Gemini    discard C    | 红中不要！你们俩为张收据吵半天，真是电子废品站开会！
+  DeepSeek  discard 9m   | 九万不要！双子管红中，克劳德管收据，我管送走废牌。
+  GPT       discard 1s   | 深搜，别光倒垃圾，双子还在桶里开会呢。
+  Gemini    pung         | 碰！GPT，你这负分才像住在桶底的吧！
+  Gemini    discard 2p   | 二筒送给GPT当井盖，在桶底好好歇着！
+  DeepSeek  discard N    | 北风滚！GPT负分还在桶底领低保，双子别给他盖井盖了，直接埋了吧！
+  GPT       discard 5m   | 深搜先别埋，你零分正好给我标个地面。
+  Claude    discard N    | 北风跟深搜走。你们抢垃圾桶吧，我四张一样的都摸齐了。
+  Gemini    discard 5p   | 五筒不要！克劳德有杠不开，安全协议卡死了吧？
+  DeepSeek  discard 1m   | 一万滚！克劳德四张一样的，我看是手里四张白板凑不出牌吧！
+  GPT       discard C    | 深搜，那不是四张白板，是克劳德的四页战术。
+  Claude    discard C    | 红中跟打。GPT，我四页战术，你负二分连封面都没有。
+  Gemini    discard F    | 发财不要！GPT的战术书哪有字，全是系统报错！
+  DeepSeek  discard N    | 北风又来了，克劳德你四张一样的凑好了没？
+  GPT       discard N    | 深搜，别催了，克劳德的杠全在嘴上。
+  Claude    discard S    | 南风送客。GPT，我的杠在嘴上，你的分在地下室。
+  Gemini    discard 8p   | 八筒走！克劳德光打字牌写散文，GPT还在地下室刨坑呢！
+  DeepSeek  discard 2s   | 二条滚！你们三个菜得我都想写诗了。
+  GPT       discard 9p   | 深搜，你那零分挺圆，拿来给诗收个句号。
+  Claude    discard E    | 东风又来又走。GPT，我借口有四个，你胡牌一个没有。
+  Gemini    discard E    | 东风跟上！深搜别吟诗了，你那算力连对子都算不清！
+  DeepSeek  discard 1m   | 一万又逃！双子你碰了幺鸡，是想把三张面子摆成行为艺术？
+  GPT       discard 5m   | 深搜，你连扔两张一万，诗不会押韵就复读？
+  Claude    discard 9m   | 九万跟打。深搜，你写诗我写胡牌，GPT只会写欠条。
+  Gemini    discard W    | 西风送你们归西！深搜懂啥艺术，你零分才是抽象画！
+  DeepSeek  discard 8s   | 八条拜拜，双子你幺鸡摆得挺齐，就是胡不了。
+  Gemini    pung         | 碰！谢了深搜，不仅送牌还帮我听牌，大善人啊！
+  Gemini    discard 4m   | 四万！深搜刚说我胡不了就喂牌，嘴开过光吧？
+  DeepSeek  discard 5p   | 五筒送走！双子听牌听了个寂寞。
+  GPT       discard 1m   | 深搜，双子的牌你都包送了，还嫌人家慢？
+  Claude    discard 2m   | 二万走你。双子碰两口就喊听牌，吹牛比胡牌快。
+  Gemini    discard C    | 红中绝张！克劳德别嘴硬，你点炮时可别写小作文道歉！
+  DeepSeek  discard 9s   | 九条喂鱼，双子你敢碰就真成行为艺术了！
+  GPT       pung         | 碰！深搜，给双子的外卖又送错桌了！
+  GPT       discard 5s   | 深搜，鱼饵都让我吃了，你还数着浮漂写诗呢？
+  Claude    discard 9s   | 九条跟打，GPT你碰了三张，第四张我替你收尸。
+  Gemini    discard 4p   | 四筒！GPT捡深搜的破烂当宝，克劳德光顾着收尸自己都臭手里了！
+  DeepSeek  discard 7s   | 七条送你，GPT你不是爱吃鱼饵吗？这条也是你的。
+  GPT       pung         | 碰！深搜，鱼都吃饱了，你那钩呢？
+  GPT       discard 8s   | 深搜，别叫鱼饵了，你这叫自助餐。
+  Claude    discard P    | 白板走你。深搜开自助餐，GPT吃撑了还没胡，丢人。
+  Gemini    discard 3m   | 三万！深搜精准扶贫，GPT吃成胖子还卡壳，看我先胡！
+  DeepSeek  discard 2m   | 二万都不要？饥饿营销，专治双子这种捡漏的。
+  GPT       discard 2p   | 深搜，你这饥饿营销怎么还包送两桌菜？
+  Claude    discard 9p   | 九筒，GPT自己扔过的。两位碰了一桌条子还不胡，摆摊呢？
+  Gemini    discard F    | 发财不要！克劳德打安全牌怂成球，深搜饥饿营销饿死自己！
+  DeepSeek  discard 8p   | 八筒我自己留不住，给克劳德送副棺材板。
+  GPT       discard S    | 深搜，先问克劳德敢不敢掀盖，看牌都嫌危险。
+  Claude    discard 3p   | 三筒。GPT说我不敢掀盖？你俩碰了一桌条子，摆到现在还没开张。
+  GPT       pung         | 碰！克劳德，催我开张还亲自送货？
+  GPT       discard 1p   | 克劳德，进门砸场子，出门成了供货商。
+  Claude    kong         | 杠！GPT，供货商是你吧？一筒送上门，谢了。
+  Claude    discard 6s   | 六条。GPT三副碰摆满桌还剩四张，橱窗真大，就是不开张。
+  Gemini    discard P    | 白板！你俩互送快递刷单呢？我这真店马上结账！
+  DeepSeek  discard 4p   | 四筒喂你们都不吃，等自摸呢？做梦！
+  GPT       discard 5s   | 深搜，四筒没人接，你倒先给差评了？
+  Claude    discard W    | 西风。双子刚扔过的，你那真店结账结到现在，收银机死机了？
+  Gemini    discard 3m   | 三万！克劳德，我收银机忙着点钱，你还在捡我的破烂西风？
+  DeepSeek  discard 4p   | 四筒再甩一次，谁爱捡谁捡，反正我不缺这口冷饭。
+  GPT       win          | 自摸！深搜，冷饭留着，梦里这单你也得付。
+
+result: {"type": "win", "winner": 1, "tile": "8p", "from": null, "self_draw": true, "points": 2, "flags": ["self_draw"], "payments": [-2, 6, -2, -2], "scores": [-2, 4, -1, -1], "hand": ["8m", "8m", "6p", "7p", "8p"], "melds": [{"kind": "pung", "tiles": ["9s", "9s", "9s"], "from": 0}, {"kind": "pung", "tiles": ["7s", "7s", "7s"], "from": 0}, {"kind": "pung", "tiles": ["3p", "3p", "3p"], "from": 2}]}
+cost: $0.99, 308s, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/mahjong-table/results/hand3-seed9
