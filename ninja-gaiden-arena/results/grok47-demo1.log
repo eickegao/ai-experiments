@@ -209,3 +209,24 @@ demo video: 1243 snapshots (124 s)
 # 192 f  3062 hp  4 lives2           UP x30 $3.103 31.64s  climb the pillar higher toward the roof
   api error (attempt 1): TimeoutError('The read operation timed out')
 # 193 f  3092 hp  4 lives2           UP x30 $3.119 22.43s  Climb the right face of the building toward the roof to set 
+# 194 f  3122 hp  4 lives2           UP x30 $3.151 64.35s  Climb the pillar toward the roof to set up the wall-kick ont
+# 195 f  3152 hp  4 lives2           UP x30 $3.164 14.93s  Climb higher up the wall toward the roof edge before kicking
+# 196 f  3182 hp  4 lives2           UP x30 $3.181 23.94s  Climb higher up the right pillar toward the roof before kick
+# 197 f  3194 hp  4 lives2       LEFT+A x12 $3.207 49.73s  Stuck at the wall edge; kick off left away from the wall so 
+# 198 f  3214 hp  4 lives2        RIGHT x20 $3.228 31.09s  arc back right in the air to land on the pillar top
+# 199 f  3224 hp  4 lives2      RIGHT+A x10 $3.260 49.8s  Clinging with the wall on his left (LEFT+A didn't detach); k
+# 200 f  3254 hp  4 lives2           UP x30 $3.286 36.74s  climb to the top of the pillar before kicking off onto the r
+# 201 f  3272 hp  4 lives2      RIGHT+A x18 $3.307 41.51s  jump right along the roof to clear the adjacent enemy and mo
+# 202 f  3290 hp  4 lives2      RIGHT+A x18 $3.326 29.57s  jump right off the roof toward the lower platform, away from
+# 203 f  3314 hp  4 lives2        RIGHT x24 $3.341 24.97s  walk right along the roof toward the edge before jumping dow
+# 204 f  3326 hp  4 lives2      RIGHT+B x12 $3.357 22.19s  slash the red ninja on the roof and advance right toward the
+# 205 f  3346 hp  4 lives2      RIGHT+A x20 $3.388 48.64s  Jump right off the roof toward the lower platform, away from
+# 206 f  3362 hp 16 lives1      RIGHT+A x16 $3.398 8.74s  Jump right off the lower ledge to cling to the building's le
+# 207 f  3382 hp 16 lives1        RIGHT x20 $3.411 16.46s  Screen is black at stage start; walk right to begin and reve
+# 208 f  3397 hp 16 lives1      RIGHT+A x15 $3.423 17.49s  Kick off the left wall and jump right toward the rooftop
+# 209 f  3415 hp 16 lives1        RIGHT x18 $3.432 8.57s  Airborne moving right; hold RIGHT to drift and land on the r
+# 210 f  3435 hp 16 lives1        RIGHT x20 $3.441 8.68s  run right along the rooftop toward the barrel and wall climb
+# 211 f  3453 hp 16 lives1      RIGHT+A x18 $3.450 9.8s  Jump the small gap to the next rooftop on the right
+# 212 f  3463 hp 16 lives1         LEFT x10 $3.461 15.6s  Counter rightward drift so Ryu lands on the left platform in
+# 213 f  3483 hp 16 lives1        RIGHT x20 $3.469 9.07s  Falling toward the rooftop; drift right to land and continue
+# 214 f  3501 hp 16 lives1      RIGHT+A x18 $3.477 5.68s  Jump right across the gap to the next rooftop platform

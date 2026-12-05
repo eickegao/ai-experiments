@@ -178,3 +178,28 @@ demo video: 1243 snapshots (124 s)
 # 174 f  2248 hp 11 lives2           UP x18 $6.614 14.88s  Climb up the right wall toward the roof and away from the en
 # 175 f  2268 hp 11 lives2           UP x20 $6.640 12.0s  Climb up the wall of the right building toward the roof
 # 176 f  2286 hp 11 lives2       LEFT+A x18 $6.685 25.05s  Jump up and left to grab the upper wall of the left building
+# 177 f  2306 hp 11 lives2           UP x20 $6.952 120.72s  Climb up to the top of the right wall
+# 178 f  2331 hp 11 lives2           UP x25 $7.256 137.16s  Climb up the right wall to get away from the enemy below and
+# 179 f  2351 hp 11 lives2        RIGHT x20 $7.292 15.15s  Run right toward the edge of the walkway to get away from th
+# 180 f  2366 hp 11 lives2       LEFT+A x15 $7.320 10.93s  Jump up-left into the gap between buildings to reach the cli
+# 181 f  2386 hp 11 lives2           UP x20 $7.375 23.23s  Climb up the wall toward the top of the right building
+# 182 f  2396 hp 11 lives2         LEFT x10 $7.435 27.82s  Move left away from the pit on the right and land on the low
+# 183 f  2414 hp 11 lives2       LEFT+A x18 $7.462 9.16s  Jump up-left into the gap to grab the right wall of the left
+# 184 f  2426 hp 11 lives2         LEFT x12 $7.488 9.1s  Grab the left wall of the shaft so we can climb to the top a
+# 185 f  2451 hp 11 lives2           UP x25 $7.508 8.18s  Climb to the top of the left wall so we can jump across to t
+# 186 f  2466 hp 11 lives2      RIGHT+A x15 $7.531 8.86s  Kick off the left wall to the right to grab the right buildi
+# 187 f  2476 hp 11 lives2       LEFT+A x10 $7.558 9.32s  Kick off the right wall upward and slightly left to clear th
+# 188 f  2488 hp 11 lives2       LEFT+A x12 $7.583 9.38s  Continue jumping up and left to land on top of the left buil
+# 189 f  2503 hp 11 lives2      RIGHT+A x15 $7.622 15.0s  Kick off the left wall to jump right onto the rooftop of the
+# 190 f  2510 hp 11 lives2       LEFT+A x7  $7.648 11.33s  Kick off the wall on the right to gain height above the roof
+# 191 f  2525 hp 11 lives2        RIGHT x15 $7.663 4.71s  Steer right in midair to land on top of the right building
+# 192 f  2540 hp 11 lives2        RIGHT x15 $7.682 5.79s  Land on the rooftop of the right building and advance right
+# 193 f  2552 hp 11 lives2           UP x12 $7.703 8.47s  Climb to the very top of the wall before kicking off onto th
+# 194 f  2559 hp 11 lives2       LEFT+A x7  $7.724 8.17s  Kick off the right wall to gain height, then curve right ont
+# 195 f  2577 hp 11 lives2        RIGHT x18 $7.740 5.55s  Steer right in mid-air to land on top of the right building.
+# 196 f  2587 hp 11 lives2        RIGHT x10 $7.762 9.66s  Continue moving right to land on the upper roof and proceed.
+# 197 f  2597 hp 11 lives2       LEFT+A x10 $7.789 11.11s  Kick off the wall up and left to gain enough height to clear
+# 198 f  2612 hp 11 lives2        RIGHT x15 $7.804 6.35s  Land on top of the right building roof from mid-air
+# 199 f  2620 hp 11 lives2        RIGHT x8  $7.829 10.44s  Move right to either land on the right rooftop or grab the r
+# 200 f  2635 hp 11 lives2           UP x15 $7.849 8.59s  climb to top of right wall before kicking off onto the roof
+# 201 f  2641 hp 11 lives2            B x6  $7.865 5.75s  Slash the enemy right in front of Ryu
