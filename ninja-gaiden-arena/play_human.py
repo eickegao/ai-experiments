@@ -66,13 +66,13 @@ def main():
                 raw_last = r
             r, out = raw_last, set()
             # mapped with the user's pad on 2026-12-04: byte3 = X axis, byte4 = Y axis (0 / 127 / 255), byte5 high bits = face
-            # buttons (0x40 = the button the user chose for jump, 0x20 = sword), byte6: 0x20 = Start, 0x10 = Select
+            # buttons (0x20 = jump, 0x40 = sword, as the user asked), byte6: 0x20 = Start, 0x10 = Select
             if r[3] < 64: out.add("LEFT")
             if r[3] > 192: out.add("RIGHT")
             if r[4] < 64: out.add("UP")
             if r[4] > 192: out.add("DOWN")
-            if r[5] & 0x40: out.add("A")
-            if r[5] & 0x20: out.add("B")
+            if r[5] & 0x20: out.add("A")   # swapped at the user's request after the first try
+            if r[5] & 0x40: out.add("B")
             if r[6] & 0x20: out.add("START")
             return out, bool(r[6] & 0x10)
         if pad is None: return set(), False
