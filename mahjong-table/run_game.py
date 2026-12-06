@@ -14,6 +14,7 @@ import argparse
 import json
 import os
 import random
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -24,7 +25,7 @@ sys.path.insert(0, str(HERE))
 from table.engine import Hand, SEAT_WINDS  # noqa: E402
 from table.players import make_player  # noqa: E402
 from table.prices import call_cost  # noqa: E402
-from table.prompt import legal_actions, parse, system_prompt, to_engine, user_prompt  # noqa: E402
+from table.prompt import NAME_PROMPT, label, legal_actions, parse, system_prompt, to_engine, user_prompt  # noqa: E402
 
 DISPLAY = {"claude": "Claude", "openai": "GPT", "gemini": "Gemini", "deepseek": "DeepSeek"}
 
@@ -38,9 +39,37 @@ def load_env():
                 os.environ.setdefault(k.strip(), v.strip().strip('"'))
 
 
+def choose_names(players, names, calls):
+    """Before hand 1 every AI picks its own stage name (one request each, logged like the moves)."""
+    nicks = []
+    for i, p in enumerate(players):
+        others = ", ".join(n for n in names if n != names[i])
+        msgs = [{"role": "user", "content": NAME_PROMPT.format(vendor=names[i], others=others)}]
+        nick = None
+        for attempt in (1, 2):
+            r = p.chat("You are a contestant on a comedy web show. Answer with JSON only.", msgs)
+            m = re.search(r"\{.*\}", r.text or "", re.S)
+            try:
+                d = json.loads(m.group(0)) if m else None
+            except json.JSONDecodeError:
+                d = None
+            at = datetime.fromisoformat(r.at) if r.at else None
+            calls.append({"seat": i, "who": names[i], "kind": "name", "attempt": attempt, "prompt": msgs[-1]["content"],
+                          "raw": r.text, "error": r.error, "seconds": round(r.seconds, 2), "usage": r.usage,
+                          "usd": call_cost(p.model, r.usage, at), "at": r.at, "parsed": d})
+            if d and d.get("name_zh") and d.get("name_en"):
+                nick = {k: str(d.get(k, "")).strip() for k in ("name_zh", "name_en", "why_zh", "why_en")}
+                break
+        nicks.append(nick)
+        print(f"  {names[i]:9s} name: {nick}", flush=True)
+    return nicks
+
+
 class Table:
-    def __init__(self, players, names, log_calls):
+    def __init__(self, players, names, log_calls, nicks=None):
         self.players, self.names, self.calls = players, names, log_calls
+        self.nicks = nicks or [None] * 4
+        self.labels = [label(self.nicks[i], names[i]) for i in range(4)]
         self.talk: list[dict] = []
         self.fallbacks = 0
 
@@ -54,8 +83,8 @@ class Table:
         p, legal = self.players[seat], legal_actions(kind, v)
         if hasattr(p, "options"):
             p.options = legal
-        sysp = system_prompt(self.names, self.names[seat])
-        msgs = [{"role": "user", "content": user_prompt(kind, v, self.names, self.talk, getattr(self, "hand_no", 1))}]
+        sysp = system_prompt(self.labels, self.labels[seat])
+        msgs = [{"role": "user", "content": user_prompt(kind, v, self.labels, self.talk, getattr(self, "hand_no", 1))}]
         answer = None
         for attempt in (1, 2):
             r = p.chat(sysp, msgs)
@@ -79,7 +108,7 @@ class Table:
             return a
         a = to_engine(answer)
         if a["type"] != "pass" and (a.get("say_zh") or a.get("say_en")):
-            self.talk.append({"who": self.names[seat], "action": answer["action"], "zh": a.get("say_zh", ""), "en": a.get("say_en", "")})
+            self.talk.append({"who": self.labels[seat], "action": answer["action"], "zh": a.get("say_zh", ""), "en": a.get("say_en", "")})
         print(f"  {self.names[seat]:9s} {answer['action']:12s} | {a.get('say_zh','')}", flush=True)
         return a
 
@@ -91,6 +120,7 @@ def main():
     ap.add_argument("--effort", default="off", help="off | low | medium | high (see table/players.py)")
     ap.add_argument("--dry-run", action="store_true", help="four random bots, no keys, no cost")
     ap.add_argument("--out", default=None, help="results subdirectory name (default: timestamp)")
+    ap.add_argument("--names", action="store_true", help="before hand 1, let every AI pick its own stage name")
     ap.add_argument("--continue-from", default=None, help="results dir of the previous hand: keep its seats, scores and "
                     "table talk, deal to the next seat (dealer rotates), write hand_NN+1.json into --out")
     a = ap.parse_args()
@@ -115,7 +145,10 @@ def main():
     out = HERE / "results" / run_id
     out.mkdir(parents=True, exist_ok=True)
     calls: list[dict] = []
-    table = Table(players, names, calls)
+    nicks = prev["meta"].get("nicks") if prev else None
+    if a.names and not prev:
+        nicks = choose_names(players, names, calls)
+    table = Table(players, names, calls, nicks)
     hand_no, dealer, scores = 1, 0, (0, 0, 0, 0)
     if prev:
         hand_no = prev["meta"].get("hand_no", 1) + 1
@@ -143,7 +176,7 @@ def main():
             "seconds": round(secs, 1),
             "seats": [{"seat": i, "wind": SEAT_WINDS[i], "name": names[i], "model": players[i].model,
                        "vendor": players[i].vendor, "thinking_sent": getattr(players[i], "sent", "")} for i in range(4)],
-            "fallbacks": table.fallbacks, "per_player": per, "usd_total": round(sum(d["usd"] for d in per.values()), 4)}
+            "nicks": table.nicks, "fallbacks": table.fallbacks, "per_player": per, "usd_total": round(sum(d["usd"] for d in per.values()), 4)}
     (out / f"hand_{hand_no:02d}.json").write_text(json.dumps({"meta": meta, "result": result, "events": hand.events,
                                                   "talk": table.talk, "calls": calls}, ensure_ascii=False, indent=1))
     write_summary(out, meta, result, table.talk[meta["talk_carried"]:], names)

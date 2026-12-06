@@ -12,7 +12,7 @@ Viewers like watching AIs play games. This one is less about playing strength th
 
 ## Rules
 
-Plain push-down win (推倒胡), the simplest common Chinese ruleset: 136 tiles, no flowers; pung, exposed / concealed / added kong and win, **no chow**; 4 sets + a pair, or seven pairs. Base 1 point, doubled for self-draw, full flush, all pungs, seven pairs, win on a kong replacement. A discarder pays the winner; on a self-draw all three pay. Several seats winning on one discard: nearest in turn order. Engine: `table/engine.py`, tests in `tests/`.
+Plain push-down win (推倒胡), the simplest common Chinese ruleset: 136 tiles, no flowers; chow (only from the previous seat), pung, exposed / concealed / added kong and win; 4 sets + a pair, or seven pairs. Base 1 point, doubled for self-draw, full flush, all pungs, seven pairs, win on a kong replacement. A discarder pays the winner; on a self-draw all three pay. Several seats winning on one discard: nearest in turn order. Engine: `table/engine.py`, tests in `tests/`.
 
 ## What a model sees and answers
 

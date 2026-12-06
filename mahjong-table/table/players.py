@@ -237,6 +237,10 @@ class RandomPlayer(Player):
     def chat(self, system, messages) -> Reply:
         import json
 
+        if not self.options:  # the naming question
+            n = self.rng.randrange(100)
+            return Reply(json.dumps({"name_zh": f"随机{n}号", "name_en": f"Random {n}", "why_zh": "随便起的。", "why_en": "Random."},
+                                    ensure_ascii=False), 0.0, {"input": 0, "output": 0}, at=_now())
         r = self.rng.random()
         if r < 0.03:
             return Reply("I think I'll discard something nice.", 0.0, {"input": 0, "output": 0}, at=_now())

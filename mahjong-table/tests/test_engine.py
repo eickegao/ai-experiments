@@ -82,7 +82,8 @@ def test_random_hands_finish():
 
         def bot(s, k, v):
             if k == "claim":
-                return {"type": rng.choice(v["options"] + ["pass"])}
+                verb, _, run = rng.choice(v["options"] + ["pass"]).partition(" ")
+                return {"type": verb, "tile": run} if run else {"type": verb}
             o = v["options"]
             if o["win"]:
                 return {"type": "win"}
@@ -94,5 +95,61 @@ def test_random_hands_finish():
         r = h.play(bot)
         assert r["type"] in ("win", "exhaustive_draw")
         total = sum(len(x) for x in h.hands) + sum(len(d) for d in h.discards) + len(h.wall) + sum(len(m["tiles"]) for ms in h.melds for m in ms)
-        assert total == 136 - (0 if r["type"] == "exhaustive_draw" or r["self_draw"] else 0)
+        assert total == 136 - (0 if r["type"] == "exhaustive_draw" or r["self_draw"] else 1)  # a discard win holds the tile in result["hand"]
         assert sum(r["scores"]) == 0
+
+
+def test_chow_runs():
+    from table.engine import chow_runs
+    assert chow_runs(W("34567s"), "5s") == [W("345s"), W("456s"), W("567s")]
+    assert chow_runs(W("12m"), "3m") == [W("123m")]
+    assert chow_runs(W("EE 12m"), "E") == []
+
+
+def test_chow_only_next_seat_and_pung_beats_chow():
+    # seat 0 discards 5s; seat 1 (next) can chow 4s-5s-6s; seat 2 can pung. Pung wins when seat 2 takes it.
+    h = _rigged(["5s 111m 222m 333m 99p E", "46s 147m 147p 258p ES", "55s 258m 369p WWN C", "369m 369s 147p ESW"], "NNNNCCCC")
+    seen = {}
+
+    def dec(seat, kind, v):
+        if kind == "claim":
+            seen[seat] = v["options"]
+            return {"type": "pung"} if "pung" in v["options"] else {"type": "pass"}
+        if seat == 0 and "5s" in v["hand"]:
+            return {"type": "discard", "tile": "5s"}
+        return {"type": "discard", "tile": v["options"]["drawn"] or v["hand"][-1]}
+    h2 = _rigged(["5s 111m 222m 333m 99p E", "46s 147m 147p 258p ES", "55s 258m 369p WWN C", "369m 369s 147p ESW"], "NNNNCCCCPPPP")
+    try:
+        h2.play(dec, max_events=8)
+    except RuntimeError:
+        pass
+    ev = [e for e in h2.events if e["t"] in ("pung", "chow")]
+    assert ev and ev[0]["t"] == "pung" and ev[0]["seat"] == 2
+    assert "chow 4s-5s-6s" in seen.get(1, []) or 1 not in seen  # seat 1 may be skipped once seat 2 punged
+    assert all(not any(o.startswith("chow") for o in seen.get(s, [])) for s in (2, 3))
+
+
+def test_chow_takes_tile_and_discards():
+    h = _rigged(["5s 111m 222m 333m 99p E", "46s 147m 147p 258p ES", "258m 369p WWN C 11s", "369m 369s 147p ESW"], "NNNNCCCCPPPP")
+
+    def dec(seat, kind, v):
+        if kind == "claim":
+            ch = [o for o in v["options"] if o.startswith("chow ")]
+            return {"type": "chow", "tile": ch[0][5:]} if ch else {"type": "pass"}
+        if seat == 0 and "5s" in v["hand"]:
+            return {"type": "discard", "tile": "5s"}
+        return {"type": "discard", "tile": v["options"]["drawn"] or v["hand"][-1]}
+    try:
+        h.play(dec, max_events=6)
+    except RuntimeError:
+        pass
+    ch = next(e for e in h.events if e["t"] == "chow")
+    assert ch["seat"] == 1 and ch["run"] == W("456s")
+    assert h.melds[1][0] == {"kind": "chow", "tiles": W("456s"), "from": 0}
+    nxt = h.events[ch["i"] + 1]
+    assert nxt["t"] == "discard" and nxt["seat"] == 1   # no draw after a chow
+    assert len(h.hands[1]) == 10
+
+
+def test_chow_meld_blocks_all_pungs():
+    assert "all_pungs" not in score(W("111m 222p EE"), [{"kind": "chow", "tiles": W("345s")}, {"kind": "pung", "tiles": W("CCC")}])[1]

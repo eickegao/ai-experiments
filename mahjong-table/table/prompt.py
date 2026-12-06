@@ -29,8 +29,10 @@ RULES (push-down win 推倒胡, no flowers)
   F green dragon (發), P white dragon (白).
 - Win (胡) with 4 sets + 1 pair (a set is a pung of three identical tiles or a run of three consecutive tiles in one suit;
   honors cannot make runs), or seven pairs. You may win on your own draw (自摸) or on another player's discard (点炮).
-- You may pung (碰) a discard if you hold two of it, or kong (杠) it if you hold three. NO chow (吃). On your own turn you may
-  kong four identical concealed tiles, or add the drawn tile to your own exposed pung. A kong draws a replacement tile.
+- You may pung (碰) any player's discard if you hold two of it, or kong (杠) it if you hold three. You may chow (吃) only
+  the discard of the player right before you (the seat on your left): use it with two of your tiles to make a run, written
+  "chow 4s-5s-6s". Priority: win > pung/kong > chow. After a pung or chow you discard without drawing. On your own turn you
+  may kong four identical concealed tiles, or add the drawn tile to your own exposed pung. A kong draws a replacement tile.
 - Scoring: base 1 point, doubled for each of: self-draw, full flush (one suit, no honors), all pungs, seven pairs, win on a
   kong replacement. A discarder pays the winner; on a self-draw all three pay.
 
@@ -53,7 +55,7 @@ def _tiles(ts):
 
 
 def _meld(m):
-    k = {"pung": "pung", "exposed_kong": "kong", "concealed_kong": "concealed kong", "added_kong": "kong"}[m["kind"]]
+    k = {"chow": "chow", "pung": "pung", "exposed_kong": "kong", "concealed_kong": "concealed kong", "added_kong": "kong"}[m["kind"]]
     return f"{k} {' '.join(m['tiles'])}"
 
 
@@ -120,3 +122,15 @@ def to_engine(answer: dict) -> dict:
         out["tile"] = tile
     out.update({k: answer[k] for k in ("say_zh", "say_en", "think_zh", "think_en") if k in answer})
     return out
+
+
+NAME_PROMPT = """You are {vendor}, an AI model. You are about to join a mahjong table on a comedy web show with three other AI
+models: {others}. The four of you will play push-down-win mahjong and trash-talk each other; the audience is Chinese-speaking.
+Before the game, pick your own stage name for the table: whatever you like, the name you want the audience and the other
+players to call you. Reply with one JSON object and nothing else:
+{{"name_zh": "Chinese stage name, max 4 characters", "name_en": "English stage name, max 2 words", "why_zh": "one sentence why, max 30 Chinese characters", "why_en": "one sentence why, max 20 words"}}"""
+
+
+def label(nick: dict | None, vendor: str) -> str:
+    """How a seat is named in prompts: "雀神 (Claude)" once names are chosen, else the vendor name."""
+    return f"{nick['name_zh']} / {nick['name_en']} ({vendor})" if nick else vendor

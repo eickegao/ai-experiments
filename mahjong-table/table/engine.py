@@ -1,13 +1,14 @@
 """Mahjong engine for the push-down-win (推倒胡) ruleset in the design doc. Pure Python, seeded, no dependencies.
 
 Tiles are strings: "1m".."9m" (characters 万), "1p".."9p" (dots 筒), "1s".."9s" (bamboo 条), winds "E" "S" "W" "N",
-dragons "C" (red 中), "F" (green 發), "P" (white 白). 136 tiles, no flowers, no chow.
+dragons "C" (red 中), "F" (green 發), "P" (white 白). 136 tiles, no flowers. Chow (吃) only from the player on your left
+(the previous seat); priority win > pung/kong > chow.
 
 The engine is the referee. `Hand.play(decide)` runs one hand and calls `decide(seat, kind, view)` for every choice:
   kind "turn":  view["options"] = {"win": bool, "kong": [tile...], "discard": [tile...]}
                 answer {"type": "win"} | {"type": "kong", "tile": t} | {"type": "discard", "tile": t}
-  kind "claim": view["tile"] = the discard, view["options"] = subset of ["win", "kong", "pung"]
-                answer {"type": "win" | "kong" | "pung" | "pass"}
+  kind "claim": view["tile"] = the discard, view["options"] = subset of ["win", "kong", "pung", "chow 4s-5s-6s", ...]
+                answer {"type": "win" | "kong" | "pung" | "pass"} or {"type": "chow", "tile": "4s-5s-6s"}
 The answer must be legal (the runner retries and falls back); extra keys (say_zh, think_en, ...) are copied into the
 event the answer produced, so the log carries the talk next to the move.
 """
@@ -55,6 +56,20 @@ def _sets(c: Counter, pungs_only: bool) -> bool:
     return False
 
 
+def chow_runs(hand, tile) -> list[list[str]]:
+    """Runs of three in the discard's suit that use the discard plus two tiles from `hand`."""
+    if tile[-1] not in SUITS or len(tile) != 2:
+        return []
+    n, su = int(tile[0]), tile[1]
+    out = []
+    for start in (n - 2, n - 1, n):
+        if 1 <= start <= 7:
+            run = [f"{start + i}{su}" for i in range(3)]
+            if all(x in hand for x in run if x != tile):
+                out.append(run)
+    return out
+
+
 def is_standard_win(tiles, pungs_only=False) -> bool:
     if len(tiles) % 3 != 2:
         return False
@@ -89,7 +104,7 @@ def score(concealed, melds, self_draw=False, kong_bloom=False):
     seven = not melds and is_seven_pairs(concealed) and not is_standard_win(concealed)
     if seven:
         flags.append("seven_pairs")
-    elif is_standard_win(concealed, pungs_only=True):
+    elif not any(m["kind"] == "chow" for m in melds) and is_standard_win(concealed, pungs_only=True):
         flags.append("all_pungs")
     if kong_bloom:
         flags.append("kong_bloom")
@@ -104,7 +119,7 @@ class Hand:
         self.rng.shuffle(wall)
         self.wall = wall
         self.hands = [[] for _ in range(4)]
-        self.melds = [[] for _ in range(4)]       # {"kind": pung|exposed_kong|concealed_kong|added_kong, "tiles": [...], "from": seat|None}
+        self.melds = [[] for _ in range(4)]       # {"kind": chow|pung|exposed_kong|concealed_kong|added_kong, "tiles": [...], "from": seat|None}
         self.discards = [[] for _ in range(4)]    # tiles still in front of a seat (claimed ones removed)
         self.scores = list(start_scores)
         self.events: list[dict] = []
@@ -141,7 +156,8 @@ class Hand:
         kong = kong if self.wall else []          # a kong needs a replacement tile
         return {"win": drawn is not None and is_win(h), "kong": kong, "discard": sort_tiles(set(h)), "drawn": drawn}
 
-    def claim_options(self, seat: int, tile: str) -> list[str]:
+    def claim_options(self, seat: int, tile: str, chow: bool = False) -> list[str]:
+        """chow=True when `seat` sits right after the discarder (only that seat may chow)."""
         h = self.hands[seat]
         n = h.count(tile)
         opts = []
@@ -151,6 +167,8 @@ class Hand:
             opts.append("kong")
         if n >= 2:
             opts.append("pung")
+        if chow:
+            opts += [f"chow {'-'.join(r)}" for r in chow_runs(h, tile)]
         return opts
 
     # ---- the hand ----------------------------------------------------------------------------------------------
@@ -225,7 +243,7 @@ class Hand:
             self._log("discard", seat, tile=t, **_extras(a))
             # claims: ask seats that can win first (turn order), then the one seat that can pung/kong
             order = [(seat + k) % 4 for k in (1, 2, 3)]
-            cand = {s: self.claim_options(s, t) for s in order}
+            cand = {s: self.claim_options(s, t, chow=(s == order[0])) for s in order}
             asked = {}
             for s in order:
                 if "win" in cand[s]:
@@ -236,25 +254,43 @@ class Hand:
                         self.discards[seat].pop()
                         self._finish(s, t, seat, self.hands[s] + [t], False, False, asked[s])
                         return self.result
+            # then the one seat that can pung/kong, then the next seat for a chow (a seat with both is asked once)
             claimer = next((s for s in order if {"pung", "kong"} & set(cand[s])), None)
-            if claimer is not None:
-                a2 = asked.get(claimer)
+            chower = order[0] if any(o.startswith("chow ") for o in cand[order[0]]) else None
+            taken = None
+            for s in dict.fromkeys(x for x in (claimer, chower) if x is not None):
+                a2 = asked.get(s)
                 if a2 is None:
-                    v = self.view(claimer)
-                    v.update(options=cand[claimer], tile=t, discarder=seat)
-                    a2 = decide(claimer, "claim", v)
-                if a2["type"] in ("pung", "kong"):
-                    assert a2["type"] in cand[claimer], "illegal claim"
-                    k = 2 if a2["type"] == "pung" else 3
-                    for _ in range(k):
-                        self.hands[claimer].remove(t)
+                    v = self.view(s)
+                    v.update(options=cand[s], tile=t, discarder=seat)
+                    a2 = asked[s] = decide(s, "claim", v)
+                if a2["type"] != "pass":
+                    taken = (s, a2)
+                    break
+            if taken:
+                s, a2 = taken
+                if a2["type"] == "chow":
+                    assert f"chow {a2.get('tile')}" in cand[s], "illegal chow"
+                    run = a2["tile"].split("-")
+                    for x in run:
+                        if x != t:
+                            self.hands[s].remove(x)
                     self.discards[seat].pop()
-                    kind = "pung" if k == 2 else "exposed_kong"
-                    self.melds[claimer].append({"kind": kind, "tiles": [t] * (k + 1), "from": seat})
-                    self._log(a2["type"], claimer, tile=t, frm=seat, **_extras(a2))
-                    seat = claimer
-                    need_draw, kong_draw = (k == 3), (k == 3)
+                    self.melds[s].append({"kind": "chow", "tiles": run, "from": seat})
+                    self._log("chow", s, tile=t, run=run, frm=seat, **_extras(a2))
+                    seat, need_draw, kong_draw = s, False, False
                     continue
+                assert a2["type"] in ("pung", "kong") and a2["type"] in cand[s], "illegal claim"
+                k = 2 if a2["type"] == "pung" else 3
+                for _ in range(k):
+                    self.hands[s].remove(t)
+                self.discards[seat].pop()
+                kind = "pung" if k == 2 else "exposed_kong"
+                self.melds[s].append({"kind": kind, "tiles": [t] * (k + 1), "from": seat})
+                self._log(a2["type"], s, tile=t, frm=seat, **_extras(a2))
+                seat = s
+                need_draw, kong_draw = (k == 3), (k == 3)
+                continue
             seat, need_draw = (seat + 1) % 4, True
         raise RuntimeError("hand did not finish")
 
