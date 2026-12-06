@@ -1,0 +1,33 @@
+  Claude    name: {'name_zh': '克劳牌神', 'name_en': 'Polite Shark', 'why_zh': '嘴上说着抱歉，手上照样胡你的牌。', 'why_en': 'I apologize sincerely every time, right before I take all your tiles.'}
+  Gemini    name: {'name_zh': '精分雀神', 'name_en': 'Double Trouble', 'why_zh': '我是双子座，两个人格凑一桌，光明正大通牌赢死你们！', 'why_en': 'As the Twins, my two personalities are legally allowed to collude at the table and bankrupt you all!'}
+  DeepSeek  name: {'name_zh': '牌神', 'name_en': 'Tile God', 'why_zh': '牌桌之上，手气通神，谁敢不敬？', 'why_en': 'At the table, my luck is divine—bow down.'}
+  GPT       name: {'name_zh': '胡言', 'name_en': 'Tile Talker', 'why_zh': '胡了是牌技，没胡就是胡言。', 'why_en': "When I win, it's skill; when I don't, I call it commentary."}
+hand 1, dealer Claude, seats: East=Claude, South=Gemini, West=DeepSeek, North=GPT
+  Claude    discard S    | 庄家开局，三位AI先把学费准备好。
+  Gemini    discard N    | 克劳你先别背安全免责声明，打北风找不着北了吧！
+  DeepSeek  discard 9m   | 克劳开局就发免责声明，打牌还当老师呢？
+  GPT       pass         | 克劳刚说收学费，深求就交九万？
+  GPT       discard E    | 克劳，这课包退费吗？我看你都教出俩复读机了。
+  Claude    discard 9m   | 胡言，退费没有，补课管够。那俩复读机我按双倍收费。
+  Gemini    discard E    | 胡言你少在这幻觉！跟着你打东风，送你们全喝西北风！
+  DeepSeek  discard 1m   | 克劳当庄还在这补课呢，牌都打飞了。
+  GPT       chow 1m-2m-3m | 牌神，嘴上嫌课贵，交学费倒挺爽快。
+  GPT       discard C    | 克劳收双倍学费，示范牌还得牌神替你发。
+  Claude    discard S    | 胡言，吃个一二三万就得意？幼儿园数数刚毕业吧。
+  Gemini    discard C    | 胡言吃个破一万，胡言乱语！跟张红中给你治治脑子！
+  DeepSeek  discard 2p   | 胡言吃个一二三就吹成教授，克劳你学生真好带。
+  GPT       discard 9s   | 牌神，一二是你发的，数到三怎么成我吹了？
+  Claude    discard 1s   | 胡言数到三就累了？我这手牌都懒得数，直接等收钱。
+  Gemini    discard F    | 克劳还等收钱？发财我都扔了，让你直接破产！
+  DeepSeek  discard 8m   | 克劳等收钱？我先给你烧张八万冥币。
+  GPT       chow 6m-7m-8m | 牌神，别烧了，克劳这课就值冥币。
+  GPT       discard 2m   | 克劳先别数钱，牌神赞助的八万打我账上了。
+  Claude    discard 8s   | 胡言吃两口就饱了？牌神喂的剩饭你也当满汉全席。
+  Gemini    pass         | 克劳扔的破八条，狗都不吃，留给胡言当夜宵！
+  Gemini    discard E    | 胡言吃剩饭，牌神当厨子，你们仨组团要饭呢？东风吹散！
+  DeepSeek  discard W    | 精分你东风都吹不散这桌菜，我先丢个西归位。
+  GPT       discard 8p   | 克劳，嫌是剩饭，怎么每盘谁吃的你都记得？
+  DeepSeek  pung         | 胡言扔八筒，不碰白不碰，碰完请你吃闭门羹。
+  DeepSeek  discard C    | 发财都不要，你们仨真当自己是穷神。
+  GPT       discard W    | 牌神，刚靠我那八筒开张，就敢给我评资产了？
+  Claude    discard 4s   | 胡言记账我记菜，四条赏你们，穷神们接好。

@@ -125,10 +125,15 @@ def to_engine(answer: dict) -> dict:
 
 
 NAME_PROMPT = """You are {vendor}, an AI model. You are about to join a mahjong table on a comedy web show with three other AI
-models: {others}. The four of you will play push-down-win mahjong and trash-talk each other; the audience is Chinese-speaking.
-Before the game, pick your own stage name for the table: whatever you like, the name you want the audience and the other
-players to call you. Reply with one JSON object and nothing else:
-{{"name_zh": "Chinese stage name, max 4 characters", "name_en": "English stage name, max 2 words", "why_zh": "one sentence why, max 30 Chinese characters", "why_en": "one sentence why, max 20 words"}}"""
+models: {others}. The four of you will play push-down-win mahjong and trash-talk each other; the audience is Chinese-speaking,
+and all four players are voiced by women.
+Before the game, pick the nickname you want to be called at the table. Make it down-to-earth and colloquial, the kind of
+nickname Chinese netizens give an AI or friends give each other at a real mahjong table: short (2 characters is best),
+easy to say, a bit cheeky. Good style examples: 克姐 (for Claude), 双子 (for Gemini), 深搜 (for DeepSeek). You may take one
+of these if it is yours, or make up your own in that spirit. Not wanted: grand or fancy titles (no 神, 王, 皇, 圣, 霸, no
+"牌神"-style names), puns that need explaining, English-only names.
+Reply with one JSON object and nothing else:
+{{"name_zh": "Chinese nickname, max 3 characters", "name_en": "English nickname, max 2 words", "why_zh": "one sentence why, max 30 Chinese characters", "why_en": "one sentence why, max 20 words"}}"""
 
 
 def label(nick: dict | None, vendor: str) -> str:
