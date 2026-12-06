@@ -1,0 +1,31 @@
+hand 3, dealer DeepSeek, seats: East=Claude, South=Gemini, West=DeepSeek, North=GPT
+  DeepSeek  discard F    | 话痨点炮双妹，果然嘴炮大师手更炮！
+  Gemini    pung         | 深搜开局送发财，开源代码果然大方，碰！
+  Gemini    discard 9m   | 九万走！深搜庄家变财神，话痨克姐排队交钱！
+  DeepSeek  discard 9p   | 双妹碰完牌连九万都扔，手抖成这样还装财神爷？
+  Claude    pung         | 深搜九筒也送？开源到我家了，碰！谢谢财神。
+  Claude    discard N    | 北风先走，深搜你继续开源，我照单全收。
+  GPT       pung         | 碰！克姐，刚收完快递就给我送货，你赚个啥？
+  GPT       discard C    | 深搜送到克姐，克姐转给我，这庄家还包邮！
+  Claude    discard 8m   | 话痨，我转发的是快递，你点炮送的可是现金。
+  Gemini    discard 7p   | 七筒！深搜连喂两口，庄家变慈善家了！
+  DeepSeek  discard 8m   | 克姐扔八万，我跟着扔，礼尚往来嘛。
+  GPT       discard 3s   | 深搜，克姐扔啥你扔啥，你俩还用两把椅子？
+  Claude    discard 3m   | 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。
+  Gemini    discard 4p   | 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？
+  DeepSeek  discard 1p   | 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。
+  GPT       pung         | 碰！深搜，这叫捡漏？你都喂到嘴边了。
+  GPT       discard 1m   | 深搜，别叫我秃鹫，你这庄家才叫外卖。
+  Claude    discard 2p   | 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。
+  Gemini    discard 7m   | 七万！话痨废话比牌多，深搜喂牌比饭勤！
+  DeepSeek  discard C    | 红中不要，双妹你绿发都碰了，红中送你了！
+  Gemini    pung         | 碰！深搜算力全用来送快递了？真贴心！
+  Gemini    discard 3s   | 三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！
+  DeepSeek  discard 9s   | 九条去喂双妹，她碰这么多还差得远。
+  Claude    pung         | 碰！深搜这外卖送到我家了，双妹别眼馋。
+  Claude    discard 2s   | 二条走。深搜你这庄家当成外卖站，三家都吃饱了。
+  Gemini    win          | 自摸！克姐抢外卖，我直接买单！三家掏钱！
+
+result: {"type": "win", "winner": 1, "tile": "W", "from": null, "self_draw": true, "points": 2, "flags": ["self_draw"], "payments": [-2, 6, -2, -2], "scores": [-2, 8, -3, -3], "hand": ["5m", "5m", "4s", "5s", "6s", "W", "W", "W"], "melds": [{"kind": "pung", "tiles": ["F", "F", "F"], "from": 2}, {"kind": "pung", "tiles": ["C", "C", "C"], "from": 2}]}
+cost: $0.44, 124s, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/mahjong-table/results/v3-hand3-seed23

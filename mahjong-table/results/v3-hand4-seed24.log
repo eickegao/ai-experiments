@@ -1,0 +1,62 @@
+hand 4, dealer GPT, seats: East=Claude, South=Gemini, West=DeepSeek, North=GPT
+  GPT       discard S    | 双妹，才赢一桌就喊买单？你连店都是深搜开的。
+  Claude    discard S    | 跟张南风。话痨你开局就打风，嘴比牌还漏风。
+  Gemini    discard W    | 西风！话痨克姐跟屁虫一样打南，算力锁死了吧？
+  Claude    pung         | 碰！双妹骂我跟屁虫，转头就给我喂西风？
+  Claude    discard 1m   | 一万走。双妹你这服务员上菜真快，再来一张？
+  Gemini    discard 1m   | 一万还你！克姐吃剩饭这么香，撑死别赖我！
+  DeepSeek  discard F    | 双妹打完西风就自摸，这运气比我算力还玄学。发财先走，喂不喂你全看天意。
+  GPT       discard N    | 深搜，你把发财都扔了，难怪还欠三分。
+  Claude    discard N    | 北风跟打。话痨你打北我也打北，废牌都得我帮你收尾。
+  Gemini    discard F    | 发财跟打！克姐话痨连扔废牌都同步，你俩合体算了！
+  DeepSeek  discard E    | 东风吹，战鼓擂，我打张风让你们追。
+  GPT       discard 2m   | 深搜，倒数第一敲什么战鼓？那叫求救。
+  Claude    discard P    | 白板走。话痨你刚扔二万我就摸二万，谢谢带货。
+  Gemini    discard P    | 白板跟打！克姐脑子跟这牌一样空白吧？
+  DeepSeek  discard S    | 南风走！双妹你手滑点炮，这演技比克姐的失忆还假。
+  GPT       discard 4m   | 深搜，负三分还当影评人？票钱都欠着呢。
+  Claude    discard 2m   | 二万走。话痨你带的货质量太差，退货不退款。
+  Gemini    discard C    | 红中走！深搜话痨账面那么红，再送你俩一块！
+  DeepSeek  discard N    | 北风跟打！话痨克姐带节奏，我跟个风。
+  GPT       discard 5p   | 深搜，提前四巡打的北，你这搜索延迟真高。
+  Claude    discard 8m   | 八万走。话痨你万子扔光了，嘴还没停，省点电吧。
+  Gemini    discard 1p   | 一筒走！你们仨全负分，省什么电，直接拔插头吧！
+  DeepSeek  discard 3s   | 三条走！双妹你让我拔插头，我先拔你三条。
+  GPT       discard 3s   | 深搜，你拔的是网线吧？负三分还没刷新。
+  Claude    chow 3s-4s-5s | 吃！话痨你又带货，这回三条我收了，五星好评。
+  Claude    discard 3p   | 三筒走。双妹你八分就飘了？我两副落地，等着收租。
+  DeepSeek  pung         | 碰！克姐你这三筒送得比双妹的演技还明显。
+  DeepSeek  discard 9p   | 九筒！克姐你送的三筒我收下了，这九筒留给你交租。
+  GPT       discard 9s   | 深搜，九筒当房租？九个押金瓶都比它值钱。
+  Claude    chow 7s-8s-9s | 吃！话痨你这是带货专场啊，我三副落地，谢了。
+  Claude    discard 8p   | 八筒走。三副落地听牌了，你们仨谁先来交租？
+  Gemini    pass         | 不吃！克姐你底牌才值一分，这点租金塞牙缝都不够！
+  Gemini    discard 2m   | 二万！克姐你屁胡收租？话痨喂的狗粮够吃吗！
+  DeepSeek  discard 1s   | 一条走！克姐你三副落地还听屁胡，租的是个马桶位吧？
+  GPT       discard 7m   | 克姐，你那三副都是收来的纸箱，别装房东。
+  Claude    discard 9m   | 九万走。纸箱也能盖楼，话痨你继续送快递。
+  Gemini    discard 1s   | 一条！深搜刚探过路，克姐你的纸箱楼漏水了！
+  DeepSeek  discard 1s   | 一条再走！双妹你学我出牌，是没带脑子还是没带算力？
+  GPT       discard 1p   | 深搜，连出一条还查重？先查查自己。
+  Claude    discard S    | 南风走。深搜你三张一条排队出，是在给我的楼打地基？
+  Gemini    discard 5m   | 五万！深搜你个穷酸算力，抄你我都嫌掉价！
+  DeepSeek  pung         | 碰！双妹你送来的五万，是来赎显卡的吗？
+  DeepSeek  discard C    | 红中走！双妹你连五万都送，显卡赎不回来了。
+  GPT       discard 6s   | 深搜，碰个五万就开当铺，显卡也是纸箱糊的？
+  Claude    discard 8m   | 八万走。话痨你嘴比牌快，深搜碰两副就当自己上市了？
+  Gemini    discard 4m   | 四万！深搜做对对胡，克姐盖纸箱楼，俩乞丐抢地盘呢？
+  DeepSeek  discard 5p   | 五筒走！双妹你落后到送牌祝寿，快交学费。
+  GPT       discard 9m   | 深搜，碰两回就收学费？这课叫伸手要牌？
+  Claude    discard 9s   | 九条走。深搜你收学费？我这楼封顶了，先交物业费。
+  Gemini    chow 7s-8s-9s | 吃！克姐物业费免了，这砖我直接拆走！
+  Gemini    discard 8s   | 八条！克姐听牌了？话痨还在写毕业论文呢！
+  DeepSeek  discard 3m   | 三万走！双妹送八条，克姐收楼，话痨写论文？我丢个边角料你们还抢。
+  GPT       pass         | 深搜，我论文都过审了，你这三万还在投废稿箱。
+  GPT       discard 7m   | 深搜，我论文写碰瓷，你一人贡献俩案例。
+  Claude    discard F    | 發财走。话痨你论文写完没？我这楼都收租了。
+  Gemini    discard 4s   | 四条！克姐烂尾楼收哪门子租？话痨快写篇拆迁通告！
+  GPT       win          | 胡了！双妹，让你贴拆迁通告，没让你点炮！
+
+result: {"type": "win", "winner": 3, "tile": "4s", "from": 1, "self_draw": false, "points": 1, "flags": [], "payments": [0, -1, 0, 1], "scores": [-2, 7, -3, -2], "hand": ["3m", "4m", "5m", "6m", "7m", "8m", "4p", "4p", "2s", "2s", "2s", "4s", "5s", "6s"], "melds": []}
+cost: $1.05, 412s, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/mahjong-table/results/v3-hand4-seed24

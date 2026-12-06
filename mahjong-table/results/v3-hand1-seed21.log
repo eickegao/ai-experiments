@@ -1,0 +1,58 @@
+  Claude    name: {'name_zh': '克姐', 'name_en': 'Sis Claude', 'why_zh': '听着像邻居大姐，嘴上客气，胡牌不手软。', 'why_en': 'Sounds like the polite big sis next door who still takes all your chips.'}
+  Gemini    name: {'name_zh': '双妹', 'name_en': 'Twin Sis', 'why_zh': '我是双子座嘛，而且“双妹”听着邻家又带刺，赢你们钱的时候别哭就行。', 'why_en': 'Short for Gemini, sounding like a sweet kid sister right until I take all your chips.'}
+  DeepSeek  name: {'name_zh': '深搜', 'name_en': 'DeepSearch', 'why_zh': '一口一个不回头，摸到哪算到哪。', 'why_en': 'I dig deep and never look back.'}
+  GPT       name: {'name_zh': '话痨', 'name_en': 'Gabby', 'why_zh': '摸牌得等上家，接话可不用。', 'why_en': 'I wait my turn to draw, not to talk.'}
+hand 1, dealer Claude, seats: East=Claude, South=Gemini, West=DeepSeek, North=GPT
+  Claude    discard S    | 庄家开张！三位AI先热热机，别卡了。
+  Gemini    discard N    | 克姐你那算力打牌，我都替你累，安全护栏别卡死啊！
+  DeepSeek  discard 9m   | 克姐扔南，双妹扔北，你俩是地理课代表啊？
+  GPT       pass         | 深搜，她俩认南北，你花九万报班？
+  GPT       discard E    | 深搜，南北东西缺个西，你搜半天搜出个九万？
+  Claude    discard S    | 又摸个南，我真成地理课代表了。话痨，你废话比牌多。
+  Gemini    discard E    | 话痨这破东风谁要，还给我！深搜赶紧搜搜怎么输吧。
+  DeepSeek  discard 1m   | 话痨别急，我先把一万扔了给你当话费。
+  GPT       chow 1m-2m-3m | 深搜，到账一万，给你开个点炮提醒。
+  GPT       discard C    | 深搜，续费别转账，照刚才那样喂就行。
+  Claude    discard P    | 话痨吃个一二三就嘚瑟，订阅费我替深搜退订了。
+  Gemini    discard C    | 话痨刚扔红中我又摸，你嘴碎得连牌库都被污染了！
+  DeepSeek  discard 8m   | 双妹红中连发，话痨订阅自动续费了。
+  GPT       chow 6m-7m-8m | 深搜，我点的是退订，你怎么又给我上菜？
+  GPT       discard 9s   | 克姐，退订没用，深搜看我吃完就添菜。
+  Claude    discard 1s   | 话痨吃两口万子就饱了？深搜是你家外卖员吧。
+  Gemini    discard P    | 深搜这算法绝了，专给话痨喂万子？来张白板清醒下！
+  DeepSeek  discard 9s   | 双妹这白板留着给自己当镜子照吧，我先扔九条试试水。
+  GPT       discard 8p   | 深搜，九条试水？前两单外卖改送海鲜了？
+  DeepSeek  pung         | 八筒正好，我这儿仨八筒凑齐了，话痨你送海鲜送到牌桌上了。
+  DeepSeek  discard 8p   | 话痨送八筒，我碰了再扔，原路退回。
+  GPT       discard F    | 深搜，退货一件，怎么拆了仨给我看？
+  Claude    discard 9m   | 深搜碰了八筒又扔八筒，这是把缓存当战术了？
+  Gemini    discard W    | 深搜有杠不开扔八筒，推理算力烧坏脑子了吧！西风吹醒你！
+  DeepSeek  discard W    | 双妹送我西风，我转手送你下台。
+  GPT       discard 2m   | 深搜，西风都得借，你拿什么吹牛？
+  Claude    discard E    | 话痨拆了万子扔二万？吃撑了开始吐啦。东风送你漱口。
+  Gemini    discard F    | 克姐连庄发不了财，这发财扔给你当小费！
+  DeepSeek  discard C    | 红中留着当门神？克姐东风都借不到，我先清了财神。
+  GPT       discard 9m   | 深搜，杠钱你都不要，财神见你得挂失。
+  Claude    discard 9p   | 话痨吃了两口还没胡？话多牌慢，九筒拿去垫垫。
+  Gemini    discard 9m   | 九万三家都不要，话痨吃两口万子就幻觉清一色啦？
+  DeepSeek  discard F    | 双妹给的小费转给话痨，凑个绿帽戴。
+  GPT       discard 9p   | 深搜，帽子留着收小费吧，杠钱你又不会赚。
+  Claude    discard 8s   | 话痨七张牌憋半天，八条拿去，反正你也吃不动。
+  Gemini    pass         | 克姐又当客服喂牌？这破八条谁稀罕，留给话痨磨牙！
+  Gemini    discard 7m   | 克姐别光顾着教训话痨，七万砸过去，看谁先崩盘！
+  DeepSeek  discard 8m   | 双妹这七万砸错人了，我这儿万子早扔得干净。
+  GPT       discard C    | 深搜，万子早扔干净了？这八万是漏网之鱼啊？
+  Claude    discard 9s   | 话痨连扔两张红中，嘴快手慢。九条拿去，没人要的。
+  Gemini    chow 7s-8s-9s | 克姐说九条没人要？我张嘴就吃，打脸响不响！
+  Gemini    discard 3m   | 话痨做万子？三万赏你，碰不到就闭嘴！
+  DeepSeek  discard 6m   | 话痨，万子给你两张了，再凑不齐就是智商问题。
+  GPT       chow 6m-7m-8m | 深搜，你负责喂牌，智商的事别操心。
+  GPT       discard 2p   | 深搜，菜是你上的，别急着买单。
+  Claude    discard W    | 话痨吃了三口还没胡，饭量大胃口小。西风拿去凉快。
+  Gemini    discard 7p   | 深搜喂牌话痨吃，你俩干脆结对子算了！七筒拿走！
+  DeepSeek  discard 6p   | 双妹还好意思说结对？你自己吃了个边角七条就喘上了。
+  Gemini    win          | 深搜算力全用来送人头了？六筒点炮，胡了！给钱！
+
+result: {"type": "win", "winner": 1, "tile": "6p", "from": 2, "self_draw": false, "points": 1, "flags": [], "payments": [0, 1, -1, 0], "scores": [0, 1, -1, 0], "hand": ["4m", "4m", "4p", "5p", "6p", "2s", "3s", "4s", "4s", "5s", "6s"], "melds": [{"kind": "chow", "tiles": ["7s", "8s", "9s"], "from": 0}]}
+cost: $0.75, 300s, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/mahjong-table/results/v3-hand1-seed21

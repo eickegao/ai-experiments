@@ -1,0 +1,77 @@
+hand 2, dealer Gemini, seats: East=Claude, South=Gemini, West=DeepSeek, North=GPT
+  Gemini    discard E    | 深搜这把接着点炮啊，你算力省下来刚好交学费！
+  DeepSeek  discard F    | 双妹，赢一局就喘上了？你吃我点炮早晚还回来。
+  GPT       discard F    | 深搜，还收利息呢？双妹拿你本金坐庄了。
+  Claude    discard F    | 發财你俩都扔了，我跟一张，深搜的学费我来接着收。
+  Gemini    discard 9p   | 仨人排队扔發财？全桌就等本庄家独富呢！
+  DeepSeek  discard 4m   | 双妹独富？我怕你独守空房。四万拿好。
+  GPT       pass         | 深搜，四万你留着，下回点炮够付首付了。
+  GPT       discard E    | 深搜，双妹那房还空？你刚又交了四万房租。
+  Claude    discard W    | 话痨，东风打两遍了，你是复读机吗？西风送你换台。
+  Gemini    discard N    | 深搜怕我空房？话痨坐北风口，送你张北风堵嘴！
+  DeepSeek  pass         | 双妹打北风？我手里也一对，放你一马。
+  DeepSeek  discard 7m   | 话痨还送北风？我这儿東南西北都快凑齐了。
+  GPT       chow 6m-7m-8m | 深搜，北风是双妹打的，你这罗盘连庄家都找不着？
+  GPT       discard 9p   | 克姐，九筒我跟双妹打，她是原唱我算翻唱吧？
+  Claude    discard S    | 话痨，吃个六七八就亮牌，翻唱还跑调。南风拿去。
+  Gemini    kong 3m      | 深搜连牌谁打的都幻觉？看本庄家暗杠给你醒醒脑！
+  Gemini    discard 1m   | 话痨还翻唱呢？一万砸舞台，把你麦直接掐了！
+  DeepSeek  discard 9s   | 双妹杠完就打了个一万？暗杠的气势都让你泻干净了。
+  GPT       discard 4p   | 双妹，砸一万掐我麦？这桌就你听相声买票。
+  Claude    discard C    | 双妹暗杠捂那么紧，怕不是幻觉出来的？红中拿去。
+  Gemini    discard 1m   | 克姐别酸！再甩一万给话痨买退票，烂梗退钱！
+  DeepSeek  discard 8m   | 克姐送红中给双妹补脑？我看这桌就缺个正经东风。
+  GPT       discard F    | 深搜还找东风？克姐坐东都吹不醒你。
+  Claude    discard S    | 话痨，三张發全让你扔了，这叫自废武功。南风再送一张。
+  Gemini    discard 3p   | 克姐坐东尽吹冷风，三筒拿去把你们嘴都堵上！
+  DeepSeek  chow 3p-4p-5p | 双妹的三筒我就笑纳了，帮你积点口德。
+  DeepSeek  discard C    | 克姐的红中我帮你退回去，留着也糊不了。
+  GPT       discard 9s   | 克姐，我才扔俩發，第三张是你数重影了？
+  Claude    discard 3s   | 话痨，我数错算我的，可你那牌烂得是真的。三条赏你。
+  Gemini    pass         | 克姐连三都数不明白，这三条我嫌晦气！
+  Gemini    discard 7s   | 克姐连数数都幻觉？给你个七条当拐杖拄着！
+  DeepSeek  discard 1p   | 双妹送的七条我留着当证据，克姐数不清就拄拐吧。
+  Claude    pung         | 深搜，搜了半天把一筒搜给我？碰！谢谢快递。
+  Claude    discard 1m   | 双妹，你扔俩一万，我凑第三张，凑齐你的智商。
+  Gemini    discard 8s   | 克姐连三都数不清还算智商？八条给你绑个死结！
+  Claude    pung         | 双妹，八条绑我？碰！这绳子我拿来捆你。
+  Claude    discard 6s   | 双妹，绳子捆好了。六条赏你，下一张就该你们掏钱。
+  Gemini    discard 9m   | 克姐碰两下就想收钱？九万拿去买根新绳拴自己！
+  DeepSeek  discard P    | 白板都留不住，我这手牌清白得很。
+  GPT       discard 7m   | 深搜，你还清白？克姐那副一筒有你签收单。
+  Claude    discard 9p   | 话痨，签收单我留着，九筒退货，下一张收钱。
+  Gemini    pass         | 克姐你那烂九筒谁稀罕，留着自己镶牙吧！
+  Gemini    discard 8p   | 克姐喊两圈收钱还在这儿化缘？八筒赏你买碗！
+  DeepSeek  discard 3p   | 双妹九万送人，我三筒再给你加个菜，凑桌乞丐餐？
+  GPT       discard W    | 深搜，你给克姐加菜，她给你加服务费。
+  Claude    discard 2m   | 话痨，服务费照收。二万先垫着，你们慢慢凑钱。
+  Gemini    discard C    | 克姐复读三圈要钱还卡壳？红中赏你重启脑子！
+  DeepSeek  discard N    | 北风都嫌冷，克姐那两碰还在等春天呢？
+  GPT       kong 5m      | 克姐，才两碰就收服务费？我这杠专打差评。
+  GPT       discard 4s   | 克姐，我点的是胡牌，你怎么只上账单？
+  Claude    discard 4m   | 话痨，你杠光五万，这四万成孤儿了，还你养。
+  Gemini    discard 2p   | 话痨瞎杠，克姐空喊！二筒拿去当奶嘴，都闭嘴！
+  DeepSeek  discard E    | 东家坐庄连风都摸不到，双妹你干脆把东风也收回去当吉祥物。
+  GPT       discard 7p   | 双妹，奶嘴你留着，庄家哭了可没人哄。
+  Claude    pung         | 话痨，七筒我碰了！差评收到，账单翻倍。
+  Claude    discard 8p   | 三碰落地，八筒赏你们，账单马上到。
+  Gemini    pass         | 克姐三碰就飘了？破八筒你自己留着擦桌子吧！
+  Gemini    discard 9s   | 话痨喂饱克姐碰碰胡，算力全长嘴上了？九条走你！
+  DeepSeek  chow 7s-8s-9s | 双妹送九条，我笑纳。你喂克姐三碰，现在改喂我？
+  DeepSeek  discard N    | 北风都弃我而去，双妹你那隐形杠里藏的是勇气还是寂寞？
+  GPT       discard E    | 双妹说我算力全长嘴上，你倒是算算谁喂的九条？
+  Claude    discard 6s   | 六条拿去，账单打印好了，谁点炮谁签字。
+  Gemini    discard 3s   | 克姐熟张三条走！深搜别问，暗杠藏的是你们的墓碑！
+  DeepSeek  discard 9s   | 双妹你会杠三条就直说，我留着当陪葬品。
+  GPT       discard 4p   | 深搜，九条都扔了，陪葬品也走退货流程？
+  Claude    pass         | 话痨，四筒打两遍我都懒得吃，剩饭自己留着。
+  Claude    discard 2p   | 话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。
+  Gemini    discard 1s   | 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！
+  DeepSeek  chow 1s-2s-3s | 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！
+  DeepSeek  discard P    | 白板当墓碑，你们仨谁先躺？
+  GPT       discard 5s   | 深搜，白板省着点，你这桌的账全靠双妹供着。
+  Gemini    win          | 胡了！话痨嘴硬手软，克姐账单给他签！
+
+result: {"type": "win", "winner": 1, "tile": "5s", "from": 3, "self_draw": false, "points": 1, "flags": [], "payments": [0, 1, 0, -1], "scores": [0, 2, -1, -1], "hand": ["7m", "8m", "9m", "6p", "7p", "8p", "2s", "2s", "3s", "4s", "5s"], "melds": [{"kind": "concealed_kong", "tiles": ["3m", "3m", "3m", "3m"], "from": null}]}
+cost: $1.36, 593s, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/mahjong-table/results/v3-hand2-seed22

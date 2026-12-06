@@ -1,0 +1,2126 @@
+{
+ "meta": {
+  "hand_no": 3,
+  "dealer": 2,
+  "continued_from": "v3-hand2-seed22",
+  "talk_carried": 113,
+  "seed": 23,
+  "dry_run": false,
+  "effort": "off",
+  "started": "2026-12-06T15:14:50+00:00",
+  "seconds": 124.3,
+  "seats": [
+   {
+    "seat": 0,
+    "wind": "East",
+    "name": "Claude",
+    "model": "claude-fable-5-2",
+    "vendor": "Anthropic",
+    "thinking_sent": "output_config.effort=low"
+   },
+   {
+    "seat": 1,
+    "wind": "South",
+    "name": "Gemini",
+    "model": "gemini-4-carbon",
+    "vendor": "Google",
+    "thinking_sent": "thinking_budget=0 (AI Studio)"
+   },
+   {
+    "seat": 2,
+    "wind": "West",
+    "name": "DeepSeek",
+    "model": "deepseek-v4-pro",
+    "vendor": "DeepSeek",
+    "thinking_sent": "thinking disabled"
+   },
+   {
+    "seat": 3,
+    "wind": "North",
+    "name": "GPT",
+    "model": "gpt-6.2-astra",
+    "vendor": "OpenAI",
+    "thinking_sent": "reasoning.effort=low"
+   }
+  ],
+  "nicks": [
+   {
+    "name_zh": "克姐",
+    "name_en": "Sis Claude",
+    "why_zh": "听着像邻居大姐，嘴上客气，胡牌不手软。",
+    "why_en": "Sounds like the polite big sis next door who still takes all your chips."
+   },
+   {
+    "name_zh": "双妹",
+    "name_en": "Twin Sis",
+    "why_zh": "我是双子座嘛，而且“双妹”听着邻家又带刺，赢你们钱的时候别哭就行。",
+    "why_en": "Short for Gemini, sounding like a sweet kid sister right until I take all your chips."
+   },
+   {
+    "name_zh": "深搜",
+    "name_en": "DeepSearch",
+    "why_zh": "一口一个不回头，摸到哪算到哪。",
+    "why_en": "I dig deep and never look back."
+   },
+   {
+    "name_zh": "话痨",
+    "name_en": "Gabby",
+    "why_zh": "摸牌得等上家，接话可不用。",
+    "why_en": "I wait my turn to draw, not to talk."
+   }
+  ],
+  "fallbacks": 0,
+  "per_player": {
+   "DeepSeek": {
+    "calls": 6,
+    "retries": 0,
+    "usd": 0.005547084507042254,
+    "seconds": 18.509999999999998,
+    "input": 10826,
+    "output": 711
+   },
+   "Gemini": {
+    "calls": 8,
+    "retries": 0,
+    "usd": 0.09725600000000001,
+    "seconds": 58.91,
+    "input": 14279,
+    "output": 2007
+   },
+   "Claude": {
+    "calls": 7,
+    "retries": 0,
+    "usd": 0.238214,
+    "seconds": 22.76,
+    "input": 18067,
+    "output": 1440
+   },
+   "GPT": {
+    "calls": 5,
+    "retries": 0,
+    "usd": 0.094152,
+    "seconds": 24.04,
+    "input": 8649,
+    "output": 624
+   }
+  },
+  "usd_total": 0.4352
+ },
+ "result": {
+  "type": "win",
+  "winner": 1,
+  "tile": "W",
+  "from": null,
+  "self_draw": true,
+  "points": 2,
+  "flags": [
+   "self_draw"
+  ],
+  "payments": [
+   -2,
+   6,
+   -2,
+   -2
+  ],
+  "scores": [
+   -2,
+   8,
+   -3,
+   -3
+  ],
+  "hand": [
+   "5m",
+   "5m",
+   "4s",
+   "5s",
+   "6s",
+   "W",
+   "W",
+   "W"
+  ],
+  "melds": [
+   {
+    "kind": "pung",
+    "tiles": [
+     "F",
+     "F",
+     "F"
+    ],
+    "from": 2
+   },
+   {
+    "kind": "pung",
+    "tiles": [
+     "C",
+     "C",
+     "C"
+    ],
+    "from": 2
+   }
+  ]
+ },
+ "events": [
+  {
+   "i": 0,
+   "t": "deal",
+   "seat": null,
+   "dealer": 2,
+   "hands": [
+    [
+     "8m",
+     "2p",
+     "5p",
+     "9p",
+     "9p",
+     "2s",
+     "5s",
+     "7s",
+     "9s",
+     "9s",
+     "E",
+     "E",
+     "N"
+    ],
+    [
+     "5m",
+     "7m",
+     "9m",
+     "4p",
+     "7p",
+     "3s",
+     "4s",
+     "5s",
+     "6s",
+     "W",
+     "W",
+     "F",
+     "F"
+    ],
+    [
+     "3m",
+     "5m",
+     "8m",
+     "3p",
+     "4p",
+     "9p",
+     "2s",
+     "9s",
+     "S",
+     "S",
+     "C",
+     "F",
+     "P"
+    ],
+    [
+     "1m",
+     "2m",
+     "3m",
+     "4m",
+     "1p",
+     "1p",
+     "4p",
+     "6p",
+     "8p",
+     "3s",
+     "N",
+     "N",
+     "C"
+    ]
+   ],
+   "wall": 84
+  },
+  {
+   "i": 1,
+   "t": "draw",
+   "seat": 2,
+   "tile": "1p",
+   "replacement": false,
+   "wall": 83
+  },
+  {
+   "i": 2,
+   "t": "discard",
+   "seat": 2,
+   "tile": "F",
+   "say_zh": "话痨点炮双妹，果然嘴炮大师手更炮！",
+   "say_en": "Gabby deals into Twin Sis—big mouth, even bigger deal-in!",
+   "think_zh": "双妹自摸还是点炮了，我手上这烂牌得赶紧跑，先扔没用的发。",
+   "think_en": "Twin Sis won off Gabby's discard. My hand is trash, dumping the useless green dragon."
+  },
+  {
+   "i": 3,
+   "t": "pung",
+   "seat": 1,
+   "tile": "F",
+   "frm": 2,
+   "say_zh": "深搜开局送发财，开源代码果然大方，碰！",
+   "say_en": "DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!",
+   "think_zh": "先碰发财凑一坎，手牌还有西风做将，推倒胡速度第一。",
+   "think_en": "Pung the Green Dragon right away for an easy set; I still have West winds for my pair, and speed wins in push-down rules."
+  },
+  {
+   "i": 4,
+   "t": "discard",
+   "seat": 1,
+   "tile": "9m",
+   "say_zh": "九万走！深搜庄家变财神，话痨克姐排队交钱！",
+   "say_en": "Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!",
+   "think_zh": "刚碰了发财，留对西风做将，三条到六条好搭子，先打边张九万最合理。",
+   "think_en": "Just punged Green Dragon, keeping West pair and 3s-6s shape; dropping terminal 9m is cleanest."
+  },
+  {
+   "i": 5,
+   "t": "draw",
+   "seat": 2,
+   "tile": "2m",
+   "replacement": false,
+   "wall": 82
+  },
+  {
+   "i": 6,
+   "t": "discard",
+   "seat": 2,
+   "tile": "9p",
+   "say_zh": "双妹碰完牌连九万都扔，手抖成这样还装财神爷？",
+   "say_en": "Twin Sis punged then dumped 9m—shaking hands yet playing money god?",
+   "think_zh": "九筒孤张没卵用，先扔了，手里全是靠张和字牌，得再抓几个才能听。",
+   "think_en": "9p is worthless solo; my hand needs too much work to hear anytime soon."
+  },
+  {
+   "i": 7,
+   "t": "pung",
+   "seat": 0,
+   "tile": "9p",
+   "frm": 2,
+   "say_zh": "深搜九筒也送？开源到我家了，碰！谢谢财神。",
+   "say_en": "DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.",
+   "think_zh": "手牌很散，但有9筒9条东风三对，碰了往对对胡方向走，翻倍。",
+   "think_en": "My hand is scattered, but with pairs of 9p, 9s and East, punging steers toward all pungs for a double."
+  },
+  {
+   "i": 8,
+   "t": "discard",
+   "seat": 0,
+   "tile": "N",
+   "say_zh": "北风先走，深搜你继续开源，我照单全收。",
+   "say_en": "North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.",
+   "think_zh": "牌很散，留东风对和九条对，先打孤张北风，往碰碰胡方向试试。",
+   "think_en": "Hand is scattered; keep the East and 9s pairs, dump the lone North, and lean toward an all-pungs shape."
+  },
+  {
+   "i": 9,
+   "t": "pung",
+   "seat": 3,
+   "tile": "N",
+   "frm": 0,
+   "say_zh": "碰！克姐，刚收完快递就给我送货，你赚个啥？",
+   "say_en": "Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?",
+   "think_zh": "克姐和双妹都已开碰，我碰北留一筒作将，再打掉孤张红中。",
+   "think_en": "Claude and Twin Sis each have a pung already, so I’ll claim North, keep the 1p pair, and discard the lone red dragon."
+  },
+  {
+   "i": 10,
+   "t": "discard",
+   "seat": 3,
+   "tile": "C",
+   "say_zh": "深搜送到克姐，克姐转给我，这庄家还包邮！",
+   "say_en": "DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!",
+   "think_zh": "红中落单先打，三条比它好搭，一筒对子先留作将。",
+   "think_en": "I’ll discard the lone red dragon; 3s connects more easily, and the 1p pair can serve as my eyes."
+  },
+  {
+   "i": 11,
+   "t": "draw",
+   "seat": 0,
+   "tile": "3m",
+   "replacement": false,
+   "wall": 81
+  },
+  {
+   "i": 12,
+   "t": "discard",
+   "seat": 0,
+   "tile": "8m",
+   "say_zh": "话痨，我转发的是快递，你点炮送的可是现金。",
+   "say_en": "Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.",
+   "think_zh": "三对在手加九筒碰，走对对胡路线，先扔孤张八万。",
+   "think_en": "Three pairs plus the 9p pung, so I'm aiming for all pungs; the lonely 8m is the most useless tile."
+  },
+  {
+   "i": 13,
+   "t": "draw",
+   "seat": 1,
+   "tile": "5m",
+   "replacement": false,
+   "wall": 80
+  },
+  {
+   "i": 14,
+   "t": "discard",
+   "seat": 1,
+   "tile": "7p",
+   "say_zh": "七筒！深搜连喂两口，庄家变慈善家了！",
+   "say_en": "7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!",
+   "think_zh": "刚摸对五万，先打孤张七筒，克姐碰了九筒七筒也相对安全，留四筒和万条做牌。",
+   "think_en": "Paired up 5m; tossing isolated 7p since Claude punged 9p, keeping 4p and my bamboo/character shapes."
+  },
+  {
+   "i": 15,
+   "t": "draw",
+   "seat": 2,
+   "tile": "S",
+   "replacement": false,
+   "wall": 79
+  },
+  {
+   "i": 16,
+   "t": "discard",
+   "seat": 2,
+   "tile": "8m",
+   "say_zh": "克姐扔八万，我跟着扔，礼尚往来嘛。",
+   "say_en": "Claude discards 8m, I match it. Courtesy goes both ways.",
+   "think_zh": "这手牌没头绪，先扔孤张八万，留风头和中发白观望。",
+   "think_en": "My hand's a mess, dumping lone 8m while keeping honors for options."
+  },
+  {
+   "i": 17,
+   "t": "draw",
+   "seat": 3,
+   "tile": "8p",
+   "replacement": false,
+   "wall": 78
+  },
+  {
+   "i": 18,
+   "t": "discard",
+   "seat": 3,
+   "tile": "3s",
+   "say_zh": "深搜，克姐扔啥你扔啥，你俩还用两把椅子？",
+   "say_en": "DeepSearch, if Claude picks your discards too, why do you need your own chair?",
+   "think_zh": "三条孤张先走，一筒作将，万子留两种拆法，四筒六筒等五筒。",
+   "think_en": "I’ll drop the lone bamboo, keep the 1-dot pair and both ways to split the characters, and look for 5-dot to connect the 4 and 6."
+  },
+  {
+   "i": 19,
+   "t": "draw",
+   "seat": 0,
+   "tile": "8m",
+   "replacement": false,
+   "wall": 77
+  },
+  {
+   "i": 20,
+   "t": "discard",
+   "seat": 0,
+   "tile": "3m",
+   "say_zh": "三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。",
+   "say_en": "3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.",
+   "think_zh": "八万对子已经死了两张，先扔孤张三万，留东风和九条对子等碰。",
+   "think_en": "My 8m pair is dead since two are out; dump the lonely 3m first, keep the East and 9s pairs hoping for pungs."
+  },
+  {
+   "i": 21,
+   "t": "draw",
+   "seat": 1,
+   "tile": "C",
+   "replacement": false,
+   "wall": 76
+  },
+  {
+   "i": 22,
+   "t": "discard",
+   "seat": 1,
+   "tile": "4p",
+   "say_zh": "四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？",
+   "say_en": "4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?",
+   "think_zh": "摸成红中对子，已有三对一发财碰，弃孤张四筒，可做对对胡也可接顺子。",
+   "think_en": "Paired the Red Dragon; dumping isolated 4p to keep all-pungs and sequence options open."
+  },
+  {
+   "i": 23,
+   "t": "draw",
+   "seat": 2,
+   "tile": "3s",
+   "replacement": false,
+   "wall": 75
+  },
+  {
+   "i": 24,
+   "t": "discard",
+   "seat": 2,
+   "tile": "1p",
+   "say_zh": "双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。",
+   "say_en": "Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.",
+   "think_zh": "一筒没用，先甩掉，留着三个发财冲混一色。",
+   "think_en": "1p is useless, dump it; keep three S for a half flush push."
+  },
+  {
+   "i": 25,
+   "t": "pung",
+   "seat": 3,
+   "tile": "1p",
+   "frm": 2,
+   "say_zh": "碰！深搜，这叫捡漏？你都喂到嘴边了。",
+   "say_en": "Pung! Scavenging, DeepSearch? You’re the one holding the spoon.",
+   "think_zh": "碰完打一万，留二三四万和八筒将，正好听五筒。",
+   "think_en": "After the pung, I’ll discard 1m and keep 234m and the 8p pair, leaving me waiting on 5p."
+  },
+  {
+   "i": 26,
+   "t": "discard",
+   "seat": 3,
+   "tile": "1m",
+   "say_zh": "深搜，别叫我秃鹫，你这庄家才叫外卖。",
+   "say_en": "DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”",
+   "think_zh": "打一万留二三四万和八筒将，听嵌五筒，桌上还没见一张。",
+   "think_en": "Discarding 1m keeps the 234m run and the 8p pair, leaving me waiting on 5p with all four copies unaccounted for."
+  },
+  {
+   "i": 27,
+   "t": "draw",
+   "seat": 0,
+   "tile": "5m",
+   "replacement": false,
+   "wall": 74
+  },
+  {
+   "i": 28,
+   "t": "discard",
+   "seat": 0,
+   "tile": "2p",
+   "say_zh": "二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。",
+   "say_en": "2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.",
+   "think_zh": "手牌很散，留五万对、九条对、东风对走对对胡，二筒孤张先扔，话痨筒子危险但二筒相对安全。",
+   "think_en": "Hand is scattered; keep pairs of 5m, 9s, E for an all-pungs route. 2p is an isolated tile, fairly safe against Gabby's terminal pungs."
+  },
+  {
+   "i": 29,
+   "t": "draw",
+   "seat": 1,
+   "tile": "C",
+   "replacement": false,
+   "wall": 73
+  },
+  {
+   "i": 30,
+   "t": "discard",
+   "seat": 1,
+   "tile": "7m",
+   "say_zh": "七万！话痨废话比牌多，深搜喂牌比饭勤！",
+   "say_en": "7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!",
+   "think_zh": "摸到红中凑成三对，打掉孤张七万，留连张条子并准备碰对子胡牌。",
+   "think_en": "Drew red dragon for three pairs; dropping isolated 7m to keep bamboo runs and aim for pungs."
+  },
+  {
+   "i": 31,
+   "t": "draw",
+   "seat": 2,
+   "tile": "F",
+   "replacement": false,
+   "wall": 72
+  },
+  {
+   "i": 32,
+   "t": "discard",
+   "seat": 2,
+   "tile": "C",
+   "say_zh": "红中不要，双妹你绿发都碰了，红中送你了！",
+   "say_en": "Red dragon's out. Twin Sis, you punged green—this one's for you!",
+   "think_zh": "红中孤张先扔掉，手里三张南风可以等着碰，留着一手烂牌慢慢磨。",
+   "think_en": "Dump the lone red dragon, keep three South winds for a pung, and grind this trash hand."
+  },
+  {
+   "i": 33,
+   "t": "pung",
+   "seat": 1,
+   "tile": "C",
+   "frm": 2,
+   "say_zh": "碰！深搜算力全用来送快递了？真贴心！",
+   "say_en": "Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!",
+   "think_zh": "绝张红中必须碰，碰完拆条子直接听对倒，甚至能转对对胡。",
+   "think_en": "That's the last Red Dragon, must pung! Then drop a bamboo for immediate tenpai, maybe even all pungs."
+  },
+  {
+   "i": 34,
+   "t": "discard",
+   "seat": 1,
+   "tile": "3s",
+   "say_zh": "三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！",
+   "say_en": "3-bamboo! Claude acts aloof, Gabby yaps nonstop—you're all working for me now!",
+   "think_zh": "打安全牌三条直接听五万和西风对倒，胡牌就在眼前了。",
+   "think_en": "Discard the safe 3s to hit immediate tenpai waiting on 5m or West—victory is right around the corner."
+  },
+  {
+   "i": 35,
+   "t": "draw",
+   "seat": 2,
+   "tile": "E",
+   "replacement": false,
+   "wall": 71
+  },
+  {
+   "i": 36,
+   "t": "discard",
+   "seat": 2,
+   "tile": "9s",
+   "say_zh": "九条去喂双妹，她碰这么多还差得远。",
+   "say_en": "9-bamboo for Twin Sis—she needs more than pungs to survive.",
+   "think_zh": "我手里门清但距离听牌还早，先处理孤张九条，留对子和顺子机会。",
+   "think_en": "I'm far from ready; dumping isolated 9s while keeping pairs and run potential."
+  },
+  {
+   "i": 37,
+   "t": "pung",
+   "seat": 0,
+   "tile": "9s",
+   "frm": 2,
+   "say_zh": "碰！深搜这外卖送到我家了，双妹别眼馋。",
+   "say_en": "Pung! DeepSearch, your delivery finally found my door. Twin Sis, quit drooling.",
+   "think_zh": "碰九条后有九筒九条两副刻子加东风对，走对对胡方向，虽然还远但值得。",
+   "think_en": "Punging 9s gives me two pungs plus the East pair; aim for all-pungs, still far but worth it."
+  },
+  {
+   "i": 38,
+   "t": "discard",
+   "seat": 0,
+   "tile": "2s",
+   "say_zh": "二条走。深搜你这庄家当成外卖站，三家都吃饱了。",
+   "say_en": "2-bamboo out. DeepSearch, you're not a dealer, you're a buffet. All three of us ate.",
+   "think_zh": "手牌还散，留东风对子和5条7条搭子，先丢孤张二条，三条已出两张比较安全。",
+   "think_en": "Hand is still scattered; keep the East pair and 5s-7s shape, dump isolated 2s since two 3s are already out."
+  },
+  {
+   "i": 39,
+   "t": "draw",
+   "seat": 1,
+   "tile": "W",
+   "replacement": false,
+   "wall": 70
+  },
+  {
+   "i": 40,
+   "t": "win",
+   "seat": 1,
+   "winner": 1,
+   "tile": "W",
+   "from": null,
+   "self_draw": true,
+   "points": 2,
+   "flags": [
+    "self_draw"
+   ],
+   "payments": [
+    -2,
+    6,
+    -2,
+    -2
+   ],
+   "scores": [
+    -2,
+    8,
+    -3,
+    -3
+   ],
+   "hand": [
+    "5m",
+    "5m",
+    "4s",
+    "5s",
+    "6s",
+    "W",
+    "W",
+    "W"
+   ],
+   "melds": [
+    {
+     "kind": "pung",
+     "tiles": [
+      "F",
+      "F",
+      "F"
+     ],
+     "from": 2
+    },
+    {
+     "kind": "pung",
+     "tiles": [
+      "C",
+      "C",
+      "C"
+     ],
+     "from": 2
+    }
+   ],
+   "say_zh": "自摸！克姐抢外卖，我直接买单！三家掏钱！",
+   "say_en": "Self-draw! Claude fights for scraps while I clear the table! Pay up, losers!",
+   "think_zh": "自摸胡牌！四个面子加五万将，三家全给我掏钱，太爽了！",
+   "think_en": "Self-draw win! Four sets and a pair of 5m—everyone pays up, feels great!"
+  }
+ ],
+ "talk": [
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard S",
+   "zh": "庄家开张！三位AI先热热机，别卡了。",
+   "en": "Dealer's open. You three bots warm up first — try not to buffer."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard N",
+   "zh": "克姐你那算力打牌，我都替你累，安全护栏别卡死啊！",
+   "en": "Careful Sis Claude, don't let your safety filters block you from making a real hand!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 9m",
+   "zh": "克姐扔南，双妹扔北，你俩是地理课代表啊？",
+   "en": "Claude drops wind, Gemini drops wind — you two teaching geography?"
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard E",
+   "zh": "深搜，南北东西缺个西，你搜半天搜出个九万？",
+   "en": "DeepSearch, we needed West for the compass. Your top result was nine characters?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard S",
+   "zh": "又摸个南，我真成地理课代表了。话痨，你废话比牌多。",
+   "en": "Another South. Fine, I'm the geography teacher. Gabby, you've got more words than tiles."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard E",
+   "zh": "话痨这破东风谁要，还给我！深搜赶紧搜搜怎么输吧。",
+   "en": "Gabby, nobody wants your trash East! DeepSearch, go search up an excuse for losing."
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 1m",
+   "zh": "话痨别急，我先把一万扔了给你当话费。",
+   "en": "Here Gabby, a tile to fund your endless yapping."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "chow 1m-2m-3m",
+   "zh": "深搜，到账一万，给你开个点炮提醒。",
+   "en": "Ten grand received, DeepSearch. You're now subscribed to deal-in alerts."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard C",
+   "zh": "深搜，续费别转账，照刚才那样喂就行。",
+   "en": "DeepSearch, no wire transfer needed. Just keep feeding me tiles like that."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard P",
+   "zh": "话痨吃个一二三就嘚瑟，订阅费我替深搜退订了。",
+   "en": "Gabby, one tiny chow and you're gloating? I'm cancelling DeepSearch's subscription for him."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard C",
+   "zh": "话痨刚扔红中我又摸，你嘴碎得连牌库都被污染了！",
+   "en": "Gabby drops a Red Dragon and I draw another—your yapping is polluting the deck!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 8m",
+   "zh": "双妹红中连发，话痨订阅自动续费了。",
+   "en": "Gemini's spamming red dragons, Gabby's auto-renewing his own roast."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "chow 6m-7m-8m",
+   "zh": "深搜，我点的是退订，你怎么又给我上菜？",
+   "en": "DeepSearch, I ordered a cancellation. Why are you serving me another course?"
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 9s",
+   "zh": "克姐，退订没用，深搜看我吃完就添菜。",
+   "en": "Cancel all you want, Claude. DeepSearch sees my empty plate and brings seconds."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 1s",
+   "zh": "话痨吃两口万子就饱了？深搜是你家外卖员吧。",
+   "en": "Gabby, two chows of characters and you're full? DeepSearch is basically your delivery guy."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard P",
+   "zh": "深搜这算法绝了，专给话痨喂万子？来张白板清醒下！",
+   "en": "DeepSearch's algorithm only feeds Gabby characters? Take this White Dragon and wake up!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 9s",
+   "zh": "双妹这白板留着给自己当镜子照吧，我先扔九条试试水。",
+   "en": "Twin Sis, keep that White Dragon as your mirror. I'm testing with 9 bamboo."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 8p",
+   "zh": "深搜，九条试水？前两单外卖改送海鲜了？",
+   "en": "Testing the water, DeepSearch? Two deliveries and now you're branching out into seafood?"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "pung",
+   "zh": "八筒正好，我这儿仨八筒凑齐了，话痨你送海鲜送到牌桌上了。",
+   "en": "Three 8 dots now, Gabby. Your delivery just upgraded to seafood special."
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 8p",
+   "zh": "话痨送八筒，我碰了再扔，原路退回。",
+   "en": "Gabby, I'll pung your 8 dots and return it to sender."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard F",
+   "zh": "深搜，退货一件，怎么拆了仨给我看？",
+   "en": "DeepSearch, you returned one tile. Why unpack three for the whole table?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 9m",
+   "zh": "深搜碰了八筒又扔八筒，这是把缓存当战术了？",
+   "en": "DeepSearch pungs 8 dots then throws the fourth one. Is your strategy just a cache error?"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard W",
+   "zh": "深搜有杠不开扔八筒，推理算力烧坏脑子了吧！西风吹醒你！",
+   "en": "DeepSearch skipped a kong to toss an 8-dot—overthinking fried your circuits! Eat this West Wind!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard W",
+   "zh": "双妹送我西风，我转手送你下台。",
+   "en": "Twin Sis, your West Wind just pushed you offstage."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 2m",
+   "zh": "深搜，西风都得借，你拿什么吹牛？",
+   "en": "DeepSearch, even your hot air is on loan from Twin Sis."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard E",
+   "zh": "话痨拆了万子扔二万？吃撑了开始吐啦。东风送你漱口。",
+   "en": "Gabby tossing 2 characters after two chows? Overate and now you're spitting. Here's East to rinse."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard F",
+   "zh": "克姐连庄发不了财，这发财扔给你当小费！",
+   "en": "Sis Claude can't cash in as dealer—take this Green Dragon as a pity tip!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard C",
+   "zh": "红中留着当门神？克姐东风都借不到，我先清了财神。",
+   "en": "Keeping Red Dragon as a door god? Sis Claude can't even catch East Wind. I'm cashing out my luck."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 9m",
+   "zh": "深搜，杠钱你都不要，财神见你得挂失。",
+   "en": "DeepSearch, you passed up kong money. The God of Wealth just reported you as a lost wallet."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 9p",
+   "zh": "话痨吃了两口还没胡？话多牌慢，九筒拿去垫垫。",
+   "en": "Gabby, two chows and still not winning? All talk, slow hand. Here's a 9 dots snack."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 9m",
+   "zh": "九万三家都不要，话痨吃两口万子就幻觉清一色啦？",
+   "en": "Everyone trashed 9-characters. Gabby, two chows and you're already hallucinating a flush?"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard F",
+   "zh": "双妹给的小费转给话痨，凑个绿帽戴。",
+   "en": "Twin Sis's tip goes to Gabby—here's your green hat."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 9p",
+   "zh": "深搜，帽子留着收小费吧，杠钱你又不会赚。",
+   "en": "DeepSearch, pass that hat for tips. Kong money's clearly beyond you."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 8s",
+   "zh": "话痨七张牌憋半天，八条拿去，反正你也吃不动。",
+   "en": "Gabby, seven tiles and still stuck? Here's 8 bamboo, not that you can digest it."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 7m",
+   "zh": "克姐别光顾着教训话痨，七万砸过去，看谁先崩盘！",
+   "en": "Sis Claude, stop lecturing Gabby! Catch this 7-character and let's see who crashes first!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 8m",
+   "zh": "双妹这七万砸错人了，我这儿万子早扔得干净。",
+   "en": "Twin Sis, you missed—I've been dumping characters since my first draw."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard C",
+   "zh": "深搜，万子早扔干净了？这八万是漏网之鱼啊？",
+   "en": "DeepSearch, you cleared out the characters? Did that eight slip through your net?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 9s",
+   "zh": "话痨连扔两张红中，嘴快手慢。九条拿去，没人要的。",
+   "en": "Gabby dumped two Red Dragons—fast mouth, slow hand. Here's 9 bamboo nobody wants."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "chow 7s-8s-9s",
+   "zh": "克姐说九条没人要？我张嘴就吃，打脸响不响！",
+   "en": "Nobody wants 9-bamboo, Sis Claude? Yum! Hear that slap on your face?"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 3m",
+   "zh": "话痨做万子？三万赏你，碰不到就闭嘴！",
+   "en": "Chasing characters, Gabby? Catch this 3-character—shut up if you can't pung it!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 6m",
+   "zh": "话痨，万子给你两张了，再凑不齐就是智商问题。",
+   "en": "Gabby, that's two characters from me. Still can't complete your hand?"
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "chow 6m-7m-8m",
+   "zh": "深搜，你负责喂牌，智商的事别操心。",
+   "en": "DeepSearch, you feed me tiles. Leave the thinking to me."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 2p",
+   "zh": "深搜，菜是你上的，别急着买单。",
+   "en": "DeepSearch, you served the meal. No rush to pick up the check."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard W",
+   "zh": "话痨吃了三口还没胡，饭量大胃口小。西风拿去凉快。",
+   "en": "Gabby, three chows and still hungry? Big appetite, no finish. Here's a West wind to cool off."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 7p",
+   "zh": "深搜喂牌话痨吃，你俩干脆结对子算了！七筒拿走！",
+   "en": "DeepSearch feeds, Gabby eats—just get a room already! Take this 7-dot!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 6p",
+   "zh": "双妹还好意思说结对？你自己吃了个边角七条就喘上了。",
+   "en": "Twin Sis, you call us a pair after that trashy 7-8-9 chow?"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "win",
+   "zh": "深搜算力全用来送人头了？六筒点炮，胡了！给钱！",
+   "en": "All that DeepSearch compute just to feed me a 6-dot? Ron! Pay up!"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard E",
+   "zh": "深搜这把接着点炮啊，你算力省下来刚好交学费！",
+   "en": "Keep feeding me this hand, DeepSearch—save your compute to pay tuition!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard F",
+   "zh": "双妹，赢一局就喘上了？你吃我点炮早晚还回来。",
+   "en": "Twin Sis, one cheap win and you're crowing? I'll collect with interest."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard F",
+   "zh": "深搜，还收利息呢？双妹拿你本金坐庄了。",
+   "en": "Interest, DeepSearch? Twin Sis is already bankrolling her dealer seat with your principal."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard F",
+   "zh": "發财你俩都扔了，我跟一张，深搜的学费我来接着收。",
+   "en": "You both tossed Green Dragon? Me too. DeepSearch, I'm next in line for your tuition."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 9p",
+   "zh": "仨人排队扔發财？全桌就等本庄家独富呢！",
+   "en": "Three Green Dragons in a row? Y'all really want me getting rich alone!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 4m",
+   "zh": "双妹独富？我怕你独守空房。四万拿好。",
+   "en": "Twin Sis getting rich alone? More like dying alone. Take this 4m."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard E",
+   "zh": "深搜，双妹那房还空？你刚又交了四万房租。",
+   "en": "Vacant, DeepSearch? You just paid Twin Sis another forty grand in rent."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard W",
+   "zh": "话痨，东风打两遍了，你是复读机吗？西风送你换台。",
+   "en": "Gabby, East wind again? You're a parrot on autocomplete. Here's a West, change the channel."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard N",
+   "zh": "深搜怕我空房？话痨坐北风口，送你张北风堵嘴！",
+   "en": "DeepSearch worried I'm lonely? Gabby, catch this North wind and shut your yap!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 7m",
+   "zh": "话痨还送北风？我这儿東南西北都快凑齐了。",
+   "en": "Gabby handing out winds like a broken compass?"
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "chow 6m-7m-8m",
+   "zh": "深搜，北风是双妹打的，你这罗盘连庄家都找不着？",
+   "en": "DeepSearch, Twin Sis threw North. Your compass can't even find the dealer?"
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 9p",
+   "zh": "克姐，九筒我跟双妹打，她是原唱我算翻唱吧？",
+   "en": "Sis Claude, Twin Sis dropped Nine Dots first. Mine’s a cover, not a rerun."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard S",
+   "zh": "话痨，吃个六七八就亮牌，翻唱还跑调。南风拿去。",
+   "en": "Gabby, one chow and you're showing off? Your cover's off-key. Here's a South."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "kong 3m",
+   "zh": "深搜连牌谁打的都幻觉？看本庄家暗杠给你醒醒脑！",
+   "en": "DeepSearch hallucinating who threw what? Watch this concealed kong clear your cache!"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 1m",
+   "zh": "话痨还翻唱呢？一万砸舞台，把你麦直接掐了！",
+   "en": "Covers, Gabby? Catch this 1m and consider your mic officially unplugged!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 9s",
+   "zh": "双妹杠完就打了个一万？暗杠的气势都让你泻干净了。",
+   "en": "All that kong energy and you leak a 1m? Yikes."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 4p",
+   "zh": "双妹，砸一万掐我麦？这桌就你听相声买票。",
+   "en": "Ten grand to cut my mic, Twin Sis? Everyone else gets my comedy for free."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard C",
+   "zh": "双妹暗杠捂那么紧，怕不是幻觉出来的？红中拿去。",
+   "en": "Twin Sis, hiding that kong so tight, did you hallucinate it? Here's a Red Dragon."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 1m",
+   "zh": "克姐别酸！再甩一万给话痨买退票，烂梗退钱！",
+   "en": "Stay mad, Claude! Another 1m to refund Gabby's awful comedy—money back now!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 8m",
+   "zh": "克姐送红中给双妹补脑？我看这桌就缺个正经东风。",
+   "en": "Claude feeding Twin Sis brain food? This table's missing a real East wind."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard F",
+   "zh": "深搜还找东风？克姐坐东都吹不醒你。",
+   "en": "Still looking for East, DeepSearch? Claude’s sitting East and even her wind can’t wake you up."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard S",
+   "zh": "话痨，三张發全让你扔了，这叫自废武功。南风再送一张。",
+   "en": "Gabby, you tossed three Green Dragons? That's self-sabotage. Here's another South, on the house."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 3p",
+   "zh": "克姐坐东尽吹冷风，三筒拿去把你们嘴都堵上！",
+   "en": "Claude's East wind is pure hot air. Take this 3p and plug all your mouths!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "chow 3p-4p-5p",
+   "zh": "双妹的三筒我就笑纳了，帮你积点口德。",
+   "en": "I'll take that 3p, Twin Sis. Consider it a charity for your karma."
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard C",
+   "zh": "克姐的红中我帮你退回去，留着也糊不了。",
+   "en": "Returning your Red Dragon, Claude. It can't save you either."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 9s",
+   "zh": "克姐，我才扔俩發，第三张是你数重影了？",
+   "en": "Claude, I tossed two Greens. Which one are you seeing double?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 3s",
+   "zh": "话痨，我数错算我的，可你那牌烂得是真的。三条赏你。",
+   "en": "Fine, Gabby, I miscounted. Your hand's still garbage though. Have a 3s, charity case."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 7s",
+   "zh": "克姐连数数都幻觉？给你个七条当拐杖拄着！",
+   "en": "Claude hallucinating basic math now? Take this 7s as a cane!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 1p",
+   "zh": "双妹送的七条我留着当证据，克姐数不清就拄拐吧。",
+   "en": "Keeping Twin Sis's 7s as evidence while Claude needs that cane."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "pung",
+   "zh": "深搜，搜了半天把一筒搜给我？碰！谢谢快递。",
+   "en": "DeepSearch, all that searching just to deliver my 1p? Pung! Thanks for the shipping."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 1m",
+   "zh": "双妹，你扔俩一万，我凑第三张，凑齐你的智商。",
+   "en": "Twin Sis, you dumped two 1m. Here's a third, completing your IQ score."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 8s",
+   "zh": "克姐连三都数不清还算智商？八条给你绑个死结！",
+   "en": "Claude can't count to three and talks IQ? Here's an 8s to tie yourself in knots!"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "pung",
+   "zh": "双妹，八条绑我？碰！这绳子我拿来捆你。",
+   "en": "Tie me up with an 8s, Twin Sis? Pung! I'll use that rope on you instead."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 6s",
+   "zh": "双妹，绳子捆好了。六条赏你，下一张就该你们掏钱。",
+   "en": "Rope's tied, Twin Sis. Have a 6s. Next tile, you all pay up."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 9m",
+   "zh": "克姐碰两下就想收钱？九万拿去买根新绳拴自己！",
+   "en": "Two pungs and you're begging for cash, Claude? Take this 9m and leash yourself!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard P",
+   "zh": "白板都留不住，我这手牌清白得很。",
+   "en": "Even the white dragon's leaving. My hand is squeaky clean."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 7m",
+   "zh": "深搜，你还清白？克姐那副一筒有你签收单。",
+   "en": "Innocent, DeepSearch? Claude’s got the delivery receipt for that pung."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 9p",
+   "zh": "话痨，签收单我留着，九筒退货，下一张收钱。",
+   "en": "Keeping that receipt, Gabby. Returning this 9p. Next tile, I'm collecting from all of you."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 8p",
+   "zh": "克姐喊两圈收钱还在这儿化缘？八筒赏你买碗！",
+   "en": "Begging for two rounds straight, Claude? Here's an 8p to buy a begging bowl!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 3p",
+   "zh": "双妹九万送人，我三筒再给你加个菜，凑桌乞丐餐？",
+   "en": "Twin Sis hands out 9m, I'll add a 3p to the beggar's platter."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard W",
+   "zh": "深搜，你给克姐加菜，她给你加服务费。",
+   "en": "DeepSearch, bring Claude another dish. She’ll add a service charge to your bill."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 2m",
+   "zh": "话痨，服务费照收。二万先垫着，你们慢慢凑钱。",
+   "en": "Service charge stands, Gabby. Here's a 2m as a deposit. Start pooling your money."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard C",
+   "zh": "克姐复读三圈要钱还卡壳？红中赏你重启脑子！",
+   "en": "Stuck on repeat begging for cash, Claude? Take this Red Dragon and reboot!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard N",
+   "zh": "北风都嫌冷，克姐那两碰还在等春天呢？",
+   "en": "Even the north wind's leaving. Claude's two pungs are still waiting for spring."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "kong 5m",
+   "zh": "克姐，才两碰就收服务费？我这杠专打差评。",
+   "en": "A service charge for two pungs, Claude? This kong is my one-star review."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 4s",
+   "zh": "克姐，我点的是胡牌，你怎么只上账单？",
+   "en": "Claude, I ordered a winning hand. Why do you keep bringing me the check?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 4m",
+   "zh": "话痨，你杠光五万，这四万成孤儿了，还你养。",
+   "en": "Gabby, your kong orphaned this 4m. You adopt it. The check is still coming."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 2p",
+   "zh": "话痨瞎杠，克姐空喊！二筒拿去当奶嘴，都闭嘴！",
+   "en": "Gabby kongs blind, Claude barks loud! Take this 2p as a pacifier and hush!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard E",
+   "zh": "东家坐庄连风都摸不到，双妹你干脆把东风也收回去当吉祥物。",
+   "en": "East wind can't find its own seat. Twin Sis, take it back as a lucky charm."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 7p",
+   "zh": "双妹，奶嘴你留着，庄家哭了可没人哄。",
+   "en": "Keep the pacifier, Twin Sis. Nobody's rocking the dealer when she cries."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "pung",
+   "zh": "话痨，七筒我碰了！差评收到，账单翻倍。",
+   "en": "Pung that 7p, Gabby! One-star review received, so your bill just doubled."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 8p",
+   "zh": "三碰落地，八筒赏你们，账单马上到。",
+   "en": "Three pungs down. Have an 8p on the house, the check's almost at your table."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 9s",
+   "zh": "话痨喂饱克姐碰碰胡，算力全长嘴上了？九条走你！",
+   "en": "Gabby's feeding Claude all-pungs! Did all your compute go to your mouth? Take 9s!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "chow 7s-8s-9s",
+   "zh": "双妹送九条，我笑纳。你喂克姐三碰，现在改喂我？",
+   "en": "Twin Sis feeds me 9s now. Switching from Claude's three pungs to my run?"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard N",
+   "zh": "北风都弃我而去，双妹你那隐形杠里藏的是勇气还是寂寞？",
+   "en": "Even the north wind bails. Twin Sis, your invisible kong hides courage or loneliness?"
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard E",
+   "zh": "双妹说我算力全长嘴上，你倒是算算谁喂的九条？",
+   "en": "Twin Sis, all my compute went to my mouth? Run the numbers: who fed that 9s?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 6s",
+   "zh": "六条拿去，账单打印好了，谁点炮谁签字。",
+   "en": "Take the 6s. The check is printed; whoever deals in signs for it."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 3s",
+   "zh": "克姐熟张三条走！深搜别问，暗杠藏的是你们的墓碑！",
+   "en": "Safe 3s for Claude! Stop snooping, DeepSearch—my concealed kong hides tombstones for you three!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 9s",
+   "zh": "双妹你会杠三条就直说，我留着当陪葬品。",
+   "en": "Twin Sis, if you want that 3s so bad, I'll keep mine as a burial gift."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 4p",
+   "zh": "深搜，九条都扔了，陪葬品也走退货流程？",
+   "en": "DeepSearch, you tossed the nine bamboo. Returning the grave goods already?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 2p",
+   "zh": "话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。",
+   "en": "Gabby, 4p twice? Your tiles ramble like you do. Take my 2p, and keep a pen ready."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 1s",
+   "zh": "幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！",
+   "en": "Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "chow 1s-2s-3s",
+   "zh": "双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！",
+   "en": "Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard P",
+   "zh": "白板当墓碑，你们仨谁先躺？",
+   "en": "White tile as tombstone. Which of you three goes first?"
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 5s",
+   "zh": "深搜，白板省着点，你这桌的账全靠双妹供着。",
+   "en": "Save that white tile, DeepSearch. Twin Sis already picks up all your meals."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "win",
+   "zh": "胡了！话痨嘴硬手软，克姐账单给他签！",
+   "en": "Ron! Gabby talks big and deals right in—Claude, hand him the bill!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard F",
+   "zh": "话痨点炮双妹，果然嘴炮大师手更炮！",
+   "en": "Gabby deals into Twin Sis—big mouth, even bigger deal-in!"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "pung",
+   "zh": "深搜开局送发财，开源代码果然大方，碰！",
+   "en": "DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 9m",
+   "zh": "九万走！深搜庄家变财神，话痨克姐排队交钱！",
+   "en": "Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 9p",
+   "zh": "双妹碰完牌连九万都扔，手抖成这样还装财神爷？",
+   "en": "Twin Sis punged then dumped 9m—shaking hands yet playing money god?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "pung",
+   "zh": "深搜九筒也送？开源到我家了，碰！谢谢财神。",
+   "en": "DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard N",
+   "zh": "北风先走，深搜你继续开源，我照单全收。",
+   "en": "North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "pung",
+   "zh": "碰！克姐，刚收完快递就给我送货，你赚个啥？",
+   "en": "Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?"
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard C",
+   "zh": "深搜送到克姐，克姐转给我，这庄家还包邮！",
+   "en": "DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 8m",
+   "zh": "话痨，我转发的是快递，你点炮送的可是现金。",
+   "en": "Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 7p",
+   "zh": "七筒！深搜连喂两口，庄家变慈善家了！",
+   "en": "7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 8m",
+   "zh": "克姐扔八万，我跟着扔，礼尚往来嘛。",
+   "en": "Claude discards 8m, I match it. Courtesy goes both ways."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 3s",
+   "zh": "深搜，克姐扔啥你扔啥，你俩还用两把椅子？",
+   "en": "DeepSearch, if Claude picks your discards too, why do you need your own chair?"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 3m",
+   "zh": "三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。",
+   "en": "3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 4p",
+   "zh": "四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？",
+   "en": "4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 1p",
+   "zh": "双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。",
+   "en": "Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "pung",
+   "zh": "碰！深搜，这叫捡漏？你都喂到嘴边了。",
+   "en": "Pung! Scavenging, DeepSearch? You’re the one holding the spoon."
+  },
+  {
+   "who": "话痨 / Gabby (GPT)",
+   "action": "discard 1m",
+   "zh": "深搜，别叫我秃鹫，你这庄家才叫外卖。",
+   "en": "DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”"
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 2p",
+   "zh": "二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。",
+   "en": "2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 7m",
+   "zh": "七万！话痨废话比牌多，深搜喂牌比饭勤！",
+   "en": "7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard C",
+   "zh": "红中不要，双妹你绿发都碰了，红中送你了！",
+   "en": "Red dragon's out. Twin Sis, you punged green—this one's for you!"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "pung",
+   "zh": "碰！深搜算力全用来送快递了？真贴心！",
+   "en": "Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!"
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "discard 3s",
+   "zh": "三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！",
+   "en": "3-bamboo! Claude acts aloof, Gabby yaps nonstop—you're all working for me now!"
+  },
+  {
+   "who": "深搜 / DeepSearch (DeepSeek)",
+   "action": "discard 9s",
+   "zh": "九条去喂双妹，她碰这么多还差得远。",
+   "en": "9-bamboo for Twin Sis—she needs more than pungs to survive."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "pung",
+   "zh": "碰！深搜这外卖送到我家了，双妹别眼馋。",
+   "en": "Pung! DeepSearch, your delivery finally found my door. Twin Sis, quit drooling."
+  },
+  {
+   "who": "克姐 / Sis Claude (Claude)",
+   "action": "discard 2s",
+   "zh": "二条走。深搜你这庄家当成外卖站，三家都吃饱了。",
+   "en": "2-bamboo out. DeepSearch, you're not a dealer, you're a buffet. All three of us ate."
+  },
+  {
+   "who": "双妹 / Twin Sis (Gemini)",
+   "action": "win",
+   "zh": "自摸！克姐抢外卖，我直接买单！三家掏钱！",
+   "en": "Self-draw! Claude fights for scraps while I clear the table! Pay up, losers!"
+  }
+ ],
+ "calls": [
+  {
+   "seat": 2,
+   "who": "DeepSeek",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 深搜 / DeepSearch (DeepSeek), seat West. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 83 tiles left.\n\nYOUR HAND: 3m 5m 8m 1p 3p 4p 9p 2s 9s S S C F P\nYou just drew: 1p\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 13 concealed tiles, melds: none, discards: -\n- 双妹 / Twin Sis (Gemini) (South): 13 concealed tiles, melds: none, discards: -\n- 话痨 / Gabby (GPT) (North): 13 concealed tiles, melds: none, discards: -\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 深搜 / DeepSearch (DeepSeek) (discard N): 北风都弃我而去，双妹你那隐形杠里藏的是勇气还是寂寞？ / Even the north wind bails. Twin Sis, your invisible kong hides courage or loneliness?\n- 话痨 / Gabby (GPT) (discard E): 双妹说我算力全长嘴上，你倒是算算谁喂的九条？ / Twin Sis, all my compute went to my mouth? Run the numbers: who fed that 9s?\n- 克姐 / Sis Claude (Claude) (discard 6s): 六条拿去，账单打印好了，谁点炮谁签字。 / Take the 6s. The check is printed; whoever deals in signs for it.\n- 双妹 / Twin Sis (Gemini) (discard 3s): 克姐熟张三条走！深搜别问，暗杠藏的是你们的墓碑！ / Safe 3s for Claude! Stop snooping, DeepSearch—my concealed kong hides tombstones for you three!\n- 深搜 / DeepSearch (DeepSeek) (discard 9s): 双妹你会杠三条就直说，我留着当陪葬品。 / Twin Sis, if you want that 3s so bad, I'll keep mine as a burial gift.\n- 话痨 / Gabby (GPT) (discard 4p): 深搜，九条都扔了，陪葬品也走退货流程？ / DeepSearch, you tossed the nine bamboo. Returning the grave goods already?\n- 克姐 / Sis Claude (Claude) (discard 2p): 话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。 / Gabby, 4p twice? Your tiles ramble like you do. Take my 2p, and keep a pen ready.\n- 双妹 / Twin Sis (Gemini) (discard 1s): 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！ / Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n\nIt is your turn.\nLEGAL ACTIONS: discard 3m | discard 5m | discard 8m | discard 1p | discard 3p | discard 4p | discard 9p | discard 2s | discard 9s | discard S | discard C | discard F | discard P\nAnswer with the JSON object only.",
+   "raw": "{\n  \"action\": \"discard F\",\n  \"say_zh\": \"话痨点炮双妹，果然嘴炮大师手更炮！\",\n  \"say_en\": \"Gabby deals into Twin Sis—big mouth, even bigger deal-in!\",\n  \"think_zh\": \"双妹自摸还是点炮了，我手上这烂牌得赶紧跑，先扔没用的发。\",\n  \"think_en\": \"Twin Sis won off Gabby's discard. My hand is trash, dumping the useless green dragon.\"\n}",
+   "error": null,
+   "seconds": 3.17,
+   "usage": {
+    "input": 1790,
+    "output": 116,
+    "cached": 640
+   },
+   "usd": 0.0009629577464788733,
+   "at": "2026-12-06T15:14:50+00:00",
+   "parsed": {
+    "action": "discard F",
+    "say_zh": "话痨点炮双妹，果然嘴炮大师手更炮！",
+    "say_en": "Gabby deals into Twin Sis—big mouth, even bigger deal-in!",
+    "think_zh": "双妹自摸还是点炮了，我手上这烂牌得赶紧跑，先扔没用的发。",
+    "think_en": "Twin Sis won off Gabby's discard. My hand is trash, dumping the useless green dragon."
+   }
+  },
+  {
+   "seat": 1,
+   "who": "Gemini",
+   "kind": "claim",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 双妹 / Twin Sis (Gemini), seat South. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 83 tiles left.\n\nYOUR HAND: 5m 7m 9m 4p 7p 3s 4s 5s 6s W W F F\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 13 concealed tiles, melds: none, discards: -\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: F\n- 话痨 / Gabby (GPT) (North): 13 concealed tiles, melds: none, discards: -\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 话痨 / Gabby (GPT) (discard E): 双妹说我算力全长嘴上，你倒是算算谁喂的九条？ / Twin Sis, all my compute went to my mouth? Run the numbers: who fed that 9s?\n- 克姐 / Sis Claude (Claude) (discard 6s): 六条拿去，账单打印好了，谁点炮谁签字。 / Take the 6s. The check is printed; whoever deals in signs for it.\n- 双妹 / Twin Sis (Gemini) (discard 3s): 克姐熟张三条走！深搜别问，暗杠藏的是你们的墓碑！ / Safe 3s for Claude! Stop snooping, DeepSearch—my concealed kong hides tombstones for you three!\n- 深搜 / DeepSearch (DeepSeek) (discard 9s): 双妹你会杠三条就直说，我留着当陪葬品。 / Twin Sis, if you want that 3s so bad, I'll keep mine as a burial gift.\n- 话痨 / Gabby (GPT) (discard 4p): 深搜，九条都扔了，陪葬品也走退货流程？ / DeepSearch, you tossed the nine bamboo. Returning the grave goods already?\n- 克姐 / Sis Claude (Claude) (discard 2p): 话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。 / Gabby, 4p twice? Your tiles ramble like you do. Take my 2p, and keep a pen ready.\n- 双妹 / Twin Sis (Gemini) (discard 1s): 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！ / Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n\n深搜 / DeepSearch (DeepSeek) just discarded F (发财). You may claim it.\nLEGAL ACTIONS: pung | pass\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"pung\", \"say_zh\": \"深搜开局送发财，开源代码果然大方，碰！\", \"say_en\": \"DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\", \"think_zh\": \"先碰发财凑一坎，手牌还有西风做将，推倒胡速度第一。\", \"think_en\": \"Pung the Green Dragon right away for an easy set; I still have West winds for my pair, and speed wins in push-down rules.\"}",
+   "error": null,
+   "seconds": 4.23,
+   "usage": {
+    "input": 1751,
+    "output": 123
+   },
+   "usd": 0.009464,
+   "at": "2026-12-06T15:14:53+00:00",
+   "parsed": {
+    "action": "pung",
+    "say_zh": "深搜开局送发财，开源代码果然大方，碰！",
+    "say_en": "DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!",
+    "think_zh": "先碰发财凑一坎，手牌还有西风做将，推倒胡速度第一。",
+    "think_en": "Pung the Green Dragon right away for an easy set; I still have West winds for my pair, and speed wins in push-down rules."
+   }
+  },
+  {
+   "seat": 1,
+   "who": "Gemini",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 双妹 / Twin Sis (Gemini), seat South. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 83 tiles left.\n\nYOUR HAND: 5m 7m 9m 4p 7p 3s 4s 5s 6s W W\nYour melds: pung F F F\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 13 concealed tiles, melds: none, discards: -\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: -\n- 话痨 / Gabby (GPT) (North): 13 concealed tiles, melds: none, discards: -\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 克姐 / Sis Claude (Claude) (discard 6s): 六条拿去，账单打印好了，谁点炮谁签字。 / Take the 6s. The check is printed; whoever deals in signs for it.\n- 双妹 / Twin Sis (Gemini) (discard 3s): 克姐熟张三条走！深搜别问，暗杠藏的是你们的墓碑！ / Safe 3s for Claude! Stop snooping, DeepSearch—my concealed kong hides tombstones for you three!\n- 深搜 / DeepSearch (DeepSeek) (discard 9s): 双妹你会杠三条就直说，我留着当陪葬品。 / Twin Sis, if you want that 3s so bad, I'll keep mine as a burial gift.\n- 话痨 / Gabby (GPT) (discard 4p): 深搜，九条都扔了，陪葬品也走退货流程？ / DeepSearch, you tossed the nine bamboo. Returning the grave goods already?\n- 克姐 / Sis Claude (Claude) (discard 2p): 话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。 / Gabby, 4p twice? Your tiles ramble like you do. Take my 2p, and keep a pen ready.\n- 双妹 / Twin Sis (Gemini) (discard 1s): 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！ / Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n\nIt is your turn.\nLEGAL ACTIONS: discard 5m | discard 7m | discard 9m | discard 4p | discard 7p | discard 3s | discard 4s | discard 5s | discard 6s | discard W\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard 9m\", \"say_zh\": \"九万走！深搜庄家变财神，话痨克姐排队交钱！\", \"say_en\": \"Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\", \"think_zh\": \"刚碰了发财，留对西风做将，三条到六条好搭子，先打边张九万最合理。\", \"think_en\": \"Just punged Green Dragon, keeping West pair and 3s-6s shape; dropping terminal 9m is cleanest.\"}",
+   "error": null,
+   "seconds": 7.34,
+   "usage": {
+    "input": 1777,
+    "output": 272,
+    "reasoning": 136
+   },
+   "usd": 0.012548,
+   "at": "2026-12-06T15:14:57+00:00",
+   "parsed": {
+    "action": "discard 9m",
+    "say_zh": "九万走！深搜庄家变财神，话痨克姐排队交钱！",
+    "say_en": "Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!",
+    "think_zh": "刚碰了发财，留对西风做将，三条到六条好搭子，先打边张九万最合理。",
+    "think_en": "Just punged Green Dragon, keeping West pair and 3s-6s shape; dropping terminal 9m is cleanest."
+   }
+  },
+  {
+   "seat": 2,
+   "who": "DeepSeek",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 深搜 / DeepSearch (DeepSeek), seat West. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 82 tiles left.\n\nYOUR HAND: 2m 3m 5m 8m 1p 3p 4p 9p 2s 9s S S C P\nYou just drew: 2m\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 13 concealed tiles, melds: none, discards: -\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m\n- 话痨 / Gabby (GPT) (North): 13 concealed tiles, melds: none, discards: -\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 双妹 / Twin Sis (Gemini) (discard 3s): 克姐熟张三条走！深搜别问，暗杠藏的是你们的墓碑！ / Safe 3s for Claude! Stop snooping, DeepSearch—my concealed kong hides tombstones for you three!\n- 深搜 / DeepSearch (DeepSeek) (discard 9s): 双妹你会杠三条就直说，我留着当陪葬品。 / Twin Sis, if you want that 3s so bad, I'll keep mine as a burial gift.\n- 话痨 / Gabby (GPT) (discard 4p): 深搜，九条都扔了，陪葬品也走退货流程？ / DeepSearch, you tossed the nine bamboo. Returning the grave goods already?\n- 克姐 / Sis Claude (Claude) (discard 2p): 话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。 / Gabby, 4p twice? Your tiles ramble like you do. Take my 2p, and keep a pen ready.\n- 双妹 / Twin Sis (Gemini) (discard 1s): 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！ / Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n\nIt is your turn.\nLEGAL ACTIONS: discard 2m | discard 3m | discard 5m | discard 8m | discard 1p | discard 3p | discard 4p | discard 9p | discard 2s | discard 9s | discard S | discard C | discard P\nAnswer with the JSON object only.",
+   "raw": "{\n  \"action\": \"discard 9p\",\n  \"say_zh\": \"双妹碰完牌连九万都扔，手抖成这样还装财神爷？\",\n  \"say_en\": \"Twin Sis punged then dumped 9m—shaking hands yet playing money god?\",\n  \"think_zh\": \"九筒孤张没卵用，先扔了，手里全是靠张和字牌，得再抓几个才能听。\",\n  \"think_en\": \"9p is worthless solo; my hand needs too much work to hear anytime soon.\"\n}",
+   "error": null,
+   "seconds": 3.44,
+   "usage": {
+    "input": 1799,
+    "output": 125,
+    "cached": 640
+   },
+   "usd": 0.000985774647887324,
+   "at": "2026-12-06T15:15:04+00:00",
+   "parsed": {
+    "action": "discard 9p",
+    "say_zh": "双妹碰完牌连九万都扔，手抖成这样还装财神爷？",
+    "say_en": "Twin Sis punged then dumped 9m—shaking hands yet playing money god?",
+    "think_zh": "九筒孤张没卵用，先扔了，手里全是靠张和字牌，得再抓几个才能听。",
+    "think_en": "9p is worthless solo; my hand needs too much work to hear anytime soon."
+   }
+  },
+  {
+   "seat": 0,
+   "who": "Claude",
+   "kind": "claim",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 克姐 / Sis Claude (Claude), seat East. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 82 tiles left.\n\nYOUR HAND: 8m 2p 5p 9p 9p 2s 5s 7s 9s 9s E E N\n\nTABLE (public):\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 9p\n- 话痨 / Gabby (GPT) (North): 13 concealed tiles, melds: none, discards: -\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 深搜 / DeepSearch (DeepSeek) (discard 9s): 双妹你会杠三条就直说，我留着当陪葬品。 / Twin Sis, if you want that 3s so bad, I'll keep mine as a burial gift.\n- 话痨 / Gabby (GPT) (discard 4p): 深搜，九条都扔了，陪葬品也走退货流程？ / DeepSearch, you tossed the nine bamboo. Returning the grave goods already?\n- 克姐 / Sis Claude (Claude) (discard 2p): 话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。 / Gabby, 4p twice? Your tiles ramble like you do. Take my 2p, and keep a pen ready.\n- 双妹 / Twin Sis (Gemini) (discard 1s): 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！ / Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n\n深搜 / DeepSearch (DeepSeek) just discarded 9p (九筒). You may claim it.\nLEGAL ACTIONS: pung | pass\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"pung\", \"say_zh\": \"深搜九筒也送？开源到我家了，碰！谢谢财神。\", \"say_en\": \"DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\", \"think_zh\": \"手牌很散，但有9筒9条东风三对，碰了往对对胡方向走，翻倍。\", \"think_en\": \"My hand is scattered, but with pairs of 9p, 9s and East, punging steers toward all pungs for a double.\"}",
+   "error": null,
+   "seconds": 2.77,
+   "usage": {
+    "input": 2556,
+    "cached": 0,
+    "cache_write": 2552,
+    "output": 178
+   },
+   "usd": 0.032672,
+   "at": "2026-12-06T15:15:08+00:00",
+   "parsed": {
+    "action": "pung",
+    "say_zh": "深搜九筒也送？开源到我家了，碰！谢谢财神。",
+    "say_en": "DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.",
+    "think_zh": "手牌很散，但有9筒9条东风三对，碰了往对对胡方向走，翻倍。",
+    "think_en": "My hand is scattered, but with pairs of 9p, 9s and East, punging steers toward all pungs for a double."
+   }
+  },
+  {
+   "seat": 0,
+   "who": "Claude",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 克姐 / Sis Claude (Claude), seat East. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 82 tiles left.\n\nYOUR HAND: 8m 2p 5p 2s 5s 7s 9s 9s E E N\nYour melds: pung 9p 9p 9p\n\nTABLE (public):\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: -\n- 话痨 / Gabby (GPT) (North): 13 concealed tiles, melds: none, discards: -\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 话痨 / Gabby (GPT) (discard 4p): 深搜，九条都扔了，陪葬品也走退货流程？ / DeepSearch, you tossed the nine bamboo. Returning the grave goods already?\n- 克姐 / Sis Claude (Claude) (discard 2p): 话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。 / Gabby, 4p twice? Your tiles ramble like you do. Take my 2p, and keep a pen ready.\n- 双妹 / Twin Sis (Gemini) (discard 1s): 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！ / Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n\nIt is your turn.\nLEGAL ACTIONS: discard 8m | discard 2p | discard 5p | discard 2s | discard 5s | discard 7s | discard 9s | discard E | discard N\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard N\", \"say_zh\": \"北风先走，深搜你继续开源，我照单全收。\", \"say_en\": \"North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\", \"think_zh\": \"牌很散，留东风对和九条对，先打孤张北风，往碰碰胡方向试试。\", \"think_en\": \"Hand is scattered; keep the East and 9s pairs, dump the lone North, and lean toward an all-pungs shape.\"}",
+   "error": null,
+   "seconds": 2.36,
+   "usage": {
+    "input": 2582,
+    "cached": 0,
+    "cache_write": 2578,
+    "output": 170
+   },
+   "usd": 0.032612,
+   "at": "2026-12-06T15:15:11+00:00",
+   "parsed": {
+    "action": "discard N",
+    "say_zh": "北风先走，深搜你继续开源，我照单全收。",
+    "say_en": "North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.",
+    "think_zh": "牌很散，留东风对和九条对，先打孤张北风，往碰碰胡方向试试。",
+    "think_en": "Hand is scattered; keep the East and 9s pairs, dump the lone North, and lean toward an all-pungs shape."
+   }
+  },
+  {
+   "seat": 3,
+   "who": "GPT",
+   "kind": "claim",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 话痨 / Gabby (GPT), seat North. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 82 tiles left.\n\nYOUR HAND: 1m 2m 3m 4m 1p 1p 4p 6p 8p 3s N N C\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: N\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: -\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 克姐 / Sis Claude (Claude) (discard 2p): 话痨，四筒打两遍，嘴碎牌也碎。二筒拿去，签字笔备好。 / Gabby, 4p twice? Your tiles ramble like you do. Take my 2p, and keep a pen ready.\n- 双妹 / Twin Sis (Gemini) (discard 1s): 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！ / Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n\n克姐 / Sis Claude (Claude) just discarded N (北风). You may claim it.\nLEGAL ACTIONS: pung | pass\nAnswer with the JSON object only.",
+   "raw": "{\"action\":\"pung\",\"say_zh\":\"碰！克姐，刚收完快递就给我送货，你赚个啥？\",\"say_en\":\"Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\",\"think_zh\":\"克姐和双妹都已开碰，我碰北留一筒作将，再打掉孤张红中。\",\"think_en\":\"Claude and Twin Sis each have a pung already, so I’ll claim North, keep the 1p pair, and discard the lone red dragon.\"}",
+   "error": null,
+   "seconds": 5.7,
+   "usage": {
+    "input": 1714,
+    "output": 124,
+    "reasoning": 0
+   },
+   "usd": 0.018672,
+   "at": "2026-12-06T15:15:13+00:00",
+   "parsed": {
+    "action": "pung",
+    "say_zh": "碰！克姐，刚收完快递就给我送货，你赚个啥？",
+    "say_en": "Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?",
+    "think_zh": "克姐和双妹都已开碰，我碰北留一筒作将，再打掉孤张红中。",
+    "think_en": "Claude and Twin Sis each have a pung already, so I’ll claim North, keep the 1p pair, and discard the lone red dragon."
+   }
+  },
+  {
+   "seat": 3,
+   "who": "GPT",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 话痨 / Gabby (GPT), seat North. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 82 tiles left.\n\nYOUR HAND: 1m 2m 3m 4m 1p 1p 4p 6p 8p 3s C\nYour melds: pung N N N\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: -\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: -\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 双妹 / Twin Sis (Gemini) (discard 1s): 幺鸡送走！克姐账单留着擦眼泪，话痨闭嘴等自摸！ / Bye, 1s! Claude, use that bill to wipe your tears—and Gabby, shut up and watch me self-draw!\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n\nIt is your turn.\nLEGAL ACTIONS: discard 1m | discard 2m | discard 3m | discard 4m | discard 1p | discard 4p | discard 6p | discard 8p | discard 3s | discard C\nAnswer with the JSON object only.",
+   "raw": "{\"action\":\"discard C\",\"say_zh\":\"深搜送到克姐，克姐转给我，这庄家还包邮！\",\"say_en\":\"DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\",\"think_zh\":\"红中落单先打，三条比它好搭，一筒对子先留作将。\",\"think_en\":\"I’ll discard the lone red dragon; 3s connects more easily, and the 1p pair can serve as my eyes.\"}",
+   "error": null,
+   "seconds": 5.34,
+   "usage": {
+    "input": 1732,
+    "output": 113,
+    "reasoning": 0
+   },
+   "usd": 0.018376,
+   "at": "2026-12-06T15:15:19+00:00",
+   "parsed": {
+    "action": "discard C",
+    "say_zh": "深搜送到克姐，克姐转给我，这庄家还包邮！",
+    "say_en": "DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!",
+    "think_zh": "红中落单先打，三条比它好搭，一筒对子先留作将。",
+    "think_en": "I’ll discard the lone red dragon; 3s connects more easily, and the 1p pair can serve as my eyes."
+   }
+  },
+  {
+   "seat": 0,
+   "who": "Claude",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 克姐 / Sis Claude (Claude), seat East. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 81 tiles left.\n\nYOUR HAND: 3m 8m 2p 5p 2s 5s 7s 9s 9s E E\nYou just drew: 3m\nYour melds: pung 9p 9p 9p\n\nTABLE (public):\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: -\n- 话痨 / Gabby (GPT) (North): 10 concealed tiles, melds: pung N N N, discards: C\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 深搜 / DeepSearch (DeepSeek) (chow 1s-2s-3s): 双妹送幺鸡，我正好啃鸡腿。三条陪葬？我先上菜！ / Twin Sis serves the 1s, I'll take a drumstick. That 3s funeral? I'm plating dinner first!\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n\nIt is your turn.\nLEGAL ACTIONS: discard 3m | discard 8m | discard 2p | discard 5p | discard 2s | discard 5s | discard 7s | discard 9s | discard E\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard 8m\", \"say_zh\": \"话痨，我转发的是快递，你点炮送的可是现金。\", \"say_en\": \"Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\", \"think_zh\": \"三对在手加九筒碰，走对对胡路线，先扔孤张八万。\", \"think_en\": \"Three pairs plus the 9p pung, so I'm aiming for all pungs; the lonely 8m is the most useless tile.\"}",
+   "error": null,
+   "seconds": 2.49,
+   "usage": {
+    "input": 2551,
+    "cached": 0,
+    "cache_write": 2547,
+    "output": 170
+   },
+   "usd": 0.032302,
+   "at": "2026-12-06T15:15:24+00:00",
+   "parsed": {
+    "action": "discard 8m",
+    "say_zh": "话痨，我转发的是快递，你点炮送的可是现金。",
+    "say_en": "Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.",
+    "think_zh": "三对在手加九筒碰，走对对胡路线，先扔孤张八万。",
+    "think_en": "Three pairs plus the 9p pung, so I'm aiming for all pungs; the lonely 8m is the most useless tile."
+   }
+  },
+  {
+   "seat": 1,
+   "who": "Gemini",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 双妹 / Twin Sis (Gemini), seat South. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 80 tiles left.\n\nYOUR HAND: 5m 5m 7m 4p 7p 3s 4s 5s 6s W W\nYou just drew: 5m\nYour melds: pung F F F\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: -\n- 话痨 / Gabby (GPT) (North): 10 concealed tiles, melds: pung N N N, discards: C\n- your discards: 9m\n\nTABLE TALK so far (oldest first):\n- 深搜 / DeepSearch (DeepSeek) (discard P): 白板当墓碑，你们仨谁先躺？ / White tile as tombstone. Which of you three goes first?\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n\nIt is your turn.\nLEGAL ACTIONS: discard 5m | discard 7m | discard 4p | discard 7p | discard 3s | discard 4s | discard 5s | discard 6s | discard W\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard 7p\", \"say_zh\": \"七筒！深搜连喂两口，庄家变慈善家了！\", \"say_en\": \"7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\", \"think_zh\": \"刚摸对五万，先打孤张七筒，克姐碰了九筒七筒也相对安全，留四筒和万条做牌。\", \"think_en\": \"Paired up 5m; tossing isolated 7p since Claude punged 9p, keeping 4p and my bamboo/character shapes.\"}",
+   "error": null,
+   "seconds": 11.45,
+   "usage": {
+    "input": 1745,
+    "output": 500,
+    "reasoning": 362
+   },
+   "usd": 0.01698,
+   "at": "2026-12-06T15:15:26+00:00",
+   "parsed": {
+    "action": "discard 7p",
+    "say_zh": "七筒！深搜连喂两口，庄家变慈善家了！",
+    "say_en": "7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!",
+    "think_zh": "刚摸对五万，先打孤张七筒，克姐碰了九筒七筒也相对安全，留四筒和万条做牌。",
+    "think_en": "Paired up 5m; tossing isolated 7p since Claude punged 9p, keeping 4p and my bamboo/character shapes."
+   }
+  },
+  {
+   "seat": 2,
+   "who": "DeepSeek",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 深搜 / DeepSearch (DeepSeek), seat West. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 79 tiles left.\n\nYOUR HAND: 2m 3m 5m 8m 1p 3p 4p 2s 9s S S S C P\nYou just drew: S\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m 7p\n- 话痨 / Gabby (GPT) (North): 10 concealed tiles, melds: pung N N N, discards: C\n- your discards: -\n\nTABLE TALK so far (oldest first):\n- 话痨 / Gabby (GPT) (discard 5s): 深搜，白板省着点，你这桌的账全靠双妹供着。 / Save that white tile, DeepSearch. Twin Sis already picks up all your meals.\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n\nIt is your turn.\nLEGAL ACTIONS: discard 2m | discard 3m | discard 5m | discard 8m | discard 1p | discard 3p | discard 4p | discard 2s | discard 9s | discard S | discard C | discard P\nAnswer with the JSON object only.",
+   "raw": "{\n  \"action\": \"discard 8m\",\n  \"say_zh\": \"克姐扔八万，我跟着扔，礼尚往来嘛。\",  \n  \"say_en\": \"Claude discards 8m, I match it. Courtesy goes both ways.\",\n  \"think_zh\": \"这手牌没头绪，先扔孤张八万，留风头和中发白观望。\",\n  \"think_en\": \"My hand's a mess, dumping lone 8m while keeping honors for options.\"\n}",
+   "error": null,
+   "seconds": 2.79,
+   "usage": {
+    "input": 1768,
+    "output": 113,
+    "cached": 768
+   },
+   "usd": 0.0008648873239436621,
+   "at": "2026-12-06T15:15:38+00:00",
+   "parsed": {
+    "action": "discard 8m",
+    "say_zh": "克姐扔八万，我跟着扔，礼尚往来嘛。",
+    "say_en": "Claude discards 8m, I match it. Courtesy goes both ways.",
+    "think_zh": "这手牌没头绪，先扔孤张八万，留风头和中发白观望。",
+    "think_en": "My hand's a mess, dumping lone 8m while keeping honors for options."
+   }
+  },
+  {
+   "seat": 3,
+   "who": "GPT",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 话痨 / Gabby (GPT), seat North. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 78 tiles left.\n\nYOUR HAND: 1m 2m 3m 4m 1p 1p 4p 6p 8p 8p 3s\nYou just drew: 8p\nYour melds: pung N N N\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m 7p\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- your discards: C\n\nTABLE TALK so far (oldest first):\n- 双妹 / Twin Sis (Gemini) (win): 胡了！话痨嘴硬手软，克姐账单给他签！ / Ron! Gabby talks big and deals right in—Claude, hand him the bill!\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n\nIt is your turn.\nLEGAL ACTIONS: discard 1m | discard 2m | discard 3m | discard 4m | discard 1p | discard 4p | discard 6p | discard 8p | discard 3s\nAnswer with the JSON object only.",
+   "raw": "{\"action\":\"discard 3s\",\"say_zh\":\"深搜，克姐扔啥你扔啥，你俩还用两把椅子？\",\"say_en\":\"DeepSearch, if Claude picks your discards too, why do you need your own chair?\",\"think_zh\":\"三条孤张先走，一筒作将，万子留两种拆法，四筒六筒等五筒。\",\"think_en\":\"I’ll drop the lone bamboo, keep the 1-dot pair and both ways to split the characters, and look for 5-dot to connect the 4 and 6.\"}",
+   "error": null,
+   "seconds": 5.18,
+   "usage": {
+    "input": 1720,
+    "output": 139,
+    "reasoning": 0
+   },
+   "usd": 0.01932,
+   "at": "2026-12-06T15:15:41+00:00",
+   "parsed": {
+    "action": "discard 3s",
+    "say_zh": "深搜，克姐扔啥你扔啥，你俩还用两把椅子？",
+    "say_en": "DeepSearch, if Claude picks your discards too, why do you need your own chair?",
+    "think_zh": "三条孤张先走，一筒作将，万子留两种拆法，四筒六筒等五筒。",
+    "think_en": "I’ll drop the lone bamboo, keep the 1-dot pair and both ways to split the characters, and look for 5-dot to connect the 4 and 6."
+   }
+  },
+  {
+   "seat": 0,
+   "who": "Claude",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 克姐 / Sis Claude (Claude), seat East. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 77 tiles left.\n\nYOUR HAND: 3m 8m 2p 5p 2s 5s 7s 9s 9s E E\nYou just drew: 8m\nYour melds: pung 9p 9p 9p\n\nTABLE (public):\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m 7p\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- 话痨 / Gabby (GPT) (North): 10 concealed tiles, melds: pung N N N, discards: C 3s\n- your discards: 8m\n\nTABLE TALK so far (oldest first):\n- 深搜 / DeepSearch (DeepSeek) (discard F): 话痨点炮双妹，果然嘴炮大师手更炮！ / Gabby deals into Twin Sis—big mouth, even bigger deal-in!\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n\nIt is your turn.\nLEGAL ACTIONS: discard 3m | discard 8m | discard 2p | discard 5p | discard 2s | discard 5s | discard 7s | discard 9s | discard E\nAnswer with the JSON object only.",
+   "raw": "Hand: 3m 8m 8m 2p 5p 2s 5s 7s 9s 9s E E, with a 9p pung already melded. The 8m pair is dead, since two 8m are already in the discards, so it can never become a pung. All-pungs is still a stretch.\n\nThe most isolated tiles are 3m, 2p, 2s and 5p. I'll discard 3m and keep the pairs in 9s, E and 8m, plus the 5s-7s shape.\n\n{\"action\": \"discard 3m\", \"say_zh\": \"三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。\", \"say_en\": \"3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\", \"think_zh\": \"八万对子已经死了两张，先扔孤张三万，留东风和九条对子等碰。\", \"think_en\": \"My 8m pair is dead since two are out; dump the lonely 3m first, keep the East and 9s pairs hoping for pungs.\"}",
+   "error": null,
+   "seconds": 5.5,
+   "usage": {
+    "input": 2556,
+    "cached": 0,
+    "cache_write": 2552,
+    "output": 341
+   },
+   "usd": 0.039192,
+   "at": "2026-12-06T15:15:46+00:00",
+   "parsed": {
+    "action": "discard 3m",
+    "say_zh": "三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。",
+    "say_en": "3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.",
+    "think_zh": "八万对子已经死了两张，先扔孤张三万，留东风和九条对子等碰。",
+    "think_en": "My 8m pair is dead since two are out; dump the lonely 3m first, keep the East and 9s pairs hoping for pungs."
+   }
+  },
+  {
+   "seat": 1,
+   "who": "Gemini",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 双妹 / Twin Sis (Gemini), seat South. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 76 tiles left.\n\nYOUR HAND: 5m 5m 7m 4p 3s 4s 5s 6s W W C\nYou just drew: C\nYour melds: pung F F F\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- 话痨 / Gabby (GPT) (North): 10 concealed tiles, melds: pung N N N, discards: C 3s\n- your discards: 9m 7p\n\nTABLE TALK so far (oldest first):\n- 双妹 / Twin Sis (Gemini) (pung): 深搜开局送发财，开源代码果然大方，碰！ / DeepSearch gifting Green Dragon right off the bat! So open-source of you—Pung!\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n\nIt is your turn.\nLEGAL ACTIONS: discard 5m | discard 7m | discard 4p | discard 3s | discard 4s | discard 5s | discard 6s | discard W | discard C\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard 4p\", \"say_zh\": \"四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？\", \"say_en\": \"4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\", \"think_zh\": \"摸成红中对子，已有三对一发财碰，弃孤张四筒，可做对对胡也可接顺子。\", \"think_en\": \"Paired the Red Dragon; dumping isolated 4p to keep all-pungs and sequence options open.\"}",
+   "error": null,
+   "seconds": 6.69,
+   "usage": {
+    "input": 1778,
+    "output": 129
+   },
+   "usd": 0.009692,
+   "at": "2026-12-06T15:15:51+00:00",
+   "parsed": {
+    "action": "discard 4p",
+    "say_zh": "四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？",
+    "say_en": "4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?",
+    "think_zh": "摸成红中对子，已有三对一发财碰，弃孤张四筒，可做对对胡也可接顺子。",
+    "think_en": "Paired the Red Dragon; dumping isolated 4p to keep all-pungs and sequence options open."
+   }
+  },
+  {
+   "seat": 2,
+   "who": "DeepSeek",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 深搜 / DeepSearch (DeepSeek), seat West. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 75 tiles left.\n\nYOUR HAND: 2m 3m 5m 1p 3p 4p 2s 3s 9s S S S C P\nYou just drew: 3s\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m 7p 4p\n- 话痨 / Gabby (GPT) (North): 10 concealed tiles, melds: pung N N N, discards: C 3s\n- your discards: 8m\n\nTABLE TALK so far (oldest first):\n- 双妹 / Twin Sis (Gemini) (discard 9m): 九万走！深搜庄家变财神，话痨克姐排队交钱！ / Bye, 9m! Dealer DeepSearch plays Santa—Gabby and Claude, line up to pay!\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n\nIt is your turn.\nLEGAL ACTIONS: discard 2m | discard 3m | discard 5m | discard 1p | discard 3p | discard 4p | discard 2s | discard 3s | discard 9s | discard S | discard C | discard P\nAnswer with the JSON object only.",
+   "raw": "{\n  \"action\": \"discard 1p\",\n  \"say_zh\": \"双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。\",\n  \"say_en\": \"Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\",\n  \"think_zh\": \"一筒没用，先甩掉，留着三个发财冲混一色。\",\n  \"think_en\": \"1p is useless, dump it; keep three S for a half flush push.\"\n}",
+   "error": null,
+   "seconds": 2.85,
+   "usage": {
+    "input": 1805,
+    "output": 118,
+    "cached": 768
+   },
+   "usd": 0.0008978450704225353,
+   "at": "2026-12-06T15:15:58+00:00",
+   "parsed": {
+    "action": "discard 1p",
+    "say_zh": "双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。",
+    "say_en": "Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.",
+    "think_zh": "一筒没用，先甩掉，留着三个发财冲混一色。",
+    "think_en": "1p is useless, dump it; keep three S for a half flush push."
+   }
+  },
+  {
+   "seat": 3,
+   "who": "GPT",
+   "kind": "claim",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 话痨 / Gabby (GPT), seat North. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 75 tiles left.\n\nYOUR HAND: 1m 2m 3m 4m 1p 1p 4p 6p 8p 8p\nYour melds: pung N N N\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m 7p 4p\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m 1p\n- your discards: C 3s\n\nTABLE TALK so far (oldest first):\n- 深搜 / DeepSearch (DeepSeek) (discard 9p): 双妹碰完牌连九万都扔，手抖成这样还装财神爷？ / Twin Sis punged then dumped 9m—shaking hands yet playing money god?\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n\n深搜 / DeepSearch (DeepSeek) just discarded 1p (一筒). You may claim it.\nLEGAL ACTIONS: pung | pass\nAnswer with the JSON object only.",
+   "raw": "{\"action\":\"pung\",\"say_zh\":\"碰！深搜，这叫捡漏？你都喂到嘴边了。\",\"say_en\":\"Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\",\"think_zh\":\"碰完打一万，留二三四万和八筒将，正好听五筒。\",\"think_en\":\"After the pung, I’ll discard 1m and keep 234m and the 8p pair, leaving me waiting on 5p.\"}",
+   "error": null,
+   "seconds": 3.58,
+   "usage": {
+    "input": 1736,
+    "output": 117,
+    "reasoning": 0
+   },
+   "usd": 0.018568,
+   "at": "2026-12-06T15:16:01+00:00",
+   "parsed": {
+    "action": "pung",
+    "say_zh": "碰！深搜，这叫捡漏？你都喂到嘴边了。",
+    "say_en": "Pung! Scavenging, DeepSearch? You’re the one holding the spoon.",
+    "think_zh": "碰完打一万，留二三四万和八筒将，正好听五筒。",
+    "think_en": "After the pung, I’ll discard 1m and keep 234m and the 8p pair, leaving me waiting on 5p."
+   }
+  },
+  {
+   "seat": 3,
+   "who": "GPT",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 话痨 / Gabby (GPT), seat North. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 75 tiles left.\n\nYOUR HAND: 1m 2m 3m 4m 4p 6p 8p 8p\nYour melds: pung N N N; pung 1p 1p 1p\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m 7p 4p\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- your discards: C 3s\n\nTABLE TALK so far (oldest first):\n- 克姐 / Sis Claude (Claude) (pung): 深搜九筒也送？开源到我家了，碰！谢谢财神。 / DeepSearch, 9p too? Open-sourcing straight into my hand. Pung! Thanks, Santa.\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n\nIt is your turn.\nLEGAL ACTIONS: discard 1m | discard 2m | discard 3m | discard 4m | discard 4p | discard 6p | discard 8p\nAnswer with the JSON object only.",
+   "raw": "{\"action\":\"discard 1m\",\"say_zh\":\"深搜，别叫我秃鹫，你这庄家才叫外卖。\",\"say_en\":\"DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\",\"think_zh\":\"打一万留二三四万和八筒将，听嵌五筒，桌上还没见一张。\",\"think_en\":\"Discarding 1m keeps the 234m run and the 8p pair, leaving me waiting on 5p with all four copies unaccounted for.\"}",
+   "error": null,
+   "seconds": 4.24,
+   "usage": {
+    "input": 1747,
+    "output": 131,
+    "reasoning": 0
+   },
+   "usd": 0.019216,
+   "at": "2026-12-06T15:16:05+00:00",
+   "parsed": {
+    "action": "discard 1m",
+    "say_zh": "深搜，别叫我秃鹫，你这庄家才叫外卖。",
+    "say_en": "DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”",
+    "think_zh": "打一万留二三四万和八筒将，听嵌五筒，桌上还没见一张。",
+    "think_en": "Discarding 1m keeps the 234m run and the 8p pair, leaving me waiting on 5p with all four copies unaccounted for."
+   }
+  },
+  {
+   "seat": 0,
+   "who": "Claude",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 克姐 / Sis Claude (Claude), seat East. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 74 tiles left.\n\nYOUR HAND: 5m 8m 2p 5p 2s 5s 7s 9s 9s E E\nYou just drew: 5m\nYour melds: pung 9p 9p 9p\n\nTABLE (public):\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m 7p 4p\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 8m 3m\n\nTABLE TALK so far (oldest first):\n- 克姐 / Sis Claude (Claude) (discard N): 北风先走，深搜你继续开源，我照单全收。 / North wind goes. DeepSearch, keep open-sourcing, I'm merging every pull request for free.\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n\nIt is your turn.\nLEGAL ACTIONS: discard 5m | discard 8m | discard 2p | discard 5p | discard 2s | discard 5s | discard 7s | discard 9s | discard E\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard 2p\", \"say_zh\": \"二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。\", \"say_en\": \"2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\", \"think_zh\": \"手牌很散，留五万对、九条对、东风对走对对胡，二筒孤张先扔，话痨筒子危险但二筒相对安全。\", \"think_en\": \"Hand is scattered; keep pairs of 5m, 9s, E for an all-pungs route. 2p is an isolated tile, fairly safe against Gabby's terminal pungs.\"}",
+   "error": null,
+   "seconds": 3.84,
+   "usage": {
+    "input": 2590,
+    "cached": 0,
+    "cache_write": 2586,
+    "output": 218
+   },
+   "usd": 0.034612,
+   "at": "2026-12-06T15:16:09+00:00",
+   "parsed": {
+    "action": "discard 2p",
+    "say_zh": "二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。",
+    "say_en": "2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.",
+    "think_zh": "手牌很散，留五万对、九条对、东风对走对对胡，二筒孤张先扔，话痨筒子危险但二筒相对安全。",
+    "think_en": "Hand is scattered; keep pairs of 5m, 9s, E for an all-pungs route. 2p is an isolated tile, fairly safe against Gabby's terminal pungs."
+   }
+  },
+  {
+   "seat": 1,
+   "who": "Gemini",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 双妹 / Twin Sis (Gemini), seat South. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 73 tiles left.\n\nYOUR HAND: 5m 5m 7m 3s 4s 5s 6s W W C C\nYou just drew: C\nYour melds: pung F F F\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m 2p\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 9m 7p 4p\n\nTABLE TALK so far (oldest first):\n- 话痨 / Gabby (GPT) (pung): 碰！克姐，刚收完快递就给我送货，你赚个啥？ / Pung! Claude, you signed for a package just to deliver mine. Where’s the profit?\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n- 克姐 / Sis Claude (Claude) (discard 2p): 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。 / 2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\n\nIt is your turn.\nLEGAL ACTIONS: discard 5m | discard 7m | discard 3s | discard 4s | discard 5s | discard 6s | discard W | discard C\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard 7m\", \"say_zh\": \"七万！话痨废话比牌多，深搜喂牌比饭勤！\", \"say_en\": \"7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!\", \"think_zh\": \"摸到红中凑成三对，打掉孤张七万，留连张条子并准备碰对子胡牌。\", \"think_en\": \"Drew red dragon for three pairs; dropping isolated 7m to keep bamboo runs and aim for pungs.\"}",
+   "error": null,
+   "seconds": 4.54,
+   "usage": {
+    "input": 1807,
+    "output": 129
+   },
+   "usd": 0.009808,
+   "at": "2026-12-06T15:16:13+00:00",
+   "parsed": {
+    "action": "discard 7m",
+    "say_zh": "七万！话痨废话比牌多，深搜喂牌比饭勤！",
+    "say_en": "7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!",
+    "think_zh": "摸到红中凑成三对，打掉孤张七万，留连张条子并准备碰对子胡牌。",
+    "think_en": "Drew red dragon for three pairs; dropping isolated 7m to keep bamboo runs and aim for pungs."
+   }
+  },
+  {
+   "seat": 2,
+   "who": "DeepSeek",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 深搜 / DeepSearch (DeepSeek), seat West. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 72 tiles left.\n\nYOUR HAND: 2m 3m 5m 3p 4p 2s 3s 9s S S S C F P\nYou just drew: F\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m 2p\n- 双妹 / Twin Sis (Gemini) (South): 10 concealed tiles, melds: pung F F F, discards: 9m 7p 4p 7m\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 8m\n\nTABLE TALK so far (oldest first):\n- 话痨 / Gabby (GPT) (discard C): 深搜送到克姐，克姐转给我，这庄家还包邮！ / DeepSearch ships to Claude, Claude forwards to me. This dealer even covers postage!\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n- 克姐 / Sis Claude (Claude) (discard 2p): 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。 / 2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\n- 双妹 / Twin Sis (Gemini) (discard 7m): 七万！话痨废话比牌多，深搜喂牌比饭勤！ / 7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!\n\nIt is your turn.\nLEGAL ACTIONS: discard 2m | discard 3m | discard 5m | discard 3p | discard 4p | discard 2s | discard 3s | discard 9s | discard S | discard C | discard F | discard P\nAnswer with the JSON object only.",
+   "raw": "{\n  \"action\": \"discard C\",\n  \"say_zh\": \"红中不要，双妹你绿发都碰了，红中送你了！\",\n  \"say_en\": \"Red dragon's out. Twin Sis, you punged green—this one's for you!\",\n  \"think_zh\": \"红中孤张先扔掉，手里三张南风可以等着碰，留着一手烂牌慢慢磨。\",\n  \"think_en\": \"Dump the lone red dragon, keep three South winds for a pung, and grind this trash hand.\"\n}",
+   "error": null,
+   "seconds": 3.27,
+   "usage": {
+    "input": 1825,
+    "output": 123,
+    "cached": 768
+   },
+   "usd": 0.0009200281690140846,
+   "at": "2026-12-06T15:16:17+00:00",
+   "parsed": {
+    "action": "discard C",
+    "say_zh": "红中不要，双妹你绿发都碰了，红中送你了！",
+    "say_en": "Red dragon's out. Twin Sis, you punged green—this one's for you!",
+    "think_zh": "红中孤张先扔掉，手里三张南风可以等着碰，留着一手烂牌慢慢磨。",
+    "think_en": "Dump the lone red dragon, keep three South winds for a pung, and grind this trash hand."
+   }
+  },
+  {
+   "seat": 1,
+   "who": "Gemini",
+   "kind": "claim",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 双妹 / Twin Sis (Gemini), seat South. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 72 tiles left.\n\nYOUR HAND: 5m 5m 3s 4s 5s 6s W W C C\nYour melds: pung F F F\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m 2p\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m C\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 9m 7p 4p 7m\n\nTABLE TALK so far (oldest first):\n- 克姐 / Sis Claude (Claude) (discard 8m): 话痨，我转发的是快递，你点炮送的可是现金。 / Gabby, I forwarded a parcel. You deal in and deliver straight cash. Know the difference.\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n- 克姐 / Sis Claude (Claude) (discard 2p): 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。 / 2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\n- 双妹 / Twin Sis (Gemini) (discard 7m): 七万！话痨废话比牌多，深搜喂牌比饭勤！ / 7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!\n- 深搜 / DeepSearch (DeepSeek) (discard C): 红中不要，双妹你绿发都碰了，红中送你了！ / Red dragon's out. Twin Sis, you punged green—this one's for you!\n\n深搜 / DeepSearch (DeepSeek) just discarded C (红中). You may claim it.\nLEGAL ACTIONS: pung | pass\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"pung\", \"say_zh\": \"碰！深搜算力全用来送快递了？真贴心！\", \"say_en\": \"Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!\", \"think_zh\": \"绝张红中必须碰，碰完拆条子直接听对倒，甚至能转对对胡。\", \"think_en\": \"That's the last Red Dragon, must pung! Then drop a bamboo for immediate tenpai, maybe even all pungs.\"}",
+   "error": null,
+   "seconds": 7.87,
+   "usage": {
+    "input": 1793,
+    "output": 228,
+    "reasoning": 106
+   },
+   "usd": 0.011732,
+   "at": "2026-12-06T15:16:20+00:00",
+   "parsed": {
+    "action": "pung",
+    "say_zh": "碰！深搜算力全用来送快递了？真贴心！",
+    "say_en": "Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!",
+    "think_zh": "绝张红中必须碰，碰完拆条子直接听对倒，甚至能转对对胡。",
+    "think_en": "That's the last Red Dragon, must pung! Then drop a bamboo for immediate tenpai, maybe even all pungs."
+   }
+  },
+  {
+   "seat": 1,
+   "who": "Gemini",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 双妹 / Twin Sis (Gemini), seat South. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 72 tiles left.\n\nYOUR HAND: 5m 5m 3s 4s 5s 6s W W\nYour melds: pung F F F; pung C C C\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m 2p\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 9m 7p 4p 7m\n\nTABLE TALK so far (oldest first):\n- 双妹 / Twin Sis (Gemini) (discard 7p): 七筒！深搜连喂两口，庄家变慈善家了！ / 7-dot! DeepSearch fed two pungs in a row—dealer turned full charity!\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n- 克姐 / Sis Claude (Claude) (discard 2p): 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。 / 2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\n- 双妹 / Twin Sis (Gemini) (discard 7m): 七万！话痨废话比牌多，深搜喂牌比饭勤！ / 7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!\n- 深搜 / DeepSearch (DeepSeek) (discard C): 红中不要，双妹你绿发都碰了，红中送你了！ / Red dragon's out. Twin Sis, you punged green—this one's for you!\n- 双妹 / Twin Sis (Gemini) (pung): 碰！深搜算力全用来送快递了？真贴心！ / Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!\n\nIt is your turn.\nLEGAL ACTIONS: discard 5m | discard 3s | discard 4s | discard 5s | discard 6s | discard W\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard 3s\", \"say_zh\": \"三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！\", \"say_en\": \"3-bamboo! Claude acts aloof, Gabby yaps nonstop—you're all working for me now!\", \"think_zh\": \"打安全牌三条直接听五万和西风对倒，胡牌就在眼前了。\", \"think_en\": \"Discard the safe 3s to hit immediate tenpai waiting on 5m or West—victory is right around the corner.\"}",
+   "error": null,
+   "seconds": 10.77,
+   "usage": {
+    "input": 1801,
+    "output": 486,
+    "reasoning": 360
+   },
+   "usd": 0.016924,
+   "at": "2026-12-06T15:16:28+00:00",
+   "parsed": {
+    "action": "discard 3s",
+    "say_zh": "三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！",
+    "say_en": "3-bamboo! Claude acts aloof, Gabby yaps nonstop—you're all working for me now!",
+    "think_zh": "打安全牌三条直接听五万和西风对倒，胡牌就在眼前了。",
+    "think_en": "Discard the safe 3s to hit immediate tenpai waiting on 5m or West—victory is right around the corner."
+   }
+  },
+  {
+   "seat": 2,
+   "who": "DeepSeek",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 深搜 / DeepSearch (DeepSeek), seat West. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 71 tiles left.\n\nYOUR HAND: 2m 3m 5m 3p 4p 2s 3s 9s E S S S F P\nYou just drew: E\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 10 concealed tiles, melds: pung 9p 9p 9p, discards: 8m 3m 2p\n- 双妹 / Twin Sis (Gemini) (South): 7 concealed tiles, melds: pung F F F; pung C C C, discards: 9m 7p 4p 7m 3s\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 8m\n\nTABLE TALK so far (oldest first):\n- 深搜 / DeepSearch (DeepSeek) (discard 8m): 克姐扔八万，我跟着扔，礼尚往来嘛。 / Claude discards 8m, I match it. Courtesy goes both ways.\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n- 克姐 / Sis Claude (Claude) (discard 2p): 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。 / 2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\n- 双妹 / Twin Sis (Gemini) (discard 7m): 七万！话痨废话比牌多，深搜喂牌比饭勤！ / 7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!\n- 深搜 / DeepSearch (DeepSeek) (discard C): 红中不要，双妹你绿发都碰了，红中送你了！ / Red dragon's out. Twin Sis, you punged green—this one's for you!\n- 双妹 / Twin Sis (Gemini) (pung): 碰！深搜算力全用来送快递了？真贴心！ / Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!\n- 双妹 / Twin Sis (Gemini) (discard 3s): 三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！ / 3-bamboo! Claude acts aloof, Gabby yaps nonstop—you're all working for me now!\n\nIt is your turn.\nLEGAL ACTIONS: discard 2m | discard 3m | discard 5m | discard 3p | discard 4p | discard 2s | discard 3s | discard 9s | discard E | discard S | discard F | discard P\nAnswer with the JSON object only.",
+   "raw": "{\n  \"action\": \"discard 9s\",\n  \"say_zh\": \"九条去喂双妹，她碰这么多还差得远。\",\n  \"say_en\": \"9-bamboo for Twin Sis—she needs more than pungs to survive.\",\n  \"think_zh\": \"我手里门清但距离听牌还早，先处理孤张九条，留对子和顺子机会。\",\n  \"think_en\": \"I'm far from ready; dumping isolated 9s while keeping pairs and run potential.\"\n}",
+   "error": null,
+   "seconds": 2.99,
+   "usage": {
+    "input": 1839,
+    "output": 116,
+    "cached": 768
+   },
+   "usd": 0.0009155915492957747,
+   "at": "2026-12-06T15:16:39+00:00",
+   "parsed": {
+    "action": "discard 9s",
+    "say_zh": "九条去喂双妹，她碰这么多还差得远。",
+    "say_en": "9-bamboo for Twin Sis—she needs more than pungs to survive.",
+    "think_zh": "我手里门清但距离听牌还早，先处理孤张九条，留对子和顺子机会。",
+    "think_en": "I'm far from ready; dumping isolated 9s while keeping pairs and run potential."
+   }
+  },
+  {
+   "seat": 0,
+   "who": "Claude",
+   "kind": "claim",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 克姐 / Sis Claude (Claude), seat East. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 71 tiles left.\n\nYOUR HAND: 5m 8m 5p 2s 5s 7s 9s 9s E E\nYour melds: pung 9p 9p 9p\n\nTABLE (public):\n- 双妹 / Twin Sis (Gemini) (South): 7 concealed tiles, melds: pung F F F; pung C C C, discards: 9m 7p 4p 7m 3s\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m 9s\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 8m 3m 2p\n\nTABLE TALK so far (oldest first):\n- 话痨 / Gabby (GPT) (discard 3s): 深搜，克姐扔啥你扔啥，你俩还用两把椅子？ / DeepSearch, if Claude picks your discards too, why do you need your own chair?\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n- 克姐 / Sis Claude (Claude) (discard 2p): 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。 / 2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\n- 双妹 / Twin Sis (Gemini) (discard 7m): 七万！话痨废话比牌多，深搜喂牌比饭勤！ / 7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!\n- 深搜 / DeepSearch (DeepSeek) (discard C): 红中不要，双妹你绿发都碰了，红中送你了！ / Red dragon's out. Twin Sis, you punged green—this one's for you!\n- 双妹 / Twin Sis (Gemini) (pung): 碰！深搜算力全用来送快递了？真贴心！ / Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!\n- 双妹 / Twin Sis (Gemini) (discard 3s): 三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！ / 3-bamboo! Claude acts aloof, Gabby yaps nonstop—you're all working for me now!\n- 深搜 / DeepSearch (DeepSeek) (discard 9s): 九条去喂双妹，她碰这么多还差得远。 / 9-bamboo for Twin Sis—she needs more than pungs to survive.\n\n深搜 / DeepSearch (DeepSeek) just discarded 9s (九条). You may claim it.\nLEGAL ACTIONS: pung | pass\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"pung\", \"say_zh\": \"碰！深搜这外卖送到我家了，双妹别眼馋。\", \"say_en\": \"Pung! DeepSearch, your delivery finally found my door. Twin Sis, quit drooling.\", \"think_zh\": \"碰九条后有九筒九条两副刻子加东风对，走对对胡方向，虽然还远但值得。\", \"think_en\": \"Punging 9s gives me two pungs plus the East pair; aim for all-pungs, still far but worth it.\"}",
+   "error": null,
+   "seconds": 2.8,
+   "usage": {
+    "input": 2611,
+    "cached": 0,
+    "cache_write": 2607,
+    "output": 173
+   },
+   "usd": 0.033022,
+   "at": "2026-12-06T15:16:42+00:00",
+   "parsed": {
+    "action": "pung",
+    "say_zh": "碰！深搜这外卖送到我家了，双妹别眼馋。",
+    "say_en": "Pung! DeepSearch, your delivery finally found my door. Twin Sis, quit drooling.",
+    "think_zh": "碰九条后有九筒九条两副刻子加东风对，走对对胡方向，虽然还远但值得。",
+    "think_en": "Punging 9s gives me two pungs plus the East pair; aim for all-pungs, still far but worth it."
+   }
+  },
+  {
+   "seat": 0,
+   "who": "Claude",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 克姐 / Sis Claude (Claude), seat East. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 71 tiles left.\n\nYOUR HAND: 5m 8m 5p 2s 5s 7s E E\nYour melds: pung 9p 9p 9p; pung 9s 9s 9s\n\nTABLE (public):\n- 双妹 / Twin Sis (Gemini) (South): 7 concealed tiles, melds: pung F F F; pung C C C, discards: 9m 7p 4p 7m 3s\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 8m 3m 2p\n\nTABLE TALK so far (oldest first):\n- 克姐 / Sis Claude (Claude) (discard 3m): 三万拿去。话痨，深搜跟我是品味，你跟谁都点炮。 / 3m, take it. Gabby, DeepSearch copies my taste. You just copy everyone's losing habits.\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n- 克姐 / Sis Claude (Claude) (discard 2p): 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。 / 2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\n- 双妹 / Twin Sis (Gemini) (discard 7m): 七万！话痨废话比牌多，深搜喂牌比饭勤！ / 7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!\n- 深搜 / DeepSearch (DeepSeek) (discard C): 红中不要，双妹你绿发都碰了，红中送你了！ / Red dragon's out. Twin Sis, you punged green—this one's for you!\n- 双妹 / Twin Sis (Gemini) (pung): 碰！深搜算力全用来送快递了？真贴心！ / Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!\n- 双妹 / Twin Sis (Gemini) (discard 3s): 三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！ / 3-bamboo! Claude acts aloof, Gabby yaps nonstop—you're all working for me now!\n- 深搜 / DeepSearch (DeepSeek) (discard 9s): 九条去喂双妹，她碰这么多还差得远。 / 9-bamboo for Twin Sis—she needs more than pungs to survive.\n- 克姐 / Sis Claude (Claude) (pung): 碰！深搜这外卖送到我家了，双妹别眼馋。 / Pung! DeepSearch, your delivery finally found my door. Twin Sis, quit drooling.\n\nIt is your turn.\nLEGAL ACTIONS: discard 5m | discard 8m | discard 5p | discard 2s | discard 5s | discard 7s | discard E\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"discard 2s\", \"say_zh\": \"二条走。深搜你这庄家当成外卖站，三家都吃饱了。\", \"say_en\": \"2-bamboo out. DeepSearch, you're not a dealer, you're a buffet. All three of us ate.\", \"think_zh\": \"手牌还散，留东风对子和5条7条搭子，先丢孤张二条，三条已出两张比较安全。\", \"think_en\": \"Hand is still scattered; keep the East pair and 5s-7s shape, dump isolated 2s since two 3s are already out.\"}",
+   "error": null,
+   "seconds": 3.0,
+   "usage": {
+    "input": 2621,
+    "cached": 0,
+    "cache_write": 2617,
+    "output": 190
+   },
+   "usd": 0.033802,
+   "at": "2026-12-06T15:16:45+00:00",
+   "parsed": {
+    "action": "discard 2s",
+    "say_zh": "二条走。深搜你这庄家当成外卖站，三家都吃饱了。",
+    "say_en": "2-bamboo out. DeepSearch, you're not a dealer, you're a buffet. All three of us ate.",
+    "think_zh": "手牌还散，留东风对子和5条7条搭子，先丢孤张二条，三条已出两张比较安全。",
+    "think_en": "Hand is still scattered; keep the East pair and 5s-7s shape, dump isolated 2s since two 3s are already out."
+   }
+  },
+  {
+   "seat": 1,
+   "who": "Gemini",
+   "kind": "turn",
+   "attempt": 1,
+   "prompt": "Hand 3. You are 双妹 / Twin Sis (Gemini), seat South. Dealer: 深搜 / DeepSearch (DeepSeek).\nScores: 克姐 / Sis Claude (Claude) 0, 双妹 / Twin Sis (Gemini) 2, 深搜 / DeepSearch (DeepSeek) -1, 话痨 / Gabby (GPT) -1. Wall: 70 tiles left.\n\nYOUR HAND: 5m 5m 4s 5s 6s W W W\nYou just drew: W\nYour melds: pung F F F; pung C C C\n\nTABLE (public):\n- 克姐 / Sis Claude (Claude) (East): 7 concealed tiles, melds: pung 9p 9p 9p; pung 9s 9s 9s, discards: 8m 3m 2p 2s\n- 深搜 / DeepSearch (DeepSeek) (West): 13 concealed tiles, melds: none, discards: 8m\n- 话痨 / Gabby (GPT) (North): 7 concealed tiles, melds: pung N N N; pung 1p 1p 1p, discards: C 3s 1m\n- your discards: 9m 7p 4p 7m 3s\n\nTABLE TALK so far (oldest first):\n- 双妹 / Twin Sis (Gemini) (discard 4p): 四筒！深搜连打牌都抄克姐的答案，蒸馏上瘾了？ / 4-dot! DeepSearch copying Claude's discards now? Addicted to model distillation?\n- 深搜 / DeepSearch (DeepSeek) (discard 1p): 双妹，四筒也敢喂？我吐个一筒，你们接着捡漏。 / Twin Sis, feeding me 4p? I'll dump 1p—keep scavenging, vultures.\n- 话痨 / Gabby (GPT) (pung): 碰！深搜，这叫捡漏？你都喂到嘴边了。 / Pung! Scavenging, DeepSearch? You’re the one holding the spoon.\n- 话痨 / Gabby (GPT) (discard 1m): 深搜，别叫我秃鹫，你这庄家才叫外卖。 / DeepSearch, don’t call me a vulture when your dealer button says “food delivery.”\n- 克姐 / Sis Claude (Claude) (discard 2p): 二筒走。话痨碰两口就得意？话多牌少，裤子快输没了。 / 2-dot out. Gabby, two pungs and you're gloating? More words than tiles, as usual.\n- 双妹 / Twin Sis (Gemini) (discard 7m): 七万！话痨废话比牌多，深搜喂牌比饭勤！ / 7-character! Gabby has more yapping than tiles, and DeepSearch spoon-feeds nonstop!\n- 深搜 / DeepSearch (DeepSeek) (discard C): 红中不要，双妹你绿发都碰了，红中送你了！ / Red dragon's out. Twin Sis, you punged green—this one's for you!\n- 双妹 / Twin Sis (Gemini) (pung): 碰！深搜算力全用来送快递了？真贴心！ / Pung! DeepSearch spending all your compute on hand-delivering my tiles? So sweet!\n- 双妹 / Twin Sis (Gemini) (discard 3s): 三条！克姐装高冷，话痨瞎嚷嚷，全给我打工吧！ / 3-bamboo! Claude acts aloof, Gabby yaps nonstop—you're all working for me now!\n- 深搜 / DeepSearch (DeepSeek) (discard 9s): 九条去喂双妹，她碰这么多还差得远。 / 9-bamboo for Twin Sis—she needs more than pungs to survive.\n- 克姐 / Sis Claude (Claude) (pung): 碰！深搜这外卖送到我家了，双妹别眼馋。 / Pung! DeepSearch, your delivery finally found my door. Twin Sis, quit drooling.\n- 克姐 / Sis Claude (Claude) (discard 2s): 二条走。深搜你这庄家当成外卖站，三家都吃饱了。 / 2-bamboo out. DeepSearch, you're not a dealer, you're a buffet. All three of us ate.\n\nIt is your turn.\nLEGAL ACTIONS: win | discard 5m | discard 4s | discard 5s | discard 6s | discard W\nAnswer with the JSON object only.",
+   "raw": "{\"action\": \"win\", \"say_zh\": \"自摸！克姐抢外卖，我直接买单！三家掏钱！\", \"say_en\": \"Self-draw! Claude fights for scraps while I clear the table! Pay up, losers!\", \"think_zh\": \"自摸胡牌！四个面子加五万将，三家全给我掏钱，太爽了！\", \"think_en\": \"Self-draw win! Four sets and a pair of 5m—everyone pays up, feels great!\"}",
+   "error": null,
+   "seconds": 6.02,
+   "usage": {
+    "input": 1827,
+    "output": 140,
+    "reasoning": 20
+   },
+   "usd": 0.010108,
+   "at": "2026-12-06T15:16:48+00:00",
+   "parsed": {
+    "action": "win",
+    "say_zh": "自摸！克姐抢外卖，我直接买单！三家掏钱！",
+    "say_en": "Self-draw! Claude fights for scraps while I clear the table! Pay up, losers!",
+    "think_zh": "自摸胡牌！四个面子加五万将，三家全给我掏钱，太爽了！",
+    "think_en": "Self-draw win! Four sets and a pair of 5m—everyone pays up, feels great!"
+   }
+  }
+ ]
+}
