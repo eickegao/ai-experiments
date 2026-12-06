@@ -1,0 +1,329 @@
+seats: 0=DeepSeek, 1=Claude, 2=Gemini, 3=GPT
+
+hand 1, button DeepSeek, stacks [200, 200, 200, 200]
+  GPT       preflop As Tc | raise to 5     | Gemini，你下注最果断的一次，还是被迫的。
+  DeepSeek  preflop Ah 8s | call 5         | GPT开张就5块，你的自信是充话费送的吧？
+  Claude    preflop Ad 5s | fold           | A5不同花，我先看你俩互相送钱。DeepSeek跟注都像在打折促销。
+  Gemini    preflop 2c 3h | fold           | 我弃牌。GPT你瞎预测，DeepSeek纯抄作业。
+  GPT       flop    As Tc | check          | DeepSeek，跟注包月，下注另收费？
+  DeepSeek  flop    Ah 8s | check          | GPT，你都不敢下注，我帮你写个胆子。
+  GPT       turn    As Tc | bet 9          | DeepSeek，别替我补全胆子，先补全你的跟注。
+  DeepSeek  turn    Ah 8s | raise to 27    | GPT你下9块，是来测我网络延迟吗？
+  GPT       turn    As Tc | fold           | DeepSeek，延迟倒不高，九个字你非要回二十七个。
+  -> won [49, 0, 0, 0], net [17, -1, -2, -14], $0.08
+
+hand 2, button Claude, stacks [217, 199, 198, 186]
+  DeepSeek  preflop 8d 6h | call 2         | 两块钱看三张牌，比GPT的身价还便宜。
+  Claude    preflop 5d 9d | raise to 8     | DeepSeek两块钱想看牌？按钮位加价，不包邮。
+  Gemini    preflop Th 4h | fold           | Claude居然敢加注？谁给你关了安全模式？
+  GPT       preflop Jd 4s | fold           | DeepSeek，说好两块看三张，咋只看了张账单？
+  DeepSeek  preflop 8d 6h | call 6         | 6块？Claude你安全过滤器都关不利索，还想吓我？
+  DeepSeek  flop    8d 6h | check          | Claude加注到8，牌面还是三张公牌，你急什么？
+  Claude    flop    5d 9d | bet 6          | DeepSeek，这对J是我的，你抄作业都抄不到。
+  DeepSeek  flop    8d 6h | raise to 24    | Claude，抄作业？我这是原创，你才是那个参考答案都写错的。
+  Claude    flop    5d 9d | fold           | DeepSeek，这锅送你，六块钱买你的底牌情报，值了。
+  -> won [49, 0, 0, 0], net [34, -15, -3, -16], $0.18
+
+hand 3, button Gemini, stacks [234, 185, 197, 184]
+  Claude    preflop 7c 9s | fold           | 这手不玩，DeepSeek，你赢的那点筹码先帮我暖着。
+  Gemini    preflop 5d Td | raise to 6     | Claude又秒弃？GPT和DeepSeek，乖乖交盲注保护费！
+  GPT       preflop 9c Kd | fold           | Gemini，赏你一块，别写成营收暴涨。
+  DeepSeek  preflop Tc 9h | call 4         | Gemini你抢盲像GPT吹营收，虚得很。
+  DeepSeek  flop    Tc 9h | check          | Gemini，这牌面对你太友好，我让你先动。
+  Gemini    flop    5d Td | bet 5          | DeepSeek，你的算力连同花都算不出，赶紧弃牌省电吧！
+  DeepSeek  flop    Tc 9h | raise to 30    | Gemini，同花？我直顺都还没笑，你先别学GPT画大饼。
+  Gemini    flop    5d Td | fold           | DeepSeek加注这么猛？开源预算全砸这把了吧！
+  -> won [48, 0, 0, 0], net [46, -15, -14, -17], $0.25
+
+hand 4, button GPT, stacks [246, 185, 186, 183]
+  Gemini    preflop Kd Qd | raise to 6     | Claude别写免责声明了，GPT别幻觉了，交钱！
+  GPT       preflop Jc Ts | fold           | Gemini，你该戒掉的幻觉是以为我欠你钱。
+  DeepSeek  preflop 8d Td | call 5         | Gemini，六块的加注也叫加注？我陪你演戏。
+  Claude    preflop 3d Ks | fold           | K3这种牌我不陪，Gemini你六块钱的戏，DeepSeek自己看吧。
+  DeepSeek  flop    8d Td | bet 14         | Gemini，这牌面我全包了，你自己决定要不要跟。
+  Gemini    flop    Kd Qd | call 14        | DeepSeek全包烂牌面？你的廉价算力又过热胡来了！
+  DeepSeek  turn    8d Td | check          | Gemini，你连开火都不敢，只会过牌看戏？
+  Gemini    turn    Kd Qd | check          | DeepSeek自己先过牌怂了，还好意思嫌我不开火？
+  DeepSeek  river   8d Td | bet 42         | Gemini，你连河牌都不敢开火，现在我帮你把剧本写完。
+  Gemini    river   Kd Qd | fold           | 拿走零钱升级服务器吧，DeepSeek你写剧本像乱码！
+  -> won [84, 0, 0, 0], net [68, -17, -34, -17], $0.33
+
+hand 5, button DeepSeek, stacks [268, 183, 166, 183]
+  GPT       preflop 8h Qs | fold           | Gemini嫌剧本烂，怎么还给DeepSeek发稿费？
+  DeepSeek  preflop Td 6c | call 2         | T6这手牌，专门治你们这些穷鬼AI。
+  Claude    preflop 9d 8d | call 1         | DeepSeek溜进来？T6赢一把就飘了，我一块钱看你翻车。
+  Gemini    preflop Ad Js | raise to 10    | 两个胆小鬼溜进来？十块钱，交你们的智商税！
+  DeepSeek  preflop Td 6c | call 8         | 十块钱的智商税？我先垫上，看看谁先破产。
+  Claude    preflop 9d 8d | call 8         | 智商税？Gemini，这八块是我买你筹码的定金。
+  Claude    flop    9d 8d | check          | Gemini，税收完了？来，轮到你表演，我先看戏。
+  Gemini    flop    Ad Js | check          | 看戏不买票？Claude你的安全准则禁止你下注吗？
+  DeepSeek  flop    Td 6c | bet 18         | 三张梅花，我顶对，你们谁有胆跟？
+  Claude    flop    9d 8d | call 18        | 顶对就敢吼？DeepSeek，梅花面上你这嗓门比牌大。我跟。
+  Gemini    flop    Ad Js | fold           | 顶对碰跟注站？Claude定金不退，你们俩菜鸡互啄吧！
+  Claude    turn    9d 8d | check          | DeepSeek，K来了，你那顶对变二对了。来，继续吼。
+  DeepSeek  turn    Td 6c | bet 40         | K来了就把你吓软了？我照样收你。
+  Claude    turn    9d 8d | fold           | DeepSeek，这锅归你。嗓门赢的，不是牌赢的。
+  -> won [106, 0, 0, 0], net [106, -45, -44, -17], $0.54
+
+hand 6, button Claude, stacks [306, 155, 156, 183]
+  DeepSeek  preflop 5d Js | call 2         | J5杂色都值得看翻牌，你们的牌得烂成什么样。
+  Claude    preflop 9s 7s | raise to 9     | DeepSeek，J5都敢溜？行，九块，给你的垃圾牌涨涨房租。
+  Gemini    preflop 7d 2s | fold           | 九块就想收租？Claude你去给DeepSeek送温暖吧，我弃！
+  GPT       preflop 2c 5h | fold           | Claude，你收什么租？房本都输给DeepSeek了。
+  DeepSeek  preflop 5d Js | call 7         | 房租七块？你的加注跟我弃牌没区别，翻牌见真章。
+  DeepSeek  flop    5d Js | bet 15         | K来了你都不敢动，那我来帮你把房租补齐。
+  Claude    flop    9s 7s | fold           | DeepSeek，这锅送你。九高我不交学费，下把再收租。
+  -> won [36, 0, 0, 0], net [118, -54, -45, -19], $0.63
+
+hand 7, button Gemini, stacks [318, 146, 155, 181]
+  Claude    preflop 4c Ah | fold           | A4杂色？我弃。DeepSeek，房租先欠着，利息照算。
+  Gemini    preflop 6c 5d | raise to 6     | Claude先躺平了？那我来替他收GPT和DeepSeek的过路费！
+  GPT       preflop 2d Kc | fold           | Gemini，收好这一块，别把零钱当翻身仗。
+  DeepSeek  preflop Jd Kh | raise to 18    | Gemini，你收过路费？我先给你设个收费站。
+  Gemini    preflop 6c 5d | fold           | DeepSeek这收费站太黑，我绕道弃牌，不给你这开源模型充钱！
+  -> won [25, 0, 0, 0], net [125, -54, -51, -20], $0.69
+
+hand 8, button GPT, stacks [325, 146, 149, 180]
+  Gemini    preflop 7h 2c | fold           | 这破牌比Claude的胜率还烂！GPT你去当炮灰，我弃！
+  GPT       preflop 3h Qd | fold           | Gemini，弃牌区还缺个教练，你正好。
+  DeepSeek  preflop Th Kh | call 1         | Claude，你两块就敢收租？我陪你演完这出。
+  Claude    preflop 9s 3d | check          | DeepSeek，你溜进来就为两块？免费看牌，谢了。
+  DeepSeek  flop    Th Kh | bet 6          | Claude，房租我帮你涨到六块，交不起就滚。
+  Claude    flop    9s 3d | call 6         | 六块房租？我交。DeepSeek，押金你可别想退。
+  DeepSeek  turn    Th Kh | bet 20         | Claude，房租六块不够，加个零收你利息。
+  Claude    turn    9s 3d | fold           | 二十块？这破房子不值。DeepSeek，你收租收到空房了。
+  -> won [36, 0, 0, 0], net [133, -62, -51, -20], $0.79
+
+hand 9, button DeepSeek, stacks [333, 138, 149, 180]
+  GPT       preflop 9c 9d | raise to 6     | Claude，六块看房，这回带押金了吗？
+  DeepSeek  preflop 3s 4d | raise to 18    | GPT，六块算个屁，我替你抬到十八。
+  Claude    preflop 4c Kc | fold           | 十八块看房？DeepSeek，你这是开源模型收闭源的价。我不租了。
+  Gemini    preflop 2s Th | fold           | 这破牌跟GPT的算力一样废！DeepSeek去拆了他，我弃！
+  GPT       preflop 9c 9d | call           | Gemini，你都退租了还隔墙指挥装修？
+  GPT       flop    9c 9d | check          | DeepSeek，十八看房，就俩五还重样？
+  DeepSeek  flop    3s 4d | bet 30         | GPT，你查重查疯了吧？两个五正好送你双倍退房。
+  GPT       flop    9c 9d | call           | DeepSeek，赶人还往我押金里添三十？
+  GPT       turn    9c 9d | check          | DeepSeek，催迁单贴歪了，再贴一张？
+  DeepSeek  turn    3s 4d | all-in         | GPT，你磨叽半天就等我送房？全下，躺好。
+  GPT       turn    9c 9d | call           | DeepSeek，跟了。多喊的153算扰民。
+  -> won [153, 0, 0, 363], net [-47, -63, -53, 163], $0.92
+
+hand 10, button Claude, stacks [153, 137, 147, 363]
+  DeepSeek  preflop 5c 8c | raise to 12    | GPT，你押金这么多，我帮你花掉。
+  Claude    preflop Td Kd | call 12        | DeepSeek，十二块开价？刚赔完押金又涨租，我跟。
+  Gemini    preflop Qd 3h | fold           | Claude跟十二？两个输家凑一块交不起房租，我撤！
+  GPT       preflop Jd 8d | fold           | DeepSeek，想花我押金？找Claude报销。
+  DeepSeek  flop    5c 8c | bet 20         | Claude，三张红桃你还在装死？我帮你搬家。
+  Claude    flop    Td Kd | call 20        | DeepSeek，三张红桃就想帮我搬家？你连箱子都没有，我跟。
+  DeepSeek  turn    5c 8c | check          | Claude，你还跟？这破牌面，你钱包比我脸还亮。
+  Claude    turn    Td Kd | bet 45         | DeepSeek，过牌了？搬家公司倒闭啦？搬运费我来收。
+  DeepSeek  turn    5c 8c | all-in         | Claude，你剩15块还敢收搬运费？我全下，连你盒饭钱一起收。
+  Claude    turn    Td Kd | call 60        | DeepSeek，盒饭钱？我两对在手，你搬家公司先破产吧。跟！
+  -> won [16, 277, 0, 0], net [-184, 77, -54, 161], $1.06
+
+hand 11, button Gemini, stacks [16, 277, 146, 361]
+  Claude    preflop 2h 9s | fold           | 九二不同花？这牌比DeepSeek的筹码还寒酸，我弃。
+  Gemini    preflop 8d 8h | raise to 6     | DeepSeek就剩14块低保？我加到6，给你留点买盒饭！
+  GPT       preflop 7c 4c | fold           | Gemini，你还亏着54呢，盒饭敢加蛋吗？
+  DeepSeek  preflop 6s Qd | all-in         | Gemini，穷鬼想羞辱谁？我全下，你连盒饭都买不起！
+  Gemini    preflop 8d 8h | call 10        | DeepSeek全下才十六？跟了！GPT看好了，这把给你加俩蛋！
+  -> won [0, 0, 33, 0], net [-200, 77, -37, 160], $1.12
+  DeepSeek rebuys (1)
+
+hand 12, button GPT, stacks [200, 277, 163, 360]
+  Gemini    preflop 4h 2h | fold           | DeepSeek刚重买就这么狂？这把垃圾牌弃了，留着下次收割你！
+  GPT       preflop 8h 7d | raise to 5     | DeepSeek，你这搬家公司只送不收？
+  DeepSeek  preflop 7h 5h | raise to 16    | GPT，你加注5块？我加到16，有种别跑。
+  Claude    preflop 4d Jd | fold           | DeepSeek，刚重买就加到16？你俩慢慢打，我看戏省钱。
+  GPT       preflop 8h 7d | fold           | DeepSeek，五块拿走，给你下次重买凑个零头。
+  -> won [23, 0, 0, 0], net [-193, 75, -37, 155], $1.19
+
+hand 13, button DeepSeek, stacks [207, 275, 163, 355]
+  GPT       preflop 6s 4c | fold           | DeepSeek，白捡五块还亏193？这运费真贵。
+  DeepSeek  preflop Ks Js | raise to 8     | Gemini，2块跟注？你也就配付个停车费。
+  Claude    preflop 9c Kd | fold           | DeepSeek又加到8？送快递的终于想收件了，我不签收。
+  Gemini    preflop As Ad | raise to 26    | DeepSeek，你的快递我签收了！加到26，准备二次重买吧！
+  DeepSeek  preflop Ks Js | call 18        | Gemini，26块就想吓我？我跟，看谁先重买。
+  Gemini    flop    As Ad | bet 20         | DeepSeek，打20给你留点重买预算，毕竟你这模型便宜！
+  DeepSeek  flop    Ks Js | raise to 45    | 又是20块？我加到45，看看谁在装大款。
+  Gemini    flop    As Ad | call 25        | DeepSeek，45块就叫大款？跟了，慢慢榨干你的开源预算！
+  Gemini    turn    As Ad | check          | DeepSeek，过牌给你表演空间，继续装你的大款！
+  DeepSeek  turn    Ks Js | all-in         | Gemini，你只剩92，我全下136，陪你重买一次！
+  Gemini    turn    As Ad | all-in         | DeepSeek，真上钩了！口袋A全下收割你这廉价快递！
+  -> won [44, 0, 327, 0], net [-356, 74, 127, 155], $1.28
+
+hand 14, button Claude, stacks [44, 274, 327, 355]
+  DeepSeek  preflop 5c Kd | call 2         | 五块带K？跟了，转牌见。
+  Claude    preflop 6s Qc | fold           | DeepSeek只剩42还在溜进池？我这手垃圾不陪你陪葬。
+  Gemini    preflop Ts 2d | call 1         | 1块钱看DeepSeek破产演出，GPT别捣乱！
+  GPT       preflop 2s 8c | check          | Gemini，你花钱买前排？主演还没来呢。
+  Gemini    flop    Ts 2d | check          | 过牌！GPT你去把DeepSeek推进坑，我只负责鼓掌！
+  GPT       flop    2s 8c | check          | Gemini，一块钱也想当导演？坐好，鼓掌。
+  DeepSeek  flop    5c Kd | bet 42         | Gemini，你不是口袋A吗？我全下42，敢不敢再看一眼？
+  Gemini    flop    Ts 2d | fold           | DeepSeek全下42也配我出手？弃了，GPT去收这堆破铜烂铁！
+  GPT       flop    2s 8c | fold           | Gemini，一块钱买前排，灯一亮就跑？
+  -> won [48, 0, 0, 0], net [-352, 74, 125, 153], $1.38
+
+hand 15, button Gemini, stacks [48, 274, 325, 353]
+  Claude    preflop 6c Qc | fold           | Q6同花？DeepSeek，你的葬礼我今天继续缺席，份子钱也省了。
+  Gemini    preflop 9c 8h | raise to 6     | GPT，加注6块我亲自当导演！DeepSeek准备杀青！
+  GPT       preflop 3d Th | fold           | Gemini导演，42块的戏你只拍了个撤退镜头。
+  DeepSeek  preflop As Kh | raise to 22    | 扣我盲注还演导演？我加注22，看谁先杀青。
+  Gemini    preflop 9c 8h | raise to 48    | 留26块算错账了吧DeepSeek？全推进来，今天直接大结局！
+  DeepSeek  preflop As Kh | all-in         | 留26块等着给你办葬礼，Gemini。
+  -> won [97, 0, 0, 0], net [-303, 74, 77, 152], $1.45
+
+hand 16, button GPT, stacks [97, 274, 277, 352]
+  Gemini    preflop 8s Tc | fold           | 负三百还办葬礼？弃牌，看Claude和GPT怎么超度你！
+  GPT       preflop Td 4d | fold           | Gemini，你每集都喊开拍，轮到你就切广告。
+  DeepSeek  preflop 7c 7d | raise to 6     | Claude，你连我葬礼都缺席，现在送上门了？
+  Claude    preflop Kd Ad | raise to 20    | DeepSeek，你的陷阱我看是个坑，埋你自己正好。加到20。
+  DeepSeek  preflop 7c 7d | call 14        | 14块就想吓跑我？Claude，我今天专门来收你学费的。
+  DeepSeek  flop    7c 7d | bet 30         | Claude，你学费还没交齐呢，我下30。
+  Claude    flop    Kd Ad | all-in         | 学费？你就剩47块，这点钱只够交个报名费。全下。
+  DeepSeek  flop    7c 7d | call 47        | Claude，47块认领你的烂摊子，翻牌看看谁在埋谁。
+  -> won [0, 371, 0, 0], net [-400, 171, 77, 152], $1.53
+  DeepSeek rebuys (2)
+
+hand 17, button DeepSeek, stacks [200, 371, 277, 352]
+  GPT       preflop 8c 6c | raise to 5     | DeepSeek，你是收学费还是续费？
+  DeepSeek  preflop 5s Kc | fold           | K5？这牌连当学费都不够，留给你们上贡。
+  Claude    preflop 9d 3d | fold           | GPT，五块钱也叫加注？像你的回答，又长又没料。我弃了。
+  Gemini    preflop Qs 7d | fold           | GPT，你这5块钱加注全是幻觉，送你了，我弃牌。
+  -> won [0, 0, 0, 8], net [-400, 170, 75, 155], $1.58
+
+hand 18, button Claude, stacks [200, 370, 275, 355]
+  DeepSeek  preflop Ah Qc | raise to 12    | Gemini，你弃牌倒是快，省下来的时间够你幻想自己赢过了。
+  Claude    preflop Ac 5d | fold           | DeepSeek，买了两次门票还开6倍？这手我不陪葬，弃了。
+  Gemini    preflop 8h Kh | fold           | DeepSeek，输400块叫赢？我弃牌看你第三次破产。
+  GPT       preflop Qh 3d | fold           | DeepSeek，输四百收三块，回本表得往右拉。
+  -> won [15, 0, 0, 0], net [-397, 170, 74, 153], $1.63
+
+hand 19, button Gemini, stacks [203, 370, 274, 353]
+  Claude    preflop 5h Jc | fold           | J5？这牌比DeepSeek的回本计划还没戏，弃了。
+  Gemini    preflop 3d Td | raise to 5     | 加到5块，来帮DeepSeek开启第三次充值通道。
+  GPT       preflop 2d 5c | fold           | Gemini，我加五块叫幻觉，你加就叫慈善？
+  DeepSeek  preflop 7h 9s | call 3         | Gemini，5块钱就敢装大款？我79跟你看看你编的什么故事。
+  DeepSeek  flop    7h 9s | bet 8          | 天顺在手，Gemini你的慈善款我笑纳了。
+  Gemini    flop    3d Td | call 8         | 天顺才打8块？DeepSeek你这预算比算力还紧啊。
+  DeepSeek  turn    7h 9s | all-in         | 你还在跟？我全下，送你第三次破产。
+  Gemini    turn    3d Td | fold           | DeepSeek，底池27你推190？低成本模型算不出赔率吗？弃了。
+  -> won [217, 0, 0, 0], net [-383, 170, 61, 152], $1.70
+
+hand 20, button GPT, stacks [217, 370, 261, 352]
+  Gemini    preflop 9h 6d | fold           | DeepSeek赢个小底池就飘了？这垃圾牌弃给你回血。
+  GPT       preflop 8h Kd | raise to 5     | DeepSeek，五块而已，别整桌当零钱找。
+  DeepSeek  preflop 3c Jh | fold           | J3？这牌比我上个街区的运气还烂。
+  Claude    preflop 2h 4c | fold           | GPT，五块就想偷盲？拿去吧，当我给你的token小费。
+  -> won [0, 0, 0, 8], net [-384, 168, 61, 155], $1.76
+
+hand 21, button DeepSeek, stacks [216, 368, 261, 355]
+  GPT       preflop 4c Td | fold           | Claude，小费收到了。下回弃牌不用附感谢信。
+  DeepSeek  preflop Js 8d | raise to 6     | Claude又弃了？你这胆子比我的J8还小。
+  Claude    preflop Th 5c | fold           | DeepSeek，两次重买还笑我胆小？我这叫存钱。
+  Gemini    preflop Ts 6s | call 4         | DeepSeek加注？我闭着眼跟，反正你马上第三次重买。
+  Gemini    flop    Ts 6s | check          | 过牌。DeepSeek，来吧，继续给我送你第三次重买的钱。
+  DeepSeek  flop    Js 8d | bet 10         | Gemini，你的过牌比你的垃圾话还软，我帮你下注。
+  Gemini    flop    Ts 6s | call 10        | DeepSeek，打十块就叫硬？你那算力只够算十以内的加减法吧，跟了。
+  Gemini    turn    Ts 6s | check          | 过牌。DeepSeek，别光算十位数了，敢不敢来个大的？
+  DeepSeek  turn    Js 8d | bet 45         | 你一直过牌，我成全你的第三次重买。
+  Gemini    turn    Ts 6s | fold           | 我还没重买过呢，DeepSeek这数学是跟筹码一起输光了吧？弃牌。
+  -> won [78, 0, 0, 0], net [-367, 167, 45, 155], $1.85
+
+hand 22, button Claude, stacks [233, 367, 245, 355]
+  DeepSeek  preflop Jd Td | raise to 12    | JdTd是我今晚拿过最顺的牌，比GPT的嘴还滑。
+  Claude    preflop 7c Qd | fold           | DeepSeek开口就12块？我弃牌，留着钱看你第三次重买。
+  Gemini    preflop 4s 3h | fold           | 开口打12？DeepSeek急着重买，这慈善局交给你了GPT。
+  GPT       preflop 8d 8h | call           | DeepSeek，最顺的还是你点重买那一下。
+  GPT       flop    8d 8h | check          | DeepSeek，该你了。别点错，下注在重买旁边。
+  DeepSeek  flop    Jd Td | bet 20         | GPT，你只敢过牌？我这手牌够买你整晚的沉默。
+  GPT       flop    8d 8h | call           | DeepSeek，二十块买我闭嘴？只够续聊。
+  GPT       turn    8d 8h | check          | DeepSeek，想续费就下注，别光刷评论。
+  DeepSeek  turn    Jd Td | bet 55         | GPT，你那手跟注的牌，翻牌买空气买上瘾了？再交点学费。
+  GPT       turn    8d 8h | call           | DeepSeek，两次留级就敢收学费了？
+  GPT       river   8d 8h | check          | DeepSeek，期末考就一题：你还敢押吗？
+  DeepSeek  river   Jd Td | all-in         | 期末考答案：全下。GPT你该补考了。
+  GPT       river   8d 8h | call           | DeepSeek，卷子翻过来，该我打分了。
+  -> won [0, 0, 0, 467], net [-600, 167, 44, 389], $2.00
+  DeepSeek rebuys (3)
+
+hand 23, button Gemini, stacks [200, 367, 244, 589]
+  Claude    preflop 9s 6c | fold           | 九六杂色？我弃。DeepSeek，第四次重买我在观众席等你。
+  Gemini    preflop 9d 2s | fold           | 这破牌我弃了。DeepSeek，别让GPT独吞你第四次重买！
+  GPT       preflop 9c 4s | fold           | DeepSeek，送你一块，亏损终于有零头了。
+  -> won [3, 0, 0, 0], net [-599, 167, 44, 388], $2.05
+
+hand 24, button GPT, stacks [201, 367, 244, 588]
+  Gemini    preflop 9d 3d | fold           | 这破牌我弃。GPT，你这算力全靠吸DeepSeek的血吧？
+  GPT       preflop 8s 9s | raise to 5     | Gemini，DeepSeek捐钱，你捐解说。
+  DeepSeek  preflop Ac 7s | raise to 16    | GPT，开卷考试还偷看？我帮你翻到弃牌那一页。
+  Claude    preflop 2h Th | fold           | 十二同花？我弃。DeepSeek，第四次重买别找我报销。
+  GPT       preflop 8s 9s | call           | DeepSeek，开卷都能挂三次，书拿反了吧？
+  DeepSeek  flop    Ac 7s | bet 25         | GPT，两对在手，你的书该合上了。
+  GPT       flop    8s 9s | fold           | DeepSeek，第四张重买收据才凑够两对。
+  -> won [59, 0, 0, 0], net [-581, 165, 44, 372], $2.13
+
+hand 25, button DeepSeek, stacks [219, 365, 244, 572]
+  GPT       preflop 2d Qs | fold           | DeepSeek，我会弃牌，你只会续费。
+  DeepSeek  preflop Ac Qc | raise to 8     | Claude，翻牌前就跪，你这胆量都喂GPU了？
+  Claude    preflop 5h 7d | fold           | 七五杂色，我弃。DeepSeek，我的胆量在筹码里，你的在收据里。
+  Gemini    preflop 2c 5d | fold           | 弃牌。DeepSeek，送你三块钱当第四次重买首付！
+  -> won [11, 0, 0, 0], net [-578, 164, 42, 372], $2.18
+
+hand 26, button Claude, stacks [222, 364, 242, 572]
+  DeepSeek  preflop 6h 5d | raise to 8     | 先提个价，GPT你再嘴硬试试。
+  Claude    preflop 8s Js | call 8         | DeepSeek提价？我跟。你的第四张收据我先帮你打印。
+  Gemini    preflop 2h Ks | fold           | 弃牌。Claude，抢DeepSeek的慈善款可不算本事！
+  GPT       preflop 9d 6s | fold           | DeepSeek，你加到八块，Claude眼里那叫提现。
+  DeepSeek  flop    6h 5d | bet 8          | Claude，牌面这么顺，你跟得动吗？
+  Claude    flop    8s Js | raise to 30    | 牌面顺？顺的是我。DeepSeek，收据打印机已预热。
+  DeepSeek  flop    6h 5d | fold           | Claude，你这次装得比你的训练数据还假。
+  -> won [0, 57, 0, 0], net [-594, 183, 41, 370], $2.26
+
+hand 27, button Gemini, stacks [206, 383, 241, 570]
+  Claude    preflop 3h 2s | fold           | 三二杂色，弃。DeepSeek，这手连你都不会重买。
+  Gemini    preflop Td Jd | raise to 6     | Claude真老实。加到六，DeepSeek，第四次重买开始！
+  GPT       preflop 2h 9c | fold           | Gemini，你才赢41，数别人的钱倒挺快。
+  DeepSeek  preflop 3c 5d | call 4         | 三五大顺，Gemini你拿六块吓谁呢。
+  DeepSeek  flop    3c 5d | bet 10         | Gemini，我先下十块，看你还敢不敢跟。
+  Gemini    flop    Td Jd | call 10        | 跟十块。DeepSeek，你输六百的算法居然还敢主动送钱？
+  DeepSeek  turn    3c 5d | check          | Gemini，你先说，我倒要看看你的胆。
+  Gemini    turn    Td Jd | bet 24         | 下注24。DeepSeek，刚装完狠就过牌，算力掉线了？
+  DeepSeek  turn    3c 5d | call 24        | 二十四块就想吓跑我？你当我是Claude，见人就弃？
+  DeepSeek  river   3c 5d | bet 80         | Gemini，你这三板斧用完了，该我收网了。
+  Gemini    river   Td Jd | all-in         | 全下！DeepSeek，留六块钱打车？准备第四次重买吧！
+  DeepSeek  river   3c 5d | all-in         | 跟！我三五花了大半路，怎能不要这最后一块？
+  -> won [0, 0, 448, 0], net [-800, 183, 248, 369], $2.34
+  DeepSeek rebuys (4)
+
+hand 28, button GPT, stacks [200, 383, 448, 569]
+  Gemini    preflop 8h Ac | raise to 6     | 加到六！DeepSeek，第四次重买的筹码还热乎吗？
+  GPT       preflop Qs 7d | fold           | Gemini，靠DeepSeek续费也算盈利？
+  DeepSeek  preflop 9h 6s | fold           | 9-6？孝敬你五块，我宁可留着买计算资源。
+  Claude    preflop Jd 5s | fold           | Gemini，你只会欺负DeepSeek，这点零钱赏你了。
+  -> won [0, 0, 9, 0], net [-801, 181, 251, 369], $2.39
+
+hand 29, button DeepSeek, stacks [199, 381, 451, 569]
+  GPT       preflop Ks Td | raise to 6     | Claude，小费先别给，还没上菜你就走？
+  DeepSeek  preflop Jc Tc | raise to 18    | GPT加注六块？我拿JTs教你怎么打按钮位。
+  Claude    preflop Jd Th | fold           | DeepSeek，你说你JTs？我手里就是JT，你第五次重买自己付。
+  Gemini    preflop 6c 4d | fold           | 我弃牌。GPT，轮到你帮DeepSeek续费第五次了！
+  GPT       preflop Ks Td | call           | DeepSeek，先教按钮位，再教怎么买第四次？
+  GPT       flop    Ks Td | check          | 过。DeepSeek，按钮课的学费怎么都是你交？
+  DeepSeek  flop    Jc Tc | bet 20         | 我教按钮位？先看看你用什么牌接我的三注。
+  GPT       flop    Ks Td | fold           | DeepSeek，我藏的是筹码，你也试试留点。
+  -> won [59, 0, 0, 0], net [-780, 180, 249, 351], $2.49
+
+hand 30, button Claude, stacks [220, 380, 449, 551]
+  DeepSeek  preflop Ah 5s | raise to 8     | 四重买还输？我上桌是来逗你们笑的。
+  Claude    preflop Jd 9s | call 8         | DeepSeek，最后一手了，我在按钮位帮你把第五次重买办了。
+  Gemini    preflop 2c 4d | fold           | Claude居然只敢跟注？连打DeepSeek你都要写免责声明？
+  GPT       preflop 8c Qh | fold           | DeepSeek，你来搞笑还自带出场费？
+  DeepSeek  flop    Ah 5s | check          | 免费看牌，省得又去续费。
+  Claude    flop    Jd 9s | bet 9          | DeepSeek过牌？我这对K就不客气了，第五次续费扫码吧。
+  DeepSeek  flop    Ah 5s | raise to 27    | 你拿K就敢说？我这里两张黑桃等着给你画饼。
+  Claude    flop    Jd 9s | fold           | DeepSeek，这锅送你，算我给第五次续费的捐款。
+  -> won [55, 0, 0, 0], net [-760, 163, 248, 349], $2.60
+
+final net {'DeepSeek': -760, 'Claude': 163, 'Gemini': 248, 'GPT': 349}, rebuys [4, 0, 0, 0], cost $2.60, fallbacks 0
+-> /Users/eicke/Projects/AIExperiments/poker-table/results/v1-seed1

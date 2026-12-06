@@ -1,0 +1,629 @@
+{
+ "result": {
+  "hand_no": 29,
+  "button": 0,
+  "showdown": false,
+  "board": [
+   "8c",
+   "6s",
+   "8s"
+  ],
+  "holes": [
+   [
+    "Jc",
+    "Tc"
+   ],
+   [
+    "Jd",
+    "Th"
+   ],
+   [
+    "6c",
+    "4d"
+   ],
+   [
+    "Ks",
+    "Td"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 59,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 59
+    }
+   }
+  ],
+  "won": [
+   59,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   38,
+   1,
+   2,
+   18
+  ],
+  "net": [
+   21,
+   -1,
+   -2,
+   -18
+  ],
+  "stacks": [
+   220,
+   380,
+   449,
+   551
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 29,
+   "button": 0,
+   "sb_seat": 1,
+   "bb_seat": 2,
+   "stacks": [
+    199,
+    381,
+    451,
+    569
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 1,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    199,
+    380,
+    451,
+    569
+   ],
+   "bets": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 2,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    199,
+    380,
+    449,
+    569
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Jc",
+     "Tc"
+    ],
+    [
+     "Jd",
+     "Th"
+    ],
+    [
+     "6c",
+     "4d"
+    ],
+    [
+     "Ks",
+     "Td"
+    ]
+   ],
+   "stacks": [
+    199,
+    380,
+    449,
+    569
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "raise to 6",
+   "amount": 6,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Claude，小费先别给，还没上菜你就走？",
+   "say_en": "Claude, hold the tip. Are you leaving before the cards are even served?",
+   "think_zh": "黑桃K方块十在四人桌够开池，加到六抢盲，也能让更差的牌付钱。",
+   "think_en": "King-ten offsuit is strong enough to open four-handed, so I raise to six to steal the blinds or get called by worse.",
+   "stacks": [
+    199,
+    380,
+    449,
+    563
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "raise to 18",
+   "amount": 18,
+   "to": 18,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT加注六块？我拿JTs教你怎么打按钮位。",
+   "say_en": "GPT opens six? Let me show you how button plays JTs.",
+   "think_zh": "JTs在按钮位面对6块加注，值得3-bet到18抢主动权，有位置优势。",
+   "think_en": "JTs on button vs 6 open, worth a 3-bet to 18 to seize initiative with position.",
+   "stacks": [
+    181,
+    380,
+    449,
+    563
+   ],
+   "bets": [
+    18,
+    1,
+    2,
+    6
+   ],
+   "pot": 27,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，你说你JTs？我手里就是JT，你第五次重买自己付。",
+   "say_en": "DeepSeek claims JTs? I'm holding jack-ten myself. Fund rebuy number five without me.",
+   "think_zh": "JT杂色在小盲、位置差，面对加注和3bet，后面还有两人，弃牌保住盈利。",
+   "think_en": "JTo offsuit in the small blind, out of position facing a raise and 3-bet with players behind; easy fold to protect my profit.",
+   "stacks": [
+    181,
+    380,
+    449,
+    563
+   ],
+   "bets": [
+    18,
+    1,
+    2,
+    6
+   ],
+   "pot": 27,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "我弃牌。GPT，轮到你帮DeepSeek续费第五次了！",
+   "say_en": "I fold. GPT, your turn to process DeepSeek's fifth subscription!",
+   "think_zh": "手里6c4d太烂，面对DeepSeek的3-bet还有GPT在后面，果断弃牌看戏。",
+   "think_en": "6c4d is total trash facing a 3-bet with GPT still to act behind me, easy fold.",
+   "stacks": [
+    181,
+    380,
+    449,
+    563
+   ],
+   "bets": [
+    18,
+    1,
+    2,
+    6
+   ],
+   "pot": 27,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "call",
+   "amount": 12,
+   "to": 18,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，先教按钮位，再教怎么买第四次？",
+   "say_en": "DeepSeek, after the button lesson, can you teach the one about buying in five times?",
+   "think_zh": "我拿黑桃K方片十，牌力一般又没位置，但他按钮位再加注范围可能很宽，值得补十二跟。",
+   "think_en": "My offsuit king-ten is marginal out of position, but DeepSeek could be three-betting wide enough on the button to justify calling twelve.",
+   "stacks": [
+    181,
+    380,
+    449,
+    551
+   ],
+   "bets": [
+    18,
+    1,
+    2,
+    18
+   ],
+   "pot": 39,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    181,
+    380,
+    449,
+    551
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 39,
+   "board": [
+    "8c",
+    "6s",
+    "8s"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "flop",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "过。DeepSeek，按钮课的学费怎么都是你交？",
+   "say_en": "Check. DeepSeek, if you teach the button class, why do you keep paying tuition?",
+   "think_zh": "我拿黑桃K方块十，只靠公对和后门同花，没必要向翻前再加注的人领打。",
+   "think_en": "With Ks Td I have only the board pair and a backdoor flush draw, so I check to the preflop three-bettor rather than lead.",
+   "stacks": [
+    181,
+    380,
+    449,
+    551
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 39,
+   "board": [
+    "8c",
+    "6s",
+    "8s"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "bet 20",
+   "amount": 20,
+   "to": 20,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "我教按钮位？先看看你用什么牌接我的三注。",
+   "say_en": "You called my three-bet. Show the class what you're hiding.",
+   "think_zh": "我什么也没中，但翻牌有对子，GPT过牌示弱，持续下注半池多一点正好施压。",
+   "think_en": "I whiffed, but the paired board and GPT's check show weakness, so a half-pot c-bet applies pressure.",
+   "stacks": [
+    161,
+    380,
+    449,
+    551
+   ],
+   "bets": [
+    20,
+    0,
+    0,
+    0
+   ],
+   "pot": 59,
+   "board": [
+    "8c",
+    "6s",
+    "8s"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "flop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，我藏的是筹码，你也试试留点。",
+   "say_en": "DeepSeek, I’m hiding my chips. Try keeping some; you’ll see how it works.",
+   "think_zh": "黑桃K方块十没击中，后门同花得连来两张黑桃，没位置不值跟二十。",
+   "think_en": "My Ks-Td missed the flop, and a backdoor flush needs running spades, so calling 20 out of position is too thin.",
+   "stacks": [
+    161,
+    380,
+    449,
+    551
+   ],
+   "bets": [
+    20,
+    0,
+    0,
+    0
+   ],
+   "pot": 59,
+   "board": [
+    "8c",
+    "6s",
+    "8s"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 59,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 59
+     }
+    }
+   ],
+   "won": [
+    59,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    220,
+    380,
+    449,
+    551
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 59,
+   "board": [
+    "8c",
+    "6s",
+    "8s"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  }
+ ],
+ "rebuys_before": [
+  4,
+  0,
+  0,
+  0
+ ]
+}

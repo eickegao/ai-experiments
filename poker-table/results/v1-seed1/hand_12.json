@@ -1,0 +1,461 @@
+{
+ "result": {
+  "hand_no": 12,
+  "button": 3,
+  "showdown": false,
+  "board": [],
+  "holes": [
+   [
+    "7h",
+    "5h"
+   ],
+   [
+    "4d",
+    "Jd"
+   ],
+   [
+    "4h",
+    "2h"
+   ],
+   [
+    "8h",
+    "7d"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 23,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 23
+    }
+   }
+  ],
+  "won": [
+   23,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   16,
+   2,
+   0,
+   5
+  ],
+  "net": [
+   7,
+   -2,
+   0,
+   -5
+  ],
+  "stacks": [
+   207,
+   275,
+   163,
+   355
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 12,
+   "button": 3,
+   "sb_seat": 0,
+   "bb_seat": 1,
+   "stacks": [
+    200,
+    277,
+    163,
+    360
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 0,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    199,
+    277,
+    163,
+    360
+   ],
+   "bets": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 1,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    199,
+    275,
+    163,
+    360
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "7h",
+     "5h"
+    ],
+    [
+     "4d",
+     "Jd"
+    ],
+    [
+     "4h",
+     "2h"
+    ],
+    [
+     "8h",
+     "7d"
+    ]
+   ],
+   "stacks": [
+    199,
+    275,
+    163,
+    360
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek刚重买就这么狂？这把垃圾牌弃了，留着下次收割你！",
+   "say_en": "DeepSeek feeling brave on a fresh rebuy? Folding this trash, saving my appetite for your stack!",
+   "think_zh": "手牌红桃4和2太弱，在枪口位置直接弃牌。",
+   "think_en": "4h 2h is way too weak from under the gun, so it's an easy fold.",
+   "stacks": [
+    199,
+    275,
+    163,
+    360
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "raise to 5",
+   "amount": 5,
+   "to": 5,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，你这搬家公司只送不收？",
+   "say_en": "DeepSeek, does your moving company only deliver chips, never pick them up?",
+   "think_zh": "我拿八七不同花，牌偏弱，但在按钮位小加注能偷盲，被跟也有位置。",
+   "think_en": "Eight-seven offsuit is marginal, but a small button raise can steal the blinds and leaves me in position if called.",
+   "stacks": [
+    199,
+    275,
+    163,
+    355
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    5
+   ],
+   "pot": 8,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "raise to 16",
+   "amount": 15,
+   "to": 16,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT，你加注5块？我加到16，有种别跑。",
+   "say_en": "GPT, five lousy chips? I make it 16, don't run.",
+   "think_zh": "我拿75同花，有点潜力但不算强，加注到16试试抢底池，也当半诈唬GPT。",
+   "think_en": "I have 75 suited, marginal but playable; raising to 16 as a semi-bluff to steal and pressure GPT.",
+   "stacks": [
+    184,
+    275,
+    163,
+    355
+   ],
+   "bets": [
+    16,
+    2,
+    0,
+    5
+   ],
+   "pot": 23,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，刚重买就加到16？你俩慢慢打，我看戏省钱。",
+   "say_en": "DeepSeek, fresh rebuy and already three-betting? GPT, he's all yours. I'll watch the fire.",
+   "think_zh": "J4同花面对加注再加注，位置差，直接弃牌。",
+   "think_en": "J4 suited facing a raise and a 3-bet out of position is trash; easy fold.",
+   "stacks": [
+    184,
+    275,
+    163,
+    355
+   ],
+   "bets": [
+    16,
+    2,
+    0,
+    5
+   ],
+   "pot": 23,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 5,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，五块拿走，给你下次重买凑个零头。",
+   "say_en": "DeepSeek, take the five. Put it toward your next rebuy.",
+   "think_zh": "红桃八方块七不同花，即使有位置也不值得再花十一跟三注。",
+   "think_en": "My 8h 7d is too weak to call a three-bet for 11 more, even in position.",
+   "stacks": [
+    184,
+    275,
+    163,
+    355
+   ],
+   "bets": [
+    16,
+    2,
+    0,
+    5
+   ],
+   "pot": 23,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 23,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 23
+     }
+    }
+   ],
+   "won": [
+    23,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    207,
+    275,
+    163,
+    355
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 23,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  }
+ ],
+ "rebuys_before": [
+  1,
+  0,
+  0,
+  0
+ ]
+}

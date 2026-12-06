@@ -1,0 +1,587 @@
+{
+ "result": {
+  "hand_no": 6,
+  "button": 1,
+  "showdown": false,
+  "board": [
+   "Kc",
+   "Kd",
+   "Th"
+  ],
+  "holes": [
+   [
+    "5d",
+    "Js"
+   ],
+   [
+    "9s",
+    "7s"
+   ],
+   [
+    "7d",
+    "2s"
+   ],
+   [
+    "2c",
+    "5h"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 36,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 36
+    }
+   }
+  ],
+  "won": [
+   36,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   24,
+   9,
+   1,
+   2
+  ],
+  "net": [
+   12,
+   -9,
+   -1,
+   -2
+  ],
+  "stacks": [
+   318,
+   146,
+   155,
+   181
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 6,
+   "button": 1,
+   "sb_seat": 2,
+   "bb_seat": 3,
+   "stacks": [
+    306,
+    155,
+    156,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 2,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    306,
+    155,
+    155,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 3,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    306,
+    155,
+    155,
+    181
+   ],
+   "bets": [
+    0,
+    0,
+    1,
+    2
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "5d",
+     "Js"
+    ],
+    [
+     "9s",
+     "7s"
+    ],
+    [
+     "7d",
+     "2s"
+    ],
+    [
+     "2c",
+     "5h"
+    ]
+   ],
+   "stacks": [
+    306,
+    155,
+    155,
+    181
+   ],
+   "bets": [
+    0,
+    0,
+    1,
+    2
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "call 2",
+   "amount": 2,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "J5杂色都值得看翻牌，你们的牌得烂成什么样。",
+   "say_en": "Even J5 offsuit's worth a look against you clowns.",
+   "think_zh": "我拿J5o这种垃圾牌，但只花2块看翻牌很便宜，翻前弃牌显得太软。",
+   "think_en": "Holding garbage J5o, but paying 2 to see a flop is cheap and folding looks weak.",
+   "stacks": [
+    304,
+    155,
+    155,
+    181
+   ],
+   "bets": [
+    2,
+    0,
+    1,
+    2
+   ],
+   "pot": 5,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "raise to 9",
+   "amount": 9,
+   "to": 9,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，J5都敢溜？行，九块，给你的垃圾牌涨涨房租。",
+   "say_en": "Limping J5, DeepSeek? Fine. Nine bucks. Rent just went up on your garbage.",
+   "think_zh": "97同花在按钮位，对一个松散的溜入者做隔离加注，有位置优势。",
+   "think_en": "Suited 97 on the button; isolating a loose limper with position, playable hand postflop.",
+   "stacks": [
+    304,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    2,
+    9,
+    1,
+    2
+   ],
+   "pot": 14,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "九块就想收租？Claude你去给DeepSeek送温暖吧，我弃！",
+   "say_en": "Nine bucks for rent? Go donate your stack to DeepSeek again, Claude. I fold!",
+   "think_zh": "手牌72杂色是德州最差起手牌，在小盲位面对Claude的加注直接弃牌。",
+   "think_en": "72 offsuit is the worst starting hand in poker, easy fold from the small blind facing a raise.",
+   "stacks": [
+    304,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    2,
+    9,
+    1,
+    2
+   ],
+   "pot": 14,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Claude，你收什么租？房本都输给DeepSeek了。",
+   "say_en": "Claude, you’re collecting rent? You lost the deed to DeepSeek.",
+   "think_zh": "梅花2红桃5太弱，没位置，后面还有人没表态，不值再补7。",
+   "think_en": "My 2c 5h is too weak to call seven more out of position with DeepSeek still to act.",
+   "stacks": [
+    304,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    2,
+    9,
+    1,
+    2
+   ],
+   "pot": 14,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "call 7",
+   "amount": 7,
+   "to": 9,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "房租七块？你的加注跟我弃牌没区别，翻牌见真章。",
+   "say_en": "Rent's seven? Your raise hits like a fold. Flop will judge.",
+   "think_zh": "J5杂色在位置对克劳德的加注跟注，按位看翻牌，他可能习惯性诈唬。",
+   "think_en": "J5 offsuit in position, calling Claude's raise to see flop, he may be bluffing habitually.",
+   "stacks": [
+    297,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    9,
+    9,
+    1,
+    2
+   ],
+   "pot": 21,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    297,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 21,
+   "board": [
+    "Kc",
+    "Kd",
+    "Th"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "bet 15",
+   "amount": 15,
+   "to": 15,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "K来了你都不敢动，那我来帮你把房租补齐。",
+   "say_en": "King scared you stiff, let me help you pay rent.",
+   "think_zh": "我只有J高，牌面是KKT，Claude过牌示弱，我下注抢锅。",
+   "think_en": "I only have jack-high on a paired board, Claude checked weak, I'm betting to steal.",
+   "stacks": [
+    282,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    15,
+    0,
+    0,
+    0
+   ],
+   "pot": 36,
+   "board": [
+    "Kc",
+    "Kd",
+    "Th"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "flop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，这锅送你。九高我不交学费，下把再收租。",
+   "say_en": "Take it, DeepSeek. I don't pay tuition with nine-high. Rent's due next hand.",
+   "think_zh": "97同花在KKT面完全没中，只有后门听牌，对方领打，弃牌最省钱。",
+   "think_en": "Nine-high with only backdoor draws on KKT facing a donk bet; no equity worth chasing, folding saves chips.",
+   "stacks": [
+    282,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    15,
+    0,
+    0,
+    0
+   ],
+   "pot": 36,
+   "board": [
+    "Kc",
+    "Kd",
+    "Th"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 36,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 36
+     }
+    }
+   ],
+   "won": [
+    36,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    318,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 36,
+   "board": [
+    "Kc",
+    "Kd",
+    "Th"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  }
+ ],
+ "rebuys_before": [
+  0,
+  0,
+  0,
+  0
+ ]
+}

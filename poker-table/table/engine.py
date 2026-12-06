@@ -48,7 +48,7 @@ class Hand:
 
     def snap(self) -> dict:
         return {"stacks": list(self.stacks), "bets": list(self.bets), "pot": self.pot(), "board": list(self.board),
-                "folded": list(self.folded), "allin": list(self.allin), "street": self.street}
+                "folded": list(self.folded), "allins": list(self.allin), "street": self.street}
 
     def log(self, ev: dict):
         ev.update(self.snap())

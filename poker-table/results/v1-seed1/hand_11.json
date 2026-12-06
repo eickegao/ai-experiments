@@ -1,0 +1,695 @@
+{
+ "result": {
+  "hand_no": 11,
+  "button": 2,
+  "showdown": true,
+  "board": [
+   "Kh",
+   "Ts",
+   "Ad",
+   "3c",
+   "6d"
+  ],
+  "holes": [
+   [
+    "6s",
+    "Qd"
+   ],
+   [
+    "2h",
+    "9s"
+   ],
+   [
+    "8d",
+    "8h"
+   ],
+   [
+    "7c",
+    "4c"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 33,
+    "eligible": [
+     0,
+     2
+    ],
+    "winners": [
+     2
+    ],
+    "shares": {
+     "2": 33
+    }
+   }
+  ],
+  "won": [
+   0,
+   0,
+   33,
+   0
+  ],
+  "committed": [
+   16,
+   0,
+   16,
+   1
+  ],
+  "net": [
+   -16,
+   0,
+   17,
+   -1
+  ],
+  "stacks": [
+   0,
+   277,
+   163,
+   360
+  ],
+  "hands": {
+   "0": {
+    "score": [
+     1,
+     6,
+     14,
+     13,
+     12
+    ],
+    "five": [
+     "6s",
+     "Qd",
+     "Kh",
+     "Ad",
+     "6d"
+    ],
+    "category": 1
+   },
+   "2": {
+    "score": [
+     1,
+     8,
+     14,
+     13,
+     10
+    ],
+    "five": [
+     "8d",
+     "8h",
+     "Kh",
+     "Ts",
+     "Ad"
+    ],
+    "category": 1
+   }
+  }
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 11,
+   "button": 2,
+   "sb_seat": 3,
+   "bb_seat": 0,
+   "stacks": [
+    16,
+    277,
+    146,
+    361
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 3,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    16,
+    277,
+    146,
+    360
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 0,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    14,
+    277,
+    146,
+    360
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "6s",
+     "Qd"
+    ],
+    [
+     "2h",
+     "9s"
+    ],
+    [
+     "8d",
+     "8h"
+    ],
+    [
+     "7c",
+     "4c"
+    ]
+   ],
+   "stacks": [
+    14,
+    277,
+    146,
+    360
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "九二不同花？这牌比DeepSeek的筹码还寒酸，我弃。",
+   "say_en": "Nine-deuce offsuit? Even DeepSeek's fourteen chips deserve a better opponent. I fold.",
+   "think_zh": "9-2不同花是垃圾牌，枪口位直接弃掉，不浪费筹码。",
+   "think_en": "9-2 offsuit is trash under the gun with two players behind; easy fold, no reason to burn chips.",
+   "stacks": [
+    14,
+    277,
+    146,
+    360
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "raise to 6",
+   "amount": 6,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek就剩14块低保？我加到6，给你留点买盒饭！",
+   "say_en": "DeepSeek's down to 14 welfare chips? Raising to 6, keep the change for lunch!",
+   "think_zh": "庄位拿到口袋对8，牌力不错，加注到6隔离短码DeepSeek并测试GPT。",
+   "think_en": "Pocket eights on the button is strong; raising to 6 to isolate short-stacked DeepSeek and pressure GPT.",
+   "stacks": [
+    14,
+    277,
+    140,
+    360
+   ],
+   "bets": [
+    2,
+    0,
+    6,
+    1
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，你还亏着54呢，盒饭敢加蛋吗？",
+   "say_en": "Gemini, you're down 54. Can you afford an egg on that lunch special?",
+   "think_zh": "梅花七四太弱，小盲没位置，大盲短码还可能全下，不值得补五。",
+   "think_en": "Seven-four of clubs is too weak to call five out of position with the short big blind still able to shove.",
+   "stacks": [
+    14,
+    277,
+    140,
+    360
+   ],
+   "bets": [
+    2,
+    0,
+    6,
+    1
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "all-in",
+   "amount": 14,
+   "to": 16,
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，穷鬼想羞辱谁？我全下，你连盒饭都买不起！",
+   "say_en": "Gemini, broke boy mocking me? All in, you can't even afford lunch!",
+   "think_zh": "Q6o太弱，但只剩14码，Gemini加注到6明显在欺负小筹码，直接全下诈唬或碰运气",
+   "think_en": "Q6o is garbage but I'm short-stacked and Gemini's raise screams bully; shoving to bluff or gamble.",
+   "stacks": [
+    0,
+    277,
+    140,
+    360
+   ],
+   "bets": [
+    16,
+    0,
+    6,
+    1
+   ],
+   "pot": 23,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "call 10",
+   "amount": 10,
+   "to": 16,
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek全下才十六？跟了！GPT看好了，这把给你加俩蛋！",
+   "say_en": "Sixteen is your all-in, DeepSeek? Call! Watch, GPT, I'm buying double eggs!",
+   "think_zh": "手里一对8，底池赔率极好，面对DeepSeek的超短码全下轻松跟注。",
+   "think_en": "Pocket eights with great pot odds against DeepSeek's super short-stack shove; easy call.",
+   "stacks": [
+    0,
+    277,
+    130,
+    360
+   ],
+   "bets": [
+    16,
+    0,
+    16,
+    1
+   ],
+   "pot": 33,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    0,
+    277,
+    130,
+    360
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 33,
+   "board": [
+    "Kh",
+    "Ts",
+    "Ad"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "street",
+   "stacks": [
+    0,
+    277,
+    130,
+    360
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 33,
+   "board": [
+    "Kh",
+    "Ts",
+    "Ad",
+    "3c"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "street": "turn"
+  },
+  {
+   "t": "street",
+   "stacks": [
+    0,
+    277,
+    130,
+    360
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 33,
+   "board": [
+    "Kh",
+    "Ts",
+    "Ad",
+    "3c",
+    "6d"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "street": "river"
+  },
+  {
+   "t": "showdown",
+   "hands": {
+    "0": {
+     "hole": [
+      "6s",
+      "Qd"
+     ],
+     "score": [
+      1,
+      6,
+      14,
+      13,
+      12
+     ],
+     "five": [
+      "6s",
+      "Qd",
+      "Kh",
+      "Ad",
+      "6d"
+     ],
+     "category": 1
+    },
+    "2": {
+     "hole": [
+      "8d",
+      "8h"
+     ],
+     "score": [
+      1,
+      8,
+      14,
+      13,
+      10
+     ],
+     "five": [
+      "8d",
+      "8h",
+      "Kh",
+      "Ts",
+      "Ad"
+     ],
+     "category": 1
+    }
+   },
+   "stacks": [
+    0,
+    277,
+    130,
+    360
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 33,
+   "board": [
+    "Kh",
+    "Ts",
+    "Ad",
+    "3c",
+    "6d"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "street": "river"
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 33,
+     "eligible": [
+      0,
+      2
+     ],
+     "winners": [
+      2
+     ],
+     "shares": {
+      "2": 33
+     }
+    }
+   ],
+   "won": [
+    0,
+    0,
+    33,
+    0
+   ],
+   "stacks": [
+    0,
+    277,
+    163,
+    360
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 33,
+   "board": [
+    "Kh",
+    "Ts",
+    "Ad",
+    "3c",
+    "6d"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "street": "river"
+  }
+ ],
+ "rebuys_before": [
+  0,
+  0,
+  0,
+  0
+ ]
+}

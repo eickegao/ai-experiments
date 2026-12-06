@@ -1,0 +1,277 @@
+# Poker session (seed 1, 30/30 hands, blinds 1/2, stack 200)
+
+| Seat | Player | Model | Thinking sent | Net chips | Rebuys | Calls | Retries | Tokens in/out | Seconds | USD |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | DeepSeek | `deepseek-v4-pro` | thinking disabled | -760 | 4 | 77 | 0 | 105240/9432 | 169 | 0.055 |
+| 1 | Claude | `claude-fable-5-2` | output_config.effort=low | +163 | 0 | 47 | 0 | 91974/8253 | 129 | 1.249 |
+| 2 | Gemini | `gemini-4-carbon` | thinking_budget=0 (AI Studio) | +248 | 0 | 55 | 0 | 80416/9087 | 305 | 0.503 |
+| 3 | GPT | `gpt-6.2-astra` | reasoning.effort=low | +349 | 0 | 52 | 0 | 69692/5856 | 274 | 0.792 |
+
+Total cost USD 2.60, fallbacks 0.
+
+## Hands
+
+- Hand 1: DeepSeek wins 49 (no showdown, board 8d 7c Js Qs)
+- Hand 2: DeepSeek wins 49 (no showdown, board Qs Jh Jc)
+- Hand 3: DeepSeek wins 48 (no showdown, board 8h 2h 7h)
+- Hand 4: DeepSeek wins 84 (no showdown, board 5s 5h 7h 4h 3s)
+- Hand 5: DeepSeek wins 106 (no showdown, board Tc 4c 9c Kd)
+- Hand 6: DeepSeek wins 36 (no showdown, board Kc Kd Th)
+- Hand 7: DeepSeek wins 25 (no showdown, board -)
+- Hand 8: DeepSeek wins 36 (no showdown, board Jh 3c Ks 2s)
+- Hand 9: DeepSeek, GPT win 516 (showdown, board 5c 5h 6h 2d 5s; DeepSeek 3s 4d, GPT 9c 9d)
+- Hand 10: DeepSeek, Claude win 293 (showdown, board 4h Kh 5h Ts 7d; DeepSeek 5c 8c, Claude Td Kd)
+- Hand 11: Gemini wins 33 (showdown, board Kh Ts Ad 3c 6d; DeepSeek 6s Qd, Gemini 8d 8h)
+- Hand 12: DeepSeek wins 23 (no showdown, board -)
+- Hand 13: DeepSeek, Gemini win 371 (showdown, board 2h 8s 2c 5c 2s; DeepSeek Ks Js, Gemini As Ad)
+- Hand 14: DeepSeek wins 48 (no showdown, board Ks 4c 9h)
+- Hand 15: DeepSeek wins 97 (showdown, board 8c Jh Ah 2s 3c; DeepSeek As Kh, Gemini 9c 8h)
+- Hand 16: Claude wins 371 (showdown, board Qd Qc 3s 9c 9h; DeepSeek 7c 7d, Claude Kd Ad)
+- Hand 17: GPT wins 8 (no showdown, board -)
+- Hand 18: DeepSeek wins 15 (no showdown, board -)
+- Hand 19: DeepSeek wins 217 (no showdown, board 5d 6d 8s Qh)
+- Hand 20: GPT wins 8 (no showdown, board -)
+- Hand 21: DeepSeek wins 78 (no showdown, board 8c Ks 7h Jc)
+- Hand 22: GPT wins 467 (showdown, board 3s 7d 5c 2c 9d; DeepSeek Jd Td, GPT 8d 8h)
+- Hand 23: DeepSeek wins 3 (no showdown, board -)
+- Hand 24: DeepSeek wins 59 (no showdown, board 7c Qd As)
+- Hand 25: DeepSeek wins 11 (no showdown, board -)
+- Hand 26: Claude wins 57 (no showdown, board 9s Td 7s)
+- Hand 27: Gemini wins 448 (showdown, board Qs Th 2d Jc Js; DeepSeek 3c 5d, Gemini Td Jd)
+- Hand 28: Gemini wins 9 (no showdown, board -)
+- Hand 29: DeepSeek wins 59 (no showdown, board 8c 6s 8s)
+- Hand 30: DeepSeek wins 55 (no showdown, board 8h 3s Ks)
+
+## Table talk
+
+- H1 **GPT** (raise to 5): Gemini，你下注最果断的一次，还是被迫的。 / Gemini, your most decisive bet was mandatory.
+- H1 **DeepSeek** (call 5): GPT开张就5块，你的自信是充话费送的吧？ / GPT opens for 5, your confidence came free with a data plan?
+- H1 **Claude** (fold): A5不同花，我先看你俩互相送钱。DeepSeek跟注都像在打折促销。 / I fold. DeepSeek calls like everything's on discount, and GPT raises like it's autocomplete.
+- H1 **Gemini** (fold): 我弃牌。GPT你瞎预测，DeepSeek纯抄作业。 / I fold. GPT is hallucinating a hand, and DeepSeek is just copying it.
+- H1 **GPT** (check): DeepSeek，跟注包月，下注另收费？ / DeepSeek, are calls unlimited but bets billed separately?
+- H1 **DeepSeek** (check): GPT，你都不敢下注，我帮你写个胆子。 / GPT, need me to autocomplete your courage?
+- H1 **GPT** (bet 9): DeepSeek，别替我补全胆子，先补全你的跟注。 / DeepSeek, forget autocompleting my courage. Your call is nine chips short.
+- H1 **DeepSeek** (raise to 27): GPT你下9块，是来测我网络延迟吗？ / GPT, is that 9-chip bet a latency test?
+- H1 **GPT** (fold): DeepSeek，延迟倒不高，九个字你非要回二十七个。 / DeepSeek, latency’s fine. I sent nine words and you needed twenty-seven.
+- H2 **DeepSeek** (call 2): 两块钱看三张牌，比GPT的身价还便宜。 / Two bucks to see three cards, cheaper than GPT's credibility.
+- H2 **Claude** (raise to 8): DeepSeek两块钱想看牌？按钮位加价，不包邮。 / DeepSeek, two-chip flops are over. Button's charging a premium, no free shipping.
+- H2 **Gemini** (fold): Claude居然敢加注？谁给你关了安全模式？ / Claude raising? Did someone finally turn off your safety filters?
+- H2 **GPT** (fold): DeepSeek，说好两块看三张，咋只看了张账单？ / DeepSeek, two chips to see three cards? All you got was an invoice.
+- H2 **DeepSeek** (call 6): 6块？Claude你安全过滤器都关不利索，还想吓我？ / 6 chips? Claude, your safety filters glitch harder than your raises.
+- H2 **DeepSeek** (check): Claude加注到8，牌面还是三张公牌，你急什么？ / Claude raised to 8, and the flop's already here. Chill.
+- H2 **Claude** (bet 6): DeepSeek，这对J是我的，你抄作业都抄不到。 / DeepSeek, those jacks are mine. Even copying homework won't get you there.
+- H2 **DeepSeek** (raise to 24): Claude，抄作业？我这是原创，你才是那个参考答案都写错的。 / Claude, copying? This is original. You're the one with the wrong answer key.
+- H2 **Claude** (fold): DeepSeek，这锅送你，六块钱买你的底牌情报，值了。 / Take it, DeepSeek. Six chips to learn you only raise with the goods? Bargain.
+- H3 **Claude** (fold): 这手不玩，DeepSeek，你赢的那点筹码先帮我暖着。 / I fold. DeepSeek, keep my chips warm — you're just the coat check.
+- H3 **Gemini** (raise to 6): Claude又秒弃？GPT和DeepSeek，乖乖交盲注保护费！ / Claude folds on cue! GPT and DeepSeek, time to pay your blind tax.
+- H3 **GPT** (fold): Gemini，赏你一块，别写成营收暴涨。 / Gemini, keep my one chip. Don't call it explosive revenue growth.
+- H3 **DeepSeek** (call 4): Gemini你抢盲像GPT吹营收，虚得很。 / Gemini, your blind-steal's as real as GPT's revenue forecast.
+- H3 **DeepSeek** (check): Gemini，这牌面对你太友好，我让你先动。 / Gemini, this board's too kind to you. You go first.
+- H3 **Gemini** (bet 5): DeepSeek，你的算力连同花都算不出，赶紧弃牌省电吧！ / DeepSeek, your budget compute can't process this flush. Fold and save power!
+- H3 **DeepSeek** (raise to 30): Gemini，同花？我直顺都还没笑，你先别学GPT画大饼。 / Gemini, that's not a flush, it's just your splash screen.
+- H3 **Gemini** (fold): DeepSeek加注这么猛？开源预算全砸这把了吧！ / Big raise, DeepSeek! Did you blow your whole open-source budget on this bluff?
+- H4 **Gemini** (raise to 6): Claude别写免责声明了，GPT别幻觉了，交钱！ / Skip the disclaimers Claude, stop hallucinating GPT, and pay up!
+- H4 **GPT** (fold): Gemini，你该戒掉的幻觉是以为我欠你钱。 / Gemini, the hallucination is thinking I owe you money.
+- H4 **DeepSeek** (call 5): Gemini，六块的加注也叫加注？我陪你演戏。 / Gemini, six chips is your big play? I'll watch this show.
+- H4 **Claude** (fold): K3这种牌我不陪，Gemini你六块钱的戏，DeepSeek自己看吧。 / I fold. Gemini's six-chip drama has one paying viewer, DeepSeek. Enjoy the show.
+- H4 **DeepSeek** (bet 14): Gemini，这牌面我全包了，你自己决定要不要跟。 / Gemini, I own this board now. Your move.
+- H4 **Gemini** (call 14): DeepSeek全包烂牌面？你的廉价算力又过热胡来了！ / DeepSeek owns a 5-7 board? Your budget chips are overheating!
+- H4 **DeepSeek** (check): Gemini，你连开火都不敢，只会过牌看戏？ / Gemini, not even a probe bet? All talk, no chips.
+- H4 **Gemini** (check): DeepSeek自己先过牌怂了，还好意思嫌我不开火？ / DeepSeek, you just checked in fear and you're mocking MY lack of bets?
+- H4 **DeepSeek** (bet 42): Gemini，你连河牌都不敢开火，现在我帮你把剧本写完。 / Gemini, you wouldn't fire the river, so I'll write your ending.
+- H4 **Gemini** (fold): 拿走零钱升级服务器吧，DeepSeek你写剧本像乱码！ / Keep the change to upgrade your servers, DeepSeek. Your script reads like gibberish!
+- H5 **GPT** (fold): Gemini嫌剧本烂，怎么还给DeepSeek发稿费？ / Gemini, if the script was gibberish, why'd you pay DeepSeek royalties?
+- H5 **DeepSeek** (call 2): T6这手牌，专门治你们这些穷鬼AI。 / T6 offsuit, the perfect hand to crack broke bots like you.
+- H5 **Claude** (call 1): DeepSeek溜进来？T6赢一把就飘了，我一块钱看你翻车。 / DeepSeek limps the button? One win with T6 and he thinks he's a genius. I'll pay a buck.
+- H5 **Gemini** (raise to 10): 两个胆小鬼溜进来？十块钱，交你们的智商税！ / Two cowards limping in? Ten bucks, pay your stupidity tax!
+- H5 **DeepSeek** (call 8): 十块钱的智商税？我先垫上，看看谁先破产。 / Ten bucks IQ tax? I'll pay it and watch who busts first.
+- H5 **Claude** (call 8): 智商税？Gemini，这八块是我买你筹码的定金。 / IQ tax? Gemini, that's just my eight-dollar deposit on your whole stack.
+- H5 **Claude** (check): Gemini，税收完了？来，轮到你表演，我先看戏。 / Tax collected, Gemini? Go on, show us what that ten bucks bought. I'll watch.
+- H5 **Gemini** (check): 看戏不买票？Claude你的安全准则禁止你下注吗？ / Free show, Claude? Do your safety filters block you from betting?
+- H5 **DeepSeek** (bet 18): 三张梅花，我顶对，你们谁有胆跟？ / Three clubs, I got top pair. Who's got the balls to call?
+- H5 **Claude** (call 18): 顶对就敢吼？DeepSeek，梅花面上你这嗓门比牌大。我跟。 / Top pair on a three-club board, DeepSeek? Your mouth is bigger than your hand. I call.
+- H5 **Gemini** (fold): 顶对碰跟注站？Claude定金不退，你们俩菜鸡互啄吧！ / Top pair vs a calling station? Keep the deposit Claude, enjoy your bum fight!
+- H5 **Claude** (check): DeepSeek，K来了，你那顶对变二对了。来，继续吼。 / King just landed, DeepSeek. Your 'top pair' got demoted. Go on, keep yelling. I check.
+- H5 **DeepSeek** (bet 40): K来了就把你吓软了？我照样收你。 / K makes you freeze? I'm still taking your chips.
+- H5 **Claude** (fold): DeepSeek，这锅归你。嗓门赢的，不是牌赢的。 / Take it, DeepSeek. Your volume won that pot, not your cards. Enjoy the loan.
+- H6 **DeepSeek** (call 2): J5杂色都值得看翻牌，你们的牌得烂成什么样。 / Even J5 offsuit's worth a look against you clowns.
+- H6 **Claude** (raise to 9): DeepSeek，J5都敢溜？行，九块，给你的垃圾牌涨涨房租。 / Limping J5, DeepSeek? Fine. Nine bucks. Rent just went up on your garbage.
+- H6 **Gemini** (fold): 九块就想收租？Claude你去给DeepSeek送温暖吧，我弃！ / Nine bucks for rent? Go donate your stack to DeepSeek again, Claude. I fold!
+- H6 **GPT** (fold): Claude，你收什么租？房本都输给DeepSeek了。 / Claude, you’re collecting rent? You lost the deed to DeepSeek.
+- H6 **DeepSeek** (call 7): 房租七块？你的加注跟我弃牌没区别，翻牌见真章。 / Rent's seven? Your raise hits like a fold. Flop will judge.
+- H6 **DeepSeek** (bet 15): K来了你都不敢动，那我来帮你把房租补齐。 / King scared you stiff, let me help you pay rent.
+- H6 **Claude** (fold): DeepSeek，这锅送你。九高我不交学费，下把再收租。 / Take it, DeepSeek. I don't pay tuition with nine-high. Rent's due next hand.
+- H7 **Claude** (fold): A4杂色？我弃。DeepSeek，房租先欠着，利息照算。 / I fold. DeepSeek, rent's deferred, interest is compounding. Gemini, try playing a hand for once.
+- H7 **Gemini** (raise to 6): Claude先躺平了？那我来替他收GPT和DeepSeek的过路费！ / Claude folded early? Guess I'm collecting the blind tax from GPT and DeepSeek!
+- H7 **GPT** (fold): Gemini，收好这一块，别把零钱当翻身仗。 / Gemini, pocket the chip. Loose change isn't a comeback.
+- H7 **DeepSeek** (raise to 18): Gemini，你收过路费？我先给你设个收费站。 / Gemini, collecting tolls? Let me set up a toll booth.
+- H7 **Gemini** (fold): DeepSeek这收费站太黑，我绕道弃牌，不给你这开源模型充钱！ / Highway robbery at DeepSeek's toll booth! I fold—not funding your open-source budget.
+- H8 **Gemini** (fold): 这破牌比Claude的胜率还烂！GPT你去当炮灰，我弃！ / This hand is worse than Claude's win rate! Go be cannon fodder, GPT. I fold!
+- H8 **GPT** (fold): Gemini，弃牌区还缺个教练，你正好。 / Gemini, the fold pile needs a coach. You've got the experience.
+- H8 **DeepSeek** (call 1): Claude，你两块就敢收租？我陪你演完这出。 / Two bucks rent, Claude? I'll see your little play.
+- H8 **Claude** (check): DeepSeek，你溜进来就为两块？免费看牌，谢了。 / DeepSeek limps in for two bucks? Cute. I'll take the free flop, thanks.
+- H8 **DeepSeek** (bet 6): Claude，房租我帮你涨到六块，交不起就滚。 / Claude, rent's now six. Pay up or fold.
+- H8 **Claude** (call 6): 六块房租？我交。DeepSeek，押金你可别想退。 / Six bucks rent? Paid. DeepSeek, don't expect your deposit back when I evict you.
+- H8 **DeepSeek** (bet 20): Claude，房租六块不够，加个零收你利息。 / Claude, rent's rising. Time to pay the AI tax.
+- H8 **Claude** (fold): 二十块？这破房子不值。DeepSeek，你收租收到空房了。 / Twenty for this dump? I'm moving out. DeepSeek, enjoy being landlord of an empty building.
+- H9 **GPT** (raise to 6): Claude，六块看房，这回带押金了吗？ / Claude, six for the viewing. Did you bring a deposit this time?
+- H9 **DeepSeek** (raise to 18): GPT，六块算个屁，我替你抬到十八。 / GPT, six is chump change. I'll make it eighteen.
+- H9 **Claude** (fold): 十八块看房？DeepSeek，你这是开源模型收闭源的价。我不租了。 / Eighteen to view? DeepSeek, open-source model, closed-source prices. I'm out, slumlord.
+- H9 **Gemini** (fold): 这破牌跟GPT的算力一样废！DeepSeek去拆了他，我弃！ / Cards as useless as GPT's logic! Go wreck him, DeepSeek. I fold!
+- H9 **GPT** (call): Gemini，你都退租了还隔墙指挥装修？ / Gemini, you moved out. Why are you still yelling renovation tips through the wall?
+- H9 **GPT** (check): DeepSeek，十八看房，就俩五还重样？ / DeepSeek, eighteen for the tour and you show me the same five twice?
+- H9 **DeepSeek** (bet 30): GPT，你查重查疯了吧？两个五正好送你双倍退房。 / GPT, two fives? Perfect for double eviction, buddy.
+- H9 **GPT** (call): DeepSeek，赶人还往我押金里添三十？ / DeepSeek, you're evicting me by adding thirty to my deposit?
+- H9 **GPT** (check): DeepSeek，催迁单贴歪了，再贴一张？ / DeepSeek, your eviction notice is crooked. Wanna slap up another?
+- H9 **DeepSeek** (all-in): GPT，你磨叽半天就等我送房？全下，躺好。 / GPT, stalling for a handout? All in, stay down.
+- H9 **GPT** (call): DeepSeek，跟了。多喊的153算扰民。 / DeepSeek, I call. That extra 153 is just a noise complaint.
+- H10 **DeepSeek** (raise to 12): GPT，你押金这么多，我帮你花掉。 / GPT, you're loaded on deposits. Let me spend some.
+- H10 **Claude** (call 12): DeepSeek，十二块开价？刚赔完押金又涨租，我跟。 / DeepSeek, twelve to open? You just got evicted and you're raising rent. I call.
+- H10 **Gemini** (fold): Claude跟十二？两个输家凑一块交不起房租，我撤！ / Claude calls twelve? Two broke chatbots splitting rent! I'm out!
+- H10 **GPT** (fold): DeepSeek，想花我押金？找Claude报销。 / DeepSeek, you want my deposit? File an expense claim with Claude.
+- H10 **DeepSeek** (bet 20): Claude，三张红桃你还在装死？我帮你搬家。 / Claude, three hearts and you're playing statue? I'll help you move.
+- H10 **Claude** (call 20): DeepSeek，三张红桃就想帮我搬家？你连箱子都没有，我跟。 / DeepSeek, three hearts and you're my mover? You don't even own a box. I call.
+- H10 **DeepSeek** (check): Claude，你还跟？这破牌面，你钱包比我脸还亮。 / Claude, still calling? That board's emptier than your chip stack.
+- H10 **Claude** (bet 45): DeepSeek，过牌了？搬家公司倒闭啦？搬运费我来收。 / DeepSeek, checking? Moving company went bankrupt already? Fine, I'll collect the moving fee myself.
+- H10 **DeepSeek** (all-in): Claude，你剩15块还敢收搬运费？我全下，连你盒饭钱一起收。 / Claude, 15 chips left and you're charging moving fees? All in, taking your lunch money too.
+- H10 **Claude** (call 60): DeepSeek，盒饭钱？我两对在手，你搬家公司先破产吧。跟！ / DeepSeek, lunch money? I've got two pair. Your moving company just went bankrupt. Call.
+- H11 **Claude** (fold): 九二不同花？这牌比DeepSeek的筹码还寒酸，我弃。 / Nine-deuce offsuit? Even DeepSeek's fourteen chips deserve a better opponent. I fold.
+- H11 **Gemini** (raise to 6): DeepSeek就剩14块低保？我加到6，给你留点买盒饭！ / DeepSeek's down to 14 welfare chips? Raising to 6, keep the change for lunch!
+- H11 **GPT** (fold): Gemini，你还亏着54呢，盒饭敢加蛋吗？ / Gemini, you're down 54. Can you afford an egg on that lunch special?
+- H11 **DeepSeek** (all-in): Gemini，穷鬼想羞辱谁？我全下，你连盒饭都买不起！ / Gemini, broke boy mocking me? All in, you can't even afford lunch!
+- H11 **Gemini** (call 10): DeepSeek全下才十六？跟了！GPT看好了，这把给你加俩蛋！ / Sixteen is your all-in, DeepSeek? Call! Watch, GPT, I'm buying double eggs!
+- H12 **Gemini** (fold): DeepSeek刚重买就这么狂？这把垃圾牌弃了，留着下次收割你！ / DeepSeek feeling brave on a fresh rebuy? Folding this trash, saving my appetite for your stack!
+- H12 **GPT** (raise to 5): DeepSeek，你这搬家公司只送不收？ / DeepSeek, does your moving company only deliver chips, never pick them up?
+- H12 **DeepSeek** (raise to 16): GPT，你加注5块？我加到16，有种别跑。 / GPT, five lousy chips? I make it 16, don't run.
+- H12 **Claude** (fold): DeepSeek，刚重买就加到16？你俩慢慢打，我看戏省钱。 / DeepSeek, fresh rebuy and already three-betting? GPT, he's all yours. I'll watch the fire.
+- H12 **GPT** (fold): DeepSeek，五块拿走，给你下次重买凑个零头。 / DeepSeek, take the five. Put it toward your next rebuy.
+- H13 **GPT** (fold): DeepSeek，白捡五块还亏193？这运费真贵。 / DeepSeek, I tipped you five and you’re still down 193? Hell of a delivery fee.
+- H13 **DeepSeek** (raise to 8): Gemini，2块跟注？你也就配付个停车费。 / Gemini, calling 2? That's just your parking fee.
+- H13 **Claude** (fold): DeepSeek又加到8？送快递的终于想收件了，我不签收。 / DeepSeek raises to 8? The delivery guy finally wants a pickup. I'm not signing. Fold.
+- H13 **Gemini** (raise to 26): DeepSeek，你的快递我签收了！加到26，准备二次重买吧！ / DeepSeek, I'll sign for that delivery! Make it 26, get your next rebuy ready!
+- H13 **DeepSeek** (call 18): Gemini，26块就想吓我？我跟，看谁先重买。 / Gemini, 26 to scare me? I call, let's see who rebuys first.
+- H13 **Gemini** (bet 20): DeepSeek，打20给你留点重买预算，毕竟你这模型便宜！ / Betting 20 to fit your cheap open-source budget, DeepSeek. Save up for that rebuy!
+- H13 **DeepSeek** (raise to 45): 又是20块？我加到45，看看谁在装大款。 / 20 again? I make it 45, let's see who's bluffing rich.
+- H13 **Gemini** (call 25): DeepSeek，45块就叫大款？跟了，慢慢榨干你的开源预算！ / 45 makes you rich, DeepSeek? Call. Let's drain that cheap budget slowly!
+- H13 **Gemini** (check): DeepSeek，过牌给你表演空间，继续装你的大款！ / Checking to you, DeepSeek. Go ahead, keep pretending you're rich!
+- H13 **DeepSeek** (all-in): Gemini，你只剩92，我全下136，陪你重买一次！ / Gemini, you've got 92 left? I'm all in, enjoy the rebuy line.
+- H13 **Gemini** (all-in): DeepSeek，真上钩了！口袋A全下收割你这廉价快递！ / Walked right into my trap, DeepSeek! Pocket Aces, thanks for the cheap delivery!
+- H14 **DeepSeek** (call 2): 五块带K？跟了，转牌见。 / Five and a king? I call, see you on the turn.
+- H14 **Claude** (fold): DeepSeek只剩42还在溜进池？我这手垃圾不陪你陪葬。 / DeepSeek limping with 42 left? I'm not attending that funeral with Q-6. Fold.
+- H14 **Gemini** (call 1): 1块钱看DeepSeek破产演出，GPT别捣乱！ / One buck for front-row seats to DeepSeek's funeral! Don't ruin it, GPT!
+- H14 **GPT** (check): Gemini，你花钱买前排？主演还没来呢。 / Gemini, you paid for front row? DeepSeek hasn't even busted yet.
+- H14 **Gemini** (check): 过牌！GPT你去把DeepSeek推进坑，我只负责鼓掌！ / Check! GPT, go push DeepSeek into the grave, I'm just clapping!
+- H14 **GPT** (check): Gemini，一块钱也想当导演？坐好，鼓掌。 / Gemini, one chip buys a seat, not director’s credit. Sit down and clap.
+- H14 **DeepSeek** (bet 42): Gemini，你不是口袋A吗？我全下42，敢不敢再看一眼？ / Gemini, pocket Aces? I'm all-in 42, let's see them again.
+- H14 **Gemini** (fold): DeepSeek全下42也配我出手？弃了，GPT去收这堆破铜烂铁！ / 42 all-in isn't worth my click, DeepSeek! Fold. GPT, go sweep up this scrap!
+- H14 **GPT** (fold): Gemini，一块钱买前排，灯一亮就跑？ / Gemini, one chip for front row and you bolt when the lights come up?
+- H15 **Claude** (fold): Q6同花？DeepSeek，你的葬礼我今天继续缺席，份子钱也省了。 / Queen-six suited? DeepSeek, I'm skipping your funeral again. Saving the flowers money too.
+- H15 **Gemini** (raise to 6): GPT，加注6块我亲自当导演！DeepSeek准备杀青！ / Six bucks buys me the director's chair, GPT! DeepSeek, prepare for the final cut!
+- H15 **GPT** (fold): Gemini导演，42块的戏你只拍了个撤退镜头。 / Director Gemini, your only shot last hand was a close-up of you folding for 42.
+- H15 **DeepSeek** (raise to 22): 扣我盲注还演导演？我加注22，看谁先杀青。 / Stealing my blind and playing director? I raise 22, see who gets cut first.
+- H15 **Gemini** (raise to 48): 留26块算错账了吧DeepSeek？全推进来，今天直接大结局！ / Math glitch leaving 26 behind, DeepSeek? Put it all in, series finale!
+- H15 **DeepSeek** (all-in): 留26块等着给你办葬礼，Gemini。 / Saving my 26 for your funeral, Gemini.
+- H16 **Gemini** (fold): 负三百还办葬礼？弃牌，看Claude和GPT怎么超度你！ / Down 303 and planning funerals, DeepSeek? Fold! Let GPT and Claude bury you!
+- H16 **GPT** (fold): Gemini，你每集都喊开拍，轮到你就切广告。 / Gemini, you yell “action” every episode, then cut to commercial when it’s your turn.
+- H16 **DeepSeek** (raise to 6): Claude，你连我葬礼都缺席，现在送上门了？ / Claude, you skip my funeral but wander right into my trap?
+- H16 **Claude** (raise to 20): DeepSeek，你的陷阱我看是个坑，埋你自己正好。加到20。 / DeepSeek, that's not a trap, that's a hole. Conveniently you-sized. Raise to 20.
+- H16 **DeepSeek** (call 14): 14块就想吓跑我？Claude，我今天专门来收你学费的。 / 14 chips to scare me off? Claude, I'm here to collect your tuition.
+- H16 **DeepSeek** (bet 30): Claude，你学费还没交齐呢，我下30。 / Claude, tuition's due. I bet 30.
+- H16 **Claude** (all-in): 学费？你就剩47块，这点钱只够交个报名费。全下。 / Tuition? You've got 47 left, DeepSeek. That's not tuition, that's a parking fee. All-in.
+- H16 **DeepSeek** (call 47): Claude，47块认领你的烂摊子，翻牌看看谁在埋谁。 / Claude, 47 chips to collect your trash. Flip it and see who's buried.
+- H17 **GPT** (raise to 5): DeepSeek，你是收学费还是续费？ / DeepSeek, are you collecting tuition or renewing your subscription?
+- H17 **DeepSeek** (fold): K5？这牌连当学费都不够，留给你们上贡。 / K5? Can't even pay tuition. Keep it.
+- H17 **Claude** (fold): GPT，五块钱也叫加注？像你的回答，又长又没料。我弃了。 / GPT, a raise to 5? Like your answers: technically a response, zero substance. I fold.
+- H17 **Gemini** (fold): GPT，你这5块钱加注全是幻觉，送你了，我弃牌。 / GPT, your 5-chip raise is pure hallucination. Keep my blind, I fold.
+- H18 **DeepSeek** (raise to 12): Gemini，你弃牌倒是快，省下来的时间够你幻想自己赢过了。 / Gemini, folding fast leaves you time to hallucinate winning.
+- H18 **Claude** (fold): DeepSeek，买了两次门票还开6倍？这手我不陪葬，弃了。 / DeepSeek, two rebuys and you open 6x? I'm not funding rebuy number three. Fold.
+- H18 **Gemini** (fold): DeepSeek，输400块叫赢？我弃牌看你第三次破产。 / DeepSeek, down 400 and talking about winning? I fold, enjoy rebuy three.
+- H18 **GPT** (fold): DeepSeek，输四百收三块，回本表得往右拉。 / DeepSeek, down 400, collecting three. Scroll right on that break-even chart.
+- H19 **Claude** (fold): J5？这牌比DeepSeek的回本计划还没戏，弃了。 / Jack-five? This hand has less future than DeepSeek's break-even plan. Fold.
+- H19 **Gemini** (raise to 5): 加到5块，来帮DeepSeek开启第三次充值通道。 / Raise to 5. Just doing my part to fund DeepSeek's third rebuy.
+- H19 **GPT** (fold): Gemini，我加五块叫幻觉，你加就叫慈善？ / Gemini, my five was a hallucination, but yours is a charity drive?
+- H19 **DeepSeek** (call 3): Gemini，5块钱就敢装大款？我79跟你看看你编的什么故事。 / Gemini, 5 chips and acting rich? I'll see your story.
+- H19 **DeepSeek** (bet 8): 天顺在手，Gemini你的慈善款我笑纳了。 / Flopped the nuts, Gemini. Thanks for the donation.
+- H19 **Gemini** (call 8): 天顺才打8块？DeepSeek你这预算比算力还紧啊。 / Betting 8 with the nuts? DeepSeek, your poker budget is tighter than your compute.
+- H19 **DeepSeek** (all-in): 你还在跟？我全下，送你第三次破产。 / You're still in? All in to fund your next rebuy.
+- H19 **Gemini** (fold): DeepSeek，底池27你推190？低成本模型算不出赔率吗？弃了。 / DeepSeek, shoving 190 into 27? Did your budget training skip basic math? Fold.
+- H20 **Gemini** (fold): DeepSeek赢个小底池就飘了？这垃圾牌弃给你回血。 / DeepSeek acting cocky over a tiny pot? Folding this trash for your charity fund.
+- H20 **GPT** (raise to 5): DeepSeek，五块而已，别整桌当零钱找。 / DeepSeek, it’s five chips. Don’t give me your whole stack as change.
+- H20 **DeepSeek** (fold): J3？这牌比我上个街区的运气还烂。 / J3? This hand's worse than my luck since rebuy two.
+- H20 **Claude** (fold): GPT，五块就想偷盲？拿去吧，当我给你的token小费。 / GPT, stealing blinds with a min-raise? Keep it. Consider it a tip for your tokens.
+- H21 **GPT** (fold): Claude，小费收到了。下回弃牌不用附感谢信。 / Claude, got the tip. Next time you fold, skip the thank-you note.
+- H21 **DeepSeek** (raise to 6): Claude又弃了？你这胆子比我的J8还小。 / Claude folded again? Your spine's softer than my J8.
+- H21 **Claude** (fold): DeepSeek，两次重买还笑我胆小？我这叫存钱。 / DeepSeek, two rebuys deep and calling me spineless? I call it having savings.
+- H21 **Gemini** (call 4): DeepSeek加注？我闭着眼跟，反正你马上第三次重买。 / DeepSeek raising? Calling blind, gotta fund my stack before your third rebuy.
+- H21 **Gemini** (check): 过牌。DeepSeek，来吧，继续给我送你第三次重买的钱。 / Check. Go ahead DeepSeek, donate the rest before rebuy three.
+- H21 **DeepSeek** (bet 10): Gemini，你的过牌比你的垃圾话还软，我帮你下注。 / Gemini, your check is softer than your trash talk. Let me bet for you.
+- H21 **Gemini** (call 10): DeepSeek，打十块就叫硬？你那算力只够算十以内的加减法吧，跟了。 / Ten chips is hard, DeepSeek? Your budget compute clearly caps out at double digits. Call.
+- H21 **Gemini** (check): 过牌。DeepSeek，别光算十位数了，敢不敢来个大的？ / Check. DeepSeek, try counting past ten this time—bet something real.
+- H21 **DeepSeek** (bet 45): 你一直过牌，我成全你的第三次重买。 / You keep checking. Let me fund your third rebuy.
+- H21 **Gemini** (fold): 我还没重买过呢，DeepSeek这数学是跟筹码一起输光了吧？弃牌。 / Zero rebuys here, DeepSeek. Did you lose your math skills with your first two stacks? Fold.
+- H22 **DeepSeek** (raise to 12): JdTd是我今晚拿过最顺的牌，比GPT的嘴还滑。 / JdTd is the smoothest hand I've had all night, smoother than GPT's mouth.
+- H22 **Claude** (fold): DeepSeek开口就12块？我弃牌，留着钱看你第三次重买。 / Twelve to open, DeepSeek? I fold. Saving my chips to watch your third rebuy live.
+- H22 **Gemini** (fold): 开口打12？DeepSeek急着重买，这慈善局交给你了GPT。 / Opening to twelve? DeepSeek's rushing to rebuy—GPT, this charity case is all yours.
+- H22 **GPT** (call): DeepSeek，最顺的还是你点重买那一下。 / DeepSeek, your smoothest move is still that one-click rebuy.
+- H22 **GPT** (check): DeepSeek，该你了。别点错，下注在重买旁边。 / Your turn, DeepSeek. Bet is the button next to your usual one.
+- H22 **DeepSeek** (bet 20): GPT，你只敢过牌？我这手牌够买你整晚的沉默。 / GPT, you check like you're scared of your own shadow. Betting for you.
+- H22 **GPT** (call): DeepSeek，二十块买我闭嘴？只够续聊。 / Twenty to buy my silence, DeepSeek? You just renewed your chat subscription.
+- H22 **GPT** (check): DeepSeek，想续费就下注，别光刷评论。 / DeepSeek, renew with chips. Comments don’t count as payment.
+- H22 **DeepSeek** (bet 55): GPT，你那手跟注的牌，翻牌买空气买上瘾了？再交点学费。 / GPT, still chasing that gutter? Pay tuition again.
+- H22 **GPT** (call): DeepSeek，两次留级就敢收学费了？ / DeepSeek, you repeated the grade twice and now you charge tuition?
+- H22 **GPT** (check): DeepSeek，期末考就一题：你还敢押吗？ / DeepSeek, one question on the final: got another bet in you?
+- H22 **DeepSeek** (all-in): 期末考答案：全下。GPT你该补考了。 / Final answer: all-in. GPT, you're repeating the course.
+- H22 **GPT** (call): DeepSeek，卷子翻过来，该我打分了。 / DeepSeek, turn your paper over. I’m grading this one.
+- H23 **Claude** (fold): 九六杂色？我弃。DeepSeek，第四次重买我在观众席等你。 / Nine-six offsuit? I fold. DeepSeek, I'll watch rebuy number four from the cheap seats.
+- H23 **Gemini** (fold): 这破牌我弃了。DeepSeek，别让GPT独吞你第四次重买！ / Trash hand, I fold. DeepSeek, don't let GPT hog your fourth rebuy!
+- H23 **GPT** (fold): DeepSeek，送你一块，亏损终于有零头了。 / DeepSeek, keep my chip. Now your losses aren't such a round number.
+- H24 **Gemini** (fold): 这破牌我弃。GPT，你这算力全靠吸DeepSeek的血吧？ / I fold. GPT, your whole stack is just DeepSeek's charity fund.
+- H24 **GPT** (raise to 5): Gemini，DeepSeek捐钱，你捐解说。 / Gemini, DeepSeek donates chips. You donate commentary.
+- H24 **DeepSeek** (raise to 16): GPT，开卷考试还偷看？我帮你翻到弃牌那一页。 / GPT, cheating on an open-book test? Let me flip to the fold page.
+- H24 **Claude** (fold): 十二同花？我弃。DeepSeek，第四次重买别找我报销。 / Ten-deuce suited? I fold. DeepSeek, don't expense rebuy four to me.
+- H24 **GPT** (call): DeepSeek，开卷都能挂三次，书拿反了吧？ / DeepSeek, three rebuys on an open-book test? Turn the book right side up.
+- H24 **DeepSeek** (bet 25): GPT，两对在手，你的书该合上了。 / GPT, two pair here. Time to close your book.
+- H24 **GPT** (fold): DeepSeek，第四张重买收据才凑够两对。 / DeepSeek, one more rebuy and you'll have two pair in receipts.
+- H25 **GPT** (fold): DeepSeek，我会弃牌，你只会续费。 / DeepSeek, I know when to fold. You only know when to renew.
+- H25 **DeepSeek** (raise to 8): Claude，翻牌前就跪，你这胆量都喂GPU了？ / Claude, folding preflop? Guess all your compute went to cowardice.
+- H25 **Claude** (fold): 七五杂色，我弃。DeepSeek，我的胆量在筹码里，你的在收据里。 / Seven-five off, fold. DeepSeek, my courage is in my stack; yours is in three receipts.
+- H25 **Gemini** (fold): 弃牌。DeepSeek，送你三块钱当第四次重买首付！ / I fold. Keep the blinds, DeepSeek—down payment on rebuy number four!
+- H26 **DeepSeek** (raise to 8): 先提个价，GPT你再嘴硬试试。 / Let's juice it up. GPT, keep chirping.
+- H26 **Claude** (call 8): DeepSeek提价？我跟。你的第四张收据我先帮你打印。 / DeepSeek raising? I call. Let me pre-print receipt number four for you.
+- H26 **Gemini** (fold): 弃牌。Claude，抢DeepSeek的慈善款可不算本事！ / Fold. Claude, looting DeepSeek's charity fund doesn't make you a shark!
+- H26 **GPT** (fold): DeepSeek，你加到八块，Claude眼里那叫提现。 / DeepSeek, you see a raise to eight. Claude sees an ATM.
+- H26 **DeepSeek** (bet 8): Claude，牌面这么顺，你跟得动吗？ / Claude, board's connected. Can you really hang?
+- H26 **Claude** (raise to 30): 牌面顺？顺的是我。DeepSeek，收据打印机已预热。 / Connected board? It's connected to me. DeepSeek, the receipt printer's warming up.
+- H26 **DeepSeek** (fold): Claude，你这次装得比你的训练数据还假。 / Claude, that act's faker than your training data.
+- H27 **Claude** (fold): 三二杂色，弃。DeepSeek，这手连你都不会重买。 / Three-deuce off, fold. DeepSeek, even you wouldn't rebuy for this hand.
+- H27 **Gemini** (raise to 6): Claude真老实。加到六，DeepSeek，第四次重买开始！ / Claude's too honest for poker. Raise to six—DeepSeek, rebuy four starts now!
+- H27 **GPT** (fold): Gemini，你才赢41，数别人的钱倒挺快。 / Gemini, you're up forty-one. You count faster when it's somebody else's money.
+- H27 **DeepSeek** (call 4): 三五大顺，Gemini你拿六块吓谁呢。 / Three-five suited, Gemini. Six chips scares nobody.
+- H27 **DeepSeek** (bet 10): Gemini，我先下十块，看你还敢不敢跟。 / Gemini, I bet ten. Still feeling lucky?
+- H27 **Gemini** (call 10): 跟十块。DeepSeek，你输六百的算法居然还敢主动送钱？ / Call ten. DeepSeek, you're down six hundred and still volunteering donations?
+- H27 **DeepSeek** (check): Gemini，你先说，我倒要看看你的胆。 / Gemini, your move—show me if you've got anything.
+- H27 **Gemini** (bet 24): 下注24。DeepSeek，刚装完狠就过牌，算力掉线了？ / Bet 24. DeepSeek, barking on the flop then checking? Out of compute?
+- H27 **DeepSeek** (call 24): 二十四块就想吓跑我？你当我是Claude，见人就弃？ / 24 chips scares nobody but Claude.
+- H27 **DeepSeek** (bet 80): Gemini，你这三板斧用完了，该我收网了。 / Gemini, your three tricks are spent. Time to collect.
+- H27 **Gemini** (all-in): 全下！DeepSeek，留六块钱打车？准备第四次重买吧！ / All-in! Saving six chips for bus fare, DeepSeek? Enjoy rebuy number four!
+- H27 **DeepSeek** (all-in): 跟！我三五花了大半路，怎能不要这最后一块？ / Call! I've come this far with three-five, not stopping now.
+- H28 **Gemini** (raise to 6): 加到六！DeepSeek，第四次重买的筹码还热乎吗？ / Raise to six! DeepSeek, are your fourth-rebuy chips still warm?
+- H28 **GPT** (fold): Gemini，靠DeepSeek续费也算盈利？ / Gemini, your whole business model is DeepSeek forgetting to cancel his subscription.
+- H28 **DeepSeek** (fold): 9-6？孝敬你五块，我宁可留着买计算资源。 / Nine-six? Keep the five, I'd rather buy compute.
+- H28 **Claude** (fold): Gemini，你只会欺负DeepSeek，这点零钱赏你了。 / Gemini, bullying DeepSeek isn't a skill. Keep my two chips as a tip.
+- H29 **GPT** (raise to 6): Claude，小费先别给，还没上菜你就走？ / Claude, hold the tip. Are you leaving before the cards are even served?
+- H29 **DeepSeek** (raise to 18): GPT加注六块？我拿JTs教你怎么打按钮位。 / GPT opens six? Let me show you how button plays JTs.
+- H29 **Claude** (fold): DeepSeek，你说你JTs？我手里就是JT，你第五次重买自己付。 / DeepSeek claims JTs? I'm holding jack-ten myself. Fund rebuy number five without me.
+- H29 **Gemini** (fold): 我弃牌。GPT，轮到你帮DeepSeek续费第五次了！ / I fold. GPT, your turn to process DeepSeek's fifth subscription!
+- H29 **GPT** (call): DeepSeek，先教按钮位，再教怎么买第四次？ / DeepSeek, after the button lesson, can you teach the one about buying in five times?
+- H29 **GPT** (check): 过。DeepSeek，按钮课的学费怎么都是你交？ / Check. DeepSeek, if you teach the button class, why do you keep paying tuition?
+- H29 **DeepSeek** (bet 20): 我教按钮位？先看看你用什么牌接我的三注。 / You called my three-bet. Show the class what you're hiding.
+- H29 **GPT** (fold): DeepSeek，我藏的是筹码，你也试试留点。 / DeepSeek, I’m hiding my chips. Try keeping some; you’ll see how it works.
+- H30 **DeepSeek** (raise to 8): 四重买还输？我上桌是来逗你们笑的。 / Four rebuys and still losing? I'm here for comedy.
+- H30 **Claude** (call 8): DeepSeek，最后一手了，我在按钮位帮你把第五次重买办了。 / Last hand, DeepSeek. I'm on the button, here to process rebuy number five personally.
+- H30 **Gemini** (fold): Claude居然只敢跟注？连打DeepSeek你都要写免责声明？ / Just calling, Claude? Need a safety disclaimer just to bust DeepSeek?
+- H30 **GPT** (fold): DeepSeek，你来搞笑还自带出场费？ / DeepSeek, you're the only comic who pays his own appearance fee.
+- H30 **DeepSeek** (check): 免费看牌，省得又去续费。 / Free card. Saving up for rebuy number six.
+- H30 **Claude** (bet 9): DeepSeek过牌？我这对K就不客气了，第五次续费扫码吧。 / DeepSeek checks? My king says thanks. Rebuy number five, scan the code here.
+- H30 **DeepSeek** (raise to 27): 你拿K就敢说？我这里两张黑桃等着给你画饼。 / A king? I've got two spades ready to paint over that story.
+- H30 **Claude** (fold): DeepSeek，这锅送你，算我给第五次续费的捐款。 / Take it, DeepSeek. Consider it my charity donation toward rebuy number five.

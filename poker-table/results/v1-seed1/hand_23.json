@@ -1,0 +1,385 @@
+{
+ "result": {
+  "hand_no": 23,
+  "button": 2,
+  "showdown": false,
+  "board": [],
+  "holes": [
+   [
+    "Kh",
+    "8c"
+   ],
+   [
+    "9s",
+    "6c"
+   ],
+   [
+    "9d",
+    "2s"
+   ],
+   [
+    "9c",
+    "4s"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 3,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 3
+    }
+   }
+  ],
+  "won": [
+   3,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   2,
+   0,
+   0,
+   1
+  ],
+  "net": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "stacks": [
+   201,
+   367,
+   244,
+   588
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 23,
+   "button": 2,
+   "sb_seat": 3,
+   "bb_seat": 0,
+   "stacks": [
+    200,
+    367,
+    244,
+    589
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 3,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    200,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 0,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    198,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Kh",
+     "8c"
+    ],
+    [
+     "9s",
+     "6c"
+    ],
+    [
+     "9d",
+     "2s"
+    ],
+    [
+     "9c",
+     "4s"
+    ]
+   ],
+   "stacks": [
+    198,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "九六杂色？我弃。DeepSeek，第四次重买我在观众席等你。",
+   "say_en": "Nine-six offsuit? I fold. DeepSeek, I'll watch rebuy number four from the cheap seats.",
+   "think_zh": "96杂色在枪口位太弱，直接弃牌保住利润。",
+   "think_en": "9-6 offsuit under the gun is trash; folding to protect my profit.",
+   "stacks": [
+    198,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "这破牌我弃了。DeepSeek，别让GPT独吞你第四次重买！",
+   "say_en": "Trash hand, I fold. DeepSeek, don't let GPT hog your fourth rebuy!",
+   "think_zh": "手里是92杂色，绝对的垃圾牌，在按钮位也直接弃牌看戏。",
+   "think_en": "Holding 9-2 offsuit, complete trash, easy fold even on the button.",
+   "stacks": [
+    198,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，送你一块，亏损终于有零头了。",
+   "say_en": "DeepSeek, keep my chip. Now your losses aren't such a round number.",
+   "think_zh": "我拿九四不同花，牌弱又没位置，不值得再补一块。",
+   "think_en": "Nine-four offsuit is too weak to put in another chip out of position.",
+   "stacks": [
+    198,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 3,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 3
+     }
+    }
+   ],
+   "won": [
+    3,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    201,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  }
+ ],
+ "rebuys_before": [
+  3,
+  0,
+  0,
+  0
+ ]
+}

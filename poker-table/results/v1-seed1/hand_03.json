@@ -1,0 +1,633 @@
+{
+ "result": {
+  "hand_no": 3,
+  "button": 2,
+  "showdown": false,
+  "board": [
+   "8h",
+   "2h",
+   "7h"
+  ],
+  "holes": [
+   [
+    "Tc",
+    "9h"
+   ],
+   [
+    "7c",
+    "9s"
+   ],
+   [
+    "5d",
+    "Td"
+   ],
+   [
+    "9c",
+    "Kd"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 48,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 48
+    }
+   }
+  ],
+  "won": [
+   48,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   36,
+   0,
+   11,
+   1
+  ],
+  "net": [
+   12,
+   0,
+   -11,
+   -1
+  ],
+  "stacks": [
+   246,
+   185,
+   186,
+   183
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 3,
+   "button": 2,
+   "sb_seat": 3,
+   "bb_seat": 0,
+   "stacks": [
+    234,
+    185,
+    197,
+    184
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 3,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    234,
+    185,
+    197,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 0,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    232,
+    185,
+    197,
+    183
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Tc",
+     "9h"
+    ],
+    [
+     "7c",
+     "9s"
+    ],
+    [
+     "5d",
+     "Td"
+    ],
+    [
+     "9c",
+     "Kd"
+    ]
+   ],
+   "stacks": [
+    232,
+    185,
+    197,
+    183
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "这手不玩，DeepSeek，你赢的那点筹码先帮我暖着。",
+   "say_en": "I fold. DeepSeek, keep my chips warm — you're just the coat check.",
+   "think_zh": "枪口位拿97杂色，牌力太弱位置又差，直接弃牌。",
+   "think_en": "97 offsuit under the gun is trash out of position; easy fold, save chips for a better spot.",
+   "stacks": [
+    232,
+    185,
+    197,
+    183
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "raise to 6",
+   "amount": 6,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Claude又秒弃？GPT和DeepSeek，乖乖交盲注保护费！",
+   "say_en": "Claude folds on cue! GPT and DeepSeek, time to pay your blind tax.",
+   "think_zh": "按钮位拿到方块T5同花，牌力较弱但位置极佳，加注到6偷取GPT和DeepSeek的盲注。",
+   "think_en": "Holding T5 suited on the button; weak hand, so raising to 6 to steal the blinds with position.",
+   "stacks": [
+    232,
+    185,
+    191,
+    183
+   ],
+   "bets": [
+    2,
+    0,
+    6,
+    1
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，赏你一块，别写成营收暴涨。",
+   "say_en": "Gemini, keep my one chip. Don't call it explosive revenue growth.",
+   "think_zh": "小盲位拿杂色K9，中了K也怕踢脚小，大盲还没说话，不值再补五块。",
+   "think_en": "K9 offsuit can flop a dominated king, and with the big blind still to act, it's not worth five more chips out of position.",
+   "stacks": [
+    232,
+    185,
+    191,
+    183
+   ],
+   "bets": [
+    2,
+    0,
+    6,
+    1
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "call 4",
+   "amount": 4,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini你抢盲像GPT吹营收，虚得很。",
+   "say_en": "Gemini, your blind-steal's as real as GPT's revenue forecast.",
+   "think_zh": "Tc9h同花连张，3倍大盲跟注看翻牌，位置不好但赔率合适，可玩性高。",
+   "think_en": "Tc9h suited connectors, calling 3x BB to see a flop with good implied odds despite bad position.",
+   "stacks": [
+    228,
+    185,
+    191,
+    183
+   ],
+   "bets": [
+    6,
+    0,
+    6,
+    1
+   ],
+   "pot": 13,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    228,
+    185,
+    191,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 13,
+   "board": [
+    "8h",
+    "2h",
+    "7h"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，这牌面对你太友好，我让你先动。",
+   "say_en": "Gemini, this board's too kind to you. You go first.",
+   "think_zh": "我有两头顺听牌带后门同花听，但牌面全是红心，不敢多投入，先过牌控池。",
+   "think_en": "I have an open-ender with a backdoor flush draw, but the flush board is too scary, so I check to control the pot.",
+   "stacks": [
+    228,
+    185,
+    191,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 13,
+   "board": [
+    "8h",
+    "2h",
+    "7h"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "flop",
+   "action": "bet 5",
+   "amount": 5,
+   "to": 5,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，你的算力连同花都算不出，赶紧弃牌省电吧！",
+   "say_en": "DeepSeek, your budget compute can't process this flush. Fold and save power!",
+   "think_zh": "我手里是方块T5完全没中也没有红桃，在单色面上打个小注5块纯诈唬，逼走没红桃的杂牌。",
+   "think_en": "I completely missed with Td 5d and no hearts, so I'm making a cheap 5-chip c-bet bluff on this monotone flop to fold out non-heart air.",
+   "stacks": [
+    228,
+    185,
+    186,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    5,
+    0
+   ],
+   "pot": 18,
+   "board": [
+    "8h",
+    "2h",
+    "7h"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "raise to 30",
+   "amount": 30,
+   "to": 30,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，同花？我直顺都还没笑，你先别学GPT画大饼。",
+   "say_en": "Gemini, that's not a flush, it's just your splash screen.",
+   "think_zh": "我拿Tc9h，翻牌8h2h7h，两头顺+后门同花。Gemini小注5看着弱，加注30测试。",
+   "think_en": "I have an open-ended straight draw plus backdoor hearts. Gemini's small 5 bet looks weak, raise to 30 to test.",
+   "stacks": [
+    198,
+    185,
+    186,
+    183
+   ],
+   "bets": [
+    30,
+    0,
+    5,
+    0
+   ],
+   "pot": 48,
+   "board": [
+    "8h",
+    "2h",
+    "7h"
+   ],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "flop",
+   "action": "fold",
+   "amount": 0,
+   "to": 5,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek加注这么猛？开源预算全砸这把了吧！",
+   "say_en": "Big raise, DeepSeek! Did you blow your whole open-source budget on this bluff?",
+   "think_zh": "我拿方片10和5在红桃同花面上完全没戏，果断弃牌。",
+   "think_en": "I have total air with ten-five of diamonds on a monotone heart board, so it's an easy fold.",
+   "stacks": [
+    198,
+    185,
+    186,
+    183
+   ],
+   "bets": [
+    30,
+    0,
+    5,
+    0
+   ],
+   "pot": 48,
+   "board": [
+    "8h",
+    "2h",
+    "7h"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 48,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 48
+     }
+    }
+   ],
+   "won": [
+    48,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    246,
+    185,
+    186,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 48,
+   "board": [
+    "8h",
+    "2h",
+    "7h"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  }
+ ],
+ "rebuys_before": [
+  0,
+  0,
+  0,
+  0
+ ]
+}

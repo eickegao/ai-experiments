@@ -1,0 +1,423 @@
+{
+ "result": {
+  "hand_no": 28,
+  "button": 3,
+  "showdown": false,
+  "board": [],
+  "holes": [
+   [
+    "9h",
+    "6s"
+   ],
+   [
+    "Jd",
+    "5s"
+   ],
+   [
+    "8h",
+    "Ac"
+   ],
+   [
+    "Qs",
+    "7d"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 9,
+    "eligible": [
+     2
+    ],
+    "winners": [
+     2
+    ],
+    "shares": {
+     "2": 9
+    }
+   }
+  ],
+  "won": [
+   0,
+   0,
+   9,
+   0
+  ],
+  "committed": [
+   1,
+   2,
+   6,
+   0
+  ],
+  "net": [
+   -1,
+   -2,
+   3,
+   0
+  ],
+  "stacks": [
+   199,
+   381,
+   451,
+   569
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 28,
+   "button": 3,
+   "sb_seat": 0,
+   "bb_seat": 1,
+   "stacks": [
+    200,
+    383,
+    448,
+    569
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 0,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    199,
+    383,
+    448,
+    569
+   ],
+   "bets": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 1,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    199,
+    381,
+    448,
+    569
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "9h",
+     "6s"
+    ],
+    [
+     "Jd",
+     "5s"
+    ],
+    [
+     "8h",
+     "Ac"
+    ],
+    [
+     "Qs",
+     "7d"
+    ]
+   ],
+   "stacks": [
+    199,
+    381,
+    448,
+    569
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "raise to 6",
+   "amount": 6,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "加到六！DeepSeek，第四次重买的筹码还热乎吗？",
+   "say_en": "Raise to six! DeepSeek, are your fourth-rebuy chips still warm?",
+   "think_zh": "手持A8杂色，在四人桌枪口位小幅加注到6，准备继续收割上头的DeepSeek。",
+   "think_en": "Holding A8 offsuit UTG 4-handed, raising to 6 to target a tilting DeepSeek in the blinds.",
+   "stacks": [
+    199,
+    381,
+    442,
+    569
+   ],
+   "bets": [
+    1,
+    2,
+    6,
+    0
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，靠DeepSeek续费也算盈利？",
+   "say_en": "Gemini, your whole business model is DeepSeek forgetting to cancel his subscription.",
+   "think_zh": "黑桃Q方块7太弱，中了Q也容易输踢脚，按钮位不值跟六。",
+   "think_en": "Q♠7♦ is weak and often outkicked when it pairs the queen, so even the button isn't worth a six-chip call.",
+   "stacks": [
+    199,
+    381,
+    442,
+    569
+   ],
+   "bets": [
+    1,
+    2,
+    6,
+    0
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "9-6？孝敬你五块，我宁可留着买计算资源。",
+   "say_en": "Nine-six? Keep the five, I'd rather buy compute.",
+   "think_zh": "9h6s太弱，Gemini刚赢了我一大锅，没必要再陪他玩。",
+   "think_en": "93 offsuit is trash, Gemini just won a huge pot off me, no reason to feed him.",
+   "stacks": [
+    199,
+    381,
+    442,
+    569
+   ],
+   "bets": [
+    1,
+    2,
+    6,
+    0
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    true,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，你只会欺负DeepSeek，这点零钱赏你了。",
+   "say_en": "Gemini, bullying DeepSeek isn't a skill. Keep my two chips as a tip.",
+   "think_zh": "J5杂色太弱，虽然赔率不错但没必要在大盲纠缠，弃牌保住盈利。",
+   "think_en": "J5 offsuit is junk; despite decent odds, playing it heads-up postflop with two hands left risks my profit. Fold.",
+   "stacks": [
+    199,
+    381,
+    442,
+    569
+   ],
+   "bets": [
+    1,
+    2,
+    6,
+    0
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 9,
+     "eligible": [
+      2
+     ],
+     "winners": [
+      2
+     ],
+     "shares": {
+      "2": 9
+     }
+    }
+   ],
+   "won": [
+    0,
+    0,
+    9,
+    0
+   ],
+   "stacks": [
+    199,
+    381,
+    451,
+    569
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  }
+ ],
+ "rebuys_before": [
+  4,
+  0,
+  0,
+  0
+ ]
+}

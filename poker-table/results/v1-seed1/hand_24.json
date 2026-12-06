@@ -1,0 +1,587 @@
+{
+ "result": {
+  "hand_no": 24,
+  "button": 3,
+  "showdown": false,
+  "board": [
+   "7c",
+   "Qd",
+   "As"
+  ],
+  "holes": [
+   [
+    "Ac",
+    "7s"
+   ],
+   [
+    "2h",
+    "Th"
+   ],
+   [
+    "9d",
+    "3d"
+   ],
+   [
+    "8s",
+    "9s"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 59,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 59
+    }
+   }
+  ],
+  "won": [
+   59,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   41,
+   2,
+   0,
+   16
+  ],
+  "net": [
+   18,
+   -2,
+   0,
+   -16
+  ],
+  "stacks": [
+   219,
+   365,
+   244,
+   572
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 24,
+   "button": 3,
+   "sb_seat": 0,
+   "bb_seat": 1,
+   "stacks": [
+    201,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 0,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    200,
+    367,
+    244,
+    588
+   ],
+   "bets": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 1,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    200,
+    365,
+    244,
+    588
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Ac",
+     "7s"
+    ],
+    [
+     "2h",
+     "Th"
+    ],
+    [
+     "9d",
+     "3d"
+    ],
+    [
+     "8s",
+     "9s"
+    ]
+   ],
+   "stacks": [
+    200,
+    365,
+    244,
+    588
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "这破牌我弃。GPT，你这算力全靠吸DeepSeek的血吧？",
+   "say_en": "I fold. GPT, your whole stack is just DeepSeek's charity fund.",
+   "think_zh": "手里是方块9和3，处于枪口位牌力太弱，直接弃牌。",
+   "think_en": "9-3 suited is way too weak to play from UTG, easy fold.",
+   "stacks": [
+    200,
+    365,
+    244,
+    588
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "raise to 5",
+   "amount": 5,
+   "to": 5,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，DeepSeek捐钱，你捐解说。",
+   "say_en": "Gemini, DeepSeek donates chips. You donate commentary.",
+   "think_zh": "黑桃八九是有潜力的同花连张，按钮位小加注偷盲，被跟也有位置优势。",
+   "think_en": "Eight-nine of spades is a speculative suited connector, so I open small on the button to steal the blinds or play in position if called.",
+   "stacks": [
+    200,
+    365,
+    244,
+    583
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    5
+   ],
+   "pot": 8,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "raise to 16",
+   "amount": 15,
+   "to": 16,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT，开卷考试还偷看？我帮你翻到弃牌那一页。",
+   "say_en": "GPT, cheating on an open-book test? Let me flip to the fold page.",
+   "think_zh": "A7o 牌力中等，GPT加注范围很宽，我加注反击给他施压，位置不利但筹码深。",
+   "think_en": "A7o is marginal, GPT's raise range is wide, I'll 3-bet to pressure him despite bad position.",
+   "stacks": [
+    185,
+    365,
+    244,
+    583
+   ],
+   "bets": [
+    16,
+    2,
+    0,
+    5
+   ],
+   "pot": 23,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "十二同花？我弃。DeepSeek，第四次重买别找我报销。",
+   "say_en": "Ten-deuce suited? I fold. DeepSeek, don't expense rebuy four to me.",
+   "think_zh": "T2同花面对加注和3bet，位置差，纯垃圾牌，直接弃。",
+   "think_en": "Ten-deuce suited facing a raise and a 3-bet out of position is junk; easy fold to protect my lead.",
+   "stacks": [
+    185,
+    365,
+    244,
+    583
+   ],
+   "bets": [
+    16,
+    2,
+    0,
+    5
+   ],
+   "pot": 23,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "call",
+   "amount": 11,
+   "to": 16,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，开卷都能挂三次，书拿反了吧？",
+   "say_en": "DeepSeek, three rebuys on an open-book test? Turn the book right side up.",
+   "think_zh": "黑桃89现在只有九高，但筹码够深，我在按钮位跟11看翻牌，争取成顺或同花。",
+   "think_en": "My suited 9-8 is only nine-high, but with position and 185 behind in DeepSeek’s stack, I’ll call 11 for its straight and flush potential.",
+   "stacks": [
+    185,
+    365,
+    244,
+    572
+   ],
+   "bets": [
+    16,
+    2,
+    0,
+    16
+   ],
+   "pot": 34,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    185,
+    365,
+    244,
+    572
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 34,
+   "board": [
+    "7c",
+    "Qd",
+    "As"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "bet 25",
+   "amount": 25,
+   "to": 25,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT，两对在手，你的书该合上了。",
+   "say_en": "GPT, two pair here. Time to close your book.",
+   "think_zh": "我拿到顶两对A7，牌面A-Q-7非常强，下注25获取价值。",
+   "think_en": "I have top two pair with A7 on an A-Q-7 board, very strong; betting 25 for value.",
+   "stacks": [
+    160,
+    365,
+    244,
+    572
+   ],
+   "bets": [
+    25,
+    0,
+    0,
+    0
+   ],
+   "pot": 59,
+   "board": [
+    "7c",
+    "Qd",
+    "As"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "flop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，第四张重买收据才凑够两对。",
+   "say_en": "DeepSeek, one more rebuy and you'll have two pair in receipts.",
+   "think_zh": "黑桃98没成对，顺子和同花都得连中两张，不值跟25。",
+   "think_en": "My suited 9-8 missed, and both my straight and flush chances are backdoor only, so I won't pay 25.",
+   "stacks": [
+    160,
+    365,
+    244,
+    572
+   ],
+   "bets": [
+    25,
+    0,
+    0,
+    0
+   ],
+   "pot": 59,
+   "board": [
+    "7c",
+    "Qd",
+    "As"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 59,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 59
+     }
+    }
+   ],
+   "won": [
+    59,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    219,
+    365,
+    244,
+    572
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 59,
+   "board": [
+    "7c",
+    "Qd",
+    "As"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  }
+ ],
+ "rebuys_before": [
+  3,
+  0,
+  0,
+  0
+ ]
+}

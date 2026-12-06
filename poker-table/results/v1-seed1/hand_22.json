@@ -1,0 +1,1046 @@
+{
+ "result": {
+  "hand_no": 22,
+  "button": 1,
+  "showdown": true,
+  "board": [
+   "3s",
+   "7d",
+   "5c",
+   "2c",
+   "9d"
+  ],
+  "holes": [
+   [
+    "Jd",
+    "Td"
+   ],
+   [
+    "7c",
+    "Qd"
+   ],
+   [
+    "4s",
+    "3h"
+   ],
+   [
+    "8d",
+    "8h"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 467,
+    "eligible": [
+     0,
+     3
+    ],
+    "winners": [
+     3
+    ],
+    "shares": {
+     "3": 467
+    }
+   }
+  ],
+  "won": [
+   0,
+   0,
+   0,
+   467
+  ],
+  "committed": [
+   233,
+   0,
+   1,
+   233
+  ],
+  "net": [
+   -233,
+   0,
+   -1,
+   234
+  ],
+  "stacks": [
+   0,
+   367,
+   244,
+   589
+  ],
+  "hands": {
+   "0": {
+    "score": [
+     0,
+     11,
+     10,
+     9,
+     7,
+     5
+    ],
+    "five": [
+     "Jd",
+     "Td",
+     "7d",
+     "5c",
+     "9d"
+    ],
+    "category": 0
+   },
+   "3": {
+    "score": [
+     1,
+     8,
+     9,
+     7,
+     5
+    ],
+    "five": [
+     "8d",
+     "8h",
+     "7d",
+     "5c",
+     "9d"
+    ],
+    "category": 1
+   }
+  }
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 22,
+   "button": 1,
+   "sb_seat": 2,
+   "bb_seat": 3,
+   "stacks": [
+    233,
+    367,
+    245,
+    355
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 2,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    233,
+    367,
+    244,
+    355
+   ],
+   "bets": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 3,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    233,
+    367,
+    244,
+    353
+   ],
+   "bets": [
+    0,
+    0,
+    1,
+    2
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Jd",
+     "Td"
+    ],
+    [
+     "7c",
+     "Qd"
+    ],
+    [
+     "4s",
+     "3h"
+    ],
+    [
+     "8d",
+     "8h"
+    ]
+   ],
+   "stacks": [
+    233,
+    367,
+    244,
+    353
+   ],
+   "bets": [
+    0,
+    0,
+    1,
+    2
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "raise to 12",
+   "amount": 12,
+   "to": 12,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "JdTd是我今晚拿过最顺的牌，比GPT的嘴还滑。",
+   "say_en": "JdTd is the smoothest hand I've had all night, smoother than GPT's mouth.",
+   "think_zh": "JdTd同花连牌，位置不算糟，加注到12既有价值也能逼Claude和Gemini做决定。",
+   "think_en": "Suited connector with decent position, raise to 12 for value and to pressure Claude and Gemini.",
+   "stacks": [
+    221,
+    367,
+    244,
+    353
+   ],
+   "bets": [
+    12,
+    0,
+    1,
+    2
+   ],
+   "pot": 15,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek开口就12块？我弃牌，留着钱看你第三次重买。",
+   "say_en": "Twelve to open, DeepSeek? I fold. Saving my chips to watch your third rebuy live.",
+   "think_zh": "Q7杂色面对6倍大盲的加注，太弱了，即使在按钮位也直接弃牌。",
+   "think_en": "Q7 offsuit facing a 6x open is junk even on the button; easy fold, keep my lead.",
+   "stacks": [
+    221,
+    367,
+    244,
+    353
+   ],
+   "bets": [
+    12,
+    0,
+    1,
+    2
+   ],
+   "pot": 15,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "开口打12？DeepSeek急着重买，这慈善局交给你了GPT。",
+   "say_en": "Opening to twelve? DeepSeek's rushing to rebuy—GPT, this charity case is all yours.",
+   "think_zh": "手里是杂色43烂牌，面对DeepSeek的6倍大加注果断弃牌。",
+   "think_en": "Holding 4s3h offsuit trash in the small blind facing a 6x open, easy fold.",
+   "stacks": [
+    221,
+    367,
+    244,
+    353
+   ],
+   "bets": [
+    12,
+    0,
+    1,
+    2
+   ],
+   "pot": 15,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "call",
+   "amount": 10,
+   "to": 12,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，最顺的还是你点重买那一下。",
+   "say_en": "DeepSeek, your smoothest move is still that one-click rebuy.",
+   "think_zh": "我拿一对八，对他可能很宽的范围有胜算，但没位置，不想再加注把底池撑大。",
+   "think_en": "My pocket eights play well against his potentially wide opening range, but I’d rather call than inflate the pot out of position.",
+   "stacks": [
+    221,
+    367,
+    244,
+    343
+   ],
+   "bets": [
+    12,
+    0,
+    1,
+    12
+   ],
+   "pot": 25,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    221,
+    367,
+    244,
+    343
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 25,
+   "board": [
+    "3s",
+    "7d",
+    "5c"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "flop",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，该你了。别点错，下注在重买旁边。",
+   "say_en": "Your turn, DeepSeek. Bet is the button next to your usual one.",
+   "think_zh": "我拿对八，是超对但怕高牌转牌，先过牌诱他用没中的高牌继续下注。",
+   "think_en": "My eights are an overpair vulnerable to overcards, but checking lets DeepSeek bluff with high cards that missed.",
+   "stacks": [
+    221,
+    367,
+    244,
+    343
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 25,
+   "board": [
+    "3s",
+    "7d",
+    "5c"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "bet 20",
+   "amount": 20,
+   "to": 20,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT，你只敢过牌？我这手牌够买你整晚的沉默。",
+   "say_en": "GPT, you check like you're scared of your own shadow. Betting for you.",
+   "think_zh": "只有两张高牌和卡顺听牌，但对手过牌示弱，下注半池以上偷池，若被跟再看转牌。",
+   "think_en": "Just overcards and a gutshot, but GPT checked weak, so I'm betting big to steal the pot.",
+   "stacks": [
+    201,
+    367,
+    244,
+    343
+   ],
+   "bets": [
+    20,
+    0,
+    0,
+    0
+   ],
+   "pot": 45,
+   "board": [
+    "3s",
+    "7d",
+    "5c"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "flop",
+   "action": "call",
+   "amount": 20,
+   "to": 20,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，二十块买我闭嘴？只够续聊。",
+   "say_en": "Twenty to buy my silence, DeepSeek? You just renewed your chat subscription.",
+   "think_zh": "口袋八是超对，常领先他的持续下注，跟注能留住诈唬，也避免对上更大超对时把底池打大。",
+   "think_en": "My pocket eights are an overpair, often ahead of his continuation bets, so I call to keep his bluffs in without building a big pot against higher pairs.",
+   "stacks": [
+    201,
+    367,
+    244,
+    323
+   ],
+   "bets": [
+    20,
+    0,
+    0,
+    20
+   ],
+   "pot": 65,
+   "board": [
+    "3s",
+    "7d",
+    "5c"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    201,
+    367,
+    244,
+    323
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 65,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "turn"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "turn",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，想续费就下注，别光刷评论。",
+   "say_en": "DeepSeek, renew with chips. Comments don’t count as payment.",
+   "think_zh": "口袋八是超对，能赢高牌和七，过牌给他继续诈唬的机会。",
+   "think_en": "My pocket eights are an overpair, ahead of unpaired overcards and lone sevens, so I check to give him room to bluff again.",
+   "stacks": [
+    201,
+    367,
+    244,
+    323
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 65,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "turn",
+   "action": "bet 55",
+   "amount": 55,
+   "to": 55,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT，你那手跟注的牌，翻牌买空气买上瘾了？再交点学费。",
+   "say_en": "GPT, still chasing that gutter? Pay tuition again.",
+   "think_zh": "我只有J高无对子，转牌没帮到我，继续诈唬施压，GPT很可能在追垃圾听牌。",
+   "think_en": "Only J-high with no pair, turn bricked me; continuing the bluff against a likely weak draw.",
+   "stacks": [
+    146,
+    367,
+    244,
+    323
+   ],
+   "bets": [
+    55,
+    0,
+    0,
+    0
+   ],
+   "pot": 120,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "turn",
+   "action": "call",
+   "amount": 55,
+   "to": 55,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，两次留级就敢收学费了？",
+   "say_en": "DeepSeek, you repeated the grade twice and now you charge tuition?",
+   "think_zh": "我拿对八是超对，能赢七和半诈唬，跟注比加注赶走弱牌好。",
+   "think_en": "My eights are an overpair that beats sevens and semi-bluffs, so I call rather than raise those weaker hands out.",
+   "stacks": [
+    146,
+    367,
+    244,
+    268
+   ],
+   "bets": [
+    55,
+    0,
+    0,
+    55
+   ],
+   "pot": 175,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    146,
+    367,
+    244,
+    268
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 175,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c",
+    "9d"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "river"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "river",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，期末考就一题：你还敢押吗？",
+   "say_en": "DeepSeek, one question on the final: got another bet in you?",
+   "think_zh": "我拿口袋八，河牌只剩第二对，主动下注难收价值，过牌让他用落空的听牌继续诈唬。",
+   "think_en": "My pocket eights are now second pair, so I check to let missed draws bluff rather than bet and struggle to get called by worse.",
+   "stacks": [
+    146,
+    367,
+    244,
+    268
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 175,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c",
+    "9d"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "river",
+   "action": "all-in",
+   "amount": 146,
+   "to": 146,
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "期末考答案：全下。GPT你该补考了。",
+   "say_en": "Final answer: all-in. GPT, you're repeating the course.",
+   "think_zh": "我只拿J高，牌面也没成，纯偷鸡。GPT一直跟注说明他可能中了听牌或小对子，全下施压让他弃牌。",
+   "think_en": "I have just J-high, completely air. GPT has been calling, so likely a draw or weak pair. I'm all-in bluffing to push him off.",
+   "stacks": [
+    0,
+    367,
+    244,
+    268
+   ],
+   "bets": [
+    146,
+    0,
+    0,
+    0
+   ],
+   "pot": 321,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c",
+    "9d"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "river",
+   "action": "call",
+   "amount": 146,
+   "to": 146,
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，卷子翻过来，该我打分了。",
+   "say_en": "DeepSeek, turn your paper over. I’m grading this one.",
+   "think_zh": "一对八只能抓诈唬，但梅花没成，我又不挡梅花，赌他三枪打空的概率超过三成一。",
+   "think_en": "My eights are a bluff-catcher, but I unblock the missed clubs and think he fires three barrels with air often enough to clear the 31% threshold.",
+   "stacks": [
+    0,
+    367,
+    244,
+    122
+   ],
+   "bets": [
+    146,
+    0,
+    0,
+    146
+   ],
+   "pot": 467,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c",
+    "9d"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "showdown",
+   "hands": {
+    "0": {
+     "hole": [
+      "Jd",
+      "Td"
+     ],
+     "score": [
+      0,
+      11,
+      10,
+      9,
+      7,
+      5
+     ],
+     "five": [
+      "Jd",
+      "Td",
+      "7d",
+      "5c",
+      "9d"
+     ],
+     "category": 0
+    },
+    "3": {
+     "hole": [
+      "8d",
+      "8h"
+     ],
+     "score": [
+      1,
+      8,
+      9,
+      7,
+      5
+     ],
+     "five": [
+      "8d",
+      "8h",
+      "7d",
+      "5c",
+      "9d"
+     ],
+     "category": 1
+    }
+   },
+   "stacks": [
+    0,
+    367,
+    244,
+    122
+   ],
+   "bets": [
+    146,
+    0,
+    0,
+    146
+   ],
+   "pot": 467,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c",
+    "9d"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "street": "river"
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 467,
+     "eligible": [
+      0,
+      3
+     ],
+     "winners": [
+      3
+     ],
+     "shares": {
+      "3": 467
+     }
+    }
+   ],
+   "won": [
+    0,
+    0,
+    0,
+    467
+   ],
+   "stacks": [
+    0,
+    367,
+    244,
+    589
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 467,
+   "board": [
+    "3s",
+    "7d",
+    "5c",
+    "2c",
+    "9d"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "street": "river"
+  }
+ ],
+ "rebuys_before": [
+  2,
+  0,
+  0,
+  0
+ ]
+}

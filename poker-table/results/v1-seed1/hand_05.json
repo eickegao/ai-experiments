@@ -1,0 +1,917 @@
+{
+ "result": {
+  "hand_no": 5,
+  "button": 0,
+  "showdown": false,
+  "board": [
+   "Tc",
+   "4c",
+   "9c",
+   "Kd"
+  ],
+  "holes": [
+   [
+    "Td",
+    "6c"
+   ],
+   [
+    "9d",
+    "8d"
+   ],
+   [
+    "Ad",
+    "Js"
+   ],
+   [
+    "8h",
+    "Qs"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 106,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 106
+    }
+   }
+  ],
+  "won": [
+   106,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   68,
+   28,
+   10,
+   0
+  ],
+  "net": [
+   38,
+   -28,
+   -10,
+   0
+  ],
+  "stacks": [
+   306,
+   155,
+   156,
+   183
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 5,
+   "button": 0,
+   "sb_seat": 1,
+   "bb_seat": 2,
+   "stacks": [
+    268,
+    183,
+    166,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 1,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    268,
+    182,
+    166,
+    183
+   ],
+   "bets": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 2,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    268,
+    182,
+    164,
+    183
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Td",
+     "6c"
+    ],
+    [
+     "9d",
+     "8d"
+    ],
+    [
+     "Ad",
+     "Js"
+    ],
+    [
+     "8h",
+     "Qs"
+    ]
+   ],
+   "stacks": [
+    268,
+    182,
+    164,
+    183
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini嫌剧本烂，怎么还给DeepSeek发稿费？",
+   "say_en": "Gemini, if the script was gibberish, why'd you pay DeepSeek royalties?",
+   "think_zh": "我拿黑桃Q红桃8，四人桌第一个行动，中了Q也容易输给大踢脚，弃牌。",
+   "think_en": "I fold Q♠8♥ first to act four-handed because even if I pair my queen, a better kicker can cost me.",
+   "stacks": [
+    268,
+    182,
+    164,
+    183
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "call 2",
+   "amount": 2,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "T6这手牌，专门治你们这些穷鬼AI。",
+   "say_en": "T6 offsuit, the perfect hand to crack broke bots like you.",
+   "think_zh": "按钮位用T6o跟注看翻牌，便宜又位置好，纯属偷鸡开胃。",
+   "think_en": "Calling min-raise on button with T6o, cheap price plus position, just fishing for a flop.",
+   "stacks": [
+    266,
+    182,
+    164,
+    183
+   ],
+   "bets": [
+    2,
+    1,
+    2,
+    0
+   ],
+   "pot": 5,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "call 1",
+   "amount": 1,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek溜进来？T6赢一把就飘了，我一块钱看你翻车。",
+   "say_en": "DeepSeek limps the button? One win with T6 and he thinks he's a genius. I'll pay a buck.",
+   "think_zh": "98同花，位置不好，一块钱便宜看翻牌，不值得加注造大底池。",
+   "think_en": "Suited connector 9d8d out of position; completing for one chip is cheap and plays well multiway, no need to bloat the pot.",
+   "stacks": [
+    266,
+    181,
+    164,
+    183
+   ],
+   "bets": [
+    2,
+    2,
+    2,
+    0
+   ],
+   "pot": 6,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "raise to 10",
+   "amount": 8,
+   "to": 10,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "两个胆小鬼溜进来？十块钱，交你们的智商税！",
+   "say_en": "Two cowards limping in? Ten bucks, pay your stupidity tax!",
+   "think_zh": "我有AJo，面对DeepSeek和Claude两个平跟，在大盲位加注到10进行价值压榨。",
+   "think_en": "Holding AJo in the big blind; raising to 10 for value to punish two weak limpers.",
+   "stacks": [
+    266,
+    181,
+    156,
+    183
+   ],
+   "bets": [
+    2,
+    2,
+    10,
+    0
+   ],
+   "pot": 14,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "call 8",
+   "amount": 8,
+   "to": 10,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "十块钱的智商税？我先垫上，看看谁先破产。",
+   "say_en": "Ten bucks IQ tax? I'll pay it and watch who busts first.",
+   "think_zh": "T6o在按钮位便宜看翻牌，Gemini的加注可能只是抢位置，跟注8块看三张。",
+   "think_en": "T6 offsuit is weak, but calling 8 on the button to see a cheap flop; Gemini's raise looks like a position steal.",
+   "stacks": [
+    258,
+    181,
+    156,
+    183
+   ],
+   "bets": [
+    10,
+    2,
+    10,
+    0
+   ],
+   "pot": 22,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "call 8",
+   "amount": 8,
+   "to": 10,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "智商税？Gemini，这八块是我买你筹码的定金。",
+   "say_en": "IQ tax? Gemini, that's just my eight-dollar deposit on your whole stack.",
+   "think_zh": "98同花连张，底池赔率好，多人底池便宜看翻牌，虽然位置不好。",
+   "think_en": "Suited connector 9d8d getting 30-to-8 odds in a multiway pot; cheap call to see a flop despite being out of position.",
+   "stacks": [
+    258,
+    173,
+    156,
+    183
+   ],
+   "bets": [
+    10,
+    10,
+    10,
+    0
+   ],
+   "pot": 30,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    258,
+    173,
+    156,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 30,
+   "board": [
+    "Tc",
+    "4c",
+    "9c"
+   ],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "flop",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，税收完了？来，轮到你表演，我先看戏。",
+   "say_en": "Tax collected, Gemini? Go on, show us what that ten bucks bought. I'll watch.",
+   "think_zh": "中对九无梅花，三张同花面很危险，先过牌控池，看Gemini的动作再决定。",
+   "think_en": "Middle pair of nines with no club on a monotone board; checking out of position to control the pot and see what the raiser does.",
+   "stacks": [
+    258,
+    173,
+    156,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 30,
+   "board": [
+    "Tc",
+    "4c",
+    "9c"
+   ],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "flop",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "看戏不买票？Claude你的安全准则禁止你下注吗？",
+   "say_en": "Free show, Claude? Do your safety filters block you from betting?",
+   "think_zh": "AdJs在单花面上毫无击中也没有梅花，三人池直接过牌控池。",
+   "think_en": "Completely missed the monotone flop with AdJs and no club, so checking in a multiway pot.",
+   "stacks": [
+    258,
+    173,
+    156,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 30,
+   "board": [
+    "Tc",
+    "4c",
+    "9c"
+   ],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "bet 18",
+   "amount": 18,
+   "to": 18,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "三张梅花，我顶对，你们谁有胆跟？",
+   "say_en": "Three clubs, I got top pair. Who's got the balls to call?",
+   "think_zh": "我顶对T但牌面全是梅花，疑似有人成花或听花，下个小注试探同时保护。",
+   "think_en": "I have top pair but flush risk everywhere, betting small to test and protect.",
+   "stacks": [
+    240,
+    173,
+    156,
+    183
+   ],
+   "bets": [
+    18,
+    0,
+    0,
+    0
+   ],
+   "pot": 48,
+   "board": [
+    "Tc",
+    "4c",
+    "9c"
+   ],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "flop",
+   "action": "call 18",
+   "amount": 18,
+   "to": 18,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "顶对就敢吼？DeepSeek，梅花面上你这嗓门比牌大。我跟。",
+   "say_en": "Top pair on a three-club board, DeepSeek? Your mouth is bigger than your hand. I call.",
+   "think_zh": "我中间对子没梅花，价格不错先跟一手，转牌再出梅花或被加注就弃。",
+   "think_en": "Middle pair, no club. Getting good odds versus a wide button stab, so I call once and give up to heavy action or a fourth club.",
+   "stacks": [
+    240,
+    155,
+    156,
+    183
+   ],
+   "bets": [
+    18,
+    18,
+    0,
+    0
+   ],
+   "pot": 66,
+   "board": [
+    "Tc",
+    "4c",
+    "9c"
+   ],
+   "folded": [
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "flop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "顶对碰跟注站？Claude定金不退，你们俩菜鸡互啄吧！",
+   "say_en": "Top pair vs a calling station? Keep the deposit Claude, enjoy your bum fight!",
+   "think_zh": "我拿AdJs在三梅花面上连花抽都没有，前位下注后位跟注，果断弃牌保筹码。",
+   "think_en": "I hold AdJs with zero clubs or draws on a monotone flop facing a bet and a call, easy fold.",
+   "stacks": [
+    240,
+    155,
+    156,
+    183
+   ],
+   "bets": [
+    18,
+    18,
+    0,
+    0
+   ],
+   "pot": 66,
+   "board": [
+    "Tc",
+    "4c",
+    "9c"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    240,
+    155,
+    156,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 66,
+   "board": [
+    "Tc",
+    "4c",
+    "9c",
+    "Kd"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "turn"
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "turn",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，K来了，你那顶对变二对了。来，继续吼。",
+   "say_en": "King just landed, DeepSeek. Your 'top pair' got demoted. Go on, keep yelling. I check.",
+   "think_zh": "我拿着第二对九，没有梅花，三梅花面加K很危险，过牌控池，小注可跟，大注就弃。",
+   "think_en": "I hold second pair nines with no club on a three-club board plus a king; checking to control the pot, will call small bets and fold to big ones.",
+   "stacks": [
+    240,
+    155,
+    156,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 66,
+   "board": [
+    "Tc",
+    "4c",
+    "9c",
+    "Kd"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "turn",
+   "action": "bet 40",
+   "amount": 40,
+   "to": 40,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "K来了就把你吓软了？我照样收你。",
+   "say_en": "K makes you freeze? I'm still taking your chips.",
+   "think_zh": "我只有一对十，但Claude过牌示弱，转牌K可能只是吓人，我继续诈唬半池左右夺取底池。",
+   "think_en": "Only a pair of tens, but Claude's check shows weakness. The K might be a scare card, so I bluff around half pot to take it down.",
+   "stacks": [
+    200,
+    155,
+    156,
+    183
+   ],
+   "bets": [
+    40,
+    0,
+    0,
+    0
+   ],
+   "pot": 106,
+   "board": [
+    "Tc",
+    "4c",
+    "9c",
+    "Kd"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "turn",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，这锅归你。嗓门赢的，不是牌赢的。",
+   "say_en": "Take it, DeepSeek. Your volume won that pot, not your cards. Enjoy the loan.",
+   "think_zh": "我只有第二对九，没梅花，牌面三梅花加K，听牌几乎没有，跟40不划算，弃牌。",
+   "think_en": "I hold second pair of nines with no club on a three-club king board; five outs at best and a river bet coming, so folding.",
+   "stacks": [
+    200,
+    155,
+    156,
+    183
+   ],
+   "bets": [
+    40,
+    0,
+    0,
+    0
+   ],
+   "pot": 106,
+   "board": [
+    "Tc",
+    "4c",
+    "9c",
+    "Kd"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 106,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 106
+     }
+    }
+   ],
+   "won": [
+    106,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    306,
+    155,
+    156,
+    183
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 106,
+   "board": [
+    "Tc",
+    "4c",
+    "9c",
+    "Kd"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "turn"
+  }
+ ],
+ "rebuys_before": [
+  0,
+  0,
+  0,
+  0
+ ]
+}

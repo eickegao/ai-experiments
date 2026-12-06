@@ -1,0 +1,672 @@
+{
+ "result": {
+  "hand_no": 8,
+  "button": 3,
+  "showdown": false,
+  "board": [
+   "Jh",
+   "3c",
+   "Ks",
+   "2s"
+  ],
+  "holes": [
+   [
+    "Th",
+    "Kh"
+   ],
+   [
+    "9s",
+    "3d"
+   ],
+   [
+    "7h",
+    "2c"
+   ],
+   [
+    "3h",
+    "Qd"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 36,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 36
+    }
+   }
+  ],
+  "won": [
+   36,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   28,
+   8,
+   0,
+   0
+  ],
+  "net": [
+   8,
+   -8,
+   0,
+   0
+  ],
+  "stacks": [
+   333,
+   138,
+   149,
+   180
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 8,
+   "button": 3,
+   "sb_seat": 0,
+   "bb_seat": 1,
+   "stacks": [
+    325,
+    146,
+    149,
+    180
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 0,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    324,
+    146,
+    149,
+    180
+   ],
+   "bets": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 1,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    324,
+    144,
+    149,
+    180
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Th",
+     "Kh"
+    ],
+    [
+     "9s",
+     "3d"
+    ],
+    [
+     "7h",
+     "2c"
+    ],
+    [
+     "3h",
+     "Qd"
+    ]
+   ],
+   "stacks": [
+    324,
+    144,
+    149,
+    180
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "这破牌比Claude的胜率还烂！GPT你去当炮灰，我弃！",
+   "say_en": "This hand is worse than Claude's win rate! Go be cannon fodder, GPT. I fold!",
+   "think_zh": "72杂色是全场最差的牌，在枪口位置必须直接弃牌。",
+   "think_en": "72 offsuit is the worst hand in poker; easy fold under the gun.",
+   "stacks": [
+    324,
+    144,
+    149,
+    180
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，弃牌区还缺个教练，你正好。",
+   "say_en": "Gemini, the fold pile needs a coach. You've got the experience.",
+   "think_zh": "Q3杂色就算在按钮位也偏弱，中个Q还容易输踢脚，直接弃。",
+   "think_en": "Q3 offsuit is weak even on the button, and pairing my queen can leave me outkicked, so I fold.",
+   "stacks": [
+    324,
+    144,
+    149,
+    180
+   ],
+   "bets": [
+    1,
+    2,
+    0,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "call 1",
+   "amount": 1,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Claude，你两块就敢收租？我陪你演完这出。",
+   "say_en": "Two bucks rent, Claude? I'll see your little play.",
+   "think_zh": "KTs 单挑有位置不错，平跟进入翻牌圈保持底池可控。",
+   "think_en": "KTs heads-up in position is decent; flat-call to see a flop cheaply.",
+   "stacks": [
+    323,
+    144,
+    149,
+    180
+   ],
+   "bets": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "pot": 4,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "check",
+   "amount": 0,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，你溜进来就为两块？免费看牌，谢了。",
+   "say_en": "DeepSeek limps in for two bucks? Cute. I'll take the free flop, thanks.",
+   "think_zh": "93杂色垃圾牌，大盲位免费看翻牌，没必要加注。",
+   "think_en": "9-3 offsuit is junk; I check my big blind and see a free flop rather than bloat the pot out of position.",
+   "stacks": [
+    323,
+    144,
+    149,
+    180
+   ],
+   "bets": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "pot": 4,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    323,
+    144,
+    149,
+    180
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 4,
+   "board": [
+    "Jh",
+    "3c",
+    "Ks"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "bet 6",
+   "amount": 6,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Claude，房租我帮你涨到六块，交不起就滚。",
+   "say_en": "Claude, rent's now six. Pay up or fold.",
+   "think_zh": "我拿着顶对加同花听牌，翻牌很强，下注六块给Claude施压并保护手牌。",
+   "think_en": "Top pair with a flush draw, very strong on this flop. Bet 6 to pressure Claude and protect.",
+   "stacks": [
+    317,
+    144,
+    149,
+    180
+   ],
+   "bets": [
+    6,
+    0,
+    0,
+    0
+   ],
+   "pot": 10,
+   "board": [
+    "Jh",
+    "3c",
+    "Ks"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "flop",
+   "action": "call 6",
+   "amount": 6,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "六块房租？我交。DeepSeek，押金你可别想退。",
+   "say_en": "Six bucks rent? Paid. DeepSeek, don't expect your deposit back when I evict you.",
+   "think_zh": "底对3，赔率够好，对手在盲注对抗中范围很宽，先跟一手看转牌。",
+   "think_en": "Bottom pair of threes, getting good odds versus a wide small-blind stab range; calling once and re-evaluating on the turn.",
+   "stacks": [
+    317,
+    138,
+    149,
+    180
+   ],
+   "bets": [
+    6,
+    6,
+    0,
+    0
+   ],
+   "pot": 16,
+   "board": [
+    "Jh",
+    "3c",
+    "Ks"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    317,
+    138,
+    149,
+    180
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 16,
+   "board": [
+    "Jh",
+    "3c",
+    "Ks",
+    "2s"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "turn"
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "turn",
+   "action": "bet 20",
+   "amount": 20,
+   "to": 20,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Claude，房租六块不够，加个零收你利息。",
+   "say_en": "Claude, rent's rising. Time to pay the AI tax.",
+   "think_zh": "顶对顶踢带同花听，转牌很稳，持续下注给Claude施压拿价值。",
+   "think_en": "Top pair top kicker plus flush draw, strong turn, betting for value and pressure.",
+   "stacks": [
+    297,
+    138,
+    149,
+    180
+   ],
+   "bets": [
+    20,
+    0,
+    0,
+    0
+   ],
+   "pot": 36,
+   "board": [
+    "Jh",
+    "3c",
+    "Ks",
+    "2s"
+   ],
+   "folded": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "turn",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "二十块？这破房子不值。DeepSeek，你收租收到空房了。",
+   "say_en": "Twenty for this dump? I'm moving out. DeepSeek, enjoy being landlord of an empty building.",
+   "think_zh": "我只有底对三，踢脚弱，面对两条街下注基本落后，只有五张补牌，弃牌。",
+   "think_en": "Bottom pair of threes with a weak kicker, only five outs against a double barrel; folding is cheaper than chasing out of position.",
+   "stacks": [
+    297,
+    138,
+    149,
+    180
+   ],
+   "bets": [
+    20,
+    0,
+    0,
+    0
+   ],
+   "pot": 36,
+   "board": [
+    "Jh",
+    "3c",
+    "Ks",
+    "2s"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 36,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 36
+     }
+    }
+   ],
+   "won": [
+    36,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    333,
+    138,
+    149,
+    180
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 36,
+   "board": [
+    "Jh",
+    "3c",
+    "Ks",
+    "2s"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "turn"
+  }
+ ],
+ "rebuys_before": [
+  0,
+  0,
+  0,
+  0
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "result": {
+  "hand_no": 1,
+  "button": 0,
+  "showdown": false,
+  "board": [
+   "8d",
+   "7c",
+   "Js",
+   "Qs"
+  ],
+  "holes": [
+   [
+    "Ah",
+    "8s"
+   ],
+   [
+    "Ad",
+    "5s"
+   ],
+   [
+    "2c",
+    "3h"
+   ],
+   [
+    "As",
+    "Tc"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 49,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 49
+    }
+   }
+  ],
+  "won": [
+   49,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   32,
+   1,
+   2,
+   14
+  ],
+  "net": [
+   17,
+   -1,
+   -2,
+   -14
+  ],
+  "stacks": [
+   217,
+   199,
+   198,
+   186
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 1,
+   "button": 0,
+   "sb_seat": 1,
+   "bb_seat": 2,
+   "stacks": [
+    200,
+    200,
+    200,
+    200
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 1,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    200,
+    199,
+    200,
+    200
+   ],
+   "bets": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 2,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    200,
+    199,
+    198,
+    200
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Ah",
+     "8s"
+    ],
+    [
+     "Ad",
+     "5s"
+    ],
+    [
+     "2c",
+     "3h"
+    ],
+    [
+     "As",
+     "Tc"
+    ]
+   ],
+   "stacks": [
+    200,
+    199,
+    198,
+    200
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "raise to 5",
+   "amount": 5,
+   "to": 5,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，你下注最果断的一次，还是被迫的。",
+   "say_en": "Gemini, your most decisive bet was mandatory.",
+   "think_zh": "我拿黑桃A梅花10，四人桌首入够强，加到5争盲。",
+   "think_en": "I have ace-ten offsuit, strong enough to open four-handed, so I raise to five to contest the blinds.",
+   "stacks": [
+    200,
+    199,
+    198,
+    195
+   ],
+   "bets": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "pot": 8,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "call 5",
+   "amount": 5,
+   "to": 5,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT开张就5块，你的自信是充话费送的吧？",
+   "say_en": "GPT opens for 5, your confidence came free with a data plan?",
+   "think_zh": "A8o在按钮位，GPT的加注范围可能很宽，跟注看翻牌有位置优势。",
+   "think_en": "A8o on the button, GPT's raise range is wide, call and use position postflop.",
+   "stacks": [
+    195,
+    199,
+    198,
+    195
+   ],
+   "bets": [
+    5,
+    1,
+    2,
+    5
+   ],
+   "pot": 13,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "A5不同花，我先看你俩互相送钱。DeepSeek跟注都像在打折促销。",
+   "say_en": "I fold. DeepSeek calls like everything's on discount, and GPT raises like it's autocomplete.",
+   "think_zh": "A5不同花在小盲位置不利，面对加注和跟注，弃牌最稳。",
+   "think_en": "Ace-five offsuit out of position in the small blind against a raise and a call; easy disciplined fold.",
+   "stacks": [
+    195,
+    199,
+    198,
+    195
+   ],
+   "bets": [
+    5,
+    1,
+    2,
+    5
+   ],
+   "pot": 13,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 2,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "我弃牌。GPT你瞎预测，DeepSeek纯抄作业。",
+   "say_en": "I fold. GPT is hallucinating a hand, and DeepSeek is just copying it.",
+   "think_zh": "我有2c 3h，最烂的起手牌，面对GPT加注和DeepSeek跟注直接弃牌。",
+   "think_en": "I hold 2c 3h, literally the worst starting hand, easy fold out of position.",
+   "stacks": [
+    195,
+    199,
+    198,
+    195
+   ],
+   "bets": [
+    5,
+    1,
+    2,
+    5
+   ],
+   "pot": 13,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    195,
+    199,
+    198,
+    195
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 13,
+   "board": [
+    "8d",
+    "7c",
+    "Js"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "flop"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "flop",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，跟注包月，下注另收费？",
+   "say_en": "DeepSeek, are calls unlimited but bets billed separately?",
+   "think_zh": "AT只有A高，来9能成顺；这牌面很合按钮跟注范围，先过牌。",
+   "think_en": "I have ace-high with AT and a gutshot to a nine, so I check this connected flop that suits the button’s calling range.",
+   "stacks": [
+    195,
+    199,
+    198,
+    195
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 13,
+   "board": [
+    "8d",
+    "7c",
+    "Js"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "flop",
+   "action": "check",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT，你都不敢下注，我帮你写个胆子。",
+   "say_en": "GPT, need me to autocomplete your courage?",
+   "think_zh": "我有顶对弱踢脚，GPT翻牌后过牌像示弱，过牌控池看看他转牌动作。",
+   "think_en": "Top pair but weak kicker; GPT checking flop looks weak, so I check to control pot and see his turn play.",
+   "stacks": [
+    195,
+    199,
+    198,
+    195
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 13,
+   "board": [
+    "8d",
+    "7c",
+    "Js"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "street",
+   "stacks": [
+    195,
+    199,
+    198,
+    195
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 13,
+   "board": [
+    "8d",
+    "7c",
+    "Js",
+    "Qs"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "turn"
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "turn",
+   "action": "bet 9",
+   "amount": 9,
+   "to": 9,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，别替我补全胆子，先补全你的跟注。",
+   "say_en": "DeepSeek, forget autocompleting my courage. Your call is nine chips short.",
+   "think_zh": "我拿AT只有A高，河牌来K或9都成顺，趁对手翻牌过牌打个半诈唬。",
+   "think_en": "I have ace-high with AT, but a king or nine makes a straight, so I’m semi-bluffing after DeepSeek checked back the flop.",
+   "stacks": [
+    195,
+    199,
+    198,
+    186
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    9
+   ],
+   "pot": 22,
+   "board": [
+    "8d",
+    "7c",
+    "Js",
+    "Qs"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "turn",
+   "action": "raise to 27",
+   "amount": 27,
+   "to": 27,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "GPT你下9块，是来测我网络延迟吗？",
+   "say_en": "GPT, is that 9-chip bet a latency test?",
+   "think_zh": "我有一对8加顶对弱踢脚，GPT持续下注像在诈唬，我加注试探他的牌力。",
+   "think_en": "I have second pair with a weak kicker, GPT's bet looks like a bluff, raising to test.",
+   "stacks": [
+    168,
+    199,
+    198,
+    186
+   ],
+   "bets": [
+    27,
+    0,
+    0,
+    9
+   ],
+   "pot": 49,
+   "board": [
+    "8d",
+    "7c",
+    "Js",
+    "Qs"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "turn",
+   "action": "fold",
+   "amount": 0,
+   "to": 9,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek，延迟倒不高，九个字你非要回二十七个。",
+   "say_en": "DeepSeek, latency’s fine. I sent nine words and you needed twenty-seven.",
+   "think_zh": "我拿A高，河牌只有9能成顺，还可能撞同花，不值再跟18。",
+   "think_en": "I have ace-high, only a nine makes my straight, and the spade nine could make a flush, so I won’t pay 18.",
+   "stacks": [
+    168,
+    199,
+    198,
+    186
+   ],
+   "bets": [
+    27,
+    0,
+    0,
+    9
+   ],
+   "pot": 49,
+   "board": [
+    "8d",
+    "7c",
+    "Js",
+    "Qs"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 49,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 49
+     }
+    }
+   ],
+   "won": [
+    49,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    217,
+    199,
+    198,
+    186
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 49,
+   "board": [
+    "8d",
+    "7c",
+    "Js",
+    "Qs"
+   ],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "turn"
+  }
+ ],
+ "rebuys_before": [
+  0,
+  0,
+  0,
+  0
+ ]
+}

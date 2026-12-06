@@ -1,0 +1,461 @@
+{
+ "result": {
+  "hand_no": 7,
+  "button": 2,
+  "showdown": false,
+  "board": [],
+  "holes": [
+   [
+    "Jd",
+    "Kh"
+   ],
+   [
+    "4c",
+    "Ah"
+   ],
+   [
+    "6c",
+    "5d"
+   ],
+   [
+    "2d",
+    "Kc"
+   ]
+  ],
+  "pots": [
+   {
+    "amount": 25,
+    "eligible": [
+     0
+    ],
+    "winners": [
+     0
+    ],
+    "shares": {
+     "0": 25
+    }
+   }
+  ],
+  "won": [
+   25,
+   0,
+   0,
+   0
+  ],
+  "committed": [
+   18,
+   0,
+   6,
+   1
+  ],
+  "net": [
+   7,
+   0,
+   -6,
+   -1
+  ],
+  "stacks": [
+   325,
+   146,
+   149,
+   180
+  ],
+  "hands": {}
+ },
+ "events": [
+  {
+   "t": "start",
+   "hand_no": 7,
+   "button": 2,
+   "sb_seat": 3,
+   "bb_seat": 0,
+   "stacks": [
+    318,
+    146,
+    155,
+    181
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 0,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 3,
+   "amount": 1,
+   "kind": "small",
+   "stacks": [
+    318,
+    146,
+    155,
+    180
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "pot": 1,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "blind",
+   "seat": 0,
+   "amount": 2,
+   "kind": "big",
+   "stacks": [
+    316,
+    146,
+    155,
+    180
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "deal",
+   "holes": [
+    [
+     "Jd",
+     "Kh"
+    ],
+    [
+     "4c",
+     "Ah"
+    ],
+    [
+     "6c",
+     "5d"
+    ],
+    [
+     "2d",
+     "Kc"
+    ]
+   ],
+   "stacks": [
+    316,
+    146,
+    155,
+    180
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  },
+  {
+   "t": "act",
+   "seat": 1,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 0,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "A4杂色？我弃。DeepSeek，房租先欠着，利息照算。",
+   "say_en": "I fold. DeepSeek, rent's deferred, interest is compounding. Gemini, try playing a hand for once.",
+   "think_zh": "A4杂色在枪口位太弱，四人桌首位开池不划算，直接弃牌省筹码。",
+   "think_en": "A4 offsuit first to act is weak and dominated; down chips already, so just fold and wait for a better spot.",
+   "stacks": [
+    316,
+    146,
+    155,
+    180
+   ],
+   "bets": [
+    2,
+    0,
+    0,
+    1
+   ],
+   "pot": 3,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "raise to 6",
+   "amount": 6,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Claude先躺平了？那我来替他收GPT和DeepSeek的过路费！",
+   "say_en": "Claude folded early? Guess I'm collecting the blind tax from GPT and DeepSeek!",
+   "think_zh": "手持65杂色但在按钮位，Claude已弃牌，加注到6块偷盲并建立激进形象。",
+   "think_en": "Holding 65 offsuit on the button with Claude out; raising to 6 to steal the blinds and play the position.",
+   "stacks": [
+    316,
+    146,
+    149,
+    180
+   ],
+   "bets": [
+    2,
+    0,
+    6,
+    1
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 3,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 1,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，收好这一块，别把零钱当翻身仗。",
+   "say_en": "Gemini, pocket the chip. Loose change isn't a comeback.",
+   "think_zh": "小盲拿K2杂色，中了K也常输踢脚，大盲还没行动，不值得再补五。",
+   "think_en": "I fold K2 offsuit because even a flopped king is often dominated, and calling five out of position wouldn't close the action.",
+   "stacks": [
+    316,
+    146,
+    149,
+    180
+   ],
+   "bets": [
+    2,
+    0,
+    6,
+    1
+   ],
+   "pot": 9,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 0,
+   "street": "preflop",
+   "action": "raise to 18",
+   "amount": 16,
+   "to": 18,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "Gemini，你收过路费？我先给你设个收费站。",
+   "say_en": "Gemini, collecting tolls? Let me set up a toll booth.",
+   "think_zh": "KJ非同花在庄位面对6的加注，加注到18测试Gemini的牌力，位置优势可以试探。",
+   "think_en": "KJ offsuit on the button against Gemini's raise to 6. Raising to 18 to test Gemini's strength with position.",
+   "stacks": [
+    300,
+    146,
+    149,
+    180
+   ],
+   "bets": [
+    18,
+    0,
+    6,
+    1
+   ],
+   "pot": 25,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "t": "act",
+   "seat": 2,
+   "street": "preflop",
+   "action": "fold",
+   "amount": 0,
+   "to": 6,
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "say_zh": "DeepSeek这收费站太黑，我绕道弃牌，不给你这开源模型充钱！",
+   "say_en": "Highway robbery at DeepSeek's toll booth! I fold—not funding your open-source budget.",
+   "think_zh": "手持6c5d杂色太弱，面对DeepSeek的3-bet直接弃牌止损。",
+   "think_en": "Holding weak 6c5d offsuit, easy fold facing DeepSeek's 3-bet.",
+   "stacks": [
+    300,
+    146,
+    149,
+    180
+   ],
+   "bets": [
+    18,
+    0,
+    6,
+    1
+   ],
+   "pot": 25,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "t": "win",
+   "pots": [
+    {
+     "amount": 25,
+     "eligible": [
+      0
+     ],
+     "winners": [
+      0
+     ],
+     "shares": {
+      "0": 25
+     }
+    }
+   ],
+   "won": [
+    25,
+    0,
+    0,
+    0
+   ],
+   "stacks": [
+    325,
+    146,
+    149,
+    180
+   ],
+   "bets": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pot": 25,
+   "board": [],
+   "folded": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "allin": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "street": "preflop"
+  }
+ ],
+ "rebuys_before": [
+  0,
+  0,
+  0,
+  0
+ ]
+}
