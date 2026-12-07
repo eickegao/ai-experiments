@@ -11,8 +11,8 @@
   .wrap { display: flex; gap: 32px; padding: 28px; justify-content: center; align-items: flex-start; flex-wrap: wrap; }
   h1 { font-family: "Songti SC", Georgia, serif; font-size: 30px; margin: 0 0 4px; }
   .sub { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
-  #board { display: grid; grid-template-columns: repeat(8, 1fr); width: min(80vh, 640px); aspect-ratio: 1; border: 6px solid #6d5236; border-radius: 6px; box-shadow: 0 10px 30px rgba(60,40,10,.25); }
-  .sq { position: relative; display: flex; align-items: center; justify-content: center; font-size: min(7.4vh, 60px); line-height: 1; cursor: pointer; user-select: none; }
+  #board { display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr); width: min(80vh, 640px); height: min(80vh, 640px); box-sizing: content-box; border: 6px solid #6d5236; border-radius: 6px; box-shadow: 0 10px 30px rgba(60,40,10,.25); }
+  .sq { position: relative; min-width: 0; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; font-size: min(7.4vh, 60px); line-height: 1; cursor: pointer; user-select: none; }
   .sq.l { background: var(--light); } .sq.d { background: var(--dark); }
   .sq.last::before { content: ""; position: absolute; inset: 0; background: var(--hi); }
   .sq.sel::before { content: ""; position: absolute; inset: 0; background: var(--sel); }
@@ -77,7 +77,7 @@ function render() {
   const turnWhite = S.fen.split(" ")[1] === "w";
   for (let r = 8; r >= 1; r--) for (let f = 0; f < 8; f++) {
     const sq = "abcdefgh"[f] + r, d = document.createElement("div");
-    d.className = "sq " + ((f + r) % 2 ? "l" : "d");
+    d.className = "sq " + ((f + r) % 2 ? "d" : "l");
     if (last.includes(sq)) d.classList.add("last");
     if (sq === sel) d.classList.add("sel");
     if (targets.includes(sq)) d.classList.add("dot");
