@@ -11,3 +11,6 @@ __pycache__/
 */results/*/aborted*/
 */results/*/notcounted*/*.mp4
 */results/dry*/
+
+# per-experiment virtualenvs
+*/.venv/

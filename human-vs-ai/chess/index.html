@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人 vs Claude Fable · 国际象棋</title>
+<style>
+  :root { --bg: #f6f1e7; --ink: #2b2a27; --muted: #7a746a; --light: #efe3c8; --dark: #b58a5a; --hi: rgba(255, 205, 60, .55); --sel: rgba(80, 160, 90, .55); --line: rgba(43,42,39,.14); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+  .wrap { display: flex; gap: 32px; padding: 28px; justify-content: center; align-items: flex-start; flex-wrap: wrap; }
+  h1 { font-family: "Songti SC", Georgia, serif; font-size: 30px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+  #board { display: grid; grid-template-columns: repeat(8, 1fr); width: min(80vh, 640px); aspect-ratio: 1; border: 6px solid #6d5236; border-radius: 6px; box-shadow: 0 10px 30px rgba(60,40,10,.25); }
+  .sq { position: relative; display: flex; align-items: center; justify-content: center; font-size: min(7.4vh, 60px); line-height: 1; cursor: pointer; user-select: none; }
+  .sq.l { background: var(--light); } .sq.d { background: var(--dark); }
+  .sq.last::before { content: ""; position: absolute; inset: 0; background: var(--hi); }
+  .sq.sel::before { content: ""; position: absolute; inset: 0; background: var(--sel); }
+  .sq.check::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle, rgba(220,40,30,.75), transparent 70%); }
+  .sq .p { position: relative; }
+  .sq .p.w { color: #fffdf6; text-shadow: 0 0 2px #000, 0 0 2px #000, 0 1px 2px #000; }
+  .sq .p.b { color: #1c1b19; text-shadow: 0 0 2px rgba(255,255,255,.4); }
+  .sq.dot::after { content: ""; position: absolute; width: 26%; height: 26%; border-radius: 50%; background: rgba(40,40,40,.28); }
+  .sq .co { position: absolute; font-size: 11px; color: rgba(0,0,0,.45); }
+  .sq .co.f { right: 3px; bottom: 2px; } .sq .co.r { left: 3px; top: 2px; }
+  .side { width: 380px; }
+  .card { background: rgba(255,253,248,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 14px; }
+  .who { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+  #say { font-size: 20px; line-height: 1.4; min-height: 28px; }
+  #think { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+  #status { font-size: 16px; }
+  #moves { font-family: Menlo, monospace; font-size: 14px; line-height: 1.7; max-height: 260px; overflow: auto; }
+  button { font: inherit; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .tag { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; background: #e9dfcb; margin-left: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>人 vs Claude Fable</h1>
+    <div class="sub">国际象棋 · 你执白（下方），点自己的棋子，再点目标格 · <span id="mode"></span></div>
+    <div id="board"></div>
+  </div>
+  <div class="side">
+    <div class="card"><div id="status">载入中…</div></div>
+    <div class="card">
+      <div class="who">Fable 说</div>
+      <div id="say">—</div>
+      <div id="think"></div>
+    </div>
+    <div class="card"><div class="who">着法</div><div id="moves"></div></div>
+    <button id="resign">认输</button>
+  </div>
+</div>
+<script>
+const GLYPH = { K: "♚", Q: "♛", R: "♜", B: "♝", N: "♞", P: "♟" };
+let S = null, sel = null, busy = false;
+const $ = (id) => document.getElementById(id);
+
+function parseFen(fen) {
+  const rows = fen.split(" ")[0].split("/"), out = {};
+  rows.forEach((row, i) => {
+    let f = 0;
+    for (const ch of row) {
+      if (/\d/.test(ch)) { f += +ch; continue; }
+      out["abcdefgh"[f] + (8 - i)] = ch; f++;
+    }
+  });
+  return out;
+}
+
+function render() {
+  const pos = parseFen(S.fen), b = $("board");
+  b.innerHTML = "";
+  const last = S.last ? [S.last.slice(0, 2), S.last.slice(2, 4)] : [];
+  const targets = sel ? (S.legal[sel] || []) : [];
+  const turnWhite = S.fen.split(" ")[1] === "w";
+  for (let r = 8; r >= 1; r--) for (let f = 0; f < 8; f++) {
+    const sq = "abcdefgh"[f] + r, d = document.createElement("div");
+    d.className = "sq " + ((f + r) % 2 ? "l" : "d");
+    if (last.includes(sq)) d.classList.add("last");
+    if (sq === sel) d.classList.add("sel");
+    if (targets.includes(sq)) d.classList.add("dot");
+    const pc = pos[sq];
+    if (S.check && pc === (turnWhite ? "K" : "k")) d.classList.add("check");
+    if (pc) { const s = document.createElement("span"); s.className = "p " + (pc === pc.toUpperCase() ? "w" : "b"); s.textContent = GLYPH[pc.toUpperCase()]; d.append(s); }
+    if (r === 1) { const c = document.createElement("span"); c.className = "co f"; c.textContent = "abcdefgh"[f]; d.append(c); }
+    if (f === 0) { const c = document.createElement("span"); c.className = "co r"; c.textContent = r; d.append(c); }
+    d.onclick = () => click(sq);
+    b.append(d);
+  }
+  const lastAi = [...S.plies].reverse().find((p) => p.side === "ai");
+  $("say").textContent = lastAi ? lastAi.say || "（没说话）" : "—";
+  $("think").textContent = lastAi && lastAi.think ? "心里话：" + lastAi.think : "";
+  let st;
+  if (S.result) st = `结束：${S.result}（${S.reason}）`;
+  else if (S.thinking) st = `Fable 正在想… ${S.thinkingFor} 秒${S.note ? "（第 " + S.note.replace("try ", "") + " 次尝试）" : ""}`;
+  else st = S.check ? "轮到你走 · 你被将军了" : "轮到你走";
+  $("status").textContent = st + (S.rejects ? ` · Fable 走错过 ${S.rejects} 次` : "");
+  let html = "";
+  S.plies.forEach((p, i) => { if (i % 2 === 0) html += `${i / 2 + 1}. `; html += p.san + (p.tries > 1 ? `<span class="tag">试了${p.tries}次</span>` : "") + (i % 2 ? "<br>" : " "); });
+  $("moves").innerHTML = html; $("moves").scrollTop = 1e9;
+  $("mode").textContent = (S.dry ? "试运行 · " : "") + "思考档位 " + S.effort;
+}
+
+async function click(sq) {
+  if (busy || !S || S.result || S.thinking) return;
+  if (sel && (S.legal[sel] || []).includes(sq)) {
+    busy = true;
+    const r = await fetch("/move", { method: "POST", body: JSON.stringify({ uci: sel + sq }) });
+    sel = null; busy = false;
+    if (r.ok) S = await r.json();
+    render(); return;
+  }
+  sel = S.legal[sq] ? sq : null;
+  render();
+}
+
+async function poll() {
+  try { const r = await fetch("/state"); if (r.ok && !busy) { S = await r.json(); render(); } } catch (e) {}
+  setTimeout(poll, 1000);
+}
+$("resign").onclick = async () => { if (confirmResign()) { S = await (await fetch("/resign", { method: "POST", body: "{}" })).json(); render(); } };
+let resignArmed = 0;
+function confirmResign() { const now = Date.now(); if (now - resignArmed < 3000) return true; resignArmed = now; $("resign").textContent = "再点一次确认认输"; setTimeout(() => ($("resign").textContent = "认输"), 3000); return false; }
+poll();
+</script>
+</body>
+</html>
