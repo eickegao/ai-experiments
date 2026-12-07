@@ -48,6 +48,10 @@ WORK = pathlib.Path(tempfile.mkdtemp(prefix="hva-chess-"))   # run the CLI outsi
 if args.resume:
     RUN = pathlib.Path(args.resume)
     G = json.loads((RUN / "game.json").read_text())
+    if G.get("effort") != args.effort:            # record mid-game effort switches
+        G.setdefault("effort_changes", []).append({"from_ply": len(G["plies"]) + 1, "effort": args.effort,
+                                                   "at": datetime.datetime.now().isoformat(timespec="seconds")})
+        G["effort"] = args.effort
 else:
     RUN = HERE.parent / "results" / ("chess-" + ("dry-" if args.dry else "") + datetime.datetime.now().strftime("%Y%m%d-%H%M%S"))
     RUN.mkdir(parents=True, exist_ok=True)
@@ -148,7 +152,7 @@ def ai_turn():
                 status.update(note="timeout, asking again")
                 attempt -= 1
                 continue
-        call = {"ply": len(G["plies"]) + 1, "attempt": attempt, "seconds": dt, "reply": text,
+        call = {"ply": len(G["plies"]) + 1, "attempt": attempt, "effort": args.effort, "seconds": dt, "reply": text,
                 "usage": meta.get("usage"), "cost_usd_equiv": meta.get("total_cost_usd"), "stderr": stderr or None}
         if not args.dry:
             call["prompt"] = prompt
@@ -165,7 +169,7 @@ def ai_turn():
             board.push(mv)
             G["calls"].append(call)
             G["plies"].append({"side": "ai", "san": san, "uci": mv.uci(), "say": d.get("say", ""), "think": d.get("think", ""),
-                               "seconds": dt, "tries": attempt, "fen": board.fen()})
+                               "seconds": dt, "tries": attempt, "effort": args.effort, "fen": board.fen()})
             save()
             finish_if_over()
         status.update(thinking=False, since=None, note="")
