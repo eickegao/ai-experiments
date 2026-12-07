@@ -42,6 +42,7 @@ You play Black. Reply with ONLY one JSON object, nothing else:
  "think": "<one or two honest sentences in Chinese: what you see on the board and why you play this move>"}"""
 
 MAX_TRIES = 3
+TIMEOUT = 1800          # seconds per model call; a timeout is retried and does not count as an illegal move
 WORK = pathlib.Path(tempfile.mkdtemp(prefix="hva-chess-"))   # run the CLI outside any repo, so no CLAUDE.md is loaded
 
 if args.resume:
@@ -97,7 +98,7 @@ def call_model(prompt):
     t0 = time.time()
     cmd = ["claude", "-p", "--model", args.model, "--effort", args.effort, "--tools", "",
            "--system-prompt", SYSTEM, "--output-format", "json"]
-    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=WORK, timeout=1800)
+    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=WORK, timeout=TIMEOUT)
     dt = round(time.time() - t0, 1)
     meta = {}
     try:
@@ -123,8 +124,10 @@ def parse(text):
 
 def ai_turn():
     err = None
-    for attempt in range(1, MAX_TRIES + 1):
-        status.update(thinking=True, since=time.time(), note=f"try {attempt}" if attempt > 1 else "")
+    attempt = 0
+    while attempt < MAX_TRIES:
+        attempt += 1
+        status.update(thinking=True, since=time.time(), note=f"try {attempt}" if attempt > 1 else (status["note"] if status["note"].startswith("timeout") else ""))
         if args.dry:
             time.sleep(0.6)
             mv = random.choice(list(board.legal_moves))
@@ -132,7 +135,19 @@ def ai_turn():
             dt, meta, stderr = 0.6, {}, ""
         else:
             prompt = prompt_for(err)
-            text, dt, meta, stderr = call_model(prompt)
+            try:
+                text, dt, meta, stderr = call_model(prompt)
+            except subprocess.TimeoutExpired:
+                with lock:
+                    G["calls"].append({"ply": len(G["plies"]) + 1, "attempt": attempt, "seconds": TIMEOUT, "timeout": True, "prompt": prompt})
+                    save()
+                timeouts = sum(1 for c in G["calls"] if c.get("timeout") and c["ply"] == len(G["plies"]) + 1)
+                if timeouts >= 2:
+                    status.update(thinking=False, since=None, note="stuck")
+                    return
+                status.update(note="timeout, asking again")
+                attempt -= 1
+                continue
         call = {"ply": len(G["plies"]) + 1, "attempt": attempt, "seconds": dt, "reply": text,
                 "usage": meta.get("usage"), "cost_usd_equiv": meta.get("total_cost_usd"), "stderr": stderr or None}
         if not args.dry:
@@ -160,6 +175,13 @@ def ai_turn():
         G["reason"] = f"ai_forfeit_after_{MAX_TRIES}_illegal_replies"
         save()
     status.update(thinking=False, since=None, note="")
+
+
+def safe_ai_turn():
+    try:
+        ai_turn()
+    except Exception as e:                      # never leave the page stuck on "thinking"
+        status.update(thinking=False, since=None, note="error: " + str(e)[:200])
 
 
 def state():
@@ -215,7 +237,7 @@ class H(http.server.BaseHTTPRequestHandler):
                 save()
                 if not finish_if_over():
                     status.update(thinking=True, since=time.time())
-                    threading.Thread(target=ai_turn, daemon=True).start()
+                    threading.Thread(target=safe_ai_turn, daemon=True).start()
                 return self.send(200, state())
             if self.path == "/resign":
                 if not G["result"]:
@@ -227,5 +249,8 @@ class H(http.server.BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     save()
+    if board.turn == chess.BLACK and not G["result"]:
+        status.update(thinking=True, since=time.time())
+        threading.Thread(target=safe_ai_turn, daemon=True).start()
     print(f"run dir: {RUN}\nopen http://localhost:{args.port}/  (model {args.model}, effort {args.effort}{', DRY' if args.dry else ''})", flush=True)
     http.server.ThreadingHTTPServer(("127.0.0.1", args.port), H).serve_forever()

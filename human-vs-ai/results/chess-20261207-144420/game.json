@@ -1,0 +1,628 @@
+{
+ "model": "claude-fable-5-2",
+ "effort": "max",
+ "dry": false,
+ "human": "White",
+ "ai": "Black",
+ "started": "2026-12-07T14:44:20",
+ "plies": [
+  {
+   "side": "human",
+   "san": "e4",
+   "uci": "e2e4",
+   "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+   "at": 1796676429.627559
+  },
+  {
+   "side": "ai",
+   "san": "e5",
+   "uci": "e7e5",
+   "say": "王兵开局？太老套了，我奉陪到底，看你能撑几步。",
+   "think": "白方走了 e4 占据中心，我用 e5 对等回应，抢占中心并为马和象打开出路。这是最稳健的经典应对，后续可以正常出子。",
+   "seconds": 11.9,
+   "tries": 1,
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
+  },
+  {
+   "side": "human",
+   "san": "d4",
+   "uci": "d2d4",
+   "fen": "rnbqkbnr/pppp1ppp/8/4p3/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+   "at": 1796676445.1075358
+  },
+  {
+   "side": "ai",
+   "san": "exd4",
+   "uci": "e5d4",
+   "say": "中心兵送上门来了？那我就不客气，先收下再说。",
+   "think": "白方走 d4 进入中心开局，我的 e5 兵正被攻击。直接 exd4 吃掉是最稳的主流应对：如果后吃回，我可以用 Nc6 追后抢先手出子。",
+   "seconds": 11.8,
+   "tries": 1,
+   "fen": "rnbqkbnr/pppp1ppp/8/8/3pP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3"
+  },
+  {
+   "side": "human",
+   "san": "Qxd4",
+   "uci": "d1d4",
+   "fen": "rnbqkbnr/pppp1ppp/8/8/3QP3/8/PPP2PPP/RNB1KBNR b KQkq - 0 3",
+   "at": 1796676463.219427
+  },
+  {
+   "side": "ai",
+   "san": "Nc6",
+   "uci": "b8c6",
+   "say": "后这么早就出来逛街？我先请它回家。",
+   "think": "白方走的是中心开局，后过早出动到 d4。我走 Nc6 出子的同时攻击白后，白白赚一步先手。",
+   "seconds": 11.3,
+   "tries": 1,
+   "fen": "r1bqkbnr/pppp1ppp/2n5/8/3QP3/8/PPP2PPP/RNB1KBNR w KQkq - 1 4"
+  },
+  {
+   "side": "human",
+   "san": "Qe3",
+   "uci": "d4e3",
+   "fen": "r1bqkbnr/pppp1ppp/2n5/8/4P3/4Q3/PPP2PPP/RNB1KBNR b KQkq - 2 4",
+   "at": 1796676494.493726
+  },
+  {
+   "side": "ai",
+   "san": "Nf6",
+   "uci": "g8f6",
+   "say": "后这么早就出来散步？小心我的马追着它满棋盘跑。",
+   "think": "这是中心开局，白后过早出动停在e3。我走Nf6正常出子并攻击e4兵，后续准备Bb4和短易位，争取靠出子速度占优。",
+   "seconds": 12.6,
+   "tries": 1,
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/4P3/4Q3/PPP2PPP/RNB1KBNR w KQkq - 3 5"
+  },
+  {
+   "side": "human",
+   "san": "Nc3",
+   "uci": "b1c3",
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/4P3/2N1Q3/PPP2PPP/R1B1KBNR b KQkq - 4 5",
+   "at": 1796676518.1768909
+  },
+  {
+   "side": "ai",
+   "san": "Bb4",
+   "uci": "f8b4",
+   "say": "后这么早出来逛街，小心我把你的马钉死在原地。",
+   "think": "这是中心开局的标准局面，Bb4 牵制 c3 马并间接给 e4 兵施压，同时为我快速短易位做准备。白后在 e3 位置尴尬，我先出子抢先手最稳妥。",
+   "seconds": 13.3,
+   "tries": 1,
+   "fen": "r1bqk2r/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPP2PPP/R1B1KBNR w KQkq - 5 6"
+  },
+  {
+   "side": "human",
+   "san": "Bd2",
+   "uci": "c1d2",
+   "fen": "r1bqk2r/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPPB1PPP/R3KBNR b KQkq - 6 6",
+   "at": 1796676536.608248
+  },
+  {
+   "side": "ai",
+   "san": "O-O",
+   "uci": "e8g8",
+   "say": "中心开局？这套谱我熟得很，先把王藏好，接下来就轮到你的 e4 兵难受了。",
+   "think": "这是中心开局的主线局面，白方后在 e3、象刚到 d2 解除了对 c3 马的牵制。我先短易位保证王的安全，下一步准备 Re8 沿 e 线对 e4 兵和白后施压。",
+   "seconds": 14.9,
+   "tries": 1,
+   "fen": "r1bq1rk1/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPPB1PPP/R3KBNR w KQ - 7 7"
+  },
+  {
+   "side": "human",
+   "san": "O-O-O",
+   "uci": "e1c1",
+   "fen": "r1bq1rk1/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPPB1PPP/2KR1BNR b - - 8 7",
+   "at": 1796676555.7019
+  },
+  {
+   "side": "ai",
+   "san": "Re8",
+   "uci": "f8e8",
+   "say": "王车易位到后翼？那你的 e4 兵我就先盯上了，看你怎么守。",
+   "think": "这是中心开局的标准局面，白后在 e3 正好挡在 e 线上。我走 Re8 把车调到半开放线，配合 f6 马和 b4 象对 c3 马的牵制，一起对 e4 兵施压。",
+   "seconds": 14.7,
+   "tries": 1,
+   "fen": "r1bqr1k1/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPPB1PPP/2KR1BNR w - - 9 8"
+  },
+  {
+   "side": "human",
+   "san": "Qg3",
+   "uci": "e3g3",
+   "fen": "r1bqr1k1/pppp1ppp/2n2n2/8/1b2P3/2N3Q1/PPPB1PPP/2KR1BNR b - - 10 8",
+   "at": 1796676680.910054
+  },
+  {
+   "side": "ai",
+   "san": "Rxe4",
+   "uci": "e8e4",
+   "say": "e4 这个兵我就笑纳了，你的马敢吃我的车吗？",
+   "think": "白方走 Qg3 后 e4 兵其实是白送的：若 9.Nxe4 Nxe4，我的马同时攻击 g3 的后和 d2 的象，加上 b4 象也盯着 d2，一路换下来我净多一兵。这是中心开局里的经典战术，所以直接车吃 e4。",
+   "seconds": 61.8,
+   "tries": 1,
+   "fen": "r1bq2k1/pppp1ppp/2n2n2/8/1b2r3/2N3Q1/PPPB1PPP/2KR1BNR w - - 0 9"
+  },
+  {
+   "side": "human",
+   "san": "Bd3",
+   "uci": "f1d3",
+   "fen": "r1bq2k1/pppp1ppp/2n2n2/8/1b2r3/2NB2Q1/PPPB1PPP/2KR2NR b - - 1 9",
+   "at": 1796676756.440407
+  },
+  {
+   "side": "ai",
+   "san": "Rg4",
+   "uci": "e4g4",
+   "say": "象出d3想抓我的车？那我的车顺路去g4追你的后，皇后请搬家吧！",
+   "think": "我的e4车被d3象和c3马双重攻击，只有f6马保护，必须处理。Rg4带先手攻击白后（后吃车会被f6马吃回），保住多出的一兵，下一步准备d5打开c8象的斜线继续施压。",
+   "seconds": 278.3,
+   "tries": 1,
+   "fen": "r1bq2k1/pppp1ppp/2n2n2/8/1b4r1/2NB2Q1/PPPB1PPP/2KR2NR w - - 2 10"
+  },
+  {
+   "side": "human",
+   "san": "Qh3",
+   "uci": "g3h3",
+   "fen": "r1bq2k1/pppp1ppp/2n2n2/8/1b4r1/2NB3Q/PPPB1PPP/2KR2NR b - - 3 10",
+   "at": 1796677068.151649
+  },
+  {
+   "side": "ai",
+   "san": "d5",
+   "uci": "d7d5",
+   "say": "后躲到h3？正好撞在我象的枪口上，小心别被闪击了！",
+   "think": "白方威胁Bxh7+引开f6马后吃掉g4的车。我走d5打开c8象的斜线，既保住g4车，又让车随时能闪击h3的后；若Nxd5，我有Qxd5净赚一子。",
+   "seconds": 373.3,
+   "tries": 1,
+   "fen": "r1bq2k1/ppp2ppp/2n2n2/3p4/1b4r1/2NB3Q/PPPB1PPP/2KR2NR w - - 0 11"
+  },
+  {
+   "side": "human",
+   "san": "f3",
+   "uci": "f2f3",
+   "fen": "r1bq2k1/ppp2ppp/2n2n2/3p4/1b4r1/2NB1P1Q/PPPB2PP/2KR2NR b - - 0 11",
+   "at": 1796677516.48056
+  }
+ ],
+ "calls": [
+  {
+   "ply": 2,
+   "attempt": 1,
+   "seconds": 11.9,
+   "reply": "{\"move\": \"e5\", \"say\": \"王兵开局？太老套了，我奉陪到底，看你能撑几步。\", \"think\": \"白方走了 e4 占据中心，我用 e5 对等回应，抢占中心并为马和象打开出路。这是最稳健的经典应对，后续可以正常出子。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2314,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 236,
+    "output_tokens_details": {
+     "thinking_tokens": 128
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2314,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 236,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2314,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2314
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.04648,
+   "stderr": null,
+   "prompt": "Position (FEN): rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1\nMoves so far: 1. e4\nIt is your move as Black (move 1).\nYour opponent just played e4."
+  },
+  {
+   "ply": 4,
+   "attempt": 1,
+   "seconds": 11.8,
+   "reply": "{\"move\": \"exd4\", \"say\": \"中心兵送上门来了？那我就不客气，先收下再说。\", \"think\": \"白方走 d4 进入中心开局，我的 e5 兵正被攻击。直接 exd4 吃掉是最稳的主流应对：如果后吃回，我可以用 Nc6 追后抢先手出子。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2326,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 218,
+    "output_tokens_details": {
+     "thinking_tokens": 98
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2326,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 218,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2326,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2326
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.045952,
+   "stderr": null,
+   "prompt": "Position (FEN): rnbqkbnr/pppp1ppp/8/4p3/3PP3/8/PPP2PPP/RNBQKBNR b KQkq - 0 2\nMoves so far: 1. e4 e5 2. d4\nIt is your move as Black (move 2).\nYour opponent just played d4."
+  },
+  {
+   "ply": 6,
+   "attempt": 1,
+   "seconds": 11.3,
+   "reply": "{\"move\": \"Nc6\", \"say\": \"后这么早就出来逛街？我先请它回家。\", \"think\": \"白方走的是中心开局，后过早出动到 d4。我走 Nc6 出子的同时攻击白后，白白赚一步先手。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2339,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 264,
+    "output_tokens_details": {
+     "thinking_tokens": 175
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2339,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 264,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2339,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2339
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.048,
+   "stderr": null,
+   "prompt": "Position (FEN): rnbqkbnr/pppp1ppp/8/8/3QP3/8/PPP2PPP/RNB1KBNR b KQkq - 0 3\nMoves so far: 1. e4 e5 2. d4 exd4 3. Qxd4\nIt is your move as Black (move 3).\nYour opponent just played Qxd4."
+  },
+  {
+   "ply": 8,
+   "attempt": 1,
+   "seconds": 12.6,
+   "reply": "{\"move\": \"Nf6\", \"say\": \"后这么早就出来散步？小心我的马追着它满棋盘跑。\", \"think\": \"这是中心开局，白后过早出动停在e3。我走Nf6正常出子并攻击e4兵，后续准备Bb4和短易位，争取靠出子速度占优。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2354,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 285,
+    "output_tokens_details": {
+     "thinking_tokens": 175
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2354,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 285,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2354,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2354
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.049080000000000006,
+   "stderr": null,
+   "prompt": "Position (FEN): r1bqkbnr/pppp1ppp/2n5/8/4P3/4Q3/PPP2PPP/RNB1KBNR b KQkq - 2 4\nMoves so far: 1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3\nIt is your move as Black (move 4).\nYour opponent just played Qe3."
+  },
+  {
+   "ply": 10,
+   "attempt": 1,
+   "seconds": 13.3,
+   "reply": "{\"move\": \"Bb4\", \"say\": \"后这么早出来逛街，小心我把你的马钉死在原地。\", \"think\": \"这是中心开局的标准局面，Bb4 牵制 c3 马并间接给 e4 兵施压，同时为我快速短易位做准备。白后在 e3 位置尴尬，我先出子抢先手最稳妥。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2370,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 333,
+    "output_tokens_details": {
+     "thinking_tokens": 207
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2370,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 333,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2370,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2370
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.051256,
+   "stderr": null,
+   "prompt": "Position (FEN): r1bqkb1r/pppp1ppp/2n2n2/8/4P3/2N1Q3/PPP2PPP/R1B1KBNR b KQkq - 4 5\nMoves so far: 1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3\nIt is your move as Black (move 5).\nYour opponent just played Nc3."
+  },
+  {
+   "ply": 12,
+   "attempt": 1,
+   "seconds": 14.9,
+   "reply": "{\"move\": \"O-O\", \"say\": \"中心开局？这套谱我熟得很，先把王藏好，接下来就轮到你的 e4 兵难受了。\", \"think\": \"这是中心开局的主线局面，白方后在 e3、象刚到 d2 解除了对 c3 马的牵制。我先短易位保证王的安全，下一步准备 Re8 沿 e 线对 e4 兵和白后施压。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2382,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 550,
+    "output_tokens_details": {
+     "thinking_tokens": 404
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2382,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 550,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2382,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2382
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.060128,
+   "stderr": null,
+   "prompt": "Position (FEN): r1bqk2r/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPPB1PPP/R3KBNR b KQkq - 6 6\nMoves so far: 1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2\nIt is your move as Black (move 6).\nYour opponent just played Bd2."
+  },
+  {
+   "ply": 14,
+   "attempt": 1,
+   "seconds": 14.7,
+   "reply": "{\"move\": \"Re8\", \"say\": \"王车易位到后翼？那你的 e4 兵我就先盯上了，看你怎么守。\", \"think\": \"这是中心开局的标准局面，白后在 e3 正好挡在 e 线上。我走 Re8 把车调到半开放线，配合 f6 马和 b4 象对 c3 马的牵制，一起对 e4 兵施压。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2394,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 516,
+    "output_tokens_details": {
+     "thinking_tokens": 379
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2394,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 516,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2394,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2394
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.05896,
+   "stderr": null,
+   "prompt": "Position (FEN): r1bq1rk1/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPPB1PPP/2KR1BNR b - - 8 7\nMoves so far: 1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O\nIt is your move as Black (move 7).\nYour opponent just played O-O-O."
+  },
+  {
+   "ply": 16,
+   "attempt": 1,
+   "seconds": 61.8,
+   "reply": "{\"move\": \"Rxe4\", \"say\": \"e4 这个兵我就笑纳了，你的马敢吃我的车吗？\", \"think\": \"白方走 Qg3 后 e4 兵其实是白送的：若 9.Nxe4 Nxe4，我的马同时攻击 g3 的后和 d2 的象，加上 b4 象也盯着 d2，一路换下来我净多一兵。这是中心开局里的经典战术，所以直接车吃 e4。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2403,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 5184,
+    "output_tokens_details": {
+     "thinking_tokens": 5020
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2403,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 5184,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2403,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2403
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.24582400000000001,
+   "stderr": null,
+   "prompt": "Position (FEN): r1bqr1k1/pppp1ppp/2n2n2/8/1b2P3/2N3Q1/PPPB1PPP/2KR1BNR b - - 10 8\nMoves so far: 1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Qg3\nIt is your move as Black (move 8).\nYour opponent just played Qg3."
+  },
+  {
+   "ply": 18,
+   "attempt": 1,
+   "seconds": 278.3,
+   "reply": "{\"move\": \"Rg4\", \"say\": \"象出d3想抓我的车？那我的车顺路去g4追你的后，皇后请搬家吧！\", \"think\": \"我的e4车被d3象和c3马双重攻击，只有f6马保护，必须处理。Rg4带先手攻击白后（后吃车会被f6马吃回），保住多出的一兵，下一步准备d5打开c8象的斜线继续施压。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2415,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 25212,
+    "output_tokens_details": {
+     "thinking_tokens": 25065
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2415,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 25212,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2415,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2415
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 1.047136,
+   "stderr": null,
+   "prompt": "Position (FEN): r1bq2k1/pppp1ppp/2n2n2/8/1b2r3/2NB2Q1/PPPB1PPP/2KR2NR b - - 1 9\nMoves so far: 1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Qg3 Rxe4 9. Bd3\nIt is your move as Black (move 9).\nYour opponent just played Bd3."
+  },
+  {
+   "ply": 20,
+   "attempt": 1,
+   "seconds": 373.3,
+   "reply": "{\"move\": \"d5\", \"say\": \"后躲到h3？正好撞在我象的枪口上，小心别被闪击了！\", \"think\": \"白方威胁Bxh7+引开f6马后吃掉g4的车。我走d5打开c8象的斜线，既保住g4车，又让车随时能闪击h3的后；若Nxd5，我有Qxd5净赚一子。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2426,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 34669,
+    "output_tokens_details": {
+     "thinking_tokens": 34538
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2426,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 34669,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2426,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2426
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 1.425592,
+   "stderr": null,
+   "prompt": "Position (FEN): r1bq2k1/pppp1ppp/2n2n2/8/1b4r1/2NB3Q/PPPB1PPP/2KR2NR b - - 3 10\nMoves so far: 1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Qg3 Rxe4 9. Bd3 Rg4 10. Qh3\nIt is your move as Black (move 10).\nYour opponent just played Qh3."
+  },
+  {
+   "ply": 22,
+   "attempt": 1,
+   "seconds": 1800,
+   "timeout": true,
+   "note": "first server version crashed on this timeout; recorded by hand"
+  }
+ ],
+ "result": null,
+ "reason": null
+}
