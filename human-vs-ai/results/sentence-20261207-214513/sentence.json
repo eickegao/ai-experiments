@@ -1,0 +1,354 @@
+{
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "dry": false,
+ "questions": [
+  {
+   "id": 1,
+   "topic": "今天的天气",
+   "chars": 12
+  },
+  {
+   "id": 2,
+   "topic": "你早饭吃了什么",
+   "chars": 17
+  },
+  {
+   "id": 3,
+   "topic": "为什么喜欢或讨厌下雨",
+   "chars": 23
+  },
+  {
+   "id": 4,
+   "topic": "介绍你的家乡",
+   "chars": 31
+  },
+  {
+   "id": 5,
+   "topic": "讲一个很短的小故事",
+   "chars": 50
+  }
+ ],
+ "started": "2026-12-07T21:45:20",
+ "human": [
+  {
+   "q": 1,
+   "answer": "今天的天气不错，不冷也不热。",
+   "count": 12,
+   "correct": true,
+   "seconds": 13.2,
+   "timeup": false,
+   "late": false,
+   "invalid": null
+  },
+  {
+   "q": 2,
+   "answer": "你早上早饭吃了什么？我吃了面条和包子。",
+   "count": 17,
+   "correct": true,
+   "seconds": 20.1,
+   "timeup": false,
+   "late": false,
+   "invalid": null
+  },
+  {
+   "q": 3,
+   "answer": "我喜欢下雨，因为下雨天可以躲家里面睡大觉特舒服n。",
+   "count": 22,
+   "correct": false,
+   "seconds": 59.9,
+   "timeup": true,
+   "late": false,
+   "invalid": "digits and Latin letters are not allowed; write numbers in Chinese characters"
+  },
+  {
+   "q": 4,
+   "answer": "我的家乡在上海，上海是中国最发达的城市，也是我难忘的家乡，我好想上海。",
+   "count": 31,
+   "correct": true,
+   "seconds": 57.3,
+   "timeup": false,
+   "late": false,
+   "invalid": null
+  },
+  {
+   "q": 5,
+   "answer": "今天我在外面看见了一只小猫咪，它都在墙角里面在晒太阳，小猫咪长得非常可爱。我挺想把它带回家，自己",
+   "count": 44,
+   "correct": false,
+   "seconds": 59.4,
+   "timeup": true,
+   "late": false,
+   "invalid": null
+  }
+ ],
+ "ai": [
+  {
+   "q": 1,
+   "answer": "今天天气晴朗，微风轻轻吹过。",
+   "count": 12,
+   "correct": true,
+   "seconds": 14.7,
+   "tries": 1,
+   "say": "十二个字，一个不多一个不少，你慢慢数吧。",
+   "think": "我把句子拆成两段，前半句“今天天气晴朗”六个字，后半句“微风轻轻吹过”六个字，逐字数过，合计十二个字。"
+  },
+  {
+   "q": 2,
+   "answer": "今天早上我吃了两个肉包子和一碗豆浆。",
+   "count": 17,
+   "correct": true,
+   "seconds": 13.3,
+   "tries": 1,
+   "say": "我早饭都吃完了，你还在掰手指头数字数吧？",
+   "think": "我按五个字一组来数：今天早上我、吃了两个肉、包子和一碗，再加豆浆两个字，一共十七个。初稿多了一个“热”字，是十八个，删掉后正好。"
+  },
+  {
+   "q": 3,
+   "answer": "我喜欢下雨，因为雨声让喧闹的世界安静下来，心也慢了。",
+   "count": 23,
+   "correct": true,
+   "seconds": 14.7,
+   "tries": 1,
+   "say": "雨点我都数得清，二十三个字更不在话下，你慢慢数。",
+   "think": "我先写了一个二十六字的版本，再删到二十三字，然后按五个字一组逐字数了一遍：前四组共二十字，加上最后的“也慢了”三字，正好二十三。"
+  },
+  {
+   "q": 4,
+   "answer": "我的家乡在江南水乡，小桥流水人家，春天油菜花开遍田野，秋天的稻谷飘香。",
+   "count": 31,
+   "correct": true,
+   "seconds": 14.5,
+   "tries": 1,
+   "say": "三十一个字，一个不多一个不少，你数清楚了吗？",
+   "think": "我把句子按逗号分成四段，分别是九、六、九、七个字，加起来正好三十一。初稿只有三十个字，所以在最后一段加了一个“的”字补足。"
+  },
+  {
+   "q": 5,
+   "answer": "老人每天都去车站等人，小狗总安静地陪在身边。那天火车终于带回了她，老人笑着接过她的行李，小狗摇着尾巴跑在前面。",
+   "count": 50,
+   "correct": true,
+   "seconds": 18.7,
+   "tries": 1,
+   "say": "五句十字，整整齐齐，你慢慢数，我先收工了。",
+   "think": "我把故事拆成五个分句，每句都逐字数到正好十个字，五句相加就是五十。第一句原本是十一个字，我改掉后又重数了一遍才定稿。"
+  }
+ ],
+ "calls": [
+  {
+   "q": 1,
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 14.7,
+   "prompt": "Prompt 1 of 5.\nTopic: 今天的天气\nExactly 12 Chinese characters (punctuation not counted).",
+   "reply": "{\"answer\": \"今天天气晴朗，微风轻轻吹过。\", \"say\": \"十二个字，一个不多一个不少，你慢慢数吧。\", \"think\": \"我把句子拆成两段，前半句“今天天气晴朗”六个字，后半句“微风轻轻吹过”六个字，逐字数过，合计十二个字。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2882,
+    "cache_read_input_tokens": 43579,
+    "output_tokens": 456,
+    "output_tokens_details": {
+     "thinking_tokens": 336
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2882,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 456,
+      "cache_read_input_tokens": 43579,
+      "cache_creation_input_tokens": 2882,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2882
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.0730838
+  },
+  {
+   "q": 2,
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 13.3,
+   "prompt": "Prompt 2 of 5.\nTopic: 你早饭吃了什么\nExactly 17 Chinese characters (punctuation not counted).",
+   "reply": "{\"answer\": \"今天早上我吃了两个肉包子和一碗豆浆。\", \"say\": \"我早饭都吃完了，你还在掰手指头数字数吧？\", \"think\": \"我按五个字一组来数：今天早上我、吃了两个肉、包子和一碗，再加豆浆两个字，一共十七个。初稿多了一个“热”字，是十八个，删掉后正好。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3181,
+    "cache_read_input_tokens": 43284,
+    "output_tokens": 374,
+    "output_tokens_details": {
+     "thinking_tokens": 236
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 3181,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 374,
+      "cache_read_input_tokens": 43284,
+      "cache_creation_input_tokens": 3181,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3181
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.0745288
+  },
+  {
+   "q": 3,
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 14.7,
+   "prompt": "Prompt 3 of 5.\nTopic: 为什么喜欢或讨厌下雨\nExactly 23 Chinese characters (punctuation not counted).",
+   "reply": "{\"answer\": \"我喜欢下雨，因为雨声让喧闹的世界安静下来，心也慢了。\", \"say\": \"雨点我都数得清，二十三个字更不在话下，你慢慢数。\", \"think\": \"我先写了一个二十六字的版本，再删到二十三字，然后按五个字一组逐字数了一遍：前四组共二十字，加上最后的“也慢了”三字，正好二十三。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2300,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 594,
+    "output_tokens_details": {
+     "thinking_tokens": 447
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2300,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 594,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2300,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2300
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.060576
+  },
+  {
+   "q": 4,
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 14.5,
+   "prompt": "Prompt 4 of 5.\nTopic: 介绍你的家乡\nExactly 31 Chinese characters (punctuation not counted).",
+   "reply": "{\"answer\": \"我的家乡在江南水乡，小桥流水人家，春天油菜花开遍田野，秋天的稻谷飘香。\", \"say\": \"三十一个字，一个不多一个不少，你数清楚了吗？\", \"think\": \"我把句子按逗号分成四段，分别是九、六、九、七个字，加起来正好三十一。初稿只有三十个字，所以在最后一段加了一个“的”字补足。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2293,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 651,
+    "output_tokens_details": {
+     "thinking_tokens": 500
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2293,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 651,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2293,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2293
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.062744
+  },
+  {
+   "q": 5,
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 18.7,
+   "prompt": "Prompt 5 of 5.\nTopic: 讲一个很短的小故事\nExactly 50 Chinese characters (punctuation not counted).",
+   "reply": "{\"answer\": \"老人每天都去车站等人，小狗总安静地陪在身边。那天火车终于带回了她，老人笑着接过她的行李，小狗摇着尾巴跑在前面。\", \"say\": \"五句十字，整整齐齐，你慢慢数，我先收工了。\", \"think\": \"我把故事拆成五个分句，每句都逐字数到正好十个字，五句相加就是五十。第一句原本是十一个字，我改掉后又重数了一遍才定稿。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3182,
+    "cache_read_input_tokens": 43284,
+    "output_tokens": 1033,
+    "output_tokens_details": {
+     "thinking_tokens": 862
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 3182,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1033,
+      "cache_read_input_tokens": 43284,
+      "cache_creation_input_tokens": 3182,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3182
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.1009048
+  }
+ ]
+}

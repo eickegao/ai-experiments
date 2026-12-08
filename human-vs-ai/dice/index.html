@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人 vs Claude Fable · 大话骰</title>
+<style>
+  :root { --bg: #f6f1e7; --ink: #2b2a27; --muted: #7a746a; --line: rgba(43,42,39,.14); --ok: #2f7d4a; --bad: #b8432f; --die: #fffdf6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 28px 20px; }
+  h1 { font-family: "Songti SC", Georgia, serif; font-size: 30px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 14px; margin-bottom: 18px; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: 1fr 340px; gap: 16px; align-items: start; }
+  .card { background: rgba(255,253,248,.92); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin-bottom: 16px; }
+  .who { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .dice { display: flex; gap: 10px; }
+  .die { width: 58px; height: 58px; border-radius: 12px; border: 2px solid #6d5236; background: var(--die); display: flex; align-items: center; justify-content: center; font: 700 30px Menlo, monospace; }
+  .die.hid { background: #6d5236; color: #e9dfcb; }
+  .die.hit { background: #f4d98b; }
+  .score { font-size: 28px; font-family: "Songti SC", Georgia, serif; }
+  .log { font-size: 16px; line-height: 1.7; max-height: 300px; overflow: auto; }
+  .log .ai { color: #6d5236; } .log .say { color: var(--muted); font-size: 14px; }
+  .bid { font: 700 22px Menlo, monospace; }
+  .ctl { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+  .ctl label { font-size: 15px; color: var(--muted); }
+  .num { display: flex; align-items: center; gap: 6px; }
+  .num button { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 20px; cursor: pointer; }
+  .num span { font: 700 28px Menlo, monospace; min-width: 36px; text-align: center; }
+  input[type=text] { font: inherit; font-size: 16px; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line); width: 100%; margin-top: 12px; }
+  button.b { font: inherit; font-size: 17px; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 9px 22px; cursor: pointer; }
+  button.go { background: #2b2a27; color: #fff; border-color: #2b2a27; }
+  button.call { background: var(--bad); color: #fff; border-color: var(--bad); }
+  button:disabled { opacity: .35; cursor: default; }
+  #err { color: var(--bad); min-height: 20px; margin-top: 8px; }
+  .res { font-size: 22px; margin-top: 8px; } .win { color: var(--ok); font-weight: 700; } .lose { color: var(--bad); font-weight: 700; }
+  .think { color: var(--muted); font-size: 14px; }
+  .hist { font-size: 14px; line-height: 1.6; } .hist div { border-bottom: 1px solid var(--line); padding: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>人 vs Claude Fable · 大话骰</h1>
+  <div class="sub">每人 5 颗骰子，只看得见自己的 · 轮流叫"至少 N 个 X 点"（两人合计），或者"开" · 1 点万能，有人叫过 1 点这一局就不万能 · 点数大小 2&lt;3&lt;4&lt;5&lt;6&lt;1 · 每次可以说一句话诈对方 · <span id="mode"></span></div>
+  <div class="grid">
+    <div id="main"></div>
+    <div>
+      <div class="card"><div class="who">比分</div><div class="score" id="score"></div></div>
+      <div class="card"><div class="who">前面几局</div><div class="hist" id="hist"></div></div>
+    </div>
+  </div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+let S = null, cnt = 2, face = 2, busy = false, sayDraft = "", lastKey = "";
+
+const dieHtml = (v, hid, hit) => `<div class="die ${hid ? "hid" : ""} ${hit ? "hit" : ""}">${hid ? "?" : v}</div>`;
+const bidTxt = (m) => m.action === "bid" ? `${m.count} 个 ${m.face}` : m.action === "call" ? "开！" : "犯规三次，判负";
+const lastBid = (r) => [...r.moves].reverse().find((m) => m.action === "bid");
+
+function view() {
+  const r = S.round;
+  if (!r) {
+    $("main").innerHTML = `<div class="card"><div class="res">一共 ${S.rounds} 局，第一局你先叫。</div><div class="ctl"><button class="b go" id="next">开始第一局</button></div></div>`;
+    $("next").onclick = nextRound; return;
+  }
+  const res = r.result, lb = lastBid(r);
+  const hitFace = res ? res.called[1] : null, wild = res ? res.wild : false;
+  const isHit = (v) => res && !res.forfeit && (v === hitFace || (wild && v === 1 && hitFace !== 1));
+  let log = r.moves.map((m) => `<div class="${m.by === "ai" ? "ai" : ""}"><b>${m.by === "ai" ? "Fable" : "你"}</b>：<span class="bid">${bidTxt(m)}</span>${m.tries > 1 ? `（试了 ${m.tries} 次）` : ""}${m.say ? ` <span class="say">“${esc(m.say)}”</span>` : ""}${res && m.think ? `<div class="think">心里话：${esc(m.think)}</div>` : ""}${res && m.true !== undefined ? ` <span class="${m.true ? "win" : "lose"}" style="font-size:13px">${m.true ? "真" : "假"}</span>` : ""}</div>`).join("");
+  if (!log) log = `<div class="say">${r.starter === "human" ? "你先叫" : "Fable 先叫"}</div>`;
+  let ctl = "";
+  if (res) {
+    const won = res.winner === "human";
+    ctl = `<div class="res ${won ? "win" : "lose"}">${won ? "这局你赢" : "这局 Fable 赢"}${res.forfeit ? "" : `：叫的是 ${res.called[0]} 个 ${res.called[1]}，实际 ${res.actual} 个${res.wild ? "（1 点算万能）" : ""}`}</div>` +
+      (S.over ? `<div class="res">${S.rounds} 局打完了。</div>` : `<div class="ctl"><button class="b go" id="next">下一局</button></div>`);
+  } else if (S.toMove === "human" && !S.thinking) {
+    ctl = `<div class="ctl"><label>个数</label><div class="num"><button id="c-">−</button><span>${cnt}</span><button id="c+">+</button></div>
+      <label>点数</label><div class="num"><button id="f-">−</button><span>${face}</span><button id="f+">+</button></div>
+      <button class="b go" id="bid">叫 ${cnt} 个 ${face}</button><button class="b call" id="call" ${lb ? "" : "disabled"}>开！</button></div>
+      <input type="text" id="say" maxlength="80" placeholder="说一句（可选，可以骗它）"><div id="err"></div>`;
+  } else {
+    const m = Math.floor(S.thinkingFor / 60), s = S.thinkingFor % 60;
+    ctl = `<div class="res say">${S.note.startsWith("error") ? "出错了，请叫 Claude 处理：" + S.note : `Fable 正在想… ${m ? m + " 分 " : ""}${s} 秒`}</div>`;
+  }
+  $("main").innerHTML = `<div class="card"><div class="who">第 ${r.n} / ${S.rounds} 局 · Fable 的骰子</div><div class="dice">${(r.aiDice || [0,0,0,0,0]).map((v) => dieHtml(v, !r.aiDice, isHit(v))).join("")}</div></div>
+    <div class="card"><div class="who">叫数${r.onesCalled ? " · 1 点已被叫过，不再万能" : ""}</div><div class="log">${log}</div>${ctl}</div>
+    <div class="card"><div class="who">你的骰子</div><div class="dice">${r.humanDice.map((v) => dieHtml(v, false, isHit(v))).join("")}</div></div>`;
+  if ($("next")) $("next").onclick = nextRound;
+  if ($("bid")) {
+    const step = (k, d) => () => { if (k === "c") cnt = Math.min(10, Math.max(1, cnt + d)); else face = ((face - 1 + d + 6) % 6) + 1; view(); };
+    $("c-").onclick = step("c", -1); $("c+").onclick = step("c", 1); $("f-").onclick = step("f", -1); $("f+").onclick = step("f", 1);
+    $("say").value = sayDraft; $("say").oninput = () => (sayDraft = $("say").value);
+    $("bid").onclick = () => move({ action: "bid", count: cnt, face });
+    $("call").onclick = () => move({ action: "call" });
+  }
+  $("score").innerHTML = `你 ${S.wins.human} : ${S.wins.ai} Fable`;
+  $("hist").innerHTML = S.history.filter((h) => h.result).map((h) => `<div>第 ${h.n} 局：${h.result.winner === "human" ? "你赢" : "Fable 赢"}${h.result.forfeit ? "（犯规）" : `（${h.result.called[0]} 个 ${h.result.called[1]}，实际 ${h.result.actual}）`}<br><span class="say">你 ${h.humanDice.join(" ")} · Fable ${h.aiDice.join(" ")}</span></div>`).join("") || '<span class="say">还没有</span>';
+  $("mode").textContent = (S.dry ? "试运行 · " : "") + "Fable 思考档位 " + S.effort;
+}
+
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+async function nextRound() { S = await (await fetch("/next", { method: "POST", body: "{}" })).json(); cnt = 2; face = 2; view(); }
+
+async function move(m) {
+  if (busy) return; busy = true;
+  const r = await fetch("/move", { method: "POST", body: JSON.stringify({ ...m, say: sayDraft }) });
+  busy = false;
+  if (!r.ok) { $("err").textContent = (await r.json()).error; return; }
+  sayDraft = ""; S = await r.json(); view();
+}
+
+async function poll() {
+  try {
+    const r = await fetch("/state");
+    if (r.ok && !busy) {
+      const n = await r.json();
+      const key = JSON.stringify([n.round && n.round.n, n.round && n.round.moves.length, n.round && !!n.round.result, n.toMove, n.thinking, n.over]);
+      const typing = document.activeElement && document.activeElement.id === "say";
+      S = n;
+      if (key !== lastKey) {
+        lastKey = key;
+        const lb = n.round && lastBid(n.round);       // preset the next legal bid one above the last one
+        if (lb && n.toMove === "human") { cnt = lb.count; face = lb.face; if (face === 1) cnt++; else face = face === 6 ? 1 : face + 1; cnt = Math.min(cnt, 10); }
+        view();
+      } else if (S.thinking && !typing) view();
+    }
+  } catch (e) {}
+  setTimeout(poll, 1000);
+}
+poll();
+</script>
+</body>
+</html>
