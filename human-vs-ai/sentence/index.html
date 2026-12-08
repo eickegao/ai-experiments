@@ -30,7 +30,7 @@
 <body>
 <div class="wrap">
   <h1>人 vs Claude Fable · 精确字数造句</h1>
-  <div class="sub">5 题，只数汉字，标点不算，不能写数字和字母 · 每题 60 秒，到时自动提交 · 页面不显示字数，可以掰手指 · <span id="mode"></span></div>
+  <div class="sub">5 题，只数汉字，标点不算，不能写数字和字母 · 每题 60 秒，到时自动提交 · 下方实时显示已写的汉字数 · <span id="mode"></span></div>
   <div id="main"></div>
 </div>
 <script>
@@ -48,10 +48,12 @@ function questionView() {
   $("main").innerHTML = `<div class="card">
     <div class="qn">第 ${q.id} / ${S.n} 题</div><div class="qt">话题：${q.topic}　·　正好 <b>${q.chars}</b> 个汉字</div>
     <textarea id="ta" placeholder="在这里写" autofocus></textarea>
-    <div id="err"></div>
+    <div id="cnt" style="font-size:22px;margin-top:10px"></div><div id="err"></div>
     <div class="row"><button class="b go" id="submit">提交</button><span class="timer" id="timer"></span></div></div>
     <div class="card"><span id="aiprog"></span></div>`;
-  $("ta").value = draft; $("ta").oninput = () => (draft = $("ta").value); $("ta").focus();
+  const HAN = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/g;
+  const cnt = () => { const n = (draft.match(HAN) || []).length; $("cnt").innerHTML = `已写 <b>${n}</b> / ${q.chars} 个汉字`; $("cnt").style.color = n === q.chars ? "var(--ok)" : ""; };
+  $("ta").value = draft; $("ta").oninput = () => { draft = $("ta").value; cnt(); }; cnt(); $("ta").focus();
   $("submit").onclick = () => submit(false);
   tick();
 }

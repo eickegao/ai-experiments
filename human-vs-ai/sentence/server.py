@@ -3,7 +3,7 @@
 Both sides get the same 5 prompts (sentence/questions.json): a topic and a character count.
 Only Chinese characters (Han) count; punctuation does not; digits and Latin letters are not
 allowed. The program counts, and one character off is a miss. The human has 60 seconds per
-prompt and sees no counter. Claude Fable answers through `claude -p` (subscription, no tools).
+prompt and sees a live counter of Chinese characters. Claude Fable answers through `claude -p` (subscription, no tools).
 Ties on score go to total time. Everything is written to results/<run>/sentence.json.
 
 Usage: .venv/bin/python sentence/server.py [--effort high] [--port 8793] [--dry]
