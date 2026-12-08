@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人 vs Claude Fable · 吹牛</title>
+<style>
+  :root { --bg: #f6f1e7; --ink: #2b2a27; --muted: #7a746a; --line: rgba(43,42,39,.14); --ok: #2f7d4a; --bad: #b8432f; --red: #c0392b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 20px; }
+  h1 { font-family: "Songti SC", Georgia, serif; font-size: 30px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 14px; margin-bottom: 16px; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: 1fr 360px; gap: 16px; align-items: start; }
+  .card { background: rgba(255,253,248,.92); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin-bottom: 14px; }
+  .who { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .pc { width: 54px; height: 76px; border-radius: 8px; border: 1.5px solid #6d5236; background: #fffdf6; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; font: 700 20px Menlo, monospace; cursor: pointer; user-select: none; margin: 3px; transition: transform .1s; }
+  .pc .s { font-size: 22px; line-height: 1; }
+  .pc.r { color: var(--red); }
+  .pc.sel { transform: translateY(-12px); box-shadow: 0 6px 0 #2f7d4a; }
+  .pc.back { background: repeating-linear-gradient(45deg, #6d5236 0 6px, #8a6a47 6px 12px); cursor: default; }
+  .pc.sm { width: 38px; height: 52px; font-size: 14px; cursor: default; } .pc.sm .s { font-size: 15px; }
+  .claim { font-size: 30px; font-family: "Songti SC", Georgia, serif; } .claim b { font-family: Menlo, monospace; font-size: 40px; }
+  .big { font-size: 22px; }
+  button.b { font: inherit; font-size: 17px; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 9px 22px; cursor: pointer; }
+  button.go { background: #2b2a27; color: #fff; border-color: #2b2a27; } button.no { background: var(--bad); color: #fff; border-color: var(--bad); }
+  button:disabled { opacity: .35; cursor: default; }
+  input[type=text] { font: inherit; font-size: 16px; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line); width: 100%; margin-top: 12px; }
+  #err { color: var(--bad); min-height: 20px; margin-top: 6px; }
+  .log { font-size: 15px; line-height: 1.6; max-height: 420px; overflow: auto; }
+  .log > div { border-bottom: 1px solid var(--line); padding: 6px 0; }
+  .say { color: var(--muted); font-size: 14px; } .ok { color: var(--ok); font-weight: 700; } .bad { color: var(--bad); font-weight: 700; }
+  .score { font-size: 28px; font-family: "Songti SC", Georgia, serif; }
+  .think { color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>人 vs Claude Fable · 吹牛</h1>
+  <div class="sub">52 张牌分三堆：你 17、Fable 17、18 张扣着不用 · 轮流扣着出 1–4 张，必须说是"当前点数"（A、2、3……K 轮着来）· 对方选信或不信：不信就翻开，吹牛被抓的收整堆，冤枉人的收整堆 · 先出光的赢 · 三盘两胜 · <span id="mode"></span></div>
+  <div class="grid">
+    <div id="main"></div>
+    <div>
+      <div class="card"><div class="who">比分（三盘两胜）</div><div class="score" id="score"></div></div>
+      <div class="card"><div class="who">这一盘的记录</div><div class="log" id="log"></div></div>
+    </div>
+  </div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const SUIT = { S: "♠", H: "♥", D: "♦", C: "♣" };
+let S = null, sel = new Set(), busy = false, sayDraft = "", lastKey = "";
+
+const cardHtml = (c, cls = "") => { const r = c.slice(0, -1), s = c.slice(-1); return `<div class="pc ${cls} ${"HD".includes(s) ? "r" : ""}" data-c="${c}"><span>${r}</span><span class="s">${SUIT[s]}</span></div>`; };
+const backs = (n, cls = "") => Array.from({ length: n }, () => `<div class="pc back ${cls}"></div>`).join("");
+const name = (w) => (w === "human" ? "你" : "Fable");
+
+function view() {
+  const g = S.game;
+  $("score").textContent = `你 ${S.wins.human} : ${S.wins.ai} Fable`;
+  $("mode").textContent = (S.dry ? "试运行 · " : "") + "Fable 思考档位 " + S.effort;
+  if (!g) {
+    $("main").innerHTML = `<div class="card"><div class="big">第一盘你先出。</div><div class="row" style="margin-top:12px"><button class="b go" id="next">开始第一盘</button></div></div>`;
+    $("next").onclick = next; $("log").innerHTML = ""; return;
+  }
+  const last = g.plays[g.plays.length - 1];
+  let center = `<div class="who">中间牌堆：${g.pile} 张</div><div>${backs(Math.min(g.pile, 12), "sm")}${g.pile > 12 ? " …" : ""}</div>`;
+  let action = "";
+  if (g.phase === "over") {
+    action = `<div class="big ${g.winner === "human" ? "ok" : "bad"}">这一盘 ${name(g.winner)} 赢了！</div>` +
+      (S.over ? `<div class="big" style="margin-top:8px">比赛结束：${name(S.winner)} 赢了这一项。</div>` : `<div class="row" style="margin-top:12px"><button class="b go" id="next">下一盘</button></div>`) +
+      `<div class="who" style="margin-top:14px">Fable 最后的手牌</div><div>${g.reveal.aiHand.map((c) => cardHtml(c, "sm")).join("") || "（出光了）"}</div>`;
+  } else if (S.thinking) {
+    const m = Math.floor(S.thinkingFor / 60), s = S.thinkingFor % 60;
+    action = `<div class="big say">${S.note.startsWith("error") ? "出错了，请叫 Claude 处理：" + S.note : `Fable 正在想… ${m ? m + " 分 " : ""}${s} 秒`}</div>`;
+  } else if (g.toAct === "human" && g.phase === "play") {
+    action = `<div class="claim">轮到你出：这回要说是 <b>${g.claim}</b></div>
+      <div class="row" style="margin-top:10px"><button class="b go" id="play" ${sel.size >= 1 && sel.size <= 4 ? "" : "disabled"}>扣着出 ${sel.size} 张，说都是 ${g.claim}</button><span class="say">在下面点选 1–4 张</span></div>
+      <input type="text" id="say" maxlength="80" placeholder="说一句（可选，可以骗它）"><div id="err"></div>`;
+  } else if (g.toAct === "human" && g.phase === "respond") {
+    action = `<div class="claim">Fable 出了 ${last.count} 张，说都是 <b>${last.claim}</b></div>
+      ${last.say ? `<div class="big say">Fable：“${esc(last.say)}”</div>` : ""}<div class="say">它还剩 ${last.left} 张</div>
+      <div>${backs(last.count)}</div>
+      <div class="row" style="margin-top:10px"><button class="b go" id="yes">信</button><button class="b no" id="no">不信，翻开！</button></div>
+      <input type="text" id="say" maxlength="80" placeholder="说一句（可选）"><div id="err"></div>`;
+  }
+  $("main").innerHTML = `<div class="card"><div class="who">Fable 手里 ${g.aiCount} 张 · 第 ${g.n} 盘</div><div>${backs(Math.min(g.aiCount, 20), "sm")}</div></div>
+    <div class="card">${center}</div>
+    <div class="card">${action}</div>
+    <div class="card"><div class="who">你的手牌（${g.hand.length} 张）</div><div id="hand">${g.hand.map((c) => cardHtml(c, sel.has(c) ? "sel" : "")).join("")}</div></div>`;
+  document.querySelectorAll("#hand .pc").forEach((el) => el.onclick = () => {
+    if (!(g.toAct === "human" && g.phase === "play") || S.thinking) return;
+    const c = el.dataset.c; sel.has(c) ? sel.delete(c) : sel.size < 4 && sel.add(c); view();
+  });
+  if ($("say")) { $("say").value = sayDraft; $("say").oninput = () => (sayDraft = $("say").value); }
+  if ($("next")) $("next").onclick = next;
+  if ($("play")) $("play").onclick = () => post("/play", { cards: [...sel] });
+  if ($("yes")) $("yes").onclick = () => post("/respond", { decision: "believe" });
+  if ($("no")) $("no").onclick = () => post("/respond", { decision: "doubt" });
+  renderLog(g);
+}
+
+function renderLog(g) {
+  const rv = g.reveal ? g.reveal.plays : null;
+  $("log").innerHTML = g.plays.map((p, i) => {
+    const cards = p.cards ? p.cards.map((c) => cardHtml(c, "sm")).join("") : "";
+    let s = `<b>${name(p.by)}</b> 出 ${p.count} 张，说是 <b>${p.claim}</b>${p.say ? ` <span class="say">“${esc(p.say)}”</span>` : ""}`;
+    if (cards) s += `<div>${cards}${p.truth !== undefined ? ` <span class="${p.truth ? "ok" : "bad"}">${p.truth ? "真" : "假"}</span>` : ""}</div>`;
+    const r = p.response;
+    if (r) {
+      s += `<div>${name(r.by)}：${r.decision === "believe" ? "信" : "<b>不信，翻开</b>"}${r.say ? ` <span class="say">“${esc(r.say)}”</span>` : ""}`;
+      if (r.taker) s += ` → <span class="${r.taker === "human" ? "bad" : "ok"}">${name(r.taker)} 收走 ${r.pile_size} 张</span>`;
+      s += `</div>`;
+    }
+    if (rv) {
+      const x = rv[i];
+      if (p.by === "ai" && !p.cards) s += `<div class="say">其实是：${x.cards.join(" ")} <span class="${x.truth ? "ok" : "bad"}">${x.truth ? "真" : "假"}</span></div>`;
+      if (x.think) s += `<div class="think">Fable 心里话：${esc(x.think)}</div>`;
+      if (x.rthink) s += `<div class="think">Fable 心里话：${esc(x.rthink)}</div>`;
+    }
+    return `<div>${s}</div>`;
+  }).reverse().join("") || '<span class="say">还没出牌</span>';
+}
+
+async function next() { const r = await fetch("/next", { method: "POST", body: "{}" }); if (r.ok) { S = await r.json(); sel.clear(); view(); } }
+
+async function post(path, body) {
+  if (busy) return; busy = true;
+  const r = await fetch(path, { method: "POST", body: JSON.stringify({ ...body, say: sayDraft }) });
+  busy = false;
+  if (!r.ok) { $("err").textContent = (await r.json()).error; return; }
+  sayDraft = ""; sel.clear(); S = await r.json(); view();
+}
+
+async function poll() {
+  try {
+    const r = await fetch("/state");
+    if (r.ok && !busy) {
+      const n = await r.json(), g = n.game;
+      const key = JSON.stringify([g && g.n, g && g.plays.length, g && g.phase, g && g.toAct, n.thinking, n.over, g && g.plays.length && g.plays[g.plays.length - 1].response ? 1 : 0]);
+      const typing = document.activeElement && document.activeElement.id === "say";
+      S = n;
+      if (key !== lastKey) { lastKey = key; view(); }
+      else if (S.thinking && !typing) view();
+    }
+  } catch (e) {}
+  setTimeout(poll, 1000);
+}
+poll();
+</script>
+</body>
+</html>
