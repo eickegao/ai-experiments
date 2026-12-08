@@ -1,0 +1,10 @@
+{
+ "model": "claude-fable-5-2",
+ "effort": "low",
+ "dry": false,
+ "games": [],
+ "calls": [],
+ "started": "2026-12-07T23:21:11",
+ "over": false,
+ "winner": null
+}

@@ -38,7 +38,7 @@
 <body>
 <div class="wrap">
   <h1>人 vs Claude Fable · 吹牛</h1>
-  <div class="sub">52 张牌分三堆：你 10、Fable 10、32 张扣着不用 · 轮流扣着出 1–4 张，自己挑一个点数说"这几张都是 X"（可以骗）· 对方选信或不信，并挑一张翻开看：猜对了，出牌的人把牌收回；猜错了，猜的人收走这几张 · 轮流出牌，先出光的赢 · 三盘两胜 · <span id="mode"></span></div>
+  <div class="sub">52 张牌分三堆：你 10、Fable 10、32 张扣着不用 · 轮流扣着出 1–6 张，自己挑一个点数说"这几张都是 X"（可以骗）· 对方选信或不信，并挑一张翻开看：猜对了，出牌的人把牌收回；猜错了，猜的人收走这几张 · 轮流出牌，先出光的赢 · 三盘两胜 · <span id="mode"></span></div>
   <div class="grid">
     <div id="main"></div>
     <div>
@@ -79,9 +79,9 @@ function view() {
     action = `<div class="big say">${S.note.startsWith("error") ? "出错了，请叫 Claude 处理：" + S.note : `Fable 正在想… ${m ? m + " 分 " : ""}${s} 秒`}</div>`;
   } else if (g.toAct === "human" && g.phase === "play") {
     const RK = ["A","2","3","4","5","6","7","8","9","10","J","Q","K"];
-    action = `<div class="claim">轮到你出：先在下面点 1–4 张，再选要说的点数</div>
+    action = `<div class="claim">轮到你出：先在下面点 1–6 张，再选要说的点数</div>
       <div class="row" style="margin-top:10px" id="ranks">${RK.map((r) => `<button class="b ${claim === r ? "go" : ""}" data-r="${r}" style="padding:6px 12px">${r}</button>`).join("")}</div>
-      <div class="row" style="margin-top:10px"><button class="b go" id="play" ${sel.size >= 1 && sel.size <= 4 && claim ? "" : "disabled"}>扣着出 ${sel.size} 张，说都是 ${claim || "?"}</button></div>
+      <div class="row" style="margin-top:10px"><button class="b go" id="play" ${sel.size >= 1 && sel.size <= 6 && claim ? "" : "disabled"}>扣着出 ${sel.size} 张，说都是 ${claim || "?"}</button></div>
       <input type="text" id="say" maxlength="80" placeholder="说一句（可选，可以骗它）"><div id="err"></div>`;
   } else if (g.toAct === "human" && g.phase === "respond") {
     action = `<div class="claim">Fable 出了 ${last.count} 张，说都是 <b>${last.claim}</b></div>
@@ -97,7 +97,7 @@ function view() {
     <div class="card"><div class="who">你的手牌（${g.hand.length} 张）</div><div id="hand">${g.hand.map((c) => cardHtml(c, sel.has(c) ? "sel" : "")).join("")}</div></div>`;
   document.querySelectorAll("#hand .pc").forEach((el) => el.onclick = () => {
     if (!(g.toAct === "human" && g.phase === "play") || S.thinking) return;
-    const c = el.dataset.c; sel.has(c) ? sel.delete(c) : sel.size < 4 && sel.add(c); view();
+    const c = el.dataset.c; sel.has(c) ? sel.delete(c) : sel.size < 6 && sel.add(c); view();
   });
   if ($("say")) { $("say").value = sayDraft; $("say").oninput = () => (sayDraft = $("say").value); }
   if ($("next")) $("next").onclick = next;

@@ -2,7 +2,7 @@
 
 52 cards (no jokers) are split into three piles: --hand cards (default 10) for the human, the same for Claude Fable,
 and the rest set aside face down, unseen and unused (so neither side can deduce the other's hand).
-Players take turns playing 1-4 cards face down and claiming they are all of one rank,
+Players take turns playing 1-6 cards face down and claiming they are all of one rank,
 which the player chooses freely (A, 2 ... K). The opponent says believe or doubt and turns over ONE of the played cards
 (their choice). If that card is the claimed rank, the claim counts as true, otherwise as a lie.
 If the opponent judged right, the player takes the cards back; if wrong, the opponent takes them. Turns simply alternate.
@@ -43,7 +43,7 @@ NEED_WINS = args.games // 2 + 1
 
 SYSTEM = f"""You are Claude, playing the card game Cheat (吹牛) 1 v 1 against a human, for a video. You have no tools.
 Rules: a 52-card deck was split into three piles: {HAND} cards to you, {HAND} to your opponent, and {52 - 2 * HAND} set aside face down that
-nobody sees or uses. Players alternate plays. A play is 1-4 cards from your hand placed face down, together with a claim that they are all of one rank
+nobody sees or uses. Players alternate plays. A play is 1-6 cards from your hand placed face down, together with a claim that they are all of one rank
 that you choose (A,2,3,...,10,J,Q,K). The claim may be a lie.
 After a play the opponent says BELIEVE or DOUBT and picks ONE of the played cards to turn face up (the others stay hidden).
 If that one card is the claimed rank, the claim counts as true; otherwise it counts as a lie. If the opponent judged right
@@ -104,8 +104,8 @@ def end_game(g, winner):
 
 def do_play(g, who, cards, claim, say="", think="", seconds=None, tries=1):
     hand = g["hands"][who]
-    if not (1 <= len(cards) <= 4) or len(set(cards)) != len(cards) or any(c not in hand for c in cards):
-        raise ValueError("play 1-4 distinct cards that are in your hand, written exactly as listed")
+    if not (1 <= len(cards) <= 6) or len(set(cards)) != len(cards) or any(c not in hand for c in cards):
+        raise ValueError("play 1-6 distinct cards that are in your hand, written exactly as listed")
     if claim not in RANKS:
         raise ValueError("claim must be one rank: A 2 3 4 5 6 7 8 9 10 J Q K")
     for c in cards:
@@ -179,7 +179,7 @@ def prompt_for(g, err=None):
             f"Opponent's hand size: {len(g['hands']['human'])}.\n"
             f"History of this game (oldest first):\n{history_text(g, 'ai')}\n")
     if g["phase"] == "play":
-        task = ("\nIt is your turn to PLAY: put down 1-4 cards and claim one rank for all of them.\n"
+        task = ("\nIt is your turn to PLAY: put down 1-6 cards and claim one rank for all of them.\n"
                 'Reply: {"cards": ["<card>", ...], "claim": "<rank: A 2 3 4 5 6 7 8 9 10 J Q K>", "say": "<one short line in Chinese to your opponent; lies allowed>", '
                 '"think": "<one or two honest sentences in Chinese: what you really did and why>"}')
     else:
@@ -349,7 +349,7 @@ class H(http.server.BaseHTTPRequestHandler):
                 else:
                     return self.send(409, {"error": "现在不能这样做"})
             except (ValueError, TypeError):
-                return self.send(400, {"error": "先点一张要翻的牌" if self.path == "/respond" else "选 1 到 4 张牌，再选要说的点数"})
+                return self.send(400, {"error": "先点一张要翻的牌" if self.path == "/respond" else "选 1 到 6 张牌，再选要说的点数"})
             kick_ai()
             return self.send(200, state())
 
