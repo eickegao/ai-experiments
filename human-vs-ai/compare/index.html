@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人 vs Claude Fable · 比大小</title>
+<style>
+  :root { --bg: #f6f1e7; --ink: #2b2a27; --muted: #7a746a; --line: rgba(43,42,39,.14); --chip: #fffdf6; --used: #e6dccb; --ok: #2f7d4a; --bad: #b8432f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "PingFang SC", "Helvetica Neue", Arial, sans-serif; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px; }
+  h1 { font-family: "Songti SC", Georgia, serif; font-size: 30px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+  .card { background: rgba(255,253,248,.92); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; margin-bottom: 16px; }
+  .qn { color: var(--muted); font-size: 15px; } .qt { font-size: 26px; margin: 6px 0 18px; }
+  .chips { display: flex; gap: 14px; flex-wrap: wrap; }
+  .chip { font: 600 34px Menlo, monospace; padding: 14px 22px; border-radius: 14px; border: 2px solid #6d5236; background: var(--chip); cursor: pointer; min-width: 120px; text-align: center; }
+  .chip.used { background: var(--used); border-color: transparent; color: #b3a892; cursor: default; }
+  .seq { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-height: 78px; margin-top: 20px; padding: 12px; border: 2px dashed var(--line); border-radius: 14px; }
+  .seq .n { font: 600 30px Menlo, monospace; }
+  .op { font: 700 28px Menlo, monospace; width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+  .hint { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  .row { display: flex; gap: 10px; margin-top: 18px; align-items: center; }
+  button.b { font: inherit; font-size: 16px; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 9px 20px; cursor: pointer; }
+  button.go { background: #2b2a27; color: #fff; border-color: #2b2a27; }
+  button:disabled { opacity: .4; cursor: default; }
+  .timer { margin-left: auto; font: 20px Menlo, monospace; color: var(--muted); }
+  #err { color: var(--bad); margin-top: 10px; min-height: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  td, th { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  td.m { font-family: Menlo, monospace; } .ok { color: var(--ok); font-weight: 700; } .bad { color: var(--bad); font-weight: 700; }
+  .big { font-size: 34px; font-family: "Songti SC", Georgia, serif; }
+  .say { color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>人 vs Claude Fable · 比大小</h1>
+  <div class="sub">10 道题，同一份题，互相看不到答案 · 按从大到小依次点数字，中间的符号点一下可在 &gt; 和 = 之间切换 · <span id="mode"></span></div>
+  <div id="main"></div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+let S = null, seq = [], ops = [], qid = null, t0 = 0, busy = false;
+
+function startView() {
+  $("main").innerHTML = `<div class="card"><div class="qt">准备好了就开始，Fable 会在同一时刻开始答题。</div><button class="b go" id="start">开始</button></div>`;
+  $("start").onclick = async () => { S = await (await fetch("/start", { method: "POST", body: "{}" })).json(); draw(); };
+}
+
+function questionView() {
+  const q = S.question;
+  if (q.id !== qid) { qid = q.id; seq = []; ops = []; t0 = Date.now(); }
+  const chips = q.numbers.map((n, i) => `<div class="chip ${seq.includes(i) ? "used" : ""}" data-i="${i}">${n}</div>`).join("");
+  let s = "";
+  seq.forEach((i, k) => { if (k) s += `<button class="op" data-k="${k - 1}">${ops[k - 1]}</button>`; s += `<span class="n">${q.numbers[i]}</span>`; });
+  $("main").innerHTML = `<div class="card">
+    <div class="qn">第 ${q.id} / ${S.n} 题</div><div class="qt">${q.question}</div>
+    <div class="chips">${chips}</div>
+    <div class="seq">${s || '<span class="hint">从最大的开始点</span>'}</div>
+    <div id="err"></div>
+    <div class="row"><button class="b" id="undo">撤一步</button><button class="b" id="clear">清空</button>
+      <button class="b go" id="submit" ${seq.length === q.numbers.length ? "" : "disabled"}>提交</button>
+      <span class="timer" id="timer"></span></div></div>
+    <div class="card"><span id="aiprog"></span></div>`;
+  document.querySelectorAll(".chip").forEach((c) => c.onclick = () => { const i = +c.dataset.i; if (seq.includes(i)) return; if (seq.length) ops.push(">"); seq.push(i); questionView(); });
+  document.querySelectorAll(".op").forEach((b) => b.onclick = () => { const k = +b.dataset.k; ops[k] = ops[k] === ">" ? "=" : ">"; questionView(); });
+  $("undo").onclick = () => { seq.pop(); ops.pop(); questionView(); };
+  $("clear").onclick = () => { seq = []; ops = []; questionView(); };
+  $("submit").onclick = submit;
+  tick();
+}
+
+async function submit() {
+  if (busy) return; busy = true;
+  const q = S.question;
+  let ans = q.numbers[seq[0]];
+  seq.slice(1).forEach((i, k) => ans += ` ${ops[k]} ${q.numbers[i]}`);
+  const r = await fetch("/answer", { method: "POST", body: JSON.stringify({ answer: ans }) });
+  busy = false;
+  if (!r.ok) { $("err").textContent = (await r.json()).error; return; }
+  S = await r.json(); draw();
+}
+
+function waitView() {
+  $("main").innerHTML = `<div class="card"><div class="qt">你答完了。等 Fable……</div><div id="aiprog"></div></div>`;
+  tick();
+}
+
+function resultView() {
+  const hs = S.humanSum, as = S.aiSum;
+  const win = hs.score !== as.score ? (hs.score > as.score ? "你赢了" : "Fable 赢了") : (hs.seconds < as.seconds ? "同分，你用时更短，你赢了" : hs.seconds > as.seconds ? "同分，Fable 用时更短，Fable 赢了" : "完全平局");
+  let rows = "";
+  S.truth.forEach((t, i) => {
+    const h = S.human[i], a = S.ai.find((x) => x.q === i + 1) || {};
+    rows += `<tr><td>${i + 1}</td><td class="m">${t}</td>
+      <td class="m">${h.answer} <span class="${h.correct ? "ok" : "bad"}">${h.correct ? "✓" : "✗"}</span><div class="say">${h.seconds} 秒</div></td>
+      <td class="m">${a.answer ?? "（没答出）"} <span class="${a.correct ? "ok" : "bad"}">${a.correct ? "✓" : "✗"}</span><div class="say">${a.seconds} 秒${a.tries > 1 ? " · 试了 " + a.tries + " 次" : ""}</div>${a.think ? `<div class="say">心里话：${a.think}</div>` : ""}</td></tr>`;
+  });
+  $("main").innerHTML = `<div class="card"><div class="big">你 ${hs.score} : ${as.score} Fable · ${win}</div>
+    <div class="say" style="font-size:15px;margin-top:6px">总用时：你 ${hs.seconds} 秒，Fable ${as.seconds} 秒</div></div>
+    <div class="card"><table><tr><th>#</th><th>正确答案</th><th>你</th><th>Fable</th></tr>${rows}</table></div>`;
+}
+
+function tick() {
+  if ($("timer")) $("timer").textContent = ((Date.now() - t0) / 1000).toFixed(0) + " 秒";
+  if ($("aiprog")) $("aiprog").textContent = S.aiError ? "Fable 出错了，请叫 Claude 处理：" + S.aiError : `Fable 已答 ${S.aiAnswered} / ${S.n} 题（答案最后一起揭晓）`;
+}
+
+function draw() {
+  $("mode").textContent = (S.dry ? "试运行 · " : "") + "Fable 思考档位 " + S.effort;
+  if (!S.started) return startView();
+  if (S.done) return resultView();
+  if (S.question) return questionView();
+  waitView();
+}
+
+async function poll() {
+  try {
+    const r = await fetch("/state");
+    if (r.ok && !busy) {
+      const n = await r.json(), changed = !S || n.started !== S.started || n.done !== S.done || (n.question?.id ?? 0) !== (S.question?.id ?? 0);
+      S = n; changed ? draw() : tick();
+    }
+  } catch (e) {}
+  setTimeout(poll, 1000);
+}
+poll();
+</script>
+</body>
+</html>
