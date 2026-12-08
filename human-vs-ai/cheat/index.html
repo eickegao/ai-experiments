@@ -94,7 +94,7 @@ function view() {
   $("main").innerHTML = `<div class="card"><div class="who">Fable 手里 ${g.aiCount} 张 · 第 ${g.n} 盘</div><div>${backs(Math.min(g.aiCount, 20), "sm")}</div></div>
     <div class="card">${center}</div>
     <div class="card">${action}</div>
-    <div class="card"><div class="who">你的手牌（${g.hand.length} 张）</div><div id="hand">${g.hand.map((c) => cardHtml(c, sel.has(c) ? "sel" : "")).join("")}</div></div>`;
+    <div class="card"><div class="who">你的手牌（${g.hand.length} 张）</div><div id="hand">${g.hand.map((c) => cardHtml(c, sel.has(c) ? "sel" : "")).join("")}</div><div class="say">点牌的先后就是扣在桌上的位置：${sel.size ? [...sel].map((c, i) => `第 ${i + 1} 张 ${c}`).join("，") : "还没选"}</div></div>`;
   document.querySelectorAll("#hand .pc").forEach((el) => el.onclick = () => {
     if (!(g.toAct === "human" && g.phase === "play") || S.thinking) return;
     const c = el.dataset.c; sel.has(c) ? sel.delete(c) : sel.size < 6 && sel.add(c); view();

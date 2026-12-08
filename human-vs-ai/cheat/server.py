@@ -48,7 +48,7 @@ that you choose (A,2,3,...,10,J,Q,K). The claim may be a lie.
 After a play the opponent says BELIEVE or DOUBT and picks ONE of the played cards to turn face up (the others stay hidden).
 If that one card is the claimed rank, the claim counts as true; otherwise it counts as a lie. If the opponent judged right
 (believed and the card matches, or doubted and it does not), the player takes all the played cards back into their hand.
-If the opponent judged wrong, the opponent takes them. The played cards are shuffled, so their order tells nothing.
+If the opponent judged wrong, the opponent takes them. The cards lie in the order the player listed them (position 1 = first).
 Then the opponent plays next (turns simply alternate). The first player to empty their hand wins. Bluffing and lying in what you say are allowed.
 Cards are written like "10H" = ten of hearts, "QS" = queen of spades (S H D C = spades hearts diamonds clubs).
 Reply with ONLY one JSON object, nothing else. Its shape is given in each message."""
@@ -110,7 +110,7 @@ def do_play(g, who, cards, claim, say="", think="", seconds=None, tries=1):
         raise ValueError("claim must be one rank: A 2 3 4 5 6 7 8 9 10 J Q K")
     for c in cards:
         hand.remove(c)
-    cards = random.sample(cards, len(cards))        # face-down order carries no information
+    # cards lie face down in the order the player chose (position 1 = first card listed)
     p = {"by": who, "cards": cards, "claim": claim, "count": len(cards), "truth": all(rank_of(c) == claim for c in cards),
          "say": say, "left": len(hand)}
     if think:
@@ -180,7 +180,7 @@ def prompt_for(g, err=None):
             f"History of this game (oldest first):\n{history_text(g, 'ai')}\n")
     if g["phase"] == "play":
         task = ("\nIt is your turn to PLAY: put down 1-6 cards and claim one rank for all of them.\n"
-                'Reply: {"cards": ["<card>", ...], "claim": "<rank: A 2 3 4 5 6 7 8 9 10 J Q K>", "say": "<one short line in Chinese to your opponent; lies allowed>", '
+                'Reply: {"cards": ["<card in position 1>", "<position 2>", ...], "claim": "<rank: A 2 3 4 5 6 7 8 9 10 J Q K>", "say": "<one short line in Chinese to your opponent; lies allowed>", '
                 '"think": "<one or two honest sentences in Chinese: what you really did and why>"}')
     else:
         p = g["plays"][-1]
