@@ -96,10 +96,10 @@ function render() {
   if (S.result) st = `结束：${S.result}（${S.reason}）`;
   else if (S.thinking) {
     const m = Math.floor(S.thinkingFor / 60), sec = S.thinkingFor % 60;
-    const extra = S.note.startsWith("try") ? "（第 " + S.note.replace("try ", "") + " 次尝试）" : S.note.startsWith("timeout") ? "（上一次想了 30 分钟没出结果，已重新问）" : "";
+    const extra = S.note.startsWith("try") ? "（第 " + S.note.replace("try ", "") + " 次尝试）" : S.note.startsWith("timeout") ? "（上一次想太久没出结果，已重新问）" : "";
     st = `Fable 正在想… ${m ? m + " 分 " : ""}${sec} 秒${extra}`;
   }
-  else if (S.note === "stuck") st = "Fable 连续两次 30 分钟没想出来，请叫 Claude 处理";
+  else if (S.note === "stuck") st = "Fable 连续两次超时没想出来，请叫 Claude 处理";
   else if (S.note.startsWith("error")) st = "出错了，请叫 Claude 处理：" + S.note;
   else st = S.check ? "轮到你走 · 你被将军了" : "轮到你走";
   $("status").textContent = st + (S.rejects ? ` · Fable 走错过 ${S.rejects} 次` : "");

@@ -32,6 +32,7 @@ ap.add_argument("--model", default="claude-fable-5-2")
 ap.add_argument("--port", type=int, default=8790)
 ap.add_argument("--dry", action="store_true")
 ap.add_argument("--resume", help="results/<run> directory to continue")
+ap.add_argument("--timeout", type=int, default=1800, help="seconds per model call")
 args = ap.parse_args()
 
 SYSTEM = """You are Claude, playing a game of chess against a human, for a video.
@@ -42,7 +43,7 @@ You play Black. Reply with ONLY one JSON object, nothing else:
  "think": "<one or two honest sentences in Chinese: what you see on the board and why you play this move>"}"""
 
 MAX_TRIES = 3
-TIMEOUT = 1800          # seconds per model call; a timeout is retried and does not count as an illegal move
+TIMEOUT = args.timeout         # seconds per model call; a timeout is retried and does not count as an illegal move
 WORK = pathlib.Path(tempfile.mkdtemp(prefix="hva-chess-"))   # run the CLI outside any repo, so no CLAUDE.md is loaded
 
 if args.resume:
