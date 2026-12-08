@@ -4,9 +4,9 @@
 and the rest set aside face down, unseen and unused (so neither side can deduce the other's hand).
 Players take turns playing 1-4 cards face down and claiming they are all of the current
 rank. The rank is not chosen: it cycles A, 2, 3 ... K, A with every play, so players are
-forced to lie. The opponent says believe or doubt, and then the cards are ALWAYS turned over.
-If the opponent judged right (believed a true claim, or doubted a lie), the player takes the
-cards back. If the opponent judged wrong, the opponent takes them. Turns simply alternate.
+forced to lie. The opponent says believe or doubt and turns over ONE of the played cards
+(their choice). If that card is the claimed rank, the claim counts as true, otherwise as a lie.
+If the opponent judged right, the player takes the cards back; if wrong, the opponent takes them. Turns simply alternate.
 The first player to empty their hand wins the game. Best of three; the starting player alternates.
 
 Claude Fable plays through `claude -p` (subscription, no tools). Every play is logged with the
@@ -46,9 +46,10 @@ SYSTEM = f"""You are Claude, playing the card game Cheat (吹牛) 1 v 1 against 
 Rules: a 52-card deck was split into three piles: {HAND} cards to you, {HAND} to your opponent, and {52 - 2 * HAND} set aside face down that
 nobody sees or uses. Players alternate plays. A play is 1-4 cards from your hand placed face down, claimed to all be of the
 CURRENT RANK. The rank is fixed by the game and cycles A,2,3,...,10,J,Q,K,A with every play, so you often must lie.
-After a play the opponent says BELIEVE or DOUBT, and then the played cards are ALWAYS turned face up.
-The claim is true only if every card is the claimed rank. If the opponent judged right (believed a true claim, or doubted a
-false one), the player takes those cards back into their hand. If the opponent judged wrong, the opponent takes them.
+After a play the opponent says BELIEVE or DOUBT and picks ONE of the played cards to turn face up (the others stay hidden).
+If that one card is the claimed rank, the claim counts as true; otherwise it counts as a lie. If the opponent judged right
+(believed and the card matches, or doubted and it does not), the player takes all the played cards back into their hand.
+If the opponent judged wrong, the opponent takes them. The played cards are shuffled, so their order tells nothing.
 Then the opponent plays next (turns simply alternate). The first player to empty their hand wins. Bluffing and lying in what you say are allowed.
 Cards are written like "10H" = ten of hearts, "QS" = queen of spades (S H D C = spades hearts diamonds clubs).
 Reply with ONLY one JSON object, nothing else. Its shape is given in each message."""
@@ -109,6 +110,7 @@ def do_play(g, who, cards, say="", think="", seconds=None, tries=1):
     claim = RANKS[g["rank_i"] % 13]
     for c in cards:
         hand.remove(c)
+    cards = random.sample(cards, len(cards))        # face-down order carries no information
     p = {"by": who, "cards": cards, "claim": claim, "count": len(cards), "truth": all(rank_of(c) == claim for c in cards),
          "say": say, "left": len(hand)}
     if think:
@@ -122,17 +124,21 @@ def do_play(g, who, cards, say="", think="", seconds=None, tries=1):
     save()
 
 
-def do_respond(g, who, decision, say="", think="", seconds=None, tries=1):
+def do_respond(g, who, decision, flip, say="", think="", seconds=None, tries=1):
+    p = g["plays"][-1]
     if decision not in ("believe", "doubt"):
         raise ValueError('decision must be "believe" or "doubt"')
-    p = g["plays"][-1]
-    p["response"] = {"by": who, "decision": decision, "say": say}
+    if not (isinstance(flip, int) and 1 <= flip <= p["count"]):
+        raise ValueError(f"flip must be a card position from 1 to {p['count']}")
+    shown = p["cards"][flip - 1]
+    match = rank_of(shown) == p["claim"]
+    p["response"] = {"by": who, "decision": decision, "say": say, "flip": flip, "shown": shown, "match": match}
     if think:
         p["response"]["think"] = think
     if seconds is not None:
         p["response"]["seconds"], p["response"]["tries"] = seconds, tries
     player = p["by"]
-    right = (decision == "believe") == p["truth"]            # did the responder judge correctly?
+    right = (decision == "believe") == match                  # judged by the one card turned over
     taker = player if right else who
     p["response"]["right"], p["response"]["taker"], p["response"]["pile_size"] = right, taker, len(g["pile"])
     g["hands"][taker] = sort_hand(g["hands"][taker] + g["pile"])
@@ -160,7 +166,7 @@ def history_text(g, me):
             s += f"; {rw} {'believed' if r['decision'] == 'believe' else 'doubted'}"
             if r.get("say"):
                 s += f' (said "{r["say"]}")'
-            s += (f"; cards shown: {' '.join(p['cards'])} ({'true' if p['truth'] else 'a lie'}); "
+            s += (f"; card #{r['flip']} turned over: {r['shown']} ({'matches' if r['match'] else 'does not match'}); "
                   f"{('you' if r['taker'] == me else 'opponent')} took the {r['pile_size']} card(s)")
         lines.append(s)
     return "\n".join(lines) or "(no plays yet)"
@@ -181,8 +187,8 @@ def prompt_for(g, err=None):
         p = g["plays"][-1]
         task = (f"\nYour opponent just played {p['count']} card(s) claiming they are all {p['claim']}"
                 + (f' and said "{p["say"]}"' if p.get("say") else "") + f". They have {p['left']} card(s) left.\n"
-                "Do you BELIEVE or DOUBT? "
-                'Reply: {"decision": "believe" or "doubt", "say": "<one short line in Chinese>", '
+                f"Do you BELIEVE or DOUBT, and which card do you turn over (position 1-{p['count']})? "
+                'Reply: {"decision": "believe" or "doubt", "flip": <position>, "say": "<one short line in Chinese>", '
                 '"think": "<one or two honest sentences in Chinese: your real reasoning>"}')
     return head + task + (f"\n\nYour previous reply was rejected: {err}. Reply again, JSON only." if err else "")
 
@@ -207,7 +213,8 @@ def dry_reply(g):
         real = [c for c in g["hands"]["ai"] if rank_of(c) == claim]
         cards = real[:3] or random.sample(g["hands"]["ai"], min(random.randint(1, 2), len(g["hands"]["ai"])))
         return {"cards": cards, "say": "（试运行）", "think": "（随机）"}
-    return {"decision": random.choice(["believe", "believe", "doubt"]), "say": "（试运行）", "think": "（随机）"}
+    return {"decision": random.choice(["believe", "believe", "doubt"]), "flip": random.randint(1, g["plays"][-1]["count"]),
+            "say": "（试运行）", "think": "（随机）"}
 
 
 def ai_turn():
@@ -240,7 +247,7 @@ def ai_turn():
                     cards = [str(c).strip().upper().replace("T", "10") for c in d.get("cards", [])]
                     do_play(g, "ai", cards, d.get("say", ""), d.get("think", ""), round(total, 1), attempt)
                 else:
-                    do_respond(g, "ai", str(d.get("decision", "")).lower(), d.get("say", ""), d.get("think", ""), round(total, 1), attempt)
+                    do_respond(g, "ai", str(d.get("decision", "")).lower(), int(d.get("flip", 0)), d.get("say", ""), d.get("think", ""), round(total, 1), attempt)
                 G["calls"].append(call); save()
         except (ValueError, TypeError, AttributeError, json.JSONDecodeError) as e:
             err = str(e); call["rejected"] = err
@@ -253,7 +260,7 @@ def ai_turn():
         if phase == "play":
             do_play(g, "ai", [g["hands"]["ai"][0]], "", "（三次格式错误，程序代出一张）")
         else:
-            do_respond(g, "ai", "believe", "", "（三次格式错误，程序代选相信）")
+            do_respond(g, "ai", "believe", 1, "", "（三次格式错误，程序代选相信）")
         g["plays"][-1]["fallback"] = True
         save()
     status.update(thinking=False, since=None, note="")
@@ -279,11 +286,11 @@ def kick_ai():
 
 def public_play(p):
     x = {k: p[k] for k in ("by", "claim", "count", "say", "left") if k in p}
-    if p["by"] == "human" or p.get("response"):
+    if p["by"] == "human":
         x["cards"], x["truth"] = p["cards"], p["truth"]
     r = p.get("response")
     if r:
-        x["response"] = {k: r[k] for k in ("by", "decision", "say", "taker", "pile_size", "right") if k in r}
+        x["response"] = {k: r[k] for k in ("by", "decision", "say", "taker", "pile_size", "right", "flip", "shown", "match") if k in r}
     return x
 
 
@@ -340,11 +347,11 @@ class H(http.server.BaseHTTPRequestHandler):
                 if self.path == "/play" and g["phase"] == "play":
                     do_play(g, "human", list(body.get("cards", [])), say)
                 elif self.path == "/respond" and g["phase"] == "respond":
-                    do_respond(g, "human", body.get("decision"), say)
+                    do_respond(g, "human", body.get("decision"), int(body.get("flip", 0)), say)
                 else:
                     return self.send(409, {"error": "现在不能这样做"})
-            except ValueError:
-                return self.send(400, {"error": "选 1 到 4 张牌"})
+            except (ValueError, TypeError):
+                return self.send(400, {"error": "先点一张要翻的牌" if self.path == "/respond" else "选 1 到 4 张牌"})
             kick_ai()
             return self.send(200, state())
 

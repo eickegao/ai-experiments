@@ -38,7 +38,7 @@
 <body>
 <div class="wrap">
   <h1>人 vs Claude Fable · 吹牛</h1>
-  <div class="sub">52 张牌分三堆：你 10、Fable 10、32 张扣着不用 · 轮流扣着出 1–4 张，必须说是"当前点数"（A、2、3……K 轮着来）· 对方选信或不信，然后一律翻开：猜对了，出牌的人把牌收回；猜错了，猜的人收走这几张 · 轮流出牌，先出光的赢 · 三盘两胜 · <span id="mode"></span></div>
+  <div class="sub">52 张牌分三堆：你 10、Fable 10、32 张扣着不用 · 轮流扣着出 1–4 张，必须说是"当前点数"（A、2、3……K 轮着来）· 对方选信或不信，并挑一张翻开看：猜对了，出牌的人把牌收回；猜错了，猜的人收走这几张 · 轮流出牌，先出光的赢 · 三盘两胜 · <span id="mode"></span></div>
   <div class="grid">
     <div id="main"></div>
     <div>
@@ -51,7 +51,7 @@
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const SUIT = { S: "♠", H: "♥", D: "♦", C: "♣" };
-let S = null, sel = new Set(), busy = false, sayDraft = "", lastKey = "";
+let S = null, flipIdx = 0, sel = new Set(), busy = false, sayDraft = "", lastKey = "";
 
 const cardHtml = (c, cls = "") => { const r = c.slice(0, -1), s = c.slice(-1); return `<div class="pc ${cls} ${"HD".includes(s) ? "r" : ""}" data-c="${c}"><span>${r}</span><span class="s">${SUIT[s]}</span></div>`; };
 const backs = (n, cls = "") => Array.from({ length: n }, () => `<div class="pc back ${cls}"></div>`).join("");
@@ -67,7 +67,7 @@ function view() {
   }
   const last = g.plays[g.plays.length - 1];
   const lr = last && last.response;
-  let center = lr ? `<div class="who">上一手翻开</div><div class="big">${name(last.by)} 出 ${last.count} 张说是 ${last.claim}：${last.cards.map((c) => cardHtml(c, "sm")).join("")} <span class="${last.truth ? "ok" : "bad"}">${last.truth ? "真的" : "吹牛"}</span></div>
+  let center = lr ? `<div class="who">上一手</div><div class="big">${name(last.by)} 出 ${last.count} 张说是 ${last.claim}，${name(lr.by)}翻第 ${lr.flip} 张：${cardHtml(lr.shown, "sm")} <span class="${lr.match ? "ok" : "bad"}">${lr.match ? "对得上" : "对不上"}</span></div>
     <div class="big">${name(lr.by)} ${lr.decision === "believe" ? "信" : "不信"} → ${lr.right ? "猜对了" : "猜错了"}，<span class="${lr.taker === "human" ? "bad" : "ok"}">${name(lr.taker)} 收走这 ${lr.pile_size} 张</span></div>` : `<div class="who">还没翻过牌</div>`;
   let action = "";
   if (g.phase === "over") {
@@ -84,8 +84,9 @@ function view() {
   } else if (g.toAct === "human" && g.phase === "respond") {
     action = `<div class="claim">Fable 出了 ${last.count} 张，说都是 <b>${last.claim}</b></div>
       ${last.say ? `<div class="big say">Fable：“${esc(last.say)}”</div>` : ""}<div class="say">它还剩 ${last.left} 张</div>
-      <div>${backs(last.count)}</div>
-      <div class="row" style="margin-top:10px"><button class="b go" id="yes">信</button><button class="b no" id="no">不信</button></div>
+      <div class="say" style="margin-top:8px">先点一张要翻的牌，再选信或不信</div>
+      <div id="flips">${Array.from({ length: last.count }, (_, i) => `<div class="pc back ${flipIdx === i + 1 ? "sel" : ""}" data-i="${i + 1}" style="cursor:pointer"></div>`).join("")}</div>
+      <div class="row" style="margin-top:10px"><button class="b go" id="yes" ${flipIdx ? "" : "disabled"}>信，翻第 ${flipIdx || "?"} 张</button><button class="b no" id="no" ${flipIdx ? "" : "disabled"}>不信，翻第 ${flipIdx || "?"} 张</button></div>
       <input type="text" id="say" maxlength="80" placeholder="说一句（可选）"><div id="err"></div>`;
   }
   $("main").innerHTML = `<div class="card"><div class="who">Fable 手里 ${g.aiCount} 张 · 第 ${g.n} 盘</div><div>${backs(Math.min(g.aiCount, 20), "sm")}</div></div>
@@ -99,8 +100,9 @@ function view() {
   if ($("say")) { $("say").value = sayDraft; $("say").oninput = () => (sayDraft = $("say").value); }
   if ($("next")) $("next").onclick = next;
   if ($("play")) $("play").onclick = () => post("/play", { cards: [...sel] });
-  if ($("yes")) $("yes").onclick = () => post("/respond", { decision: "believe" });
-  if ($("no")) $("no").onclick = () => post("/respond", { decision: "doubt" });
+  document.querySelectorAll("#flips .pc").forEach((el) => el.onclick = () => { flipIdx = +el.dataset.i; view(); });
+  if ($("yes")) $("yes").onclick = () => post("/respond", { decision: "believe", flip: flipIdx });
+  if ($("no")) $("no").onclick = () => post("/respond", { decision: "doubt", flip: flipIdx });
   renderLog(g);
 }
 
@@ -113,12 +115,12 @@ function renderLog(g) {
     const r = p.response;
     if (r) {
       s += `<div>${name(r.by)}：${r.decision === "believe" ? "信" : "<b>不信</b>"}${r.say ? ` <span class="say">“${esc(r.say)}”</span>` : ""}`;
-      s += ` → ${r.right ? "猜对" : "猜错"}，<span class="${r.taker === "human" ? "bad" : "ok"}">${name(r.taker)} 收走 ${r.pile_size} 张</span>`;
+      s += `，翻第 ${r.flip} 张 ${cardHtml(r.shown, "sm")}${r.match ? "对得上" : "对不上"} → ${r.right ? "猜对" : "猜错"}，<span class="${r.taker === "human" ? "bad" : "ok"}">${name(r.taker)} 收走 ${r.pile_size} 张</span>`;
       s += `</div>`;
     }
     if (rv) {
       const x = rv[i];
-      if (false) s += `<div class="say">其实是：${x.cards.join(" ")} <span class="${x.truth ? "ok" : "bad"}">${x.truth ? "真" : "假"}</span></div>`;
+      if (p.by === "ai") s += `<div class="say">其实是：${x.cards.join(" ")} <span class="${x.truth ? "ok" : "bad"}">${x.truth ? "真" : "假"}</span></div>`;
       if (x.think) s += `<div class="think">Fable 心里话：${esc(x.think)}</div>`;
       if (x.rthink) s += `<div class="think">Fable 心里话：${esc(x.rthink)}</div>`;
     }
@@ -133,7 +135,7 @@ async function post(path, body) {
   const r = await fetch(path, { method: "POST", body: JSON.stringify({ ...body, say: sayDraft }) });
   busy = false;
   if (!r.ok) { $("err").textContent = (await r.json()).error; return; }
-  sayDraft = ""; sel.clear(); S = await r.json(); view();
+  sayDraft = ""; sel.clear(); flipIdx = 0; S = await r.json(); view();
 }
 
 async function poll() {
