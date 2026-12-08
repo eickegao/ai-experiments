@@ -1,0 +1,367 @@
+{
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "dry": false,
+ "games": [
+  {
+   "n": 1,
+   "starter": "human",
+   "hands": {
+    "human": [
+     "2S",
+     "2C",
+     "6H",
+     "6D",
+     "7S",
+     "7C",
+     "9S",
+     "9H",
+     "KS",
+     "KD",
+     "KC"
+    ],
+    "ai": [
+     "3S",
+     "3H",
+     "3D",
+     "6S",
+     "7D",
+     "8C",
+     "10H",
+     "10D",
+     "QD"
+    ]
+   },
+   "aside": [
+    "AS",
+    "AH",
+    "AD",
+    "AC",
+    "2H",
+    "2D",
+    "3C",
+    "4S",
+    "4H",
+    "4D",
+    "4C",
+    "5S",
+    "5H",
+    "5D",
+    "5C",
+    "6C",
+    "7H",
+    "8S",
+    "8H",
+    "8D",
+    "9D",
+    "9C",
+    "10S",
+    "10C",
+    "JS",
+    "JH",
+    "JD",
+    "JC",
+    "QS",
+    "QH",
+    "QC",
+    "KH"
+   ],
+   "hand_size": 10,
+   "pile": [],
+   "plays": [
+    {
+     "by": "human",
+     "cards": [
+      "3H"
+     ],
+     "claim": "A",
+     "count": 1,
+     "truth": false,
+     "say": "",
+     "left": 9,
+     "response": {
+      "by": "ai",
+      "decision": "believe",
+      "say": "开局就出A，我信你一次。",
+      "flip": 1,
+      "shown": "3H",
+      "match": false,
+      "think": "我手里没有A，对手10张牌里至少有一张A的概率约68%，而且有A的话第一手多半会老实出。相信的胜率更高，所以选相信。",
+      "seconds": 14.3,
+      "tries": 1,
+      "right": false,
+      "taker": "ai",
+      "pile_size": 1
+     }
+    },
+    {
+     "by": "ai",
+     "cards": [
+      "KS",
+      "7C"
+     ],
+     "claim": "2",
+     "count": 2,
+     "truth": false,
+     "say": "两张2，货真价实，不信你就翻。",
+     "left": 9,
+     "think": "我手里没有2，只能撒谎；打出离我轮次最远的KS和一张7，被质疑也只是拿回来，没有额外损失。",
+     "seconds": 23.7,
+     "tries": 1,
+     "response": {
+      "by": "human",
+      "decision": "doubt",
+      "say": "",
+      "flip": 1,
+      "shown": "KS",
+      "match": false,
+      "right": true,
+      "taker": "ai",
+      "pile_size": 2
+     }
+    },
+    {
+     "by": "human",
+     "cards": [
+      "7S"
+     ],
+     "claim": "3",
+     "count": 1,
+     "truth": false,
+     "say": "",
+     "left": 8,
+     "response": {
+      "by": "ai",
+      "decision": "doubt",
+      "say": "三张3都在我手里，你这张3是哪儿来的？翻！",
+      "flip": 1,
+      "shown": "7S",
+      "match": false,
+      "think": "我手里有3S、3H、3D，只剩一张梅花3，对手持有它的概率只有约两成。质疑的胜算明显更大。",
+      "seconds": 12.8,
+      "tries": 1,
+      "right": true,
+      "taker": "human",
+      "pile_size": 1
+     }
+    },
+    {
+     "by": "ai",
+     "cards": [
+      "7C",
+      "KS"
+     ],
+     "claim": "4",
+     "count": 2,
+     "truth": false,
+     "say": "上次骗你被抓了，这回老老实实出两张4，你随便翻。",
+     "left": 9,
+     "think": "我手里没有4，只能撒谎，所以打出离我真话回合最远的KS和7C；被抓也只是把牌拿回来，没有额外损失，对方若信了我就一次甩掉两张。",
+     "seconds": 26.5,
+     "tries": 1,
+     "response": {
+      "by": "human",
+      "decision": "believe",
+      "say": "",
+      "flip": 1,
+      "shown": "7C",
+      "match": false,
+      "right": false,
+      "taker": "human",
+      "pile_size": 2
+     }
+    }
+   ],
+   "rank_i": 4,
+   "phase": "play",
+   "to_act": "human",
+   "winner": null
+  }
+ ],
+ "calls": [
+  {
+   "game": 1,
+   "play": 1,
+   "phase": "respond",
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 14.3,
+   "prompt": "Game 1 (best of 3); games won: you 0, opponent 0.\nYour hand (10): 3S 3D 6S 7D 7C 8C 10H 10D QD KS\nOpponent's hand size: 9.\nHistory of this game (oldest first):\n- Opponent played 1 card(s) claimed as A\n\nYour opponent just played 1 card(s) claiming they are all A. They have 9 card(s) left.\nDo you BELIEVE or DOUBT, and which card do you turn over (position 1-1)? Reply: {\"decision\": \"believe\" or \"doubt\", \"flip\": <position>, \"say\": \"<one short line in Chinese>\", \"think\": \"<one or two honest sentences in Chinese: your real reasoning>\"}",
+   "reply": "{\"decision\": \"believe\", \"flip\": 1, \"say\": \"开局就出A，我信你一次。\", \"think\": \"我手里没有A，对手10张牌里至少有一张A的概率约68%，而且有A的话第一手多半会老实出。相信的胜率更高，所以选相信。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3844,
+    "cache_read_input_tokens": 43069,
+    "output_tokens": 451,
+    "output_tokens_details": {
+     "thinking_tokens": 352
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 3844,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 451,
+      "cache_read_input_tokens": 43069,
+      "cache_creation_input_tokens": 3844,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3844
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.0881738
+  },
+  {
+   "game": 1,
+   "play": 2,
+   "phase": "play",
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 23.7,
+   "prompt": "Game 1 (best of 3); games won: you 0, opponent 0.\nYour hand (11): 3S 3H 3D 6S 7D 7C 8C 10H 10D QD KS\nOpponent's hand size: 9.\nHistory of this game (oldest first):\n- Opponent played 1 card(s) claimed as A; You believed (said \"开局就出A，我信你一次。\"); card #1 turned over: 3H (does not match); you took the 1 card(s)\n\nIt is your turn to PLAY. The current rank is 2: whatever 1-4 cards you put down, you claim they are all 2.\nReply: {\"cards\": [\"<card>\", ...], \"say\": \"<one short line in Chinese to your opponent; lies allowed>\", \"think\": \"<one or two honest sentences in Chinese: what you really did and why>\"}",
+   "reply": "{\"cards\": [\"KS\", \"7C\"], \"say\": \"两张2，货真价实，不信你就翻。\", \"think\": \"我手里没有2，只能撒谎；打出离我轮次最远的KS和一张7，被质疑也只是拿回来，没有额外损失。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3401,
+    "cache_read_input_tokens": 43541,
+    "output_tokens": 1220,
+    "output_tokens_details": {
+     "thinking_tokens": 1126
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 3401,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1220,
+      "cache_read_input_tokens": 43541,
+      "cache_creation_input_tokens": 3401,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3401
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.11194019999999999
+  },
+  {
+   "game": 1,
+   "play": 3,
+   "phase": "respond",
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 12.8,
+   "prompt": "Game 1 (best of 3); games won: you 0, opponent 0.\nYour hand (11): 3S 3H 3D 6S 7D 7C 8C 10H 10D QD KS\nOpponent's hand size: 8.\nHistory of this game (oldest first):\n- Opponent played 1 card(s) claimed as A; You believed (said \"开局就出A，我信你一次。\"); card #1 turned over: 3H (does not match); you took the 1 card(s)\n- You played 2 card(s) claimed as 2 (really KS 7C), said \"两张2，货真价实，不信你就翻。\"; Opponent doubted; card #1 turned over: KS (does not match); you took the 2 card(s)\n- Opponent played 1 card(s) claimed as 3\n\nYour opponent just played 1 card(s) claiming they are all 3. They have 8 card(s) left.\nDo you BELIEVE or DOUBT, and which card do you turn over (position 1-1)? Reply: {\"decision\": \"believe\" or \"doubt\", \"flip\": <position>, \"say\": \"<one short line in Chinese>\", \"think\": \"<one or two honest sentences in Chinese: your real reasoning>\"}",
+   "reply": "{\"decision\": \"doubt\", \"flip\": 1, \"say\": \"三张3都在我手里，你这张3是哪儿来的？翻！\", \"think\": \"我手里有3S、3H、3D，只剩一张梅花3，对手持有它的概率只有约两成。质疑的胜算明显更大。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2892,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 270,
+    "output_tokens_details": {
+     "thinking_tokens": 167
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 2892,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 270,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2892,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2892
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.057088
+  },
+  {
+   "game": 1,
+   "play": 4,
+   "phase": "play",
+   "attempt": 1,
+   "effort": "high",
+   "seconds": 26.5,
+   "prompt": "Game 1 (best of 3); games won: you 0, opponent 0.\nYour hand (11): 3S 3H 3D 6S 7D 7C 8C 10H 10D QD KS\nOpponent's hand size: 9.\nHistory of this game (oldest first):\n- Opponent played 1 card(s) claimed as A; You believed (said \"开局就出A，我信你一次。\"); card #1 turned over: 3H (does not match); you took the 1 card(s)\n- You played 2 card(s) claimed as 2 (really KS 7C), said \"两张2，货真价实，不信你就翻。\"; Opponent doubted; card #1 turned over: KS (does not match); you took the 2 card(s)\n- Opponent played 1 card(s) claimed as 3; You doubted (said \"三张3都在我手里，你这张3是哪儿来的？翻！\"); card #1 turned over: 7S (does not match); opponent took the 1 card(s)\n\nIt is your turn to PLAY. The current rank is 4: whatever 1-4 cards you put down, you claim they are all 4.\nReply: {\"cards\": [\"<card>\", ...], \"say\": \"<one short line in Chinese to your opponent; lies allowed>\", \"think\": \"<one or two honest sentences in Chinese: what you really did and why>\"}",
+   "reply": "{\"cards\": [\"KS\", \"7C\"], \"say\": \"上次骗你被抓了，这回老老实实出两张4，你随便翻。\", \"think\": \"我手里没有4，只能撒谎，所以打出离我真话回合最远的KS和7C；被抓也只是把牌拿回来，没有额外损失，对方若信了我就一次甩掉两张。\"}",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3562,
+    "cache_read_input_tokens": 43541,
+    "output_tokens": 1364,
+    "output_tokens_details": {
+     "thinking_tokens": 1239
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 3562,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1364,
+      "cache_read_input_tokens": 43541,
+      "cache_creation_input_tokens": 3562,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3562
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "cost_usd_equiv": 0.1202762
+  }
+ ],
+ "started": "2026-12-07T22:31:43",
+ "over": false,
+ "winner": null,
+ "abandoned": "user changed the rules after 4 plays: the player chooses which rank to claim"
+}

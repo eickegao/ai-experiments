@@ -2,9 +2,8 @@
 
 52 cards (no jokers) are split into three piles: --hand cards (default 10) for the human, the same for Claude Fable,
 and the rest set aside face down, unseen and unused (so neither side can deduce the other's hand).
-Players take turns playing 1-4 cards face down and claiming they are all of the current
-rank. The rank is not chosen: it cycles A, 2, 3 ... K, A with every play, so players are
-forced to lie. The opponent says believe or doubt and turns over ONE of the played cards
+Players take turns playing 1-4 cards face down and claiming they are all of one rank,
+which the player chooses freely (A, 2 ... K). The opponent says believe or doubt and turns over ONE of the played cards
 (their choice). If that card is the claimed rank, the claim counts as true, otherwise as a lie.
 If the opponent judged right, the player takes the cards back; if wrong, the opponent takes them. Turns simply alternate.
 The first player to empty their hand wins the game. Best of three; the starting player alternates.
@@ -44,8 +43,8 @@ NEED_WINS = args.games // 2 + 1
 
 SYSTEM = f"""You are Claude, playing the card game Cheat (吹牛) 1 v 1 against a human, for a video. You have no tools.
 Rules: a 52-card deck was split into three piles: {HAND} cards to you, {HAND} to your opponent, and {52 - 2 * HAND} set aside face down that
-nobody sees or uses. Players alternate plays. A play is 1-4 cards from your hand placed face down, claimed to all be of the
-CURRENT RANK. The rank is fixed by the game and cycles A,2,3,...,10,J,Q,K,A with every play, so you often must lie.
+nobody sees or uses. Players alternate plays. A play is 1-4 cards from your hand placed face down, together with a claim that they are all of one rank
+that you choose (A,2,3,...,10,J,Q,K). The claim may be a lie.
 After a play the opponent says BELIEVE or DOUBT and picks ONE of the played cards to turn face up (the others stay hidden).
 If that one card is the claimed rank, the claim counts as true; otherwise it counts as a lie. If the opponent judged right
 (believed and the card matches, or doubted and it does not), the player takes all the played cards back into their hand.
@@ -103,11 +102,12 @@ def end_game(g, winner):
         G["over"], G["winner"] = True, max(w, key=w.get)
 
 
-def do_play(g, who, cards, say="", think="", seconds=None, tries=1):
+def do_play(g, who, cards, claim, say="", think="", seconds=None, tries=1):
     hand = g["hands"][who]
     if not (1 <= len(cards) <= 4) or len(set(cards)) != len(cards) or any(c not in hand for c in cards):
         raise ValueError("play 1-4 distinct cards that are in your hand, written exactly as listed")
-    claim = RANKS[g["rank_i"] % 13]
+    if claim not in RANKS:
+        raise ValueError("claim must be one rank: A 2 3 4 5 6 7 8 9 10 J Q K")
     for c in cards:
         hand.remove(c)
     cards = random.sample(cards, len(cards))        # face-down order carries no information
@@ -179,9 +179,8 @@ def prompt_for(g, err=None):
             f"Opponent's hand size: {len(g['hands']['human'])}.\n"
             f"History of this game (oldest first):\n{history_text(g, 'ai')}\n")
     if g["phase"] == "play":
-        claim = RANKS[g["rank_i"] % 13]
-        task = (f"\nIt is your turn to PLAY. The current rank is {claim}: whatever 1-4 cards you put down, you claim they are all {claim}.\n"
-                'Reply: {"cards": ["<card>", ...], "say": "<one short line in Chinese to your opponent; lies allowed>", '
+        task = ("\nIt is your turn to PLAY: put down 1-4 cards and claim one rank for all of them.\n"
+                'Reply: {"cards": ["<card>", ...], "claim": "<rank: A 2 3 4 5 6 7 8 9 10 J Q K>", "say": "<one short line in Chinese to your opponent; lies allowed>", '
                 '"think": "<one or two honest sentences in Chinese: what you really did and why>"}')
     else:
         p = g["plays"][-1]
@@ -209,10 +208,8 @@ def call_model(prompt):
 
 def dry_reply(g):
     if g["phase"] == "play":
-        claim = RANKS[g["rank_i"] % 13]
-        real = [c for c in g["hands"]["ai"] if rank_of(c) == claim]
-        cards = real[:3] or random.sample(g["hands"]["ai"], min(random.randint(1, 2), len(g["hands"]["ai"])))
-        return {"cards": cards, "say": "（试运行）", "think": "（随机）"}
+        cards = random.sample(g["hands"]["ai"], min(random.randint(1, 2), len(g["hands"]["ai"])))
+        return {"cards": cards, "claim": random.choice([rank_of(cards[0]), random.choice(RANKS)]), "say": "（试运行）", "think": "（随机）"}
     return {"decision": random.choice(["believe", "believe", "doubt"]), "flip": random.randint(1, g["plays"][-1]["count"]),
             "say": "（试运行）", "think": "（随机）"}
 
@@ -245,7 +242,7 @@ def ai_turn():
             with lock:
                 if phase == "play":
                     cards = [str(c).strip().upper().replace("T", "10") for c in d.get("cards", [])]
-                    do_play(g, "ai", cards, d.get("say", ""), d.get("think", ""), round(total, 1), attempt)
+                    do_play(g, "ai", cards, str(d.get("claim", "")).strip().upper(), d.get("say", ""), d.get("think", ""), round(total, 1), attempt)
                 else:
                     do_respond(g, "ai", str(d.get("decision", "")).lower(), int(d.get("flip", 0)), d.get("say", ""), d.get("think", ""), round(total, 1), attempt)
                 G["calls"].append(call); save()
@@ -258,7 +255,8 @@ def ai_turn():
         return
     with lock:                            # three bad replies: fall back to a safe default and log it
         if phase == "play":
-            do_play(g, "ai", [g["hands"]["ai"][0]], "", "（三次格式错误，程序代出一张）")
+            c0 = g["hands"]["ai"][0]
+            do_play(g, "ai", [c0], rank_of(c0), "", "（三次格式错误，程序代出一张）")
         else:
             do_respond(g, "ai", "believe", 1, "", "（三次格式错误，程序代选相信）")
         g["plays"][-1]["fallback"] = True
@@ -301,7 +299,7 @@ def state():
          "note": status["note"], "effort": args.effort, "dry": args.dry, "game": None}
     if g:
         s["game"] = {"n": g["n"], "phase": g["phase"], "toAct": g["to_act"], "winner": g["winner"],
-                     "claim": RANKS[g["rank_i"] % 13], "hand": g["hands"]["human"], "aiCount": len(g["hands"]["ai"]),
+                     "hand": g["hands"]["human"], "aiCount": len(g["hands"]["ai"]),
                      "pile": len(g["pile"]), "plays": [public_play(p) for p in g["plays"]]}
         if g["phase"] == "over":          # after a game everything is shown, including the AI's thoughts
             s["game"]["reveal"] = {"aiHand": g["hands"]["ai"], "aside": g["aside"],
@@ -345,13 +343,13 @@ class H(http.server.BaseHTTPRequestHandler):
             say = str(body.get("say", ""))[:80]
             try:
                 if self.path == "/play" and g["phase"] == "play":
-                    do_play(g, "human", list(body.get("cards", [])), say)
+                    do_play(g, "human", list(body.get("cards", [])), str(body.get("claim", "")), say)
                 elif self.path == "/respond" and g["phase"] == "respond":
                     do_respond(g, "human", body.get("decision"), int(body.get("flip", 0)), say)
                 else:
                     return self.send(409, {"error": "现在不能这样做"})
             except (ValueError, TypeError):
-                return self.send(400, {"error": "先点一张要翻的牌" if self.path == "/respond" else "选 1 到 4 张牌"})
+                return self.send(400, {"error": "先点一张要翻的牌" if self.path == "/respond" else "选 1 到 4 张牌，再选要说的点数"})
             kick_ai()
             return self.send(200, state())
 
