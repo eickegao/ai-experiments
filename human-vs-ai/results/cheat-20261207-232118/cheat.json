@@ -3153,5 +3153,6 @@
  "started": "2026-12-07T23:21:18",
  "over": false,
  "winner": null,
- "stopped": "user stopped after game 1 (Fable won it, 42 plays); too long for best of three"
+ "stopped": "user stopped after game 1 (Fable won it, 42 plays); too long for best of three",
+ "void": "user voided this game: face-down card order was shuffled by the program, so the player could not place cards on purpose"
 }
