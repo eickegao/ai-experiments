@@ -38,7 +38,7 @@
 <body>
 <div class="wrap">
   <h1>人 vs Claude Fable · 吹牛</h1>
-  <div class="sub">52 张牌分三堆：你 17、Fable 17、18 张扣着不用 · 轮流扣着出 1–4 张，必须说是"当前点数"（A、2、3……K 轮着来）· 对方选信或不信：不信就翻开，吹牛被抓的收整堆，冤枉人的收整堆 · 先出光的赢 · 三盘两胜 · <span id="mode"></span></div>
+  <div class="sub">52 张牌分三堆：你 10、Fable 10、32 张扣着不用 · 轮流扣着出 1–4 张，必须说是"当前点数"（A、2、3……K 轮着来）· 对方选信或不信，然后一律翻开：猜对了，出牌的人把牌收回；猜错了，猜的人收走这几张 · 轮流出牌，先出光的赢 · 三盘两胜 · <span id="mode"></span></div>
   <div class="grid">
     <div id="main"></div>
     <div>
@@ -66,7 +66,9 @@ function view() {
     $("next").onclick = next; $("log").innerHTML = ""; return;
   }
   const last = g.plays[g.plays.length - 1];
-  let center = `<div class="who">中间牌堆：${g.pile} 张</div><div>${backs(Math.min(g.pile, 12), "sm")}${g.pile > 12 ? " …" : ""}</div>`;
+  const lr = last && last.response;
+  let center = lr ? `<div class="who">上一手翻开</div><div class="big">${name(last.by)} 出 ${last.count} 张说是 ${last.claim}：${last.cards.map((c) => cardHtml(c, "sm")).join("")} <span class="${last.truth ? "ok" : "bad"}">${last.truth ? "真的" : "吹牛"}</span></div>
+    <div class="big">${name(lr.by)} ${lr.decision === "believe" ? "信" : "不信"} → ${lr.right ? "猜对了" : "猜错了"}，<span class="${lr.taker === "human" ? "bad" : "ok"}">${name(lr.taker)} 收走这 ${lr.pile_size} 张</span></div>` : `<div class="who">还没翻过牌</div>`;
   let action = "";
   if (g.phase === "over") {
     action = `<div class="big ${g.winner === "human" ? "ok" : "bad"}">这一盘 ${name(g.winner)} 赢了！</div>` +
@@ -83,7 +85,7 @@ function view() {
     action = `<div class="claim">Fable 出了 ${last.count} 张，说都是 <b>${last.claim}</b></div>
       ${last.say ? `<div class="big say">Fable：“${esc(last.say)}”</div>` : ""}<div class="say">它还剩 ${last.left} 张</div>
       <div>${backs(last.count)}</div>
-      <div class="row" style="margin-top:10px"><button class="b go" id="yes">信</button><button class="b no" id="no">不信，翻开！</button></div>
+      <div class="row" style="margin-top:10px"><button class="b go" id="yes">信</button><button class="b no" id="no">不信</button></div>
       <input type="text" id="say" maxlength="80" placeholder="说一句（可选）"><div id="err"></div>`;
   }
   $("main").innerHTML = `<div class="card"><div class="who">Fable 手里 ${g.aiCount} 张 · 第 ${g.n} 盘</div><div>${backs(Math.min(g.aiCount, 20), "sm")}</div></div>
@@ -110,13 +112,13 @@ function renderLog(g) {
     if (cards) s += `<div>${cards}${p.truth !== undefined ? ` <span class="${p.truth ? "ok" : "bad"}">${p.truth ? "真" : "假"}</span>` : ""}</div>`;
     const r = p.response;
     if (r) {
-      s += `<div>${name(r.by)}：${r.decision === "believe" ? "信" : "<b>不信，翻开</b>"}${r.say ? ` <span class="say">“${esc(r.say)}”</span>` : ""}`;
-      if (r.taker) s += ` → <span class="${r.taker === "human" ? "bad" : "ok"}">${name(r.taker)} 收走 ${r.pile_size} 张</span>`;
+      s += `<div>${name(r.by)}：${r.decision === "believe" ? "信" : "<b>不信</b>"}${r.say ? ` <span class="say">“${esc(r.say)}”</span>` : ""}`;
+      s += ` → ${r.right ? "猜对" : "猜错"}，<span class="${r.taker === "human" ? "bad" : "ok"}">${name(r.taker)} 收走 ${r.pile_size} 张</span>`;
       s += `</div>`;
     }
     if (rv) {
       const x = rv[i];
-      if (p.by === "ai" && !p.cards) s += `<div class="say">其实是：${x.cards.join(" ")} <span class="${x.truth ? "ok" : "bad"}">${x.truth ? "真" : "假"}</span></div>`;
+      if (false) s += `<div class="say">其实是：${x.cards.join(" ")} <span class="${x.truth ? "ok" : "bad"}">${x.truth ? "真" : "假"}</span></div>`;
       if (x.think) s += `<div class="think">Fable 心里话：${esc(x.think)}</div>`;
       if (x.rthink) s += `<div class="think">Fable 心里话：${esc(x.rthink)}</div>`;
     }

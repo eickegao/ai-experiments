@@ -1,14 +1,13 @@
 """Human vs Claude Fable at Cheat (吹牛), two-player version, played in a local web page.
 
-52 cards (no jokers) are split into three piles: 17 for the human, 17 for Claude Fable and
-18 set aside face down, unseen and unused (so neither side can deduce the other's hand).
+52 cards (no jokers) are split into three piles: --hand cards (default 10) for the human, the same for Claude Fable,
+and the rest set aside face down, unseen and unused (so neither side can deduce the other's hand).
 Players take turns playing 1-4 cards face down and claiming they are all of the current
 rank. The rank is not chosen: it cycles A, 2, 3 ... K, A with every play, so players are
-forced to lie. The opponent then believes (cards join the face-down centre pile, the
-opponent plays next) or doubts (the cards just played are turned over: if any is not the
-claimed rank the player takes the whole centre pile, otherwise the doubter does; the winner
-of the challenge plays next). The first player to empty their hand and survive the response
-wins the game. Best of three; the starting player alternates.
+forced to lie. The opponent says believe or doubt, and then the cards are ALWAYS turned over.
+If the opponent judged right (believed a true claim, or doubted a lie), the player takes the
+cards back. If the opponent judged wrong, the opponent takes them. Turns simply alternate.
+The first player to empty their hand wins the game. Best of three; the starting player alternates.
 
 Claude Fable plays through `claude -p` (subscription, no tools). Every play is logged with the
 real cards, so the video can show every lie and every catch.
@@ -33,23 +32,24 @@ ap.add_argument("--effort", default="high", choices=["low", "medium", "high", "x
 ap.add_argument("--model", default="claude-fable-5-2")
 ap.add_argument("--port", type=int, default=8797)
 ap.add_argument("--games", type=int, default=3)
+ap.add_argument("--hand", type=int, default=10, help="cards per player; the rest of the 52 are set aside")
 ap.add_argument("--timeout", type=int, default=1800)
 ap.add_argument("--dry", action="store_true")
 args = ap.parse_args()
 
 RANKS = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"]
 SUITS = ["S", "H", "D", "C"]          # spades hearts diamonds clubs
-HAND = 17
+HAND = args.hand
 NEED_WINS = args.games // 2 + 1
 
 SYSTEM = f"""You are Claude, playing the card game Cheat (吹牛) 1 v 1 against a human, for a video. You have no tools.
-Rules: a 52-card deck was split into three piles: {HAND} cards to you, {HAND} to your opponent, and 18 set aside face down that
+Rules: a 52-card deck was split into three piles: {HAND} cards to you, {HAND} to your opponent, and {52 - 2 * HAND} set aside face down that
 nobody sees or uses. Players alternate plays. A play is 1-4 cards from your hand placed face down, claimed to all be of the
 CURRENT RANK. The rank is fixed by the game and cycles A,2,3,...,10,J,Q,K,A with every play, so you often must lie.
-After a play the opponent either BELIEVES (the cards join the face-down centre pile; the believer plays next) or DOUBTS
-(the cards just played are turned face up: if any card is not the claimed rank, the player who played them takes the whole
-centre pile into their hand; otherwise the doubter takes it; whoever won the challenge plays next).
-The first player to empty their hand and survive the response wins. Bluffing and lying in what you say are allowed.
+After a play the opponent says BELIEVE or DOUBT, and then the played cards are ALWAYS turned face up.
+The claim is true only if every card is the claimed rank. If the opponent judged right (believed a true claim, or doubted a
+false one), the player takes those cards back into their hand. If the opponent judged wrong, the opponent takes them.
+Then the opponent plays next (turns simply alternate). The first player to empty their hand wins. Bluffing and lying in what you say are allowed.
 Cards are written like "10H" = ten of hearts, "QS" = queen of spades (S H D C = spades hearts diamonds clubs).
 Reply with ONLY one JSON object, nothing else. Its shape is given in each message."""
 MAX_TRIES = 3
@@ -86,7 +86,7 @@ def new_game():
     random.shuffle(deck)
     starter = "human" if i % 2 == 0 else "ai"
     G["games"].append({"n": i + 1, "starter": starter, "hands": {"human": sort_hand(deck[:HAND]), "ai": sort_hand(deck[HAND:2 * HAND])},
-                       "aside": sort_hand(deck[2 * HAND:]), "pile": [], "plays": [], "rank_i": 0,
+                       "aside": sort_hand(deck[2 * HAND:]), "hand_size": HAND, "pile": [], "plays": [], "rank_i": 0,
                        "phase": "play", "to_act": starter, "winner": None})
     save()
 
@@ -132,14 +132,12 @@ def do_respond(g, who, decision, say="", think="", seconds=None, tries=1):
     if seconds is not None:
         p["response"]["seconds"], p["response"]["tries"] = seconds, tries
     player = p["by"]
-    if decision == "believe":
-        nxt = who
-    else:
-        taker = player if not p["truth"] else who
-        p["response"]["taker"], p["response"]["pile_size"] = taker, len(g["pile"])
-        g["hands"][taker] = sort_hand(g["hands"][taker] + g["pile"])
-        g["pile"] = []
-        nxt = who if taker == player else player
+    right = (decision == "believe") == p["truth"]            # did the responder judge correctly?
+    taker = player if right else who
+    p["response"]["right"], p["response"]["taker"], p["response"]["pile_size"] = right, taker, len(g["pile"])
+    g["hands"][taker] = sort_hand(g["hands"][taker] + g["pile"])
+    g["pile"] = []
+    nxt = who
     if not g["hands"][player]:
         end_game(g, player)
     else:
@@ -162,8 +160,8 @@ def history_text(g, me):
             s += f"; {rw} {'believed' if r['decision'] == 'believe' else 'doubted'}"
             if r.get("say"):
                 s += f' (said "{r["say"]}")'
-            if r["decision"] == "doubt":
-                s += f"; cards shown: {' '.join(p['cards'])}; {('you' if r['taker'] == me else 'opponent')} took the pile of {r['pile_size']}"
+            s += (f"; cards shown: {' '.join(p['cards'])} ({'true' if p['truth'] else 'a lie'}); "
+                  f"{('you' if r['taker'] == me else 'opponent')} took the {r['pile_size']} card(s)")
         lines.append(s)
     return "\n".join(lines) or "(no plays yet)"
 
@@ -172,7 +170,7 @@ def prompt_for(g, err=None):
     w = wins()
     head = (f"Game {g['n']} (best of {args.games}); games won: you {w['ai']}, opponent {w['human']}.\n"
             f"Your hand ({len(g['hands']['ai'])}): {' '.join(g['hands']['ai'])}\n"
-            f"Opponent's hand size: {len(g['hands']['human'])}. Centre pile size: {len(g['pile'])}.\n"
+            f"Opponent's hand size: {len(g['hands']['human'])}.\n"
             f"History of this game (oldest first):\n{history_text(g, 'ai')}\n")
     if g["phase"] == "play":
         claim = RANKS[g["rank_i"] % 13]
@@ -281,13 +279,11 @@ def kick_ai():
 
 def public_play(p):
     x = {k: p[k] for k in ("by", "claim", "count", "say", "left") if k in p}
-    if p["by"] == "human" or p.get("response", {}).get("decision") == "doubt":
-        x["cards"] = p["cards"]
-    if p.get("response", {}).get("decision") == "doubt" or (p["by"] == "human"):
-        x["truth"] = p["truth"]
+    if p["by"] == "human" or p.get("response"):
+        x["cards"], x["truth"] = p["cards"], p["truth"]
     r = p.get("response")
     if r:
-        x["response"] = {k: r[k] for k in ("by", "decision", "say", "taker", "pile_size") if k in r}
+        x["response"] = {k: r[k] for k in ("by", "decision", "say", "taker", "pile_size", "right") if k in r}
     return x
 
 
