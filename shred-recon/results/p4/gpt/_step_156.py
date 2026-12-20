@@ -1,0 +1,1 @@
+from dr import *;p=cv2.imread('band.png');print([runs(p[j]) for j in [310,316,318,319,320,321,323,327]])

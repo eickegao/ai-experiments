@@ -1,0 +1,1 @@
+print(open('ph.py').read());print(open('lefinal.py').read());print(open('ifinal.py').read());print(open('draf2.py').read());

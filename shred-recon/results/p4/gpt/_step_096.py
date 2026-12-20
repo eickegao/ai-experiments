@@ -1,0 +1,1 @@
+from inv2 import *;print([len(l) for l in R],len(doodle));show([396,517,492,71,123,303,992,106,948,1051,923,1386],'sp',12);print('doodle containing short lines',[(i,int((get(i)[:,:,1]<200).sum())) for i in doodle if get(i).min()<20 and (get(i)[:,:,1]<200).sum()<500])

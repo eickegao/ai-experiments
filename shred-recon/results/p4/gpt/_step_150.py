@@ -1,0 +1,2 @@
+from dr import *;print(X[2]);print(X[5]);print(X[3]);print(X[4]);print('unused')
+used=set(np.abs(sum(X[:7],[])));print([(j,[i for i in t if abs(i) not in used]) for j,t in enumerate(T) if not set(np.abs(t)).issubset(used)]);cv2.imwrite('t5.png',row([*rev(X[2])[-4:],*T[1][:6],-933,-914,625,958,833,1059,-774]))

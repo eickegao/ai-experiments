@@ -1,0 +1,1 @@
+from common import *;print(get(1053)[::20]);

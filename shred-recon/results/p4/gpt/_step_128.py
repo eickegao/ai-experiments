@@ -1,0 +1,1 @@
+from groups import *;show([t[0] for t in T[33:]],'ss',21);show(chain(27,21,48,51,-9,-14,31),'msg',26);print(sum(1 for i in upper if border(i) in ['8,15','304,311']),sum(1 for i in upper if border(i) in ['0,6','313,319']),sum(1 for i in upper if border(i) in ['0,0','319,319']))

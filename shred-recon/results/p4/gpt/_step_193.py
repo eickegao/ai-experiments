@@ -1,0 +1,1 @@
+from common import *;a=np.vstack([np.hstack([cv2.imread(f'diff{i}.png') for i in ii]) for ii in [[1,2],[3,4]]]);cv2.imwrite('diffs.png',np.clip(a.astype('i')*2,0,255).astype('uint8'))

@@ -1,0 +1,1 @@
+from common import *;nu=np.load('nu.npy');f=other[(nu[other-1]<=500)&(nu[other-1]>195)];print(len(f));show(f,'q',32,.9); print(np.unique(N[other[nu[other-1]>500]-1],return_counts=True))

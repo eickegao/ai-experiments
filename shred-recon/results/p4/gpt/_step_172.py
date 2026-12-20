@@ -1,0 +1,1 @@
+from warp import *;import time;t=time.time();ds=np.array([angle(i) for i in ids]);print(time.time()-t);np.save('ds.npy',ds);print(np.percentile(abs(ds),[0,25,50,75,90,99,99.9,100],axis=0));print([(int(k+1),round(float(ds[k,0]),5),int(ds[k,1])) for k in abs(ds[:,0]).argsort()[-30:]])

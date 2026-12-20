@@ -1,0 +1,1 @@
+from invoice import *;cv2.imwrite('inspect.png',cv2.resize(row(A5[:15]+[516,503])[245:],None,fx=2.5,fy=2.5));print('503',get(503)[:260,:,1].max(),np.where(get(503)[:260,:,1]>110));print('remaining',[(i,int(np.min(get(i)))) for i in R[5] if i not in A5+D5]);print('blank ref',[(i,int(get(i)[257:291].min())) for i in blank if N[i-1]==320 and get(i)[257:291].min()<240]);

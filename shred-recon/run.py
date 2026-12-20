@@ -21,7 +21,7 @@ from task import prompt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PY = os.environ.get("SHRED_PY") or os.path.expanduser("~/.cache/shredbench/venv/bin/python")   # kept outside the repo so its path gives nothing away
-MODELS = {"gpt": "gpt-6.3-astra", "gemini": "gemini-4-argon", "deepseek": "deepseek-v4-pro", "claude": "claude-fable-5-2", "claude-sub": "claude-fable-5-2", "claude-code": "claude-fable-5-2", "dry": "dry"}
+MODELS = {"gpt": "gpt-6.3-astra", "grok": "grok-4.7", "gemini": "gemini-4-argon", "deepseek": "deepseek-v4-pro", "claude": "claude-fable-5-2", "claude-sub": "claude-fable-5-2", "claude-code": "claude-fable-5-2", "dry": "dry"}
 Image.MAX_IMAGE_PIXELS = None
 TOOLS = [
     {"name": "run_python", "description": "Run a Python script in the working directory (180 s limit per call). Returns stdout and stderr, truncated. State does not persist between calls: save what you need to files.",
@@ -129,6 +129,35 @@ def run_gemini(box, task, model, effort, budget, use):
             if "DONE" in text: return "model said DONE"
             parts = [types.Part(text="Time is still running." + box.stamp() + " Keep improving the files, or reply DONE if you are finished.")]
         contents.append(types.Content(role="user", parts=parts))
+    return "budget cap" if use.usd >= budget else "time up"
+
+
+def run_grok(box, task, model, effort, budget, use):
+    """xAI, OpenAI-compatible chat completions. No effort setting is sent (the model's default reasoning). A viewed
+    image goes back as a user message right after the tool results."""
+    import openai
+    c = openai.OpenAI(api_key=os.environ["XAI_API_KEY"], base_url="https://api.x.ai/v1", timeout=600)
+    tools = [{"type": "function", "function": t} for t in TOOLS]; msgs = [{"role": "user", "content": task}]
+    while box.left() > 0 and use.usd < budget:
+        try:
+            r = c.chat.completions.create(model=model, messages=msgs, tools=tools, max_tokens=32000)
+        except openai.APIError as e:
+            box.write(kind="error", error=f"{type(e).__name__}: {e}"[:500]); time.sleep(5); continue
+        u = r.usage; det = getattr(u, "prompt_tokens_details", None)
+        use.add(u.prompt_tokens, (getattr(det, "cached_tokens", 0) or 0) if det else 0, max(u.completion_tokens, u.total_tokens - u.prompt_tokens))
+        m = r.choices[0].message; box.write(kind="model", text=m.content or "", usage=u.model_dump(), usd=round(use.usd, 4))
+        a = {"role": "assistant", "content": m.content or ""}
+        if m.tool_calls: a["tool_calls"] = [tc.model_dump() for tc in m.tool_calls]
+        msgs.append(a); imgs = []
+        for tc in m.tool_calls or []:
+            try: args = json.loads(tc.function.arguments or "{}")
+            except Exception: args = {}
+            t, img = box.call(tc.function.name, args); msgs.append({"role": "tool", "tool_call_id": tc.id, "content": t})
+            if img: imgs.append({"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(img).decode()}})
+        if imgs: msgs.append({"role": "user", "content": [{"type": "text", "text": "The image(s) you asked to view:"}, *imgs]})
+        if not m.tool_calls:
+            if "DONE" in (m.content or ""): return "model said DONE"
+            msgs.append({"role": "user", "content": "Time is still running." + box.stamp() + " Keep improving the files, or reply DONE if you are finished."})
     return "budget cap" if use.usd >= budget else "time up"
 
 
@@ -288,7 +317,7 @@ def main():
     res.update(model=model, level=a.level, minutes_allowed=a.minutes, seconds_used=secs, ended=end, tool_calls=box.n, model_calls=use.calls,
                tokens={"input": use.inp, "cached": use.cached, "output": use.out}, usd=round(use.usd, 4),
                usd_note="API-equivalent estimate from the CLI, not billed (subscription)" if cc else "API cost at list price",
-               effort="Claude Code default" if cc else a.effort,
+               effort="Claude Code default" if cc else ("model default (none sent)" if a.model == "grok" else a.effort),
                harness={"claude-sub": "Claude Code CLI on a subscription, built-in tools off, same run_python / view_image over MCP", "claude-code": "Claude Code CLI on a subscription (Bash, Read, Write, Edit)"}.get(a.model, "tool loop in run.py"),
                progress=track, outside_references=audit(box))
     out = os.path.join(HERE, "results", a.level, a.model + (("-" + a.tag) if a.tag else "")); shutil.rmtree(out, ignore_errors=True); os.makedirs(out)

@@ -1,0 +1,3 @@
+from groups import *;print(B);cv2.imwrite('b.png',row([0]+rev(B[2])+[1162]+B[1]+rev(B[0])));cv2.imwrite('corners.png',row([34,189,1254,305,583,790,983,368,246,492,-169,914,-625,958,933,1109,1501,1087,956,1324,959,1505]));print(len(upper));
+for i in [34,189,1254,583,790,983,-169,914,956,1109,-625,958,933]:
+ p=get(i);a=(p.max(2)<90);print(i,[(j,np.where(a[j])[0][[0,-1]].tolist()) for j in [0,8,15,16,160,304,313,319] if a[j].any()])

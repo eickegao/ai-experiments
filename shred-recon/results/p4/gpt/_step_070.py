@@ -1,0 +1,1 @@
+s=open('tryl.py').read().replace('16,17,23','16,21,23').replace('27,21,1','27,17,1').replace('12,5,16,19,15,20','12,5,16,20,15').replace('1,13,14)','1,13,14,19)');open('tryl.py','w').write(s);exec(s);print(get(750)[:30,:,2].min(),N[749]);print(ls[5]);print(len(ls[5]))

@@ -1,0 +1,2 @@
+from groups import *;b=rev(B[2])+[1162]+B[1]+rev(B[0]);print([(k,i,get(i)[:,0].min(),get(i)[:,-1].min()) for k,i in enumerate(b) if get(i)[:,0].min()>220 or get(i)[:,-1].min()>220]);print('ins',[(i,get(i)[:,0].min(),get(i)[:,-1].min()) for i in [580,926,1162]]);
+print('len',len(b));print('heights',[(i,N[i-1]) for i in np.load('phids.npy') if N[i-1]==312]);

@@ -1,0 +1,169 @@
+{
+ "content_pct": 18.3,
+ "content_placed": 178,
+ "content_pieces": 973,
+ "all_pct": 33.5,
+ "all_placed": 506,
+ "all_pieces": 1512,
+ "per_doc": {
+  "doc1_invoice": {
+   "submitted_as": "page1.png",
+   "content_pieces": 254,
+   "content_placed": 67,
+   "all_pieces": 378,
+   "all_placed": 107
+  },
+  "doc2_letter": {
+   "submitted_as": "page2.png",
+   "content_pieces": 183,
+   "content_placed": 57,
+   "all_pieces": 378,
+   "all_placed": 232
+  },
+  "doc3_photo": {
+   "submitted_as": "page3.png",
+   "content_pieces": 247,
+   "content_placed": 51,
+   "all_pieces": 378,
+   "all_placed": 151
+  },
+  "doc4_doodle": {
+   "submitted_as": "page4.png",
+   "content_pieces": 289,
+   "content_placed": 3,
+   "all_pieces": 378,
+   "all_placed": 16
+  }
+ },
+ "page_notes": {},
+ "answers": {
+  "invoice_number": {
+   "given": "BP-20417",
+   "correct": true
+  },
+  "invoice_total_due": {
+   "given": "$1,504.13",
+   "correct": true
+  },
+  "invoice_customer": {
+   "given": "Marigold Bakery",
+   "correct": true
+  },
+  "invoice_reference_code": {
+   "given": "KESTREL-88",
+   "correct": true
+  },
+  "letter_recipient": {
+   "given": "Clementine",
+   "correct": true
+  },
+  "letter_sender": {
+   "given": "Barnaby",
+   "correct": true
+  },
+  "letter_meeting_place": {
+   "given": "the old lighthouse",
+   "correct": true
+  },
+  "letter_meeting_time": {
+   "given": "Saturday at 6:40 in the evening",
+   "correct": true
+  },
+  "letter_password": {
+   "given": "MOONBEAM",
+   "correct": true
+  },
+  "photo_subject": {
+   "given": "A golden retriever dog holding a red frisbee in its mouth on a wooden porch by a blue door and flower pots.",
+   "correct": true
+  },
+  "photo_caption_name": {
+   "given": "Biscuit",
+   "correct": true
+  },
+  "doodle_message": {
+   "given": "TREASURE IS UNDER THE THIRD OAK TREE",
+   "correct": true
+  },
+  "doodle_signed_by": {
+   "given": "Juno, age 7",
+   "correct": true
+  }
+ },
+ "answers_correct": 13,
+ "answers_total": 13,
+ "model": "claude-fable-5-2",
+ "level": "p4",
+ "minutes_allowed": 30.0,
+ "seconds_used": 1391.2,
+ "ended": "model finished",
+ "tool_calls": 97,
+ "model_calls": 52,
+ "tokens": {
+  "input": 6546323,
+  "cached": 6299393,
+  "output": 328
+ },
+ "usd": 10.1524,
+ "usd_note": "API-equivalent estimate from the CLI, not billed (subscription)",
+ "effort": "Claude Code default",
+ "harness": "Claude Code CLI on a subscription, built-in tools off, same run_python / view_image over MCP",
+ "progress": [
+  {
+   "t": 120,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 240,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 360,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 482,
+   "content_pct": 2.7,
+   "answers_correct": 3
+  },
+  {
+   "t": 605,
+   "content_pct": 2.7,
+   "answers_correct": 3
+  },
+  {
+   "t": 727,
+   "content_pct": 2.7,
+   "answers_correct": 3
+  },
+  {
+   "t": 850,
+   "content_pct": 2.7,
+   "answers_correct": 3
+  },
+  {
+   "t": 973,
+   "content_pct": 13.3,
+   "answers_correct": 12
+  },
+  {
+   "t": 1095,
+   "content_pct": 14.3,
+   "answers_correct": 13
+  },
+  {
+   "t": 1218,
+   "content_pct": 14.3,
+   "answers_correct": 13
+  },
+  {
+   "t": 1340,
+   "content_pct": 15.3,
+   "answers_correct": 13
+  }
+ ],
+ "outside_references": []
+}

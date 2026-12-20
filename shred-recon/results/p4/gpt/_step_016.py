@@ -1,0 +1,1 @@
+from common import *;nu=np.load('nu.npy');f=other[(nu[other-1]<=195)&((P[other-1,:,:,0]<210).mean((1,2))>.5)];print(len(f));show(f,'q',32,.8)

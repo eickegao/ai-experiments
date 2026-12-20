@@ -1,0 +1,1 @@
+s=open('tryl.py').read().replace('16,21,23','16,17,21,23').replace('27,17,1','27,1').replace('12,5,16,20','12,5,16,19,20').replace('1,13,14,19)','1,13,14)');open('tryl.py','w').write(s);exec(s);print([i for i in un if (np.median(get(i)[:,:,1],axis=0)<230).any()]);print([len(r) for r in rows]);print((get(976)[:,:,1]<230).sum(0))

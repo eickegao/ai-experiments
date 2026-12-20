@@ -1,0 +1,1 @@
+from tryl import *;cv2.imwrite('h.png',np.vstack([row([-1473,411,1117,-639])[-80:],row([-535,-1127,1141,640])[:80]]))

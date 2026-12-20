@@ -1,0 +1,3 @@
+from common import *
+imgs=np.load('inverted.npy');a=imgs[1];print(np.median(a[:,204:212],axis=0));print(a[320,200:212]);print(np.median(a[1895:1925,1370:1430],axis=(0,1)))
+print([(i,np.median(imgs[2,i],axis=0)) for i in range(2047,2059)]);p=imgs[0];print(np.where(p[500,:,0]<180)[0][[0,-1]]);print(p[500,249:258]);print(p[500,1470:1479]);print(np.where(p[:,350,0]<250)[0][[0,-1]]);print(np.where(p[:,1150,0]<250)[0][[0,-1]])

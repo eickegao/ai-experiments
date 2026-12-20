@@ -1,0 +1,4 @@
+open('extract.py','w').write('''import cv2,numpy as np
+a=cv2.imread('tray.png'); b,g,r=cv2.split(a); d=cv2.subtract(r,b); e=cv2.subtract(g,b); m=((d<60)|(d>99)|(np.abs(e.astype('int16')-d.astype('int16')*.49)>1.1)).astype('uint8');
+cs=cv2.findContours(m,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)[0];print(len(cs));rects=[cv2.minAreaRect(c) for c in cs if cv2.contourArea(c)>100];print(len(rects));print(np.percentile([sorted(t[1]) for t in rects],[0,1,2,5,10,15,25,50,75,90,99,100],axis=0)); print([t for t in rects if abs(min(t[1])-32)>1 or not 310<max(t[1])<321][:20])
+''');exec(open('extract.py').read())

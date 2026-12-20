@@ -7,6 +7,7 @@ claude-fable-5-2 over the API: 8.00 / 0.20 cache read / 40.00, cache writes 1.25
 recorded in poker-table on 2026-11-17). The claude-sub / claude-code side runs go through a Claude subscription: nothing
 is billed per token and the CLI's own API-equivalent estimate is recorded instead."""
 PRICES = {
+    "grok-4.7": (2.00, 0.50, 6.00),   # api.x.ai/v1/language-models, read 2026-12-20 (image input billed like text)
     "gpt-6.3-astra": (8.00, 0.40, 40.00),
     "gemini-4-argon": (4.00, 0.20, 20.00),
     "deepseek-v4-pro": (9.0 / 7.1, 0.30 / 7.1, 27.0 / 7.1),

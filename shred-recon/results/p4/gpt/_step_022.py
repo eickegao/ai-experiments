@@ -1,0 +1,2 @@
+open('common.py','a').write('''nu=np.load('nu.npy');photo=np.r_[other[nu[other-1]>500],957,1053,1291];rest=np.setdiff1d(other,photo)
+''');from common import *;side=[int(i) for i in rest if np.sum(get(i)[:,4:28]<244)<20 and np.sum(get(i)<220)>70];print(side);show(side,'side',22);bot=rest[N[rest-1]==312];print(len(bot));show([i for i in bot if np.sum(get(i)<240)>30],'bot',32,.92)

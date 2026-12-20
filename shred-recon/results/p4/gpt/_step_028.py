@@ -1,0 +1,1 @@
+from common import *;cv2.imwrite('sm.png',cv2.resize(cv2.imread('page1.png'),(864,1116))); b=rest[N[rest-1]==312];show([int(i) for i in b if np.sum(get(i)[15:-15]<220)>0 and (np.max(np.ptp(get(i)[15:-15],axis=2))<45 or i in [96])],'bp',17);

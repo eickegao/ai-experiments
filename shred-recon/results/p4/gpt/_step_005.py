@@ -1,0 +1,1 @@
+s=open('extract.py').read().replace('d<60','d<52').replace('>1.1','>1.5').replace('cs=cv','m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((4,4),np.uint8),anchor=(1,1));cs=cv');exec(s);print(sum(max(t[1])>=310 for t in rects))

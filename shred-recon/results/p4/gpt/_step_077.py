@@ -1,0 +1,1 @@
+from tryl import *;h=[i for l in ls for i in l if np.sum((get(i)[:,:,1]<110)&(get(i)[:,:,2]>160))>20];print(h);show(h,'heart',12)

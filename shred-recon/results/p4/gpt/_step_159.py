@@ -1,0 +1,3 @@
+from dr import *;print('x1 vs x0');print('b top',edges(b)[2]);print('t20',edges(chain(-20)));print('t13',edges(chain(-13)));print('t24',edges(chain(-24,29)));print('r1',edges(X[4])[:2]);
+for j in [0,1]:print(j,edges(X[j])[3][-10:]);
+cv2.imwrite('more.png',np.vstack([row(chain(-24,29,[0],32,[0],93,[0],46,47)),row(chain(53,17,-94,[0,0],-37,-1 if False else [453,1507,-742])),row(chain(-13,-20,[0,0]))]))

@@ -1,0 +1,2 @@
+s=open('draft.py').read().replace('X[1][:-1]+[453]','X[1]').replace('put(4,35,rev(T[11]))','put(4,35,rev(T[11])+[453])').replace('def fill():','put(0,48,chain(-29,24));put(2,0,[368,246,492]);put(1,0,[1505]);\ndef fill():').replace('show(left,\'left\',20)','');open('draf2.py','w').write(s);exec(s)
+print(L[3]);print(L[4]);
