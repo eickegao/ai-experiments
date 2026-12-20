@@ -1,0 +1,15 @@
+{
+  "invoice_number": "",
+  "invoice_total_due": "",
+  "invoice_customer": "",
+  "invoice_reference_code": "",
+  "letter_recipient": "",
+  "letter_sender": "",
+  "letter_meeting_place": "",
+  "letter_meeting_time": "",
+  "letter_password": "",
+  "photo_subject": "A light-colored dog in front of a house with gray horizontal siding and a blue door.",
+  "photo_caption_name": "",
+  "doodle_message": "",
+  "doodle_signed_by": ""
+}

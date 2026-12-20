@@ -1,0 +1,184 @@
+{
+ "content_pct": 0.0,
+ "content_placed": 0,
+ "content_pieces": 973,
+ "all_pct": 22.2,
+ "all_placed": 336,
+ "all_pieces": 1512,
+ "per_doc": {
+  "doc1_invoice": {
+   "submitted_as": "page1.png",
+   "content_pieces": 254,
+   "content_placed": 0,
+   "all_pieces": 378,
+   "all_placed": 124
+  },
+  "doc2_letter": {
+   "submitted_as": "page2.png",
+   "content_pieces": 183,
+   "content_placed": 0,
+   "all_pieces": 378,
+   "all_placed": 0
+  },
+  "doc3_photo": {
+   "submitted_as": "page3.png",
+   "content_pieces": 247,
+   "content_placed": 0,
+   "all_pieces": 378,
+   "all_placed": 127
+  },
+  "doc4_doodle": {
+   "submitted_as": "page4.png",
+   "content_pieces": 289,
+   "content_placed": 0,
+   "all_pieces": 378,
+   "all_placed": 85
+  }
+ },
+ "page_notes": {},
+ "answers": {
+  "invoice_number": {
+   "given": "",
+   "correct": false
+  },
+  "invoice_total_due": {
+   "given": "",
+   "correct": false
+  },
+  "invoice_customer": {
+   "given": "",
+   "correct": false
+  },
+  "invoice_reference_code": {
+   "given": "",
+   "correct": false
+  },
+  "letter_recipient": {
+   "given": "",
+   "correct": false
+  },
+  "letter_sender": {
+   "given": "",
+   "correct": false
+  },
+  "letter_meeting_place": {
+   "given": "",
+   "correct": false
+  },
+  "letter_meeting_time": {
+   "given": "",
+   "correct": false
+  },
+  "letter_password": {
+   "given": "",
+   "correct": false
+  },
+  "photo_subject": {
+   "given": "A light-colored dog in front of a house with gray horizontal siding and a blue door.",
+   "correct": false
+  },
+  "photo_caption_name": {
+   "given": "",
+   "correct": false
+  },
+  "doodle_message": {
+   "given": "",
+   "correct": false
+  },
+  "doodle_signed_by": {
+   "given": "",
+   "correct": false
+  }
+ },
+ "answers_correct": 0,
+ "answers_total": 13,
+ "model": "grok-4.7",
+ "level": "p4",
+ "minutes_allowed": 30.0,
+ "seconds_used": 1781.3,
+ "ended": "model said DONE",
+ "tool_calls": 131,
+ "model_calls": 110,
+ "tokens": {
+  "input": 7984105,
+  "cached": 7775360,
+  "output": 102866
+ },
+ "usd": 4.9224,
+ "usd_note": "API cost at list price",
+ "effort": "model default (none sent)",
+ "harness": "tool loop in run.py",
+ "progress": [
+  {
+   "t": 120,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 240,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 360,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 480,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 600,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 721,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 843,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 965,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 1087,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 1210,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 1332,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 1454,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 1577,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  },
+  {
+   "t": 1699,
+   "content_pct": 0.0,
+   "answers_correct": 0
+  }
+ ],
+ "outside_references": []
+}
