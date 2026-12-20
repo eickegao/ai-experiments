@@ -1,0 +1,1 @@
+from p1 import *;from p2 import *;do.remove(61);ds=[i for i in short if i not in letter+[abs(j) for j in foot+cap]+[317] and ps[i][2:-2,2:-2].min()<240];print(ds,len(ds));grid(do,18,72,'do.png');grid(ds,18,82,'ds.png',312)

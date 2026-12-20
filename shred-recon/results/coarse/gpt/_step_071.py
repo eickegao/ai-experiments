@@ -1,0 +1,1 @@
+s=open('make.py').read().replace('ps={}; bad=[]','ps={}; bad=[];meta={}').replace(' ps[len(ps)+1]=crop(p,t,h)',' meta[len(meta)+1]=p,t,h').split(' if i>=348')[0]+"pickle.dump(meta,open('meta','wb'))\n";exec(s)

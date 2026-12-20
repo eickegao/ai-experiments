@@ -1,0 +1,1 @@
+from quality import *;i=19;A,b=matobs(i);z=rec[i].reshape(-1,3);d,k=KD(pal).query(z);p=pal[k].astype('float32');u=np.clip(A@p,0,255)-b;m=abs(u).max(1)>6;print(np.percentile(u[m],[1,5,50,95,99],axis=0));l=A.T@u;idx=np.argsort(abs(l).max(1))[-12:];print(np.c_[idx//96,idx%96,z[idx],p[idx],l[idx]].round(2));print(np.unique(p,axis=0,return_counts=True))

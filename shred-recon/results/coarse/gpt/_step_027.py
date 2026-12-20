@@ -1,0 +1,1 @@
+from p1 import *;x=np.array([ps[i][-2].astype(float) for i in photo[-1]]);y=np.array([ps[i][1] for i in cap]);d=abs(x[:,None]-y).mean((2,3));print(d.round().astype(int));print([cap[k] for k in np.argmin(d,1)])

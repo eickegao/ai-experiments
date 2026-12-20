@@ -1,0 +1,1 @@
+from p4 import *;vcheck([57]+E+D+B);grid([57]+E+B+A+F+D,18,70,'test.png')

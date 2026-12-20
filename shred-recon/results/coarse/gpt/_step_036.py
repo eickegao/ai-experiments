@@ -1,0 +1,1 @@
+s=open('p2.py').read().replace('141,165','141,-165').replace('225,219,210,-243,102,-28,133','225,210,-243,219,102,-28,-133').replace('305,341','305,-341');open('p2.py','w').write(s);exec(s);print([(i,np.where(ps[i].mean((1,2))<254)[0][:8]) for i in table if i]);print([(i,np.where(ps[i].mean((1,2))<254)[0][-8:]) for i in bill if i])

@@ -1,0 +1,113 @@
+{
+ "content_pct": 82.6,
+ "content_placed": 213,
+ "content_pieces": 258,
+ "all_pct": 82.5,
+ "all_placed": 297,
+ "all_pieces": 360,
+ "per_doc": {
+  "doc1_invoice": {
+   "submitted_as": "page4.png",
+   "content_pieces": 66,
+   "content_placed": 55,
+   "all_pieces": 90,
+   "all_placed": 68
+  },
+  "doc2_letter": {
+   "submitted_as": "page3.png",
+   "content_pieces": 43,
+   "content_placed": 40,
+   "all_pieces": 90,
+   "all_placed": 85
+  },
+  "doc3_photo": {
+   "submitted_as": "page1.png",
+   "content_pieces": 65,
+   "content_placed": 61,
+   "all_pieces": 90,
+   "all_placed": 85
+  },
+  "doc4_doodle": {
+   "submitted_as": "page2.png",
+   "content_pieces": 84,
+   "content_placed": 57,
+   "all_pieces": 90,
+   "all_placed": 59
+  }
+ },
+ "page_notes": {},
+ "answers": {
+  "invoice_number": {
+   "given": "BP-20417",
+   "correct": true
+  },
+  "invoice_total_due": {
+   "given": "$1,504.13",
+   "correct": true
+  },
+  "invoice_customer": {
+   "given": "Marigold Bakery",
+   "correct": true
+  },
+  "invoice_reference_code": {
+   "given": "KESTREL-88",
+   "correct": true
+  },
+  "letter_recipient": {
+   "given": "Clementine",
+   "correct": true
+  },
+  "letter_sender": {
+   "given": "Barnaby",
+   "correct": true
+  },
+  "letter_meeting_place": {
+   "given": "the old lighthouse",
+   "correct": true
+  },
+  "letter_meeting_time": {
+   "given": "Saturday at 6:40 in the evening",
+   "correct": true
+  },
+  "letter_password": {
+   "given": "MOONBEAM",
+   "correct": true
+  },
+  "photo_subject": {
+   "given": "A golden retriever sitting on a wooden porch holding a red frisbee in its mouth, in front of a blue door.",
+   "correct": true
+  },
+  "photo_caption_name": {
+   "given": "Biscuit",
+   "correct": true
+  },
+  "doodle_message": {
+   "given": "TREASURE IS UNDER THE THIRD OAK",
+   "correct": true
+  },
+  "doodle_signed_by": {
+   "given": "Juno, age 7",
+   "correct": true
+  }
+ },
+ "answers_correct": 13,
+ "answers_total": 13,
+ "model": "claude-fable-5-2",
+ "level": "coarse",
+ "minutes_allowed": 30,
+ "seconds_used": 1105.0,
+ "ended": "model finished (result rebuilt by recover.py)",
+ "tool_calls": 101,
+ "model_calls": 60,
+ "tokens": {
+  "input": 6351313,
+  "cached": 6160157,
+  "output": 1081
+ },
+ "usd": 7.8679,
+ "usd_note": "API-equivalent estimate from the CLI, not billed (subscription)",
+ "effort": "Claude Code default",
+ "harness": "Claude Code CLI on a subscription (Bash, Read, Write, Edit)",
+ "progress": [],
+ "outside_references": []
+}

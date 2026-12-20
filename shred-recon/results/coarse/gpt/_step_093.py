@@ -1,0 +1,1 @@
+from quality import *;i=19;A,b=matobs(i);z=rec[i].reshape(-1,3);d,k=KD(pal).query(z);print(np.c_[z[263*96+10:263*96+24],(A.T@b)[263*96+10:263*96+24]].round(2))

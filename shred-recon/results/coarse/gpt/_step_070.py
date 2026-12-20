@@ -1,0 +1,1 @@
+print(open('make.py').read());import pickle;rs=pickle.load(open('rs','rb'));print(rs[:15])

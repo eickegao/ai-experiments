@@ -1,0 +1,1 @@
+from sets import *;print([(i,np.where((ps[i][:,5:-5,0].astype(float).mean(1)<232))[0][:10]) for i in letter[:20]]);print(ps[4][10:25,20])

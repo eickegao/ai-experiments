@@ -1,0 +1,1 @@
+s=open('extract.py').read().replace('r-b<66','r-b<48').replace('r<145','r<91').replace('>21','>37').replace('g-b<23','g-b<10').replace('r-g<28','r-g<14').replace('(4,4)','(3,3)');open('extract.py','w').write(s);exec(s)

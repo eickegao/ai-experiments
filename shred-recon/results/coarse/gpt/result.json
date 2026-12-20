@@ -1,0 +1,113 @@
+{
+ "content_pct": 99.2,
+ "content_placed": 256,
+ "content_pieces": 258,
+ "all_pct": 98.6,
+ "all_placed": 355,
+ "all_pieces": 360,
+ "per_doc": {
+  "doc1_invoice": {
+   "submitted_as": "page2.png",
+   "content_pieces": 66,
+   "content_placed": 66,
+   "all_pieces": 90,
+   "all_placed": 90
+  },
+  "doc2_letter": {
+   "submitted_as": "page3.png",
+   "content_pieces": 43,
+   "content_placed": 41,
+   "all_pieces": 90,
+   "all_placed": 85
+  },
+  "doc3_photo": {
+   "submitted_as": "page1.png",
+   "content_pieces": 65,
+   "content_placed": 65,
+   "all_pieces": 90,
+   "all_placed": 90
+  },
+  "doc4_doodle": {
+   "submitted_as": "page4.png",
+   "content_pieces": 84,
+   "content_placed": 84,
+   "all_pieces": 90,
+   "all_placed": 90
+  }
+ },
+ "page_notes": {},
+ "answers": {
+  "invoice_number": {
+   "given": "BP-20417",
+   "correct": true
+  },
+  "invoice_total_due": {
+   "given": "$1,504.13",
+   "correct": true
+  },
+  "invoice_customer": {
+   "given": "Marigold Bakery",
+   "correct": true
+  },
+  "invoice_reference_code": {
+   "given": "KESTREL-88",
+   "correct": true
+  },
+  "letter_recipient": {
+   "given": "Clementine",
+   "correct": true
+  },
+  "letter_sender": {
+   "given": "Barnaby",
+   "correct": true
+  },
+  "letter_meeting_place": {
+   "given": "the old lighthouse",
+   "correct": true
+  },
+  "letter_meeting_time": {
+   "given": "Saturday at 6:40 in the evening",
+   "correct": true
+  },
+  "letter_password": {
+   "given": "MOONBEAM",
+   "correct": true
+  },
+  "photo_subject": {
+   "given": "A golden retriever named Biscuit sits on a wooden porch in front of a blue door holding a red frisbee in its mouth.",
+   "correct": true
+  },
+  "photo_caption_name": {
+   "given": "Biscuit",
+   "correct": true
+  },
+  "doodle_message": {
+   "given": "TREASURE IS UNDER THE THIRD OAK TREE",
+   "correct": true
+  },
+  "doodle_signed_by": {
+   "given": "Juno, age 7",
+   "correct": true
+  }
+ },
+ "answers_correct": 13,
+ "answers_total": 13,
+ "model": "gpt-6.3-astra",
+ "level": "coarse",
+ "minutes_allowed": 30,
+ "seconds_used": 552.6,
+ "ended": "recovered from the working directory",
+ "tool_calls": 98,
+ "model_calls": 100,
+ "tokens": {
+  "input": 6235198,
+  "cached": 6106852,
+  "output": 18877
+ },
+ "usd": 4.2246,
+ "usd_note": "API cost at list price",
+ "effort": "medium",
+ "harness": "tool loop in run.py",
+ "progress": [],
+ "outside_references": []
+}

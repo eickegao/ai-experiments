@@ -1,0 +1,1 @@
+from sets import *;print([(i,round(ps[i][1:5].mean()),round(ps[i][-5:-1].mean())) for i in short if i not in letter])

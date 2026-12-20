@@ -3,9 +3,9 @@
 
   python3 run.py --model gpt|gemini|deepseek|claude|dry [--level coarse] [--minutes 30] [--budget 6] [--effort medium]
 
-gpt / gemini / deepseek run in the small tool loop below (run_python, view_image) over their APIs.
-claude runs through the Claude Code CLI on a Claude subscription with its built-in tools off and the same two tools
-served over MCP (mcp_tools.py); claude-code is the same CLI with its own tools (Bash, Read, Write, Edit).
+gpt / gemini / claude are the line-up: same loop, same two tools, each over its vendor's API.
+claude-sub is the Claude Code CLI on a Claude subscription with its built-in tools off and the same two tools served
+over MCP (mcp_tools.py); claude-code is the same CLI with its own tools (Bash, Read, Write, Edit). Both are side runs.
 deepseek-v4-pro takes no image input, so it gets run_python only (kept for reference, not in the line-up).
 dry needs no key: it writes blank pages through the same tool path.
 
@@ -21,7 +21,7 @@ from task import prompt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PY = os.environ.get("SHRED_PY") or os.path.expanduser("~/.cache/shredbench/venv/bin/python")   # kept outside the repo so its path gives nothing away
-MODELS = {"gpt": "gpt-6.3-astra", "gemini": "gemini-4-argon", "deepseek": "deepseek-v4-pro", "claude": "claude-fable-5-2", "claude-code": "claude-fable-5-2", "dry": "dry"}
+MODELS = {"gpt": "gpt-6.3-astra", "gemini": "gemini-4-argon", "deepseek": "deepseek-v4-pro", "claude": "claude-fable-5-2", "claude-sub": "claude-fable-5-2", "claude-code": "claude-fable-5-2", "dry": "dry"}
 Image.MAX_IMAGE_PIXELS = None
 TOOLS = [
     {"name": "run_python", "description": "Run a Python script in the working directory (180 s limit per call). Returns stdout and stderr, truncated. State does not persist between calls: save what you need to files.",
@@ -154,7 +154,34 @@ def run_deepseek(box, task, model, effort, budget, use):
     return "budget cap" if use.usd >= budget else "time up"
 
 
-def run_claude(box, task, model, effort, budget, use, native=False):
+def run_claude(box, task, model, effort, budget, use):
+    """Anthropic Messages API, same loop and tools as the others; view_image results come back as an image block
+    inside the tool result. The conversation prefix is cached (top-level cache_control)."""
+    import anthropic
+    c = anthropic.Anthropic(timeout=900); tools = [{"name": t["name"], "description": t["description"], "input_schema": t["parameters"]} for t in TOOLS]
+    msgs = [{"role": "user", "content": task}]
+    while box.left() > 0 and use.usd < budget:
+        with c.messages.stream(model=model, max_tokens=32000, tools=tools, messages=msgs, output_config={"effort": effort}, cache_control={"type": "ephemeral"}) as st:
+            r = st.get_final_message()
+        u = r.usage; cr, cw = u.cache_read_input_tokens or 0, u.cache_creation_input_tokens or 0
+        use.inp += u.input_tokens + cr + cw; use.cached += cr; use.out += u.output_tokens; use.calls += 1
+        use.usd += (u.input_tokens * 8.00 + cw * 8.00 * 1.25 + cr * 0.20 + u.output_tokens * 40.00) / 1e6
+        text = "".join(b.text for b in r.content if b.type == "text"); box.write(kind="model", text=text, usage=u.model_dump(mode="json"), stop=r.stop_reason, usd=round(use.usd, 4))
+        msgs.append({"role": "assistant", "content": r.content}); out = []
+        for b in r.content:
+            if b.type != "tool_use": continue
+            t, img = box.call(b.name, dict(b.input or {})); content = [{"type": "text", "text": t}]
+            if img: content.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(img).decode()}})
+            out.append({"type": "tool_result", "tool_use_id": b.id, "content": content})
+        if not out:
+            if r.stop_reason == "refusal": return "refusal"
+            if "DONE" in text: return "model said DONE"
+            out = [{"type": "text", "text": "Time is still running." + box.stamp() + " Keep improving the files, or reply DONE if you are finished."}]
+        msgs.append({"role": "user", "content": out})
+    return "budget cap" if use.usd >= budget else "time up"
+
+
+def run_claude_sub(box, task, model, effort, budget, use, native=False):
     """Claude Code CLI, signed in with a Claude subscription (API key removed from the environment).
     Default: Claude Code's own tools are switched off and it gets the same two tools as the API models (run_python,
     view_image), served by mcp_tools.py from the same Box code. native=True (--model claude-code): Bash, Read, Write, Edit."""
@@ -184,7 +211,7 @@ def run_claude(box, task, model, effort, budget, use, native=False):
 
 
 def run_claude_code(box, task, model, effort, budget, use):
-    return run_claude(box, task, model, effort, budget, use, native=True)
+    return run_claude_sub(box, task, model, effort, budget, use, native=True)
 
 
 def run_dry(box, task, model, effort, budget, use):
@@ -213,6 +240,22 @@ def sheet(d, out):
     im.save(out, quality=85)
 
 
+def slim(o):
+    """Drop inline image data (base64) from a log record; the pictures themselves are files in the same directory."""
+    if isinstance(o, dict): return {k: slim(v) for k, v in o.items()}
+    if isinstance(o, list): return [slim(v) for v in o]
+    return f"<{len(o)} chars omitted>" if isinstance(o, str) and len(o) > 20000 else o
+
+
+def copy_out(src_dir, out):
+    for f in os.listdir(src_dir):
+        p = os.path.join(src_dir, f)
+        if f == "_log.jsonl":
+            with open(os.path.join(out, f), "w") as w:
+                for line in open(p): w.write(json.dumps(slim(json.loads(line)), ensure_ascii=False) + "\n")
+        elif f != "tray.png" and os.path.isfile(p) and os.path.getsize(p) < 30e6: shutil.copy(p, out)
+
+
 def audit(box):
     """Words in tool calls that point outside the working directory or at the network (to be read by a human)."""
     bad = set()
@@ -231,7 +274,7 @@ def main():
         if "=" in line and not line.startswith("#"): k, v = line.strip().split("=", 1); os.environ.setdefault(k, v.strip('"'))
     model = MODELS[a.model]; truth = json.load(open(os.path.join(HERE, "out", a.level, "truth.json")))
     box = Box(a.level, a.model, a.minutes); use = Usage(model)
-    cc = a.model.startswith("claude")
+    cc = a.model in ("claude-sub", "claude-code")
     how = HOW_BLIND if a.model == "deepseek" else HOW_API
     if a.model == "claude-code":
         how = "Tools: Bash, Read (also shows you images), Write, Edit. Check the clock with `date`; you started at " + time.strftime("%H:%M:%S") + f" and must be done by {time.strftime('%H:%M:%S', time.localtime(box.deadline))} local time, when the session is cut off."
@@ -246,13 +289,11 @@ def main():
                tokens={"input": use.inp, "cached": use.cached, "output": use.out}, usd=round(use.usd, 4),
                usd_note="API-equivalent estimate from the CLI, not billed (subscription)" if cc else "API cost at list price",
                effort="Claude Code default" if cc else a.effort,
-               harness={"claude": "Claude Code CLI on a subscription, built-in tools off, same run_python / view_image over MCP", "claude-code": "Claude Code CLI on a subscription (Bash, Read, Write, Edit)"}.get(a.model, "tool loop in run.py"),
+               harness={"claude-sub": "Claude Code CLI on a subscription, built-in tools off, same run_python / view_image over MCP", "claude-code": "Claude Code CLI on a subscription (Bash, Read, Write, Edit)"}.get(a.model, "tool loop in run.py"),
                progress=track, outside_references=audit(box))
     out = os.path.join(HERE, "results", a.level, a.model + (("-" + a.tag) if a.tag else "")); shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
-    box.log.close()
-    for f in os.listdir(box.dir):
-        if f != "tray.png": shutil.copy(os.path.join(box.dir, f), out)
-    json.dump(res, open(os.path.join(out, "result.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(res, open(os.path.join(out, "result.json"), "w"), indent=1, ensure_ascii=False); box.log.close()
+    copy_out(box.dir, out)
     print(f"{model} [{a.level}] {end}: pieces {res['content_placed']}/{res['content_pieces']} = {res['content_pct']}%, answers {res['answers_correct']}/{res['answers_total']}, "
           f"{secs:.0f} s, {box.n} tool calls, ${use.usd:.2f} -> {out}")
 

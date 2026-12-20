@@ -3,8 +3,9 @@ gpt-6.3-astra: developers.openai.com/api/docs/pricing, standard tier, read 2026-
 are billed at the long-context rate (16.00 / 0.80 / 60.00) for the whole request.
 gemini-4-argon: aistudio.google.com/docs/pricing as of 2026-12-01. deepseek-v4-pro: CNY 9 / 0.30 / 27 per 1M at peak,
 half off-peak; converted at 7.1 CNY/USD and charged here at the PEAK rate, so the figure is an upper bound.
-claude-fable-5-2 ran on a Claude subscription through the Claude Code CLI: nothing was billed per token; the CLI's own
-API-equivalent estimate is recorded instead."""
+claude-fable-5-2 over the API: 8.00 / 0.20 cache read / 40.00, cache writes 1.25x input (computed in run.py; price as
+recorded in poker-table on 2026-11-17). The claude-sub / claude-code side runs go through a Claude subscription: nothing
+is billed per token and the CLI's own API-equivalent estimate is recorded instead."""
 PRICES = {
     "gpt-6.3-astra": (8.00, 0.40, 40.00),
     "gemini-4-argon": (4.00, 0.20, 20.00),

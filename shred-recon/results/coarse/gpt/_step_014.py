@@ -1,0 +1,1 @@
+s=open('util.py').read().replace('==248','==238');open('util.py','w').write(s);from util import *;other=[i for i in long if i not in letter];print(len(other));grid(other[:108],18,47,'a.jpg');grid(other[108:],18,47,'b.jpg');grid([i for i in short if i not in letter],18,80,'s.jpg',312)

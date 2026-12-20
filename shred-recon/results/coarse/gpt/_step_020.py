@@ -1,0 +1,1 @@
+from sets import *;grid(ph,14,69);print(len(letter));print([i for i in ids if i not in letter+do+ph+inv+short]);print([i for i in long if i in letter and i in do+ph])

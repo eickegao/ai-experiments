@@ -2,3 +2,13 @@ out/*/tray.png
 __pycache__/
 results/*/*-smoke/
 runs/
+# results: keep the deliverables, logs, scripts and snapshots; drop the models' scratch files
+results/*/*/*
+!results/*/*/result.json
+!results/*/*/_log.jsonl
+!results/*/*/page?.png
+!results/*/*/answers.json
+!results/*/*/_final.jpg
+!results/*/*/_snap_*.jpg
+!results/*/*/_step_*.py
+results/*/dry/
