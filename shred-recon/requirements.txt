@@ -1,0 +1,9 @@
+numpy
+pillow
+scipy
+opencv-python-headless
+scikit-image
+pytesseract
+openai
+google-genai
+mcp

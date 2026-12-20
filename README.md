@@ -16,6 +16,7 @@ A public log of the AI experiments we run for our YouTube channels. Every experi
 | [`savanna-sandbox/`](savanna-sandbox/) ([中文](savanna-sandbox/README.zh.md)) | How good and how fast is an AI at making a whole game? A god game on a slab of African savanna (herds, a lion pride, two tribes that grow from a campfire to a stone kingdom and go to war, nine god powers), written by Claude Fable 5.2 in one sitting with no art assets. | Demo, under review (2026-11-20) |
 | [`mahjong-table/`](mahjong-table/) ([中文](mahjong-table/README.zh.md)) | Four LLMs (Claude, GPT, Gemini, DeepSeek) play push-down-win mahjong at one table, trash-talking each other out loud in Chinese and English while writing down private thoughts. A rule engine referees; one round of four hands. | Done: GPT-6.2 Astra +10 after dealing in twice, then two self-draws (2026-12-05) |
 | [`poker-table/`](poker-table/) ([中文](poker-table/README.zh.md)) | Four LLMs (Claude, GPT, Gemini, DeepSeek) play 30 hands of no-limit Texas hold'em, trash-talking (and bluffing) out loud in Chinese and English while writing down what they really hold. A rule engine referees. | In progress (2026-12-06) |
+| [`shred-recon/`](shred-recon/) ([中文](shred-recon/README.zh.md)) | Can an AI rebuild shredded paper from one overhead image? Four fictional documents cut to P-4 spec in code (1,512 strips), four models, two tools, 30 minutes. GPT-6.3 Astra placed 94% in 21.6 minutes; Claude and Gemini placed a fifth or less but still read 13 and 12 of the 13 planted facts. | Done (2026-12-20) |
 
 ## Reproducing an experiment
 

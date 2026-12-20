@@ -16,6 +16,7 @@
 | [`savanna-sandbox/`](savanna-sandbox/README.zh.md) | AI 从零做一个完整的游戏，能做多好、多快？非洲草原地块上的上帝游戏（兽群、狮群、两个从篝火发展到石头王城并且会开战的部落、九种神力），由 Claude Fable 5.2 一口气写成，没有任何美术素材。 | 演示版，审核中（2026-11-20） |
 | [`mahjong-table/`](mahjong-table/README.zh.md) | 四个大模型（Claude、GPT、Gemini、DeepSeek）一桌打推倒胡麻将，边打边用中英文互相损，同时写下心里话。规则引擎当裁判，打了一圈四盘。 | 已完成：GPT-6.2 Astra 先点两炮、后连续自摸，+10（2026-12-05） |
 | [`poker-table/`](poker-table/README.zh.md) | 四个大模型（Claude、GPT、Gemini、DeepSeek）一桌打 30 手无限注德州扑克，边打边用中英文互相损、诈唬，同时写下手里真正是什么。规则引擎当裁判。 | 进行中（2026-12-06） |
+| [`shred-recon/`](shred-recon/README.zh.md) | 只给一张俯拍图，AI 能不能把碎纸拼回去？四份虚构文件用程序按 P-4 规格切成 1512 条，四个模型、两个工具、30 分钟。GPT-6.3 Astra 21.6 分钟拼对 94%；Claude 和 Gemini 只拼对两成或更少，13 条关键信息却读对了 13 条和 12 条。 | 已完成（2026-12-20） |
 
 ## 怎么复现
 
