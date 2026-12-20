@@ -1,13 +1,17 @@
 {
- "content_pct": 18.3,
- "content_placed": 178,
+ "content_pct": 21.5,
+ "content_placed": 209,
  "content_pieces": 973,
- "all_pct": 33.5,
- "all_placed": 506,
+ "all_pct": 35.3,
+ "all_placed": 533,
  "all_pieces": 1512,
  "per_doc": {
   "doc1_invoice": {
    "submitted_as": "page1.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 254,
    "content_placed": 67,
    "all_pieces": 378,
@@ -15,6 +19,10 @@
   },
   "doc2_letter": {
    "submitted_as": "page2.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 183,
    "content_placed": 57,
    "all_pieces": 378,
@@ -22,13 +30,21 @@
   },
   "doc3_photo": {
    "submitted_as": "page3.png",
+   "page_shift_pieces": [
+    -1,
+    0
+   ],
    "content_pieces": 247,
-   "content_placed": 51,
+   "content_placed": 82,
    "all_pieces": 378,
-   "all_placed": 151
+   "all_placed": 178
   },
   "doc4_doodle": {
    "submitted_as": "page4.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 289,
    "content_placed": 3,
    "all_pieces": 378,
@@ -165,5 +181,10 @@
    "answers_correct": 13
   }
  ],
- "outside_references": []
+ "outside_references": [],
+ "strict_position_score": {
+  "content_placed": 178,
+  "content_pct": 18.3,
+  "note": "first scoring rule, no whole-page alignment"
+ }
 }

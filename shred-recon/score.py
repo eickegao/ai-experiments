@@ -9,7 +9,10 @@ that piece's box (a rim of TRIM px ignored, best of shifts up to 3 px); d_flat =
 what an empty sheet would score. The piece counts as placed when d_sub <= 0.5 * d_flat + 2. Blank pieces are
 interchangeable, so the headline number is over pieces with visible content only (d_flat > CONTENT_MIN); by
 construction an empty sheet places none of those.
-Submitted pages are matched to originals by the permutation with the highest score.
+Submitted pages are matched to originals by the permutation with the highest score. Before counting, each page is
+lined up with its original by a shift of whole pieces (up to 3 across, 2 down): blank margin pieces are interchangeable,
+so a correct page can come out moved over by a piece, which should not zero it (added 2026-12-20 after GPT's P-4 letter:
+visibly complete, one strip to the right, 9/183 under the strict rule).
 """
 import argparse, itertools, json, math, os, sys
 import numpy as np
@@ -49,6 +52,13 @@ def placed(sub, org, box):
     return best <= 0.5 * flat(o) + 2
 
 
+def moved(a, dx, dy):
+    """The page slid by (dx, dy) px; what slides in is filled with the page's median grey."""
+    out = np.full_like(a, np.median(a)); h, w = a.shape
+    out[max(0, dy):h + min(0, dy), max(0, dx):w + min(0, dx)] = a[max(0, -dy):h + min(0, -dy), max(0, -dx):w + min(0, -dx)]
+    return out
+
+
 def inner(box):
     """Half-resolution box without a TRIM px rim (cut edges pick up tray colour when a piece is rotated back)."""
     x0, y0, x1, y1 = [v // 2 for v in box]
@@ -67,17 +77,24 @@ def score_pages(pages, truth):
     for p in truth["pieces"]:
         x0, y0, x1, y1 = inner(p["box"])
         boxes[p["doc"]].append((p["box"], flat(orgs[p["doc"]][y0:y1, x0:x1]) > CONTENT_MIN))
-    table = {}                                           # (page index, doc) -> (content placed, all placed)
+    sw, sl = truth["strip_mm"][0] * truth["px_per_mm"] // 2, truth["strip_mm"][1] * truth["px_per_mm"] // 2
+    table = {}                                           # (page index, doc) -> (content placed, all placed, shift)
     for i, sub in enumerate(pages):
         for d in DOCS:
-            if sub is None: table[i, d] = (0, 0); continue
-            hit = [(placed(sub, orgs[d], b), c) for b, c in boxes[d]]
-            table[i, d] = (sum(h and c for h, c in hit), sum(h for h, _ in hit))
+            if sub is None: table[i, d] = (0, 0, (0, 0)); continue
+            # blank margin pieces are interchangeable, so a page can come out whole but moved over by a piece or two:
+            # line the page up first (best whole-page match over shifts of whole pieces), then count
+            kx, ky = min(((kx, ky) for kx in range(-3, 4) for ky in range(-2, 3)), key=lambda k: float(np.abs(moved(sub, k[0] * sw, k[1] * sl) - orgs[d]).mean()))
+            cands = []
+            for k in {(0, 0), (kx, ky)}:                 # the aligned page never scores below the page as submitted
+                al = moved(sub, k[0] * sw, k[1] * sl); hit = [(placed(al, orgs[d], b), c) for b, c in boxes[d]]
+                cands.append((sum(h and c for h, c in hit), sum(h for h, _ in hit), k))
+            table[i, d] = max(cands)
     best = max(itertools.permutations(range(4)), key=lambda perm: sum(table[perm[j], DOCS[j]][0] for j in range(4)))
     per = {}
     for j, d in enumerate(DOCS):
-        n_c = sum(c for _, c in boxes[d]); n = len(boxes[d]); got_c, got = table[best[j], d]
-        per[d] = {"submitted_as": f"page{best[j] + 1}.png", "content_pieces": n_c, "content_placed": got_c, "all_pieces": n, "all_placed": got}
+        n_c = sum(c for _, c in boxes[d]); n = len(boxes[d]); got_c, got, shift = table[best[j], d]
+        per[d] = {"submitted_as": f"page{best[j] + 1}.png", "page_shift_pieces": list(shift), "content_pieces": n_c, "content_placed": got_c, "all_pieces": n, "all_placed": got}
     tc, gc = sum(v["content_pieces"] for v in per.values()), sum(v["content_placed"] for v in per.values())
     ta, ga = sum(v["all_pieces"] for v in per.values()), sum(v["all_placed"] for v in per.values())
     return {"content_pct": round(100 * gc / tc, 1), "content_placed": gc, "content_pieces": tc, "all_pct": round(100 * ga / ta, 1), "all_placed": ga, "all_pieces": ta, "per_doc": per}

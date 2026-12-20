@@ -8,6 +8,10 @@
  "per_doc": {
   "doc1_invoice": {
    "submitted_as": "page2.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 66,
    "content_placed": 66,
    "all_pieces": 90,
@@ -15,6 +19,10 @@
   },
   "doc2_letter": {
    "submitted_as": "page3.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 43,
    "content_placed": 41,
    "all_pieces": 90,
@@ -22,6 +30,10 @@
   },
   "doc3_photo": {
    "submitted_as": "page1.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 65,
    "content_placed": 65,
    "all_pieces": 90,
@@ -29,6 +41,10 @@
   },
   "doc4_doodle": {
    "submitted_as": "page4.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 84,
    "content_placed": 84,
    "all_pieces": 90,
@@ -109,5 +125,10 @@
  "effort": "medium",
  "harness": "tool loop in run.py",
  "progress": [],
- "outside_references": []
+ "outside_references": [],
+ "strict_position_score": {
+  "content_placed": 256,
+  "content_pct": 99.2,
+  "note": "first scoring rule, no whole-page alignment"
+ }
 }

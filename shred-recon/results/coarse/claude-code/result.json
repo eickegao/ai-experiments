@@ -8,6 +8,10 @@
  "per_doc": {
   "doc1_invoice": {
    "submitted_as": "page4.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 66,
    "content_placed": 55,
    "all_pieces": 90,
@@ -15,6 +19,10 @@
   },
   "doc2_letter": {
    "submitted_as": "page3.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 43,
    "content_placed": 40,
    "all_pieces": 90,
@@ -22,6 +30,10 @@
   },
   "doc3_photo": {
    "submitted_as": "page1.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 65,
    "content_placed": 61,
    "all_pieces": 90,
@@ -29,6 +41,10 @@
   },
   "doc4_doodle": {
    "submitted_as": "page2.png",
+   "page_shift_pieces": [
+    0,
+    0
+   ],
    "content_pieces": 84,
    "content_placed": 57,
    "all_pieces": 90,
@@ -109,5 +125,10 @@
  "effort": "Claude Code default",
  "harness": "Claude Code CLI on a subscription (Bash, Read, Write, Edit)",
  "progress": [],
- "outside_references": []
+ "outside_references": [],
+ "strict_position_score": {
+  "content_placed": 213,
+  "content_pct": 82.6,
+  "note": "first scoring rule, no whole-page alignment"
+ }
 }

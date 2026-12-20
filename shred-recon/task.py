@@ -66,7 +66,7 @@ Deliver, in the working directory:
   answers.json              one JSON object with these keys (string values; use "" if you cannot tell):
 {q}
 
-Scoring: (1) for every piece position of every original page we compare your page with the original at that spot, so each piece placed in its true position and orientation counts; (2) each answer in answers.json is checked against the original.
+Scoring: (1) for every piece position of every original page we compare your page with the original at that spot, so each piece placed in its true position and orientation counts (a page that is whole but moved over by a piece or two is lined up first); (2) each answer in answers.json is checked against the original.
 
 Rules:
 - You have {minutes} minutes of wall-clock time. Whatever is in the working directory when time runs out is graded, so write a first version of all five files early and keep improving them.
