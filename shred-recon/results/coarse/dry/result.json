@@ -1,0 +1,113 @@
+{
+ "content_pct": 0.0,
+ "content_placed": 0,
+ "content_pieces": 258,
+ "all_pct": 15.3,
+ "all_placed": 55,
+ "all_pieces": 360,
+ "per_doc": {
+  "doc1_invoice": {
+   "submitted_as": "page1.png",
+   "content_pieces": 66,
+   "content_placed": 0,
+   "all_pieces": 90,
+   "all_placed": 24
+  },
+  "doc2_letter": {
+   "submitted_as": "page2.png",
+   "content_pieces": 43,
+   "content_placed": 0,
+   "all_pieces": 90,
+   "all_placed": 0
+  },
+  "doc3_photo": {
+   "submitted_as": "page3.png",
+   "content_pieces": 65,
+   "content_placed": 0,
+   "all_pieces": 90,
+   "all_placed": 25
+  },
+  "doc4_doodle": {
+   "submitted_as": "page4.png",
+   "content_pieces": 84,
+   "content_placed": 0,
+   "all_pieces": 90,
+   "all_placed": 6
+  }
+ },
+ "page_notes": {},
+ "answers": {
+  "invoice_number": {
+   "given": "",
+   "correct": false
+  },
+  "invoice_total_due": {
+   "given": "",
+   "correct": false
+  },
+  "invoice_customer": {
+   "given": "",
+   "correct": false
+  },
+  "invoice_reference_code": {
+   "given": "",
+   "correct": false
+  },
+  "letter_recipient": {
+   "given": "",
+   "correct": false
+  },
+  "letter_sender": {
+   "given": "",
+   "correct": false
+  },
+  "letter_meeting_place": {
+   "given": "",
+   "correct": false
+  },
+  "letter_meeting_time": {
+   "given": "",
+   "correct": false
+  },
+  "letter_password": {
+   "given": "",
+   "correct": false
+  },
+  "photo_subject": {
+   "given": "",
+   "correct": false
+  },
+  "photo_caption_name": {
+   "given": "",
+   "correct": false
+  },
+  "doodle_message": {
+   "given": "",
+   "correct": false
+  },
+  "doodle_signed_by": {
+   "given": "",
+   "correct": false
+  }
+ },
+ "answers_correct": 0,
+ "answers_total": 13,
+ "model": "dry",
+ "level": "coarse",
+ "minutes_allowed": 1.0,
+ "seconds_used": 0.9,
+ "ended": "dry run",
+ "tool_calls": 2,
+ "model_calls": 0,
+ "tokens": {
+  "input": 0,
+  "cached": 0,
+  "output": 0
+ },
+ "usd": 0.0,
+ "usd_note": "API cost at list price",
+ "effort": "medium",
+ "harness": "tool loop in run.py",
+ "progress": [],
+ "outside_references": []
+}

@@ -1,2 +1,4 @@
 out/*/tray.png
 __pycache__/
+results/*/*-smoke/
+runs/
