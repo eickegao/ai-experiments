@@ -1,0 +1,25 @@
+{
+ "doc1_invoice": {
+  "invoice_no": "BP-20417",
+  "total_due": "$1,504.13",
+  "customer": "Marigold Bakery",
+  "reference_code": "KESTREL-88"
+ },
+ "doc2_letter": {
+  "to": "Clementine",
+  "from": "Barnaby",
+  "place": "the old lighthouse",
+  "time": "Saturday at 6:40 in the evening",
+  "password": "MOONBEAM"
+ },
+ "doc3_photo": {
+  "subject": "a golden retriever holding a red frisbee on a wooden porch",
+  "caption_name": "Biscuit",
+  "caption_rest": "summer 2025, roll 3, frame 14"
+ },
+ "doc4_doodle": {
+  "secret": "TREASURE IS UNDER THE THIRD OAK TREE",
+  "signed": "map by Juno, age 7",
+  "drawing": "a smiling yellow sun"
+ }
+}
