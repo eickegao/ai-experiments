@@ -7,6 +7,7 @@ shredded documents in 20 minutes; we tested that claim with four models. An expe
 [**Build with AI**](https://www.youtube.com/@buildwithai2027) and [**独立营业中**](https://www.youtube.com/@独立营业中);
 more videos at [videodoz.com](https://videodoz.com).
 
+- Full video: [English](https://www.youtube.com/watch?v=jHp6kvzu6nM) · [中文](https://www.youtube.com/watch?v=s3KAgQJEb2Y)
 - Short video: [English](https://www.youtube.com/shorts/KFTcEbatd7g) · [中文](https://www.youtube.com/shorts/BD68D9jocN4)
 
 Status: done (2026-12-20).

@@ -5,6 +5,7 @@
 只给一张俯拍图，AI 能不能把碎纸拼回去？网上有个帖子说 GPT-6.3 Astra 20 分钟拼回了 4 份 P-4 碎纸机绞过的文件，我们找了四个模型来验证。
 这是 [**独立营业中**](https://www.youtube.com/@独立营业中) 和 [**Build with AI**](https://www.youtube.com/@buildwithai2027) 的一个实验，更多视频在 [videodoz.com](https://videodoz.com/zh/)。
 
+- 完整视频：[中文](https://www.youtube.com/watch?v=s3KAgQJEb2Y) · [English](https://www.youtube.com/watch?v=jHp6kvzu6nM)
 - 短视频：[中文](https://www.youtube.com/shorts/BD68D9jocN4) · [English](https://www.youtube.com/shorts/KFTcEbatd7g)
 
 状态：已完成（2026-12-20）。
