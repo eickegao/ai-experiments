@@ -4,8 +4,9 @@
   python3 run.py --model gpt|gemini|deepseek|claude|dry [--level coarse] [--minutes 30] [--budget 6] [--effort medium]
 
 gpt / gemini / deepseek run in the small tool loop below (run_python, view_image) over their APIs.
-claude runs through the Claude Code CLI on a Claude subscription (tools Bash, Read, Write, Edit): a different harness,
-stated in the README. deepseek-v4-pro takes no image input, so it gets run_python only.
+claude runs through the Claude Code CLI on a Claude subscription with its built-in tools off and the same two tools
+served over MCP (mcp_tools.py); claude-code is the same CLI with its own tools (Bash, Read, Write, Edit).
+deepseek-v4-pro takes no image input, so it gets run_python only (kept for reference, not in the line-up).
 dry needs no key: it writes blank pages through the same tool path.
 
 The working directory lives outside the repository (the ground truth is in the repo); afterwards the log is scanned for
@@ -20,7 +21,7 @@ from task import prompt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PY = os.environ.get("SHRED_PY") or os.path.expanduser("~/.cache/shredbench/venv/bin/python")   # kept outside the repo so its path gives nothing away
-MODELS = {"gpt": "gpt-6.3-astra", "gemini": "gemini-4-argon", "deepseek": "deepseek-v4-pro", "claude": "claude-fable-5-2", "dry": "dry"}
+MODELS = {"gpt": "gpt-6.3-astra", "gemini": "gemini-4-argon", "deepseek": "deepseek-v4-pro", "claude": "claude-fable-5-2", "claude-code": "claude-fable-5-2", "dry": "dry"}
 Image.MAX_IMAGE_PIXELS = None
 TOOLS = [
     {"name": "run_python", "description": "Run a Python script in the working directory (180 s limit per call). Returns stdout and stderr, truncated. State does not persist between calls: save what you need to files.",
@@ -33,10 +34,14 @@ HOW_BLIND = "Tool: run_python (your only way to compute and to write files). You
 
 
 class Box:
-    def __init__(self, level, model, minutes):
-        self.dir = tempfile.mkdtemp(prefix=f"shred-{level}-{model}-")
-        shutil.copy(os.path.join(HERE, "out", level, "tray.png"), self.dir)
-        self.t0 = time.time(); self.deadline = self.t0 + minutes * 60; self.n = 0
+    def __init__(self, level, model, minutes, attach=None):
+        if attach:                                       # the MCP tool server joins a box the runner already made
+            self.dir, self.t0, self.deadline = attach
+        else:
+            self.dir = tempfile.mkdtemp(prefix=f"shred-{level}-{model}-")
+            shutil.copy(os.path.join(HERE, "out", level, "tray.png"), self.dir)
+            self.t0 = time.time(); self.deadline = self.t0 + minutes * 60
+        self.n = 0
         self.log = open(os.path.join(self.dir, "_log.jsonl"), "a"); self.lock = threading.Lock()
 
     def left(self): return self.deadline - time.time()
@@ -149,13 +154,20 @@ def run_deepseek(box, task, model, effort, budget, use):
     return "budget cap" if use.usd >= budget else "time up"
 
 
-def run_claude(box, task, model, effort, budget, use):
-    """Claude Code CLI, signed in with a Claude subscription (API key removed from the environment)."""
-    env = {k: v for k, v in os.environ.items() if not k.startswith("ANTHROPIC_")}
-    cmd = ["claude", "-p", task, "--model", model, "--output-format", "stream-json", "--verbose", "--tools", "Bash,Read,Write,Edit",
-           "--allowedTools", "Bash", "Read", "Write", "Edit", "--strict-mcp-config", "--setting-sources", ""]
-    p = subprocess.Popen(cmd, cwd=box.dir, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-    killer = threading.Timer(max(1, box.left()), p.kill); killer.start(); seen, end = set(), "time up (killed)"
+def run_claude(box, task, model, effort, budget, use, native=False):
+    """Claude Code CLI, signed in with a Claude subscription (API key removed from the environment).
+    Default: Claude Code's own tools are switched off and it gets the same two tools as the API models (run_python,
+    view_image), served by mcp_tools.py from the same Box code. native=True (--model claude-code): Bash, Read, Write, Edit."""
+    env = {k: v for k, v in os.environ.items() if not k.startswith("ANTHROPIC_")}; env["MCP_TOOL_TIMEOUT"] = "240000"
+    cmd = ["claude", "-p", task, "--model", model, "--output-format", "stream-json", "--verbose", "--strict-mcp-config", "--setting-sources", ""]
+    if native:
+        cmd += ["--tools", "Bash,Read,Write,Edit", "--allowedTools", "Bash", "Read", "Write", "Edit"]
+    else:
+        cfg = {"mcpServers": {"bench": {"command": PY, "args": [os.path.join(HERE, "mcp_tools.py")],
+                                        "env": {"SHRED_BOX": json.dumps([box.dir, box.t0, box.deadline])}}}}
+        cmd += ["--tools", "", "--mcp-config", json.dumps(cfg), "--allowedTools", "mcp__bench__run_python", "mcp__bench__view_image"]
+    p = subprocess.Popen(cmd, cwd=box.dir, env=env, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    killer = threading.Timer(max(1, box.left()), p.kill); killer.start(); seen, end = set(), "time up (killed)"; calls = 0
     for line in p.stdout:
         try: ev = json.loads(line)
         except Exception: box.write(kind="raw", line=line[:500]); continue
@@ -165,10 +177,14 @@ def run_claude(box, task, model, effort, budget, use):
             if m.get("id") not in seen and u:
                 seen.add(m.get("id")); cr, cw = u.get("cache_read_input_tokens", 0), u.get("cache_creation_input_tokens", 0)
                 use.inp += u.get("input_tokens", 0) + cr + cw; use.cached += cr; use.out += u.get("output_tokens", 0); use.calls += 1
-            box.n += sum(1 for b in m.get("content", []) if b.get("type") == "tool_use")
+            calls += sum(1 for b in m.get("content", []) if b.get("type") == "tool_use")
         if ev.get("type") == "result":
             use.usd = ev.get("total_cost_usd") or 0.0; end = "model finished" if not ev.get("is_error") else f"error: {str(ev.get('result'))[:200]}"
-    p.wait(); killer.cancel(); return end
+    p.wait(); killer.cancel(); box.n = calls; return end
+
+
+def run_claude_code(box, task, model, effort, budget, use):
+    return run_claude(box, task, model, effort, budget, use, native=True)
 
 
 def run_dry(box, task, model, effort, budget, use):
@@ -215,18 +231,22 @@ def main():
         if "=" in line and not line.startswith("#"): k, v = line.strip().split("=", 1); os.environ.setdefault(k, v.strip('"'))
     model = MODELS[a.model]; truth = json.load(open(os.path.join(HERE, "out", a.level, "truth.json")))
     box = Box(a.level, a.model, a.minutes); use = Usage(model)
-    how = HOW_BLIND if a.model == "deepseek" else ("Tools: Bash, Read (also shows you images), Write, Edit. Check the clock with `date`; you started at " + time.strftime("%H:%M:%S") + f" and must be done by {time.strftime('%H:%M:%S', time.localtime(box.deadline))} local time, when the session is cut off." if a.model == "claude" else HOW_API)
+    cc = a.model.startswith("claude")
+    how = HOW_BLIND if a.model == "deepseek" else HOW_API
+    if a.model == "claude-code":
+        how = "Tools: Bash, Read (also shows you images), Write, Edit. Check the clock with `date`; you started at " + time.strftime("%H:%M:%S") + f" and must be done by {time.strftime('%H:%M:%S', time.localtime(box.deadline))} local time, when the session is cut off."
     task = prompt(a.level, truth["strip_mm"], int(a.minutes), PY, how); box.write(kind="task", model=model, effort=a.effort, prompt=task)
     stop, track = threading.Event(), []; threading.Thread(target=watcher, args=(box, a.level, stop, track), daemon=True).start()
     try:
-        end = globals()["run_" + a.model](box, task, model, a.effort, a.budget, use)
+        end = globals()["run_" + a.model.replace("-", "_")](box, task, model, a.effort, a.budget, use)
     except Exception as e:
         end = f"crashed: {type(e).__name__}: {e}"[:600]
     stop.set(); secs = round(time.time() - box.t0, 1); res = score_dir(box.dir, a.level); sheet(box.dir, os.path.join(box.dir, "_final.jpg"))
     res.update(model=model, level=a.level, minutes_allowed=a.minutes, seconds_used=secs, ended=end, tool_calls=box.n, model_calls=use.calls,
                tokens={"input": use.inp, "cached": use.cached, "output": use.out}, usd=round(use.usd, 4),
-               usd_note="API-equivalent estimate from the CLI, not billed (subscription)" if a.model == "claude" else "API cost at list price",
-               effort="Claude Code default" if a.model == "claude" else a.effort, harness="Claude Code CLI (Bash, Read, Write, Edit)" if a.model == "claude" else "tool loop in run.py",
+               usd_note="API-equivalent estimate from the CLI, not billed (subscription)" if cc else "API cost at list price",
+               effort="Claude Code default" if cc else a.effort,
+               harness={"claude": "Claude Code CLI on a subscription, built-in tools off, same run_python / view_image over MCP", "claude-code": "Claude Code CLI on a subscription (Bash, Read, Write, Edit)"}.get(a.model, "tool loop in run.py"),
                progress=track, outside_references=audit(box))
     out = os.path.join(HERE, "results", a.level, a.model + (("-" + a.tag) if a.tag else "")); shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
     box.log.close()
