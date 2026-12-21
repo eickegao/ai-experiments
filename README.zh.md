@@ -17,6 +17,7 @@
 | [`mahjong-table/`](mahjong-table/README.zh.md) | 四个大模型（Claude、GPT、Gemini、DeepSeek）一桌打推倒胡麻将，边打边用中英文互相损，同时写下心里话。规则引擎当裁判，打了一圈四盘。 | 已完成：GPT-6.2 Astra 先点两炮、后连续自摸，+10（2026-12-05） |
 | [`poker-table/`](poker-table/README.zh.md) | 四个大模型（Claude、GPT、Gemini、DeepSeek）一桌打 30 手无限注德州扑克，边打边用中英文互相损、诈唬，同时写下手里真正是什么。规则引擎当裁判。 | 进行中（2026-12-06） |
 | [`shred-recon/`](shred-recon/README.zh.md) | 只给一张俯拍图，AI 能不能把碎纸拼回去？四份虚构文件用程序按 P-4 规格切成 1512 条，四个模型、两个工具、30 分钟。GPT-6.3 Astra 21.6 分钟拼对 94%；Claude 和 Gemini 只拼对两成或更少，13 条关键信息却读对了 13 条和 12 条。 | 已完成（2026-12-20） |
+| [`muse-glimmer-macbook/`](muse-glimmer-macbook/README.zh.md) | 2021 年的 MacBook Pro（M1 Pro，32 GB）能跑 Meta 开放权重的 Muse Glimmer 1.5 30B 吗？同一道贪吃蛇题给本地模型和 Claude Haiku 5.5，两份游戏都通过 12 项试玩检查；本地 8 分 23 秒，云端 35 秒。第一次本地尝试把硬盘写满了交换文件，只能停掉。 | 已完成（2026-12-21） |
 
 ## 怎么复现
 

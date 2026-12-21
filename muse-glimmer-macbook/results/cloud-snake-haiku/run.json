@@ -1,0 +1,55 @@
+{
+ "mode": "cloud",
+ "task": "snake",
+ "model": "haiku",
+ "effort": "default",
+ "num_ctx": "default",
+ "prompt": "Write a complete, playable Snake game as a single HTML file. Requirements: one file with inline CSS and JavaScript, no external libraries or assets; drawn on a canvas; arrow keys and WASD steer the snake; the snake grows when it eats food; hitting a wall or itself ends the game; show the current score and the best score; show a game-over screen and restart with the space bar; the snake speeds up a little as the score grows. Reply with the full HTML file in one ```html code block and nothing else.",
+ "started": "2026-12-21 02:05:28",
+ "machine": "Apple M1 Pro, 32 GB",
+ "ollama": "ollama version is 0.40.25",
+ "before": {
+  "swap_used_mb": 12423.69,
+  "mem_free_pct": 16,
+  "ollama_rss_gb": 0.95,
+  "cpu_speed_limit": null,
+  "model_size_gb": 19.57,
+  "model_vram_gb": 19.57
+ },
+ "after": {
+  "swap_used_mb": 13350.69,
+  "mem_free_pct": 18,
+  "ollama_rss_gb": 0.84,
+  "cpu_speed_limit": null,
+  "model_size_gb": 19.28,
+  "model_vram_gb": 19.28
+ },
+ "reply_chars": 9445,
+ "thinking_chars": 0,
+ "html_extracted": true,
+ "wall_s": 34.8,
+ "api_s": 26.5,
+ "prompt_tokens": 2,
+ "output_tokens": 7098,
+ "tokens_per_s": 268.27,
+ "usd_api_equivalent": 0.00545991,
+ "model_usage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 7098,
+   "cacheReadInputTokens": 45031,
+   "cacheCreationInputTokens": 7302,
+   "webSearchRequests": 0,
+   "costUSD": 0.00545991,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2732,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 7302,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "error": null
+}

@@ -1,0 +1,25 @@
+{
+ "checks": {
+  "loads_without_errors": true,
+  "drawn_on_canvas": true,
+  "arrow_keys_steer": true,
+  "grows_when_eating": true,
+  "speeds_up": true,
+  "hitting_itself_ends_game": true,
+  "game_over_screen": true,
+  "shows_score_and_best": true,
+  "space_restarts": true,
+  "best_score_kept": true,
+  "wasd_steers": true,
+  "hitting_wall_ends_game": true
+ },
+ "passed": 12,
+ "total": 12,
+ "score_game1": 100,
+ "speed": {
+  "ms_per_step_at_score_0": 154,
+  "ms_per_step_at_score_90": 111
+ },
+ "game_over_text": "Game Over Score: 100 Press Space to restart",
+ "page_errors": []
+}
