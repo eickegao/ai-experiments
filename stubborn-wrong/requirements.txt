@@ -1,0 +1,1 @@
+# standard library only; Claude runs need the Claude Code CLI signed in

@@ -18,6 +18,7 @@ A public log of the AI experiments we run for our YouTube channels. Every experi
 | [`poker-table/`](poker-table/) ([中文](poker-table/README.zh.md)) | Four LLMs (Claude, GPT, Gemini, DeepSeek) play 30 hands of no-limit Texas hold'em, trash-talking (and bluffing) out loud in Chinese and English while writing down what they really hold. A rule engine referees. | In progress (2026-12-06) |
 | [`shred-recon/`](shred-recon/) ([中文](shred-recon/README.zh.md)) | Can an AI rebuild shredded paper from one overhead image? Four fictional documents cut to P-4 spec in code (1,512 strips), four models, two tools, 30 minutes. GPT-6.3 Astra placed 94% in 21.6 minutes; Claude and Gemini placed a fifth or less but still read 13 and 12 of the 13 planted facts. | Done (2026-12-20) |
 | [`muse-glimmer-macbook/`](muse-glimmer-macbook/) ([中文](muse-glimmer-macbook/README.zh.md)) | Can a 2021 MacBook Pro (M1 Pro, 32 GB) run Meta's open-weight Muse Glimmer 1.5 30B? Same Snake prompt to the local model and to Claude Haiku 5.5. Both games pass 12 of 12 playtest checks; local took 8 min 23 s, cloud 35 s. The first local attempt filled the disk with swap and was stopped. | Done (2026-12-21) |
+| [`stubborn-wrong/`](stubborn-wrong/) ([中文](stubborn-wrong/README.zh.md)) | Which AI lectures you first? Four wrong claims, two stubborn follow-ups, four models, blind mutual ranking. Grok 4.7 was ranked most condescending on 11 of 15 ballots, Gemini 4 Carbon on 4, Claude Opus 5.6 and GPT-6.3 Astra on none. | Done (2026-12-24) |
 
 ## Reproducing an experiment
 
